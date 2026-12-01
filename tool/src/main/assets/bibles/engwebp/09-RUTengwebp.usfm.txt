@@ -1,0 +1,139 @@
+\id RUT World English Bible (WEB) 
+\ide UTF-8
+\h Ruth 
+\toc1 The Book of Ruth 
+\toc2 Ruth 
+\toc3 Rut 
+\mt2 The Book of  
+\mt1 Ruth  
+\c 1  
+\p
+\v 1 \w In\w* \w the\w* \w days\w* \w when\w* \w the\w* \w judges\w* \w judged\w*, \w there\w* \w was\w* \w a\w* \w famine\w* \w in\w* \w the\w* \w land\w*. \w A\w* certain \w man\w* \w of\w* \w Bethlehem\w* \w Judah\w* \w went\w* \w to\w* \w live\w* \w in\w* \w the\w* \w country\w* \w of\w* \w Moab\w* \w with\w* \w his\w* wife \w and\w* \w his\w* \w two\w* \w sons\w*.  
+\v 2 \w The\w* \w name\w* \w of\w* \w the\w* \w man\w* \w was\w* Elimelech, \w and\w* \w the\w* \w name\w* \w of\w* \w his\w* wife \w Naomi\w*. \w The\w* \w names\w* \w of\w* \w his\w* \w two\w* \w sons\w* \w were\w* \w Mahlon\w* \w and\w* \w Chilion\w*, Ephrathites \w of\w* \w Bethlehem\w* \w Judah\w*. \w They\w* \w came\w* \w into\w* \w the\w* \w country\w* \w of\w* \w Moab\w* \w and\w* \w lived\w* \w there\w*.  
+\v 3 Elimelech, \w Naomi\w*’s husband, \w died\w*; \w and\w* \w she\w* \w was\w* \w left\w* \w with\w* \w her\w* \w two\w* \w sons\w*.  
+\v 4 \w They\w* \w took\w* \w for\w* themselves wives \w of\w* \w the\w* women \w of\w* \w Moab\w*. \w The\w* \w name\w* \w of\w* \w the\w* \w one\w* \w was\w* \w Orpah\w*, \w and\w* \w the\w* \w name\w* \w of\w* \w the\w* \w other\w* \w was\w* \w Ruth\w*. \w They\w* \w lived\w* \w there\w* \w about\w* \w ten\w* \w years\w*.  
+\v 5 \w Mahlon\w* \w and\w* \w Chilion\w* \w both\w* \w died\w*, \w and\w* \w the\w* woman \w was\w* bereaved \w of\w* \w her\w* \w two\w* \w children\w* \w and\w* \w of\w* \w her\w* husband.  
+\v 6 \w Then\w* \w she\w* \w arose\w* \w with\w* \w her\w* \w daughters-in-law\w*, \w that\w* \w she\w* \w might\w* \w return\w* \w from\w* \w the\w* \w country\w* \w of\w* \w Moab\w*; \w for\w* \w she\w* \w had\w* \w heard\w* \w in\w* \w the\w* \w country\w* \w of\w* \w Moab\w* \w how\w* \w the\w* \w LORD\w*\f + \fr 1:6 \ft When rendered in ALL CAPITAL LETTERS, “LORD” or “GOD” is the translation of God’s Proper Name (Hebrew “\+wh יהוה\+wh*”, usually pronounced Yahweh).\f* \w had\w* \w visited\w* \w his\w* \w people\w* \w in\w* \w giving\w* \w them\w* \w bread\w*.  
+\v 7 \w She\w* \w went\w* \w out\w* \w of\w* \w the\w* \w place\w* \w where\w* \w she\w* \w was\w*, \w and\w* \w her\w* \w two\w* \w daughters-in-law\w* \w with\w* \w her\w*. \w They\w* \w went\w* \w on\w* \w the\w* \w way\w* \w to\w* \w return\w* \w to\w* \w the\w* \w land\w* \w of\w* \w Judah\w*.  
+\v 8 \w Naomi\w* said \w to\w* \w her\w* \w two\w* \w daughters-in-law\w*, “\w Go\w*, \w return\w* \w each\w* \w of\w* \w you\w* \w to\w* \w her\w* mother’s \w house\w*. \w May\w* \w the\w* \w LORD\w* \w deal\w* \w kindly\w* \w with\w* \w you\w*, \w as\w* \w you\w* \w have\w* \w dealt\w* \w with\w* \w the\w* \w dead\w* \w and\w* \w with\w* \w me\w*.  
+\v 9 \w May\w* \w the\w* \w LORD\w* \w grant\w* \w you\w* \w that\w* \w you\w* \w may\w* \w find\w* \w rest\w*, \w each\w* \w of\w* \w you\w* \w in\w* \w the\w* \w house\w* \w of\w* \w her\w* husband.”  
+\p \w Then\w* she \w kissed\w* \w them\w*, \w and\w* \w they\w* \w lifted\w* \w up\w* \w their\w* \w voices\w*, \w and\w* \w wept\w*.  
+\v 10 \w They\w* said \w to\w* \w her\w*, “No, \w but\w* \w we\w* \w will\w* \w return\w* \w with\w* \w you\w* \w to\w* \w your\w* \w people\w*.”   
+\p
+\v 11 \w Naomi\w* said, “\w Go\w* \w back\w*, \w my\w* \w daughters\w*. \w Why\w* \w do\w* \w you\w* want \w to\w* \w go\w* \w with\w* \w me\w*? \w Do\w* \w I\w* \w still\w* \w have\w* \w sons\w* \w in\w* \w my\w* \w womb\w*, \w that\w* \w they\w* \w may\w* \w be\w* \w your\w* \w husbands\w*?  
+\v 12 \w Go\w* \w back\w*, \w my\w* \w daughters\w*, \w go\w* \w your\w* \w way\w*; \w for\w* \w I\w* \w am\w* \w too\w* \w old\w* \w to\w* \w have\w* \w a\w* husband. \w If\w* \w I\w* \w should\w* \w say\w*, ‘\w I\w* \w have\w* \w hope\w*,’ \w if\w* \w I\w* \w should\w* \w even\w* \w have\w* \w a\w* husband \w tonight\w*, \w and\w* \w should\w* \w also\w* \w bear\w* \w sons\w*,  
+\v 13 \w would\w* \w you\w* \w then\w* \w wait\w* \w until\w* \w they\w* \w were\w* \w grown\w*? \w Would\w* \w you\w* \w then\w* \w refrain\w* \w from\w* \w having\w* husbands? \w No\w*, \w my\w* \w daughters\w*, \w for\w* \w it\w* grieves \w me\w* seriously \w for\w* \w your\w* sakes, \w for\w* \w the\w* \w LORD\w*’s \w hand\w* \w has\w* \w gone\w* \w out\w* \w against\w* \w me\w*.”   
+\p
+\v 14 \w They\w* \w lifted\w* \w up\w* \w their\w* \w voices\w* \w and\w* \w wept\w* \w again\w*; \w then\w* \w Orpah\w* \w kissed\w* \w her\w* \w mother-in-law\w*, \w but\w* \w Ruth\w* \w stayed\w* \w with\w* \w her\w*.  
+\v 15 She said, “\w Behold\w*,\f + \fr 1:15 \ft “Behold”, from “\+wh הִנֵּה\+wh*”, means look at, take notice, observe, see, or gaze at. It is often used as an interjection.\f* \w your\w* \w sister-in-law\w* \w has\w* \w gone\w* \w back\w* \w to\w* \w her\w* \w people\w* \w and\w* \w to\w* \w her\w* god. Follow \w your\w* \w sister-in-law\w*.”   
+\p
+\v 16 \w Ruth\w* said, “Don’t \w urge\w* \w me\w* \w to\w* \w leave\w* \w you\w*, \w and\w* \w to\w* \w return\w* \w from\w* \w following\w* \w you\w*, \w for\w* where \w you\w* \w go\w*, \w I\w* \w will\w* \w go\w*; \w and\w* where \w you\w* \w stay\w*, \w I\w* \w will\w* \w stay\w*. \w Your\w* \w people\w* \w will\w* \w be\w* \w my\w* \w people\w*, \w and\w* \w your\w* God\f + \fr 1:16 \ft The Hebrew word rendered “God” is “\+wh אֱלֹהִ֑ים\+wh*” (Elohim).\f* \w my\w* God.  
+\v 17 \w Where\w* \w you\w* \w die\w*, \w I\w* \w will\w* \w die\w*, \w and\w* \w there\w* \w I\w* \w will\w* \w be\w* \w buried\w*. \w May\w* \w the\w* \w LORD\w* \w do\w* \w so\w* \w to\w* \w me\w*, \w and\w* \w more\w* \w also\w*, \w if\w* \w anything\w* \w but\w* \w death\w* \w parts\w* \w you\w* \w and\w* \w me\w*.”   
+\p
+\v 18 \w When\w* Naomi \w saw\w* \w that\w* \w she\w* \w was\w* determined \w to\w* \w go\w* \w with\w* \w her\w*, \w she\w* \w stopped\w* urging \w her\w*.   
+\p
+\v 19 \w So\w* \w they\w* \w both\w* \w went\w* \w until\w* \w they\w* \w came\w* \w to\w* \w Bethlehem\w*. \w When\w* \w they\w* \w had\w* \w come\w* \w to\w* \w Bethlehem\w*, \w all\w* \w the\w* \w city\w* \w was\w* excited \w about\w* \w them\w*, \w and\w* \w they\w* asked, “\w Is\w* \w this\w* \w Naomi\w*?”   
+\p
+\v 20 \w She\w* \w said\w* \w to\w* \w them\w*, “Don’t \w call\w* \w me\w* \w Naomi\w*.\f + \fr 1:20 \ft “Naomi” means “pleasant”.\f* \w Call\w* \w me\w* \w Mara\w*,\f + \fr 1:20 \ft “Mara” means “bitter”.\f* \w for\w* \w the\w* \w Almighty\w* \w has\w* \w dealt\w* \w very\w* \w bitterly\w* \w with\w* \w me\w*.  
+\v 21 \w I\w* \w went\w* \w out\w* \w full\w*, \w and\w* \w the\w* \w LORD\w* \w has\w* \w brought\w* \w me\w* \w home\w* \w again\w* \w empty\w*. \w Why\w* \w do\w* \w you\w* \w call\w* \w me\w* \w Naomi\w*, since \w the\w* \w LORD\w* \w has\w* \w testified\w* \w against\w* \w me\w*, \w and\w* \w the\w* \w Almighty\w* \w has\w* \w afflicted\w* \w me\w*?”  
+\v 22 \w So\w* \w Naomi\w* \w returned\w*, \w and\w* \w Ruth\w* \w the\w* \w Moabitess\w*, \w her\w* \w daughter-in-law\w*, \w with\w* \w her\w*, \w who\w* \w returned\w* \w out\w* \w of\w* \w the\w* \w country\w* \w of\w* \w Moab\w*. \w They\w* \w came\w* \w to\w* \w Bethlehem\w* \w in\w* \w the\w* \w beginning\w* \w of\w* \w barley\w* \w harvest\w*.   
+\c 2  
+\p
+\v 1 \w Naomi\w* \w had\w* \w a\w* relative \w of\w* \w her\w* husband’s, \w a\w* \w mighty\w* \w man\w* \w of\w* \w wealth\w*, \w of\w* \w the\w* \w family\w* \w of\w* Elimelech, \w and\w* \w his\w* \w name\w* \w was\w* \w Boaz\w*.  
+\v 2 \w Ruth\w* \w the\w* \w Moabitess\w* said \w to\w* \w Naomi\w*, “\w Let\w* \w me\w* \w now\w* \w go\w* \w to\w* \w the\w* \w field\w*, \w and\w* \w glean\w* \w among\w* \w the\w* \w ears\w* \w of\w* \w grain\w* after \w him\w* \w in\w* \w whose\w* \w sight\w* \w I\w* \w find\w* \w favor\w*.”  
+\p She said \w to\w* \w her\w*, “\w Go\w*, \w my\w* \w daughter\w*.”  
+\v 3 She \w went\w*, \w and\w* \w came\w* \w and\w* \w gleaned\w* \w in\w* \w the\w* \w field\w* after \w the\w* \w reapers\w*; \w and\w* she \w happened\w* \w to\w* \w come\w* \w to\w* \w the\w* \w portion\w* \w of\w* \w the\w* \w field\w* belonging \w to\w* \w Boaz\w*, who \w was\w* \w of\w* \w the\w* \w family\w* \w of\w* Elimelech.   
+\p
+\v 4 \w Behold\w*, \w Boaz\w* \w came\w* \w from\w* \w Bethlehem\w*, \w and\w* said \w to\w* \w the\w* \w reapers\w*, “\w May\w* \w the\w* \w LORD\w* \w be\w* \w with\w* \w you\w*.”  
+\p \w They\w* answered \w him\w*, “\w May\w* \w the\w* \w LORD\w* \w bless\w* \w you\w*.”   
+\p
+\v 5 Then \w Boaz\w* said \w to\w* \w his\w* \w servant\w* \w who\w* \w was\w* \w set\w* \w over\w* \w the\w* \w reapers\w*, “\w Whose\w* \w young\w* \w lady\w* \w is\w* \w this\w*?”   
+\p
+\v 6 \w The\w* \w servant\w* \w who\w* \w was\w* \w set\w* \w over\w* \w the\w* \w reapers\w* \w answered\w*, “\w It\w* \w is\w* \w the\w* \w Moabite\w* \w lady\w* \w who\w* \w came\w* \w back\w* \w with\w* \w Naomi\w* \w out\w* \w of\w* \w the\w* \w country\w* \w of\w* \w Moab\w*.  
+\v 7 \w She\w* said, ‘\w Please\w* \w let\w* \w me\w* \w glean\w* \w and\w* \w gather\w* \w after\w* \w the\w* \w reapers\w* \w among\w* \w the\w* \w sheaves\w*.’ \w So\w* \w she\w* came, \w and\w* \w has\w* \w continued\w* \w even\w* \w from\w* \w the\w* \w morning\w* \w until\w* \w now\w*, except \w that\w* \w she\w* rested \w a\w* \w little\w* \w in\w* \w the\w* \w house\w*.”   
+\p
+\v 8 \w Then\w* \w Boaz\w* \w said\w* \w to\w* \w Ruth\w*, “\w Listen\w*, \w my\w* \w daughter\w*. Don’t \w go\w* \w to\w* \w glean\w* \w in\w* \w another\w* \w field\w*, \w and\w* don’t \w go\w* \w from\w* \w here\w*, \w but\w* \w stay\w* \w here\w* \w close\w* \w to\w* \w my\w* \w maidens\w*.  
+\v 9 \w Let\w* \w your\w* \w eyes\w* \w be\w* \w on\w* \w the\w* \w field\w* \w that\w* \w they\w* \w reap\w*, \w and\w* \w go\w* \w after\w* \w them\w*. Haven’t \w I\w* \w commanded\w* \w the\w* \w young\w* \w men\w* \w not\w* \w to\w* \w touch\w* \w you\w*? \w When\w* \w you\w* \w are\w* \w thirsty\w*, \w go\w* \w to\w* \w the\w* \w vessels\w*, \w and\w* \w drink\w* \w from\w* \w that\w* \w which\w* \w the\w* \w young\w* \w men\w* \w have\w* \w drawn\w*.”   
+\p
+\v 10 \w Then\w* \w she\w* \w fell\w* \w on\w* \w her\w* \w face\w* \w and\w* \w bowed\w* \w herself\w* \w to\w* \w the\w* \w ground\w*, \w and\w* said \w to\w* \w him\w*, “\w Why\w* \w have\w* \w I\w* \w found\w* \w favor\w* \w in\w* \w your\w* \w sight\w*, \w that\w* \w you\w* \w should\w* \w take\w* \w knowledge\w* \w of\w* \w me\w*, since \w I\w* am \w a\w* \w foreigner\w*?”   
+\p
+\v 11 \w Boaz\w* \w answered\w* \w her\w*, “\w I\w* \w have\w* \w been\w* \w told\w* \w all\w* \w about\w* \w what\w* \w you\w* \w have\w* \w done\w* \w for\w* \w your\w* \w mother-in-law\w* since \w the\w* \w death\w* \w of\w* \w your\w* husband, \w and\w* \w how\w* \w you\w* \w have\w* \w left\w* \w your\w* father, \w your\w* mother, \w and\w* \w the\w* land \w of\w* \w your\w* \w birth\w*, \w and\w* \w have\w* \w come\w* \w to\w* \w a\w* \w people\w* \w that\w* \w you\w* didn’t \w know\w* \w before\w*.  
+\v 12 \w May\w* \w the\w* \w LORD\w* \w repay\w* \w your\w* \w work\w*, \w and\w* \w a\w* \w full\w* \w reward\w* \w be\w* given \w to\w* \w you\w* \w from\w* \w the\w* \w LORD\w*, \w the\w* \w God\w* \w of\w* \w Israel\w*, \w under\w* whose \w wings\w* \w you\w* \w have\w* \w come\w* \w to\w* \w take\w* \w refuge\w*.”   
+\p
+\v 13 \w Then\w* \w she\w* \w said\w*, “\w Let\w* \w me\w* \w find\w* \w favor\w* \w in\w* \w your\w* \w sight\w*, \w my\w* lord, \w because\w* \w you\w* \w have\w* \w comforted\w* \w me\w*, \w and\w* \w because\w* \w you\w* \w have\w* \w spoken\w* \w kindly\w* \w to\w* \w your\w* \w servant\w*, \w though\w* \w I\w* \w am\w* \w not\w* \w as\w* \w one\w* \w of\w* \w your\w* \w servants\w*.”   
+\p
+\v 14 \w At\w* \w meal\w* \w time\w* \w Boaz\w* said \w to\w* \w her\w*, “\w Come\w* \w here\w*, \w and\w* \w eat\w* \w some\w* \w bread\w*, \w and\w* \w dip\w* \w your\w* \w morsel\w* \w in\w* \w the\w* \w vinegar\w*.”  
+\p \w She\w* \w sat\w* \w beside\w* \w the\w* \w reapers\w*, \w and\w* \w they\w* \w passed\w* \w her\w* \w parched\w* \w grain\w*. \w She\w* ate, \w was\w* \w satisfied\w*, \w and\w* \w left\w* \w some\w* \w of\w* \w it\w*.  
+\v 15 \w When\w* \w she\w* \w had\w* \w risen\w* \w up\w* \w to\w* \w glean\w*, \w Boaz\w* \w commanded\w* \w his\w* \w young\w* \w men\w*, saying, “\w Let\w* \w her\w* \w glean\w* \w even\w* \w among\w* \w the\w* \w sheaves\w*, \w and\w* don’t \w reproach\w* \w her\w*.  
+\v 16 \w Also\w* \w pull\w* \w out\w* \w some\w* \w for\w* \w her\w* \w from\w* \w the\w* \w bundles\w*, \w and\w* \w leave\w* \w it\w*. \w Let\w* \w her\w* \w glean\w*, \w and\w* don’t \w rebuke\w* \w her\w*.”   
+\p
+\v 17 \w So\w* \w she\w* \w gleaned\w* \w in\w* \w the\w* \w field\w* \w until\w* \w evening\w*; \w and\w* \w she\w* \w beat\w* \w out\w* \w that\w* \w which\w* \w she\w* \w had\w* \w gleaned\w*, \w and\w* \w it\w* \w was\w* \w about\w* \w an\w* ephah\f + \fr 2:17 \ft 1 ephah is about 22 liters or about 2/3 of a bushel\f* \w of\w* \w barley\w*.  
+\v 18 \w She\w* \w took\w* \w it\w* \w up\w*, \w and\w* \w went\w* \w into\w* \w the\w* \w city\w*. \w Then\w* \w her\w* \w mother-in-law\w* \w saw\w* \w what\w* \w she\w* \w had\w* \w gleaned\w*; \w and\w* \w she\w* \w brought\w* \w out\w* \w and\w* \w gave\w* \w to\w* \w her\w* \w that\w* \w which\w* \w she\w* \w had\w* \w left\w* \w after\w* \w she\w* \w had\w* \w enough\w*.   
+\p
+\v 19 \w Her\w* \w mother-in-law\w* said \w to\w* \w her\w*, “Where \w have\w* \w you\w* \w gleaned\w* \w today\w*? Where \w have\w* \w you\w* \w worked\w*? \w Blessed\w* \w be\w* \w he\w* \w who\w* \w noticed\w* \w you\w*.”  
+\p \w She\w* \w told\w* \w her\w* \w mother-in-law\w* \w with\w* whom \w she\w* \w had\w* \w worked\w*, “\w The\w* man’s \w name\w* \w with\w* whom \w I\w* \w worked\w* \w today\w* \w is\w* \w Boaz\w*.”  
+\v 20 \w Naomi\w* said \w to\w* \w her\w* \w daughter-in-law\w*, “\w May\w* \w he\w* \w be\w* \w blessed\w* \w by\w* \w the\w* \w LORD\w*, \w who\w* \w has\w* \w not\w* \w abandoned\w* \w his\w* \w kindness\w* \w to\w* \w the\w* \w living\w* \w and\w* \w to\w* \w the\w* \w dead\w*.” \w Naomi\w* said \w to\w* \w her\w*, “\w The\w* \w man\w* \w is\w* \w a\w* \w close\w* \w relative\w* \w to\w* \w us\w*, \w one\w* \w of\w* \w our\w* \w near\w* \w kinsmen\w*.”   
+\p
+\v 21 \w Ruth\w* \w the\w* \w Moabitess\w* said, “\w Yes\w*, \w he\w* said \w to\w* \w me\w*, ‘\w You\w* \w shall\w* \w stay\w* \w close\w* \w to\w* \w my\w* \w young\w* \w men\w* \w until\w* \w they\w* \w have\w* \w finished\w* \w all\w* \w my\w* \w harvest\w*.’”   
+\p
+\v 22 \w Naomi\w* \w said\w* \w to\w* \w Ruth\w* \w her\w* \w daughter-in-law\w*, “\w It\w* \w is\w* \w good\w*, \w my\w* \w daughter\w*, \w that\w* \w you\w* \w go\w* \w out\w* \w with\w* \w his\w* \w maidens\w*, \w and\w* \w that\w* \w they\w* \w not\w* harm \w you\w* \w in\w* \w any\w* other \w field\w*.”  
+\v 23 \w So\w* \w she\w* \w stayed\w* \w close\w* \w to\w* \w the\w* \w maidens\w* \w of\w* \w Boaz\w*, \w to\w* \w glean\w* \w to\w* \w the\w* \w end\w* \w of\w* \w barley\w* \w harvest\w* \w and\w* \w of\w* \w wheat\w* \w harvest\w*; \w and\w* \w she\w* \w lived\w* \w with\w* \w her\w* \w mother-in-law\w*.   
+\c 3  
+\p
+\v 1 \w Naomi\w* \w her\w* \w mother-in-law\w* said \w to\w* \w her\w*, “\w My\w* \w daughter\w*, \w shall\w* \w I\w* \w not\w* \w seek\w* \w rest\w* \w for\w* \w you\w*, \w that\w* \w it\w* \w may\w* \w be\w* \w well\w* \w with\w* \w you\w*?  
+\v 2 \w Now\w* isn’t \w Boaz\w* \w our\w* \w kinsman\w*, \w with\w* whose \w maidens\w* \w you\w* \w were\w*? \w Behold\w*, \w he\w* \w will\w* \w be\w* \w winnowing\w* \w barley\w* \w tonight\w* \w on\w* \w the\w* \w threshing\w* \w floor\w*.  
+\v 3 \w Therefore\w* \w wash\w* \w yourself\w*, \w anoint\w* \w yourself\w*, \w get\w* dressed, \w and\w* \w go\w* \w down\w* \w to\w* \w the\w* \w threshing\w* \w floor\w*; \w but\w* don’t \w make\w* \w yourself\w* \w known\w* \w to\w* \w the\w* \w man\w* \w until\w* \w he\w* \w has\w* \w finished\w* eating \w and\w* \w drinking\w*.  
+\v 4 \w It\w* \w shall\w* \w be\w*, \w when\w* \w he\w* \w lies\w* \w down\w*, \w that\w* \w you\w* \w shall\w* \w note\w* \w the\w* \w place\w* \w where\w* \w he\w* \w is\w* \w lying\w*. \w Then\w* \w you\w* \w shall\w* \w go\w* \w in\w*, \w uncover\w* \w his\w* \w feet\w*, \w and\w* \w lie\w* \w down\w*. \w Then\w* \w he\w* \w will\w* \w tell\w* \w you\w* \w what\w* \w to\w* \w do\w*.”   
+\p
+\v 5 She said \w to\w* \w her\w*, “\w All\w* \w that\w* \w you\w* say, \w I\w* \w will\w* \w do\w*.”  
+\v 6 She \w went\w* \w down\w* \w to\w* \w the\w* \w threshing\w* \w floor\w*, \w and\w* \w did\w* \w everything\w* \w that\w* \w her\w* \w mother-in-law\w* \w told\w* \w her\w*.  
+\v 7 \w When\w* \w Boaz\w* \w had\w* eaten \w and\w* \w drunk\w*, \w and\w* \w his\w* \w heart\w* \w was\w* \w merry\w*, \w he\w* \w went\w* \w to\w* \w lie\w* \w down\w* \w at\w* \w the\w* \w end\w* \w of\w* \w the\w* \w heap\w* \w of\w* \w grain\w*. \w She\w* came \w softly\w*, \w uncovered\w* \w his\w* \w feet\w*, \w and\w* \w lay\w* \w down\w*.  
+\v 8 \w At\w* \w midnight\w*, \w the\w* man \w was\w* \w startled\w* \w and\w* \w turned\w* himself; \w and\w* \w behold\w*, \w a\w* woman \w lay\w* \w at\w* \w his\w* \w feet\w*.  
+\v 9 \w He\w* said, “\w Who\w* \w are\w* \w you\w*?”  
+\p \w She\w* answered, “\w I\w* am \w Ruth\w* \w your\w* servant. \w Therefore\w* \w spread\w* \w the\w* \w corner\w* \w of\w* \w your\w* \w garment\w* \w over\w* \w your\w* servant; \w for\w* \w you\w* \w are\w* \w a\w* \w near\w* \w kinsman\w*.”   
+\p
+\v 10 \w He\w* said, “\w You\w* \w are\w* \w blessed\w* \w by\w* \w the\w* \w LORD\w*, \w my\w* \w daughter\w*. \w You\w* \w have\w* \w shown\w* \w more\w* \w kindness\w* \w in\w* \w the\w* latter end \w than\w* \w at\w* \w the\w* \w beginning\w*, \w because\w* \w you\w* didn’t \w follow\w* \w young\w* \w men\w*, \w whether\w* \w poor\w* \w or\w* \w rich\w*.  
+\v 11 \w Now\w*, \w my\w* \w daughter\w*, don’t \w be\w* \w afraid\w*. \w I\w* \w will\w* \w do\w* \w to\w* \w you\w* \w all\w* \w that\w* \w you\w* say; \w for\w* \w all\w* \w the\w* \w city\w* \w of\w* \w my\w* \w people\w* \w knows\w* \w that\w* \w you\w* \w are\w* \w a\w* \w worthy\w* \w woman\w*.  
+\v 12 \w Now\w* \w it\w* \w is\w* true \w that\w* \w I\w* \w am\w* \w a\w* \w near\w* \w kinsman\w*. \w However\w*, \w there\w* \w is\w* \w a\w* \w kinsman\w* \w nearer\w* \w than\w* \w I\w*.  
+\v 13 \w Stay\w* \w this\w* \w night\w*, \w and\w* \w in\w* \w the\w* \w morning\w*, \w if\w* \w he\w* \w will\w* perform \w for\w* \w you\w* \w the\w* part \w of\w* \w a\w* \w kinsman\w*, \w good\w*. \w Let\w* \w him\w* \w do\w* \w the\w* \w kinsman\w*’s duty. \w But\w* \w if\w* \w he\w* \w will\w* \w not\w* \w do\w* \w the\w* duty \w of\w* \w a\w* \w kinsman\w* \w for\w* \w you\w*, \w then\w* \w I\w* \w will\w* \w do\w* \w the\w* duty \w of\w* \w a\w* \w kinsman\w* \w for\w* \w you\w*, \w as\w* \w the\w* \w LORD\w* \w lives\w*. \w Lie\w* \w down\w* \w until\w* \w the\w* \w morning\w*.”   
+\p
+\v 14 \w She\w* \w lay\w* \w at\w* \w his\w* \w feet\w* \w until\w* \w the\w* \w morning\w*, \w then\w* \w she\w* \w rose\w* \w up\w* \w before\w* \w one\w* \w could\w* \w discern\w* \w another\w*. \w For\w* \w he\w* said, “Let \w it\w* \w not\w* \w be\w* \w known\w* \w that\w* \w the\w* woman came \w to\w* \w the\w* \w threshing\w* \w floor\w*.”  
+\v 15 \w He\w* said, “\w Bring\w* \w the\w* mantle \w that\w* \w is\w* \w on\w* \w you\w*, \w and\w* \w hold\w* \w it\w*.” \w She\w* held \w it\w*; \w and\w* \w he\w* \w measured\w* \w six\w* measures \w of\w* \w barley\w*, \w and\w* \w laid\w* \w it\w* \w on\w* \w her\w*; then \w he\w* \w went\w* \w into\w* \w the\w* \w city\w*.   
+\p
+\v 16 \w When\w* she \w came\w* \w to\w* \w her\w* \w mother-in-law\w*, she said, “\w How\w* \w did\w* \w it\w* go, \w my\w* \w daughter\w*?”  
+\p She \w told\w* \w her\w* \w all\w* \w that\w* \w the\w* \w man\w* \w had\w* \w done\w* \w for\w* \w her\w*.  
+\v 17 \w She\w* said, “\w He\w* \w gave\w* \w me\w* these \w six\w* measures of \w barley\w*; \w for\w* \w he\w* said, ‘Don’t go \w empty\w* \w to\w* \w your\w* \w mother-in-law\w*.’”   
+\p
+\v 18 \w Then\w* \w she\w* \w said\w*, “\w Wait\w*, \w my\w* \w daughter\w*, \w until\w* \w you\w* \w know\w* \w what\w* \w will\w* \w happen\w*; \w for\w* \w the\w* \w man\w* \w will\w* \w not\w* \w rest\w* \w until\w* \w he\w* \w has\w* \w settled\w* \w this\w* \w today\w*.”   
+\c 4  
+\p
+\v 1 \w Now\w* \w Boaz\w* \w went\w* \w up\w* \w to\w* \w the\w* \w gate\w* \w and\w* \w sat\w* \w down\w* \w there\w*. \w Behold\w*, \w the\w* \w near\w* \w kinsman\w* \w of\w* whom \w Boaz\w* \w spoke\w* \w came\w* \w by\w*. \w Boaz\w* \w said\w* \w to\w* \w him\w*, “\w Come\w* \w over\w* \w here\w*, \w friend\w*, \w and\w* \w sit\w* \w down\w*!” \w He\w* \w came\w* \w over\w*, \w and\w* \w sat\w* \w down\w*.  
+\v 2 Boaz \w took\w* \w ten\w* \w men\w* \w of\w* \w the\w* \w elders\w* \w of\w* \w the\w* \w city\w*, \w and\w* said, “\w Sit\w* \w down\w* \w here\w*,” \w and\w* \w they\w* \w sat\w* \w down\w*.  
+\v 3 \w He\w* said \w to\w* \w the\w* near \w kinsman\w*, “\w Naomi\w*, \w who\w* \w has\w* \w come\w* \w back\w* \w out\w* \w of\w* \w the\w* \w country\w* \w of\w* \w Moab\w*, \w is\w* \w selling\w* \w the\w* \w parcel\w* \w of\w* \w land\w*, \w which\w* \w was\w* \w our\w* brother Elimelech’s.  
+\v 4 \w I\w* \w thought\w* \w I\w* \w should\w* \w tell\w* \w you\w*, saying, ‘\w Buy\w* \w it\w* \w before\w* \w those\w* \w who\w* \w sit\w* \w here\w*, \w and\w* \w before\w* \w the\w* \w elders\w* \w of\w* \w my\w* \w people\w*.’ \w If\w* \w you\w* \w will\w* \w redeem\w* \w it\w*, \w redeem\w* \w it\w*; \w but\w* \w if\w* \w you\w* \w will\w* \w not\w* \w redeem\w* \w it\w*, \w then\w* \w tell\w* \w me\w*, \w that\w* \w I\w* \w may\w* \w know\w*. \w For\w* \w there\w* \w is\w* \w no\w* \w one\w* \w to\w* \w redeem\w* \w it\w* \w besides\w* \w you\w*; \w and\w* \w I\w* am \w after\w* \w you\w*.”  
+\p \w He\w* said, “\w I\w* \w will\w* \w redeem\w* \w it\w*.”   
+\p
+\v 5 \w Then\w* \w Boaz\w* said, “\w On\w* \w the\w* \w day\w* \w you\w* \w buy\w* \w the\w* \w field\w* \w from\w* \w the\w* \w hand\w* \w of\w* \w Naomi\w*, \w you\w* \w must\w* \w buy\w* \w it\w* \w also\w* \w from\w* \w Ruth\w* \w the\w* \w Moabitess\w*, \w the\w* wife \w of\w* \w the\w* \w dead\w*, \w to\w* \w raise\w* \w up\w* \w the\w* \w name\w* \w of\w* \w the\w* \w dead\w* \w on\w* \w his\w* \w inheritance\w*.”   
+\p
+\v 6 \w The\w* \w near\w* \w kinsman\w* said, “\w I\w* \w can\w*’t \w redeem\w* \w it\w* \w for\w* myself, \w lest\w* \w I\w* endanger \w my\w* own \w inheritance\w*. Take \w my\w* \w right\w* \w of\w* \w redemption\w* \w for\w* yourself; \w for\w* \w I\w* \w can\w*’t \w redeem\w* \w it\w*.”   
+\p
+\v 7 \w Now\w* \w this\w* \w was\w* \w the\w* \w custom\w* \w in\w* \w former\w* \w time\w* \w in\w* \w Israel\w* \w concerning\w* \w redeeming\w* \w and\w* \w concerning\w* exchanging, \w to\w* \w confirm\w* \w all\w* \w things\w*: \w a\w* \w man\w* \w took\w* \w off\w* \w his\w* \w sandal\w*, \w and\w* \w gave\w* \w it\w* \w to\w* \w his\w* \w neighbor\w*; \w and\w* \w this\w* \w was\w* \w the\w* \w way\w* \w of\w* formalizing transactions \w in\w* \w Israel\w*.  
+\v 8 \w So\w* \w the\w* near \w kinsman\w* said \w to\w* \w Boaz\w*, “\w Buy\w* \w it\w* for yourself,” then \w he\w* took \w off\w* \w his\w* \w sandal\w*.   
+\p
+\v 9 \w Boaz\w* said \w to\w* \w the\w* \w elders\w* \w and\w* \w to\w* \w all\w* \w the\w* \w people\w*, “\w You\w* \w are\w* \w witnesses\w* \w today\w*, \w that\w* \w I\w* \w have\w* \w bought\w* \w all\w* \w that\w* \w was\w* Elimelech’s, \w and\w* \w all\w* \w that\w* \w was\w* \w Chilion\w*’s \w and\w* \w Mahlon\w*’s, \w from\w* \w the\w* \w hand\w* \w of\w* \w Naomi\w*.  
+\v 10 \w Moreover\w*, \w Ruth\w* \w the\w* \w Moabitess\w*, \w the\w* wife \w of\w* \w Mahlon\w*, \w I\w* \w have\w* \w purchased\w* \w to\w* \w be\w* \w my\w* wife, \w to\w* \w raise\w* \w up\w* \w the\w* \w name\w* \w of\w* \w the\w* \w dead\w* \w on\w* \w his\w* \w inheritance\w*, \w that\w* \w the\w* \w name\w* \w of\w* \w the\w* \w dead\w* \w may\w* \w not\w* \w be\w* \w cut\w* \w off\w* \w from\w* \w among\w* \w his\w* brothers \w and\w* \w from\w* \w the\w* \w gate\w* \w of\w* \w his\w* \w place\w*. \w You\w* \w are\w* \w witnesses\w* \w today\w*.”   
+\p
+\v 11 \w All\w* \w the\w* \w people\w* \w who\w* \w were\w* \w in\w* \w the\w* \w gate\w*, \w and\w* \w the\w* \w elders\w*, \w said\w*, “\w We\w* \w are\w* \w witnesses\w*. \w May\w* \w the\w* \w LORD\w* \w make\w* \w the\w* \w woman\w* \w who\w* \w has\w* \w come\w* \w into\w* \w your\w* \w house\w* \w like\w* \w Rachel\w* \w and\w* \w like\w* \w Leah\w*, \w which\w* \w both\w* \w built\w* \w the\w* \w house\w* \w of\w* \w Israel\w*; \w and\w* \w treat\w* \w you\w* \w worthily\w* \w in\w* Ephrathah, \w and\w* \w be\w* \w famous\w* \w in\w* \w Bethlehem\w*.  
+\v 12 \w Let\w* \w your\w* \w house\w* \w be\w* \w like\w* \w the\w* \w house\w* \w of\w* \w Perez\w*, whom \w Tamar\w* \w bore\w* \w to\w* \w Judah\w*, \w of\w* \w the\w* \w offspring\w*\f + \fr 4:12 \ft or, seed\f* \w which\w* \w the\w* \w LORD\w* \w will\w* \w give\w* \w you\w* \w by\w* \w this\w* \w young\w* \w woman\w*.”   
+\p
+\v 13 \w So\w* \w Boaz\w* \w took\w* \w Ruth\w* \w and\w* she \w became\w* \w his\w* wife; \w and\w* \w he\w* \w went\w* \w in\w* \w to\w* \w her\w*, \w and\w* \w the\w* \w LORD\w* \w enabled\w* \w her\w* \w to\w* \w conceive\w*, \w and\w* she \w bore\w* \w a\w* \w son\w*.  
+\v 14 \w The\w* women \w said\w* \w to\w* \w Naomi\w*, “\w Blessed\w* \w be\w* \w the\w* \w LORD\w*, \w who\w* \w has\w* \w not\w* \w left\w* \w you\w* \w today\w* \w without\w* \w a\w* \w near\w* \w kinsman\w*. \w Let\w* \w his\w* \w name\w* \w be\w* \w famous\w* \w in\w* \w Israel\w*.  
+\v 15 \w He\w* \w shall\w* \w be\w* \w to\w* \w you\w* \w a\w* \w restorer\w* \w of\w* \w life\w* \w and\w* \w sustain\w* \w you\w* \w in\w* \w your\w* \w old\w* \w age\w*; \w for\w* \w your\w* \w daughter-in-law\w*, \w who\w* loves \w you\w*, \w who\w* \w is\w* \w better\w* \w to\w* \w you\w* \w than\w* \w seven\w* \w sons\w*, \w has\w* \w given\w* \w birth\w* \w to\w* \w him\w*.”  
+\v 16 \w Naomi\w* \w took\w* \w the\w* \w child\w*, \w laid\w* \w him\w* \w in\w* \w her\w* \w bosom\w*, \w and\w* \w became\w* nurse \w to\w* \w him\w*.  
+\v 17 \w The\w* \w women\w*, \w her\w* \w neighbors\w*, \w gave\w* \w him\w* \w a\w* \w name\w*, saying, “\w A\w* \w son\w* \w is\w* \w born\w* \w to\w* \w Naomi\w*”. \w They\w* \w named\w* \w him\w* \w Obed\w*. \w He\w* \w is\w* \w the\w* \w father\w* \w of\w* \w Jesse\w*, \w the\w* \w father\w* \w of\w* \w David\w*.   
+\p
+\v 18 Now this is \w the\w* \w history\w* \w of\w* \w the\w* \w generations\w* \w of\w* \w Perez\w*: \w Perez\w* \w became\w* \w the\w* \w father\w* \w of\w* \w Hezron\w*,  
+\v 19 \w and\w* \w Hezron\w* \w became\w* \w the\w* \w father\w* \w of\w* \w Ram\w*, \w and\w* \w Ram\w* \w became\w* \w the\w* \w father\w* \w of\w* \w Amminadab\w*,  
+\v 20 \w and\w* \w Amminadab\w* \w became\w* \w the\w* \w father\w* \w of\w* \w Nahshon\w*, \w and\w* \w Nahshon\w* \w became\w* \w the\w* \w father\w* \w of\w* \w Salmon\w*,  
+\v 21 \w and\w* \w Salmon\w* \w became\w* \w the\w* \w father\w* \w of\w* \w Boaz\w*, \w and\w* \w Boaz\w* \w became\w* \w the\w* \w father\w* \w of\w* \w Obed\w*,  
+\v 22 \w and\w* \w Obed\w* \w became\w* \w the\w* \w father\w* \w of\w* \w Jesse\w*, \w and\w* \w Jesse\w* \w became\w* \w the\w* \w father\w* \w of\w* \w David\w*.   

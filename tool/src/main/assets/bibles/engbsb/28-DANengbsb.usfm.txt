@@ -1,0 +1,916 @@
+\id DAN - Berean Study Bible 
+\h Daniel 
+\toc2 Daniel 
+\toc1 Daniel 
+\mt1 Daniel  
+\c 1  
+\s1 Daniel Removed to Babylon  
+\m
+\v 1 \w In\w* \w the\w* \w third\w* \w year\w* \w of\w* \w the\w* \w reign\w* \w of\w* \w Jehoiakim\w* \w king\w* \w of\w* \w Judah\w*, \w Nebuchadnezzar\w* \w king\w* \w of\w* Babylon \w came\w* \w to\w* \w Jerusalem\w* \w and\w* \w besieged\w* \w it\w*.  
+\v 2 \w And\w* \w the\w* Lord \w delivered\w* \w into\w* \w his\w* \w hand\w* \w Jehoiakim\w* \w king\w* \w of\w* \w Judah\w*, \w along\w* \w with\w* \w some\w* \w of\w* \w the\w* \w articles\w* \w from\w* \w the\w* \w house\w* \w of\w* \w God\w*. \w He\w* carried \w these\w* \w off\w* \w to\w* \w the\w* land \w of\w* \w Shinar\w*,\f + \fr 1:2 \ft That is, Babylonia\f* \w to\w* \w the\w* \w house\w* \w of\w* \w his\w* \w god\w*, \w where\w* \w he\w* \w put\w* \w them\w* \w in\w* \w the\w* \w treasury\w* \w of\w* \w his\w* \w god\w*.   
+\b  
+\m
+\v 3 \w Then\w* \w the\w* \w king\w* ordered Ashpenaz, \w the\w* \w chief\w* \w of\w* \w his\w* \w court\w* \w officials\w*, \w to\w* bring \w in\w* \w some\w* \w Israelites\w* \w from\w* \w the\w* \w royal\w* \w family\w* \f + \fr 1:3 \ft Hebrew from the seed of the kingdom\f* \w and\w* \w the\w* \w nobility\w*—  
+\v 4 \w young\w* \w men\w* \w without\w* \w blemish\w*, \w handsome\w*, gifted \w in\w* \w all\w* \w wisdom\w*, knowledgeable, quick \w to\w* \w understand\w*, \w and\w* qualified \w to\w* \w serve\w* \w in\w* \w the\w* \w king\w*’s \w palace\w*—\w and\w* \w to\w* \w teach\w* \w them\w* \w the\w* \w language\w* \w and\w* \w literature\w* \w of\w* \w the\w* \w Chaldeans\w*.\f + \fr 1:4 \ft That is, the Babylonians\f*   
+\b  
+\m
+\v 5 \w The\w* \w king\w* assigned \w them\w* \w daily\w* provisions \w of\w* \w the\w* \w royal\w* \w food\w* \w and\w* \w wine\w*. \w They\w* \w were\w* \w to\w* \w be\w* trained \w for\w* \w three\w* \w years\w*, \w after\w* \w which\w* \w they\w* \w were\w* \w to\w* \w enter\w* \w the\w* \w king\w*’s \w service\w*.   
+\b  
+\m
+\v 6 Among these \w young\w* \w men\w* \w were\w* some \w from\w* \w Judah\w*: \w Daniel\w*, \w Hananiah\w*, \w Mishael\w*, \w and\w* \w Azariah\w*.  
+\v 7 \w The\w* \w chief\w* \w official\w* \w gave\w* \w them\w* new \w names\w*: \w To\w* \w Daniel\w* \w he\w* \w gave\w* \w the\w* \w name\w* \w Belteshazzar\w*; \w to\w* \w Hananiah\w*, \w Shadrach\w*; \w to\w* \w Mishael\w*, \w Meshach\w*; \w and\w* \w to\w* \w Azariah\w*, Abednego.   
+\s1 Daniel’s Faithfulness  
+\b  
+\m
+\v 8 \w But\w* \w Daniel\w* \w made\w* \w up\w* \w his\w* \w mind\w* \w that\w* \w he\w* \w would\w* \w not\w* \w defile\w* \w himself\w* \w with\w* \w the\w* \w king\w*’s \w food\w* \w or\w* \w wine\w*. \w So\w* \w he\w* \w asked\w* \w the\w* \w chief\w* \w official\w* \w for\w* permission \w not\w* \w to\w* \w defile\w* \w himself\w*.   
+\b  
+\m
+\v 9 \w Now\w* \w God\w* \w had\w* \w granted\w* \w Daniel\w* \w favor\w* \w and\w* \w compassion\w* \w from\w* \w the\w* \w chief\w* \w official\w*,  
+\v 10 \w but\w* \w he\w* said \w to\w* \w Daniel\w*, “\w I\w* \w fear\w* \w my\w* lord \w the\w* \w king\w*, \w who\w* \w has\w* assigned \w your\w* \w food\w* \w and\w* \w drink\w*. \w For\w* \w why\w* \w should\w* \w he\w* \w see\w* \w your\w* \w faces\w* \w looking\w* thinner \w than\w* \w those\w* \w of\w* \w the\w* other \w young\w* \w men\w* \w your\w* \w age\w*? \w You\w* \w would\w* \w endanger\w* \w my\w* \w head\w* \w before\w* \w the\w* \w king\w*!”   
+\b  
+\m
+\v 11 Then \w Daniel\w* said \w to\w* \w the\w* steward whom \w the\w* \w chief\w* \w official\w* \w had\w* \w appointed\w* \w over\w* \w Daniel\w*, \w Hananiah\w*, \w Mishael\w*, \w and\w* \w Azariah\w*,  
+\v 12 “\w Please\w* \w test\w* \w your\w* \w servants\w* \w for\w* \w ten\w* \w days\w*. \w Let\w* \w us\w* \w be\w* \w given\w* only \w vegetables\w* \w to\w* eat \w and\w* \w water\w* \w to\w* \w drink\w*.  
+\v 13 \w Then\w* compare \w our\w* \w appearances\w* \w with\w* \w those\w* \w of\w* \w the\w* \w young\w* \w men\w* \w who\w* \w are\w* eating \w the\w* \w royal\w* \w food\w*, \w and\w* \w deal\w* \w with\w* \w your\w* \w servants\w* according \w to\w* \w what\w* \w you\w* \w see\w*.”   
+\b  
+\m
+\v 14 \w So\w* \w he\w* \w consented\w* \w to\w* \w this\w* \w and\w* \w tested\w* \w them\w* \w for\w* \w ten\w* \w days\w*.  
+\v 15 \w And\w* \w at\w* \w the\w* \w end\w* \w of\w* \w ten\w* \w days\w*, \w they\w* \w looked\w* healthier \w and\w* \w better\w* nourished \w than\w* \w all\w* \w the\w* \w young\w* \w men\w* \w who\w* \w were\w* eating \w the\w* \w king\w*’s \w food\w*.  
+\v 16 \w So\w* \w the\w* steward \w continued\w* \w to\w* \w withhold\w* \w their\w* \w choice\w* \w food\w* \w and\w* \w the\w* \w wine\w* \w they\w* \w were\w* \w to\w* \w drink\w*, \w and\w* \w he\w* \w gave\w* \w them\w* \w vegetables\w* instead.   
+\s1 Daniel’s Wisdom  
+\b  
+\m
+\v 17 \w To\w* \w these\w* four \w young\w* \w men\w* \w God\w* \w gave\w* \w knowledge\w* \w and\w* \w understanding\w* \w in\w* \w every\w* kind \w of\w* \w literature\w* \w and\w* \w wisdom\w*. \w And\w* \w Daniel\w* \w had\w* \w insight\w* \w into\w* \w all\w* \w kinds\w* \w of\w* \w visions\w* \w and\w* \w dreams\w*.   
+\b  
+\m
+\v 18 \w Now\w* \w at\w* \w the\w* \w end\w* \w of\w* \w the\w* \w time\w* specified \w by\w* \w the\w* \w king\w*, \w the\w* \w chief\w* \w official\w* presented \w them\w* \w to\w* \w Nebuchadnezzar\w*.  
+\v 19 \w And\w* \w the\w* \w king\w* \w spoke\w* \w with\w* \w them\w*, \w and\w* \w among\w* \w all\w* \w the\w* \w young\w* \w men\w* \w he\w* \w found\w* \w no\w* \w one\w* equal \w to\w* \w Daniel\w*, \w Hananiah\w*, \w Mishael\w*, \w and\w* \w Azariah\w*. \w So\w* \w they\w* \w entered\w* \w the\w* \w king\w*’s \w service\w*.   
+\b  
+\m
+\v 20 \w In\w* \w every\w* \w matter\w* \w of\w* \w wisdom\w* \w and\w* understanding \w about\w* \w which\w* \w the\w* \w king\w* \w consulted\w* \w them\w*, \w he\w* \w found\w* \w them\w* \w ten\w* \w times\w* \w better\w* \w than\w* \w all\w* \w the\w* \w magicians\w* \w and\w* enchanters \w in\w* \w his\w* \w entire\w* \w kingdom\w*.  
+\v 21 \w And\w* \w Daniel\w* \w remained\w* \w there\w* \w until\w* \w the\w* first \w year\w* \w of\w* \w King\w* \w Cyrus\w*.   
+\c 2  
+\s1 Nebuchadnezzar’s Troubling Dream  
+\m
+\v 1 \w In\w* \w the\w* \w second\w* \w year\w* \w of\w* \w his\w* \w reign\w*, \w Nebuchadnezzar\w* \w had\w* \w dreams\w* \w that\w* \w troubled\w* \w his\w* \w spirit\w*, \w and\w* \w sleep\w* escaped \w him\w*.  
+\v 2 \w So\w* \w the\w* \w king\w* \w gave\w* orders \w to\w* \w summon\w* \w the\w* \w magicians\w*, enchanters, \w sorcerers\w*, \w and\w* astrologers \f + \fr 2:2 \ft Or Chaldeans; also in verses 4, 5, and 10\f* \w to\w* \w explain\w* \w his\w* \w dreams\w*. \w When\w* \w they\w* \w came\w* \w and\w* \w stood\w* \w before\w* \w the\w* \w king\w*,  
+\v 3 \w he\w* said \w to\w* \w them\w*, “\w I\w* \w have\w* \w had\w* \w a\w* \w dream\w*, \w and\w* \w my\w* \w spirit\w* \w is\w* \w anxious\w* \w to\w* \w understand\w* \w it\w*.”   
+\b  
+\m
+\v 4 \w Then\w* \w the\w* astrologers \w answered\w* \w the\w* \w king\w* \w in\w* Aramaic,\f + \fr 2:4 \ft The original text from this point of Daniel 2:4 through Daniel 7:28 is in Aramaic.\f* “\w O\w* \w king\w*, \w may\w* \w you\w* \w live\w* \w forever\w*! \w Tell\w* \w your\w* \w servants\w* \w the\w* \w dream\w*, \w and\w* \w we\w* \w will\w* \w give\w* \w the\w* \w interpretation\w*.”   
+\b  
+\m
+\v 5 \w The\w* \w king\w* \w replied\w* \w to\w* \w the\w* astrologers, “\w My\w* \w word\w* \w is\w* final: \w If\w* \w you\w* \w do\w* \w not\w* tell \w me\w* \w the\w* \w dream\w* \w and\w* \w its\w* \w interpretation\w*, \w you\w* \w will\w* \w be\w* \w cut\w* into \w pieces\w* \w and\w* your \w houses\w* \w will\w* \w be\w* \w reduced\w* \w to\w* rubble.  
+\v 6 \w But\w* \w if\w* \w you\w* tell \w me\w* \w the\w* \w dream\w* \w and\w* \w its\w* \w interpretation\w*, \w you\w* will \w receive\w* \w from\w* \w me\w* \w gifts\w* \w and\w* \w rewards\w* \w and\w* \w great\w* \w honor\w*. \w So\w* tell \w me\w* \w the\w* \w dream\w* \w and\w* \w its\w* \w interpretation\w*.”   
+\b  
+\m
+\v 7 They \w answered\w* \w a\w* \w second\w* \w time\w*, “Let \w the\w* \w king\w* tell \w the\w* \w dream\w* \w to\w* his \w servants\w*, \w and\w* \w we\w* \w will\w* give \w the\w* \w interpretation\w*.”   
+\b  
+\m
+\v 8 \w The\w* \w king\w* \w replied\w*, “\w I\w* \w know\w* \w for\w* \w sure\w* \w that\w* \w you\w* \w are\w* stalling \w for\w* \w time\w*, \w because\w* \w you\w* \w see\w* \w that\w* \w my\w* \w word\w* \w is\w* final.  
+\v 9 \w If\w* \w you\w* do \w not\w* tell \w me\w* \w the\w* \w dream\w*, \w there\w* \w is\w* only \w one\w* \w decree\w* \w for\w* \w you\w*. \w You\w* \w have\w* conspired \w to\w* speak \w before\w* \w me\w* \w false\w* \w and\w* fraudulent \w words\w*, hoping \w the\w* \w situation\w* \w will\w* \w change\w*. Therefore tell \w me\w* \w the\w* \w dream\w*, \w and\w* \w I\w* \w will\w* \w know\w* \w that\w* \w you\w* \w can\w* give \w me\w* \w its\w* \w interpretation\w*.”   
+\b  
+\m
+\v 10 \w The\w* astrologers \w answered\w* \w the\w* \w king\w*, “\w No\w* \w one\w* \w on\w* \w earth\w* \w can\w* \w do\w* \w what\w* \w the\w* \w king\w* requests! \w No\w* \w king\w*, however \w great\w* \w and\w* powerful, \w has\w* \w ever\w* \w asked\w* \w anything\w* \w like\w* \w this\w* \w of\w* \w any\w* \w magician\w*, enchanter, \w or\w* astrologer.  
+\v 11 \w What\w* \w the\w* \w king\w* requests \w is\w* \w so\w* \w difficult\w* \w that\w* \w no\w* one \w can\w* tell \w it\w* \w to\w* \w him\w* \w except\w* \w the\w* gods, \w whose\w* \w dwelling\w* \w is\w* \w not\w* \w with\w* \w mortals\w*.”   
+\b  
+\m
+\v 12 \w This\w* response made \w the\w* \w king\w* \w so\w* \w furious\w* \w with\w* anger \w that\w* \w he\w* gave orders \w to\w* destroy \w all\w* \w the\w* \w wise\w* \w men\w* \w of\w* Babylon.  
+\v 13 So \w the\w* \w decree\w* \w went\w* \w out\w* that \w the\w* \w wise\w* \w men\w* were \w to\w* \w be\w* executed, \w and\w* \w men\w* \w went\w* \w to\w* look \w for\w* \w Daniel\w* \w and\w* \w his\w* \w friends\w* \w to\w* execute them.   
+\s1 The Dream Revealed to Daniel  
+\b  
+\m
+\v 14 \w When\w* Arioch, \w the\w* commander \w of\w* \w the\w* \w king\w*’s \w guard\w*, \w had\w* \w gone\w* \w out\w* \w to\w* execute \w the\w* \w wise\w* \w men\w* \w of\w* Babylon, \w Daniel\w* \w replied\w* \w with\w* \w discretion\w* \w and\w* tact.  
+\v 15 “\w Why\w* \w is\w* \w the\w* \w decree\w* \w from\w* \w the\w* \w king\w* \w so\w* harsh?” \w he\w* asked.  
+\b  
+\m \w At\w* \w this\w* time Arioch explained \w the\w* situation \w to\w* \w Daniel\w*.  
+\v 16 \w So\w* \w Daniel\w* \w went\w* \w in\w* \w and\w* \w asked\w* \w the\w* \w king\w* \w to\w* \w give\w* \w him\w* \w some\w* \w time\w*, \w so\w* \w that\w* \w he\w* \w could\w* \w give\w* \w him\w* \w the\w* \w interpretation\w*.   
+\b  
+\m
+\v 17 Then \w Daniel\w* returned \w to\w* \w his\w* \w house\w* \w and\w* explained \w the\w* \w matter\w* \w to\w* \w his\w* \w friends\w* \w Hananiah\w*, \w Mishael\w*, \w and\w* \w Azariah\w*,  
+\v 18 urging \w them\w* \w to\w* plead \w for\w* mercy \w from\w* \w the\w* God \w of\w* \w heaven\w* \w concerning\w* \w this\w* \w mystery\w*, \w so\w* \w that\w* \w Daniel\w* \w and\w* \w his\w* \w friends\w* would \w not\w* \w be\w* killed \w with\w* \w the\w* \w rest\w* \w of\w* \w the\w* \w wise\w* \w men\w* \w of\w* Babylon.   
+\b  
+\m
+\v 19 During \w the\w* \w night\w*, \w the\w* \w mystery\w* \w was\w* \w revealed\w* \w to\w* \w Daniel\w* \w in\w* \w a\w* \w vision\w*, \w and\w* \w he\w* \w blessed\w* \w the\w* God \w of\w* \w heaven\w*  
+\v 20 \w and\w* declared:  
+\b  
+\q1 “\w Blessed\w* \w be\w* \w the\w* \w name\w* \w of\w* God \w forever\w* \w and\w* \w ever\w*,  
+\q2 \w for\w* \w wisdom\w* \w and\w* \w power\w* \w belong\w* \w to\w* \w Him\w*.   
+\q1
+\v 21 \w He\w* \w changes\w* \w the\w* \w times\w* \w and\w* \w seasons\w*;  
+\q2 \w He\w* \w removes\w* \w kings\w* \w and\w* \w establishes\w* \w them\w*.  
+\q1 \w He\w* \w gives\w* \w wisdom\w* \w to\w* \w the\w* \w wise\w*  
+\q2 \w and\w* \w knowledge\w* \w to\w* \w the\w* discerning.   
+\q1
+\v 22 \w He\w* \w reveals\w* \w the\w* \w deep\w* \w and\w* \w hidden\w* \w things\w*;  
+\q2 \w He\w* \w knows\w* \w what\w* lies in \w darkness\w*,  
+\q2 \w and\w* \w light\w* \w dwells\w* \w with\w* \w Him\w*.   
+\q1
+\v 23 \w To\w* \w You\w*, \w O\w* God \w of\w* \w my\w* fathers,  
+\q2 \w I\w* \w give\w* \w thanks\w* \w and\w* \w praise\w*,  
+\q1 \w because\w* \w You\w* \w have\w* \w given\w* \w me\w*  
+\q2 \w wisdom\w* \w and\w* \w power\w*.  
+\q1 \w And\w* \w now\w* \w You\w* \w have\w* \w made\w* \w known\w* \w to\w* \w me\w*  
+\q2 \w what\w* \w we\w* \w have\w* \w requested\w*,  
+\q1 \w for\w* \w You\w* \w have\w* \w made\w* \w known\w* \w to\w* us  
+\q2 \w the\w* dream \w of\w* \w the\w* \w king\w*.”   
+\s1 Daniel Interprets the Dream  
+\b  
+\m
+\v 24 \w Therefore\w* \w Daniel\w* \w went\w* \w to\w* Arioch, \w whom\w* \w the\w* \w king\w* \w had\w* \w appointed\w* \w to\w* destroy \w the\w* \w wise\w* \w men\w* \w of\w* Babylon, \w and\w* said \w to\w* \w him\w*, “\w Do\w* not execute \w the\w* \w wise\w* \w men\w* \w of\w* Babylon! \w Bring\w* \w me\w* \w before\w* \w the\w* \w king\w*, \w and\w* \w I\w* \w will\w* give \w him\w* \w the\w* \w interpretation\w*.”   
+\b  
+\m
+\v 25 Arioch hastily \w brought\w* \w Daniel\w* \w before\w* \w the\w* \w king\w* \w and\w* said \w to\w* \w him\w*, “\w I\w* \w have\w* \w found\w* \w a\w* \w man\w* \w among\w* \w the\w* \w exiles\w* \w from\w* \w Judah\w* \w who\w* \w will\w* tell \w the\w* \w king\w* \w the\w* \w interpretation\w*.”   
+\b  
+\m
+\v 26 \w The\w* \w king\w* \w responded\w* \w to\w* \w Daniel\w*, \w whose\w* \w name\w* \w was\w* \w Belteshazzar\w*, “\w Are\w* \w you\w* \w able\w* \w to\w* tell me \w what\w* \w I\w* \w saw\w* \w in\w* \w the\w* \w dream\w*, \w as\w* well \w as\w* \w its\w* \w interpretation\w*?”   
+\b  
+\m
+\v 27 \w Daniel\w* \w answered\w* \w the\w* \w king\w*, “\w No\w* \w wise\w* man, enchanter, medium, \w or\w* \w magician\w* \w can\w* explain \w to\w* \w the\w* \w king\w* \w the\w* \w mystery\w* \w of\w* \w which\w* \w he\w* inquires.  
+\v 28 \w But\w* \w there\w* \w is\w* \w a\w* God \w in\w* \w heaven\w* \w who\w* \w reveals\w* \w mysteries\w*, \w and\w* \w He\w* \w has\w* \w made\w* \w known\w* \w to\w* \w King\w* \w Nebuchadnezzar\w* \w what\w* \w will\w* happen \w in\w* \w the\w* latter \w days\w*. \w Your\w* \w dream\w* \w and\w* \w the\w* \w visions\w* \w that\w* \w came\w* \w into\w* \w your\w* \w mind\w* \w as\w* \w you\w* lay \w on\w* \w your\w* \w bed\w* \w were\w* \w these\w*:   
+\b  
+\m
+\v 29 \w As\w* \w you\w* lay \w on\w* \w your\w* \w bed\w*, \w O\w* \w king\w*, \w your\w* \w thoughts\w* \w turned\w* \w to\w* \w the\w* future, \w and\w* \w the\w* \w Revealer\w* \w of\w* \w Mysteries\w* \w made\w* \w known\w* \w to\w* \w you\w* \w what\w* \w will\w* happen.  
+\v 30 \w And\w* \w to\w* \w me\w* \w this\w* \w mystery\w* \w has\w* been \w revealed\w*, \w not\w* \w because\w* \w I\w* \w have\w* \w more\w* \w wisdom\w* \w than\w* \w any\w* \w man\w* alive, \w but\w* \w in\w* order \w that\w* \w the\w* \w interpretation\w* might \w be\w* \w made\w* \w known\w* \w to\w* \w the\w* \w king\w*, \w and\w* \w that\w* \w you\w* \w may\w* \w understand\w* \w the\w* \w thoughts\w* \w of\w* \w your\w* \w mind\w*.   
+\b  
+\m
+\v 31 \w As\w* \w you\w*, \w O\w* \w king\w*, \w were\w* \w watching\w*, \w a\w* \w great\w* \w statue\w* \f + \fr 2:31 \ft Or image; here and through the rest of Daniel 2\f* appeared. \w A\w* \w great\w* \w and\w* dazzling \w statue\w* \w stood\w* \w before\w* \w you\w*, \w and\w* its \w form\w* \w was\w* \w awesome\w*.  
+\v 32 \w The\w* \w head\w* \w of\w* \w the\w* \w statue\w* \w was\w* pure \w gold\w*, its chest \w and\w* \w arms\w* \w were\w* \w silver\w*, its \w belly\w* \w and\w* \w thighs\w* \w were\w* \w bronze\w*,  
+\v 33 \w its\w* \w legs\w* \w were\w* \w iron\w*, \w and\w* \w its\w* \w feet\w* \w were\w* \w part\w* \w iron\w* \w and\w* \w part\w* \w clay\w*.   
+\b  
+\m
+\v 34 \w As\w* \w you\w* watched, \w a\w* stone \w was\w* \w cut\w* \w out\w*,\f + \fr 2:34 \ft LXX cut out from a mountain\f* \w but\w* \w not\w* by human \w hands\w*. \w It\w* \w struck\w* \w the\w* \w statue\w* \w on\w* \w its\w* \w feet\w* \w of\w* \w iron\w* \w and\w* \w clay\w*, \w and\w* \w crushed\w* \w them\w*.  
+\v 35 \w Then\w* \w the\w* \w iron\w*, \w clay\w*, \w bronze\w*, \w silver\w*, \w and\w* \w gold\w* \w were\w* shattered \w and\w* \w became\w* like \w chaff\w* on \w the\w* threshing floor \w in\w* \w summer\w*. \w The\w* \w wind\w* \w carried\w* \w them\w* \w away\w*, \w and\w* \w not\w* \w a\w* trace \w of\w* \w them\w* \w could\w* \w be\w* \w found\w*. \w But\w* \w the\w* stone \w that\w* \w had\w* \w struck\w* \w the\w* \w statue\w* \w became\w* \w a\w* \w great\w* \w mountain\w* \w and\w* \w filled\w* \w the\w* \w whole\w* earth.   
+\b  
+\m
+\v 36 \w This\w* \w was\w* \w the\w* \w dream\w*; \w now\w* \w we\w* \w will\w* tell \w the\w* \w king\w* \w its\w* \w interpretation\w*.   
+\b  
+\m
+\v 37 \w You\w*, \w O\w* \w king\w*, \w are\w* \w the\w* \w king\w* \w of\w* \w kings\w*, \w to\w* \w whom\w* \w the\w* God \w of\w* \w heaven\w* \w has\w* \w given\w* \w sovereignty\w*, \w power\w*, \w strength\w*, \w and\w* \w glory\w*.  
+\v 38 \w Wherever\w* \w the\w* \w sons\w* \w of\w* men or \w beasts\w* \w of\w* \w the\w* \w field\w* or \w birds\w* \w of\w* \w the\w* air \w dwell\w*, \w He\w* \w has\w* \w given\w* \w them\w* into \w your\w* \w hand\w* \w and\w* \w has\w* \w made\w* \w you\w* \w ruler\w* \w over\w* \w them\w* \w all\w*. \w You\w* \w are\w* \w that\w* \w head\w* \w of\w* \w gold\w*.   
+\b  
+\m
+\v 39 \w But\w* \w after\w* \w you\w*, \w there\w* \w will\w* \w arise\w* another \w kingdom\w*, inferior \w to\w* yours.  
+\b  
+\m Next, \w a\w* \w third\w* \w kingdom\w*, one \w of\w* \w bronze\w*, \w will\w* \w rule\w* \w the\w* \w whole\w* earth.   
+\b  
+\m
+\v 40 Finally, \w there\w* \w will\w* \w be\w* \w a\w* \w fourth\w* \w kingdom\w* \w as\w* \w strong\w* \w as\w* \w iron\w*; \w for\w* \w iron\w* \w shatters\w* \w and\w* \w crushes\w* \w all\w* \w things\w*, \w and\w* like \w iron\w* \w that\w* \w crushes\w* \w all\w* \w things\w*, \w it\w* \w will\w* shatter \w and\w* \w crush\w* \w all\w* \w the\w* others.  
+\v 41 \w And\w* \w just\w* \w as\w* \w you\w* \w saw\w* \w that\w* \w the\w* \w feet\w* \w and\w* toes \w were\w* made \w partly\w* \w of\w* fired \w clay\w* \w and\w* \w partly\w* \w of\w* \w iron\w*, \w so\w* \w this\w* \w will\w* \w be\w* \w a\w* \w divided\w* \w kingdom\w*, yet \w some\w* \w of\w* \w the\w* \w strength\w* \w of\w* \w iron\w* \w will\w* \w be\w* \w in\w* \w it\w*—\w just\w* \w as\w* \w you\w* \w saw\w* \w the\w* \w iron\w* \w mixed\w* \w with\w* \w clay\w*.  
+\v 42 \w And\w* \w as\w* \w the\w* toes \w of\w* \w the\w* \w feet\w* \w were\w* \w partly\w* \w iron\w* \w and\w* \w partly\w* \w clay\w*, \w so\w* \w this\w* \w kingdom\w* will \w be\w* \w partly\w* \w strong\w* \w and\w* \w partly\w* \w brittle\w*.  
+\v 43 \w As\w* \w you\w* \w saw\w* \w the\w* \w iron\w* \w mixed\w* \w with\w* \w clay\w*, \w so\w* \w the\w* peoples \f + \fr 2:43 \ft Aramaic the seed of men\f* \w will\w* \w mix\w* \w with\w* \w one\w* \w another\w*, \w but\w* \w will\w* \w not\w* hold together any more \w than\w* \w iron\w* mixes \w with\w* \w clay\w*.   
+\b  
+\m
+\v 44 \w In\w* \w the\w* \w days\w* \w of\w* \w those\w* \w kings\w*, \w the\w* God \w of\w* \w heaven\w* \w will\w* \w set\w* \w up\w* \w a\w* \w kingdom\w* \w that\w* \w will\w* \w never\w* \w be\w* \w destroyed\w*, \w nor\w* \w will\w* \w it\w* \w be\w* \w left\w* \w to\w* another \w people\w*. \w It\w* \w will\w* shatter \w all\w* these \w kingdoms\w* \w and\w* bring them \w to\w* \w an\w* \w end\w*, \w but\w* \w will\w* \w itself\w* \w stand\w* \w forever\w*.  
+\v 45 \w And\w* \w just\w* \w as\w* \w you\w* \w saw\w* \w a\w* stone being \w cut\w* \w out\w* \w of\w* \w the\w* \w mountain\w* \w without\w* human \w hands\w*, \w and\w* \w it\w* shattered \w the\w* \w iron\w*, \w bronze\w*, \w clay\w*, \w silver\w*, \w and\w* \w gold\w*, \w so\w* \w the\w* \w great\w* God \w has\w* told \w the\w* \w king\w* \w what\w* \w will\w* happen \w in\w* \w the\w* future.  
+\b  
+\m \w The\w* \w dream\w* \w is\w* \w true\w*, \w and\w* \w its\w* \w interpretation\w* \w is\w* trustworthy.”   
+\s1 Nebuchadnezzar Promotes Daniel  
+\b  
+\m
+\v 46 At \w this\w*, \w King\w* \w Nebuchadnezzar\w* \w fell\w* \w on\w* \w his\w* face, paid \w homage\w* \w to\w* \w Daniel\w*, \w and\w* ordered \w that\w* \w an\w* \w offering\w* \w of\w* \w incense\w* \w be\w* presented \w to\w* \w him\w*.  
+\v 47 \w The\w* \w king\w* \w said\w* \w to\w* \w Daniel\w*, “\w Your\w* God \w is\w* truly \w the\w* God \w of\w* gods \w and\w* \w Lord\w* \w of\w* \w kings\w*, \w the\w* \w Revealer\w* \w of\w* \w Mysteries\w*, \w since\w* \w you\w* \w were\w* \w able\w* \w to\w* \w reveal\w* \w this\w* \w mystery\w*.”   
+\b  
+\m
+\v 48 \w Then\w* \w the\w* \w king\w* \w promoted\w* \w Daniel\w* \w and\w* \w gave\w* \w him\w* \w many\w* generous \w gifts\w*. \w He\w* \w made\w* \w him\w* \w ruler\w* \w over\w* \w the\w* \w entire\w* \w province\w* \w of\w* Babylon \w and\w* \w chief\w* administrator \w over\w* \w all\w* \w the\w* \w wise\w* \w men\w* \w of\w* Babylon.  
+\v 49 \w And\w* at \w Daniel\w*’s \w request\w*, \w the\w* \w king\w* \w appointed\w* \w Shadrach\w*, \w Meshach\w*, \w and\w* Abednego \w to\w* manage \w the\w* \w province\w* \w of\w* Babylon, while \w Daniel\w* remained \w in\w* \w the\w* \w king\w*’s \w court\w*.   
+\c 3  
+\s1 Nebuchadnezzar’s Golden Statue  
+\m
+\v 1 \w King\w* \w Nebuchadnezzar\w* \w made\w* \w a\w* \w golden\w* \w statue\w* \f + \fr 3:1 \ft Or image; here and throughout Daniel 3\f* \w sixty\w* cubits high \w and\w* \w six\w* cubits \w wide\w*,\f + \fr 3:1 \ft The statue was approximately 90 feet high and 9 feet wide (27.4 meters high and 2.7 meters wide).\f* \w and\w* \w he\w* \w set\w* it \w up\w* on \w the\w* \w plain\w* \w of\w* \w Dura\w* \w in\w* \w the\w* \w province\w* \w of\w* Babylon.  
+\v 2 \w Then\w* \w King\w* \w Nebuchadnezzar\w* \w sent\w* word \w to\w* \w assemble\w* \w the\w* satraps, \w prefects\w*, \w governors\w*, advisers, \w treasurers\w*, \w judges\w*, \w magistrates\w*, \w and\w* \w all\w* \w the\w* other officials \w of\w* \w the\w* \w provinces\w* \w to\w* attend \w the\w* \w dedication\w* \w of\w* \w the\w* \w statue\w* \w he\w* \w had\w* \w set\w* \w up\w*.   
+\b  
+\m
+\v 3 \w So\w* \w the\w* satraps, \w prefects\w*, \w governors\w*, advisers, \w treasurers\w*, \w judges\w*, \w magistrates\w*, \w and\w* \w all\w* \w the\w* \w rulers\w* \w of\w* \w the\w* \w provinces\w* \w assembled\w* \w for\w* \w the\w* \w dedication\w* \w of\w* \w the\w* \w statue\w* \w that\w* \w King\w* \w Nebuchadnezzar\w* \w had\w* \w set\w* \w up\w*, \w and\w* \w they\w* \w stood\w* \w before\w* it.   
+\b  
+\m
+\v 4 Then \w the\w* \w herald\w* \w loudly\w* \w proclaimed\w*, “\w O\w* \w people\w* \w of\w* every nation and \w language\w*, this is what you are commanded:  
+\v 5 \w As\w* \w soon\w* \w as\w* \w you\w* \w hear\w* \w the\w* \w sound\w* \w of\w* \w the\w* \w horn\w*, \w flute\w*, \w zither\w*, \w lyre\w*, \w harp\w*, \w pipes\w*, \w and\w* \w all\w* \w kinds\w* \w of\w* \w music\w*,\f + \fr 3:5 \ft The precise identification of some musical instruments in this chapter is uncertain.\f* \w you\w* must \w fall\w* \w down\w* \w and\w* \w worship\w* \w the\w* \w golden\w* \w statue\w* \w that\w* \w King\w* \w Nebuchadnezzar\w* \w has\w* \w set\w* \w up\w*.  
+\v 6 \w And\w* \w whoever\w* does \w not\w* \w fall\w* \w down\w* \w and\w* \w worship\w* \w will\w* \w immediately\w* \w be\w* thrown \w into\w* \w the\w* \w blazing\w* \w fiery\w* furnace.”   
+\b  
+\m
+\v 7 \w Therefore\w*, \w as\w* \w soon\w* \w as\w* \w all\w* \w the\w* \w people\w* \w heard\w* \w the\w* \w sound\w* \w of\w* \w the\w* \w horn\w*, \w flute\w*, \w zither\w*, \w lyre\w*, \w harp\w*, \w and\w* \w all\w* \w kinds\w* \w of\w* \w music\w*, \w the\w* \w people\w* \w of\w* \w every\w* nation \w and\w* \w language\w* would \w fall\w* \w down\w* \w and\w* \w worship\w* \w the\w* \w golden\w* \w statue\w* \w that\w* \w King\w* \w Nebuchadnezzar\w* \w had\w* \w set\w* \w up\w*.   
+\s1 Shadrach, Meshach, and Abednego Accused  
+\b  
+\m
+\v 8 \w At\w* \w this\w* \w time\w* some astrologers \f + \fr 3:8 \ft Or Chaldeans\f* \w came\w* \w forward\w* \w and\w* maliciously \w accused\w* \w the\w* \w Jews\w*,  
+\v 9 saying \w to\w* \w King\w* \w Nebuchadnezzar\w*, “\w O\w* \w king\w*, may you \w live\w* \w forever\w*!  
+\v 10 \w You\w*, \w O\w* \w king\w*, \w have\w* \w issued\w* \w a\w* \w decree\w* \w that\w* \w everyone\w* \w who\w* \w hears\w* \w the\w* \w sound\w* \w of\w* \w the\w* \w horn\w*, \w flute\w*, \w zither\w*, \w lyre\w*, \w harp\w*, \w pipes\w*, \w and\w* \w all\w* \w kinds\w* \w of\w* \w music\w* must \w fall\w* \w down\w* \w and\w* \w worship\w* \w the\w* \w golden\w* \w statue\w*,  
+\v 11 \w and\w* \w that\w* \w whoever\w* does \w not\w* \w fall\w* \w down\w* \w and\w* \w worship\w* \w will\w* \w be\w* thrown \w into\w* \w the\w* \w blazing\w* \w fiery\w* furnace.  
+\v 12 \w But\w* \w there\w* \w are\w* some \w Jews\w* \w you\w* \w have\w* \w appointed\w* \w to\w* manage \w the\w* \w province\w* \w of\w* Babylon—\w Shadrach\w*, \w Meshach\w*, \w and\w* Abednego—\w who\w* \w have\w* ignored \w you\w*, \w O\w* \w king\w*, \w and\w* \w have\w* refused \w to\w* \w serve\w* \w your\w* gods \w or\w* \w worship\w* \w the\w* \w golden\w* \w statue\w* \w you\w* \w have\w* \w set\w* \w up\w*.”   
+\b  
+\m
+\v 13 \w Then\w* \w Nebuchadnezzar\w*, furious with \w rage\w*, summoned \w Shadrach\w*, \w Meshach\w*, \w and\w* Abednego. So these \w men\w* \w were\w* brought \w before\w* \w the\w* \w king\w*,  
+\v 14 \w and\w* \w Nebuchadnezzar\w* \w said\w* \w to\w* them, “\w Shadrach\w*, \w Meshach\w*, \w and\w* Abednego, \w is\w* it \w true\w* \w that\w* \w you\w* do \w not\w* \w serve\w* \w my\w* gods \w or\w* \w worship\w* \w the\w* \w golden\w* \w statue\w* \w I\w* \w have\w* \w set\w* \w up\w*?  
+\v 15 \w Now\w*, \w if\w* \w you\w* \w are\w* \w ready\w*, \w as\w* \w soon\w* \w as\w* \w you\w* \w hear\w* \w the\w* \w sound\w* \w of\w* \w the\w* \w horn\w*, \w flute\w*, \w zither\w*, \w lyre\w*, \w harp\w*, \w pipes\w*, \w and\w* \w all\w* \w kinds\w* \w of\w* \w music\w*, \w you\w* must \w fall\w* \w down\w* \w and\w* \w worship\w* \w the\w* \w statue\w* \w I\w* \w have\w* \w made\w*. \w But\w* \w if\w* \w you\w* refuse \w to\w* \w worship\w*, \w you\w* \w will\w* \w be\w* thrown at once \w into\w* \w the\w* \w blazing\w* \w fiery\w* furnace. \w Then\w* \w what\w* god \w will\w* \w be\w* able \w to\w* \w deliver\w* \w you\w* \w from\w* \w my\w* \w hands\w*?”   
+\b  
+\m
+\v 16 \w Shadrach\w*, \w Meshach\w*, \w and\w* Abednego \w replied\w* \w to\w* \w the\w* \w king\w*, “\w O\w* \w Nebuchadnezzar\w*, \w we\w* \w have\w* \w no\w* \w need\w* \w to\w* \w answer\w* \w you\w* \w in\w* \w this\w* \w matter\w*.  
+\v 17 \w If\w* \w the\w* God \w whom\w* \w we\w* \w serve\w* exists, \w then\w* \w He\w* \w is\w* \w able\w* \f + \fr 3:17 \ft Or If this be so, then the God whom serve is able\f* \w to\w* \w deliver\w* \w us\w* \w from\w* \w the\w* \w blazing\w* \w fiery\w* furnace \w and\w* \w from\w* \w your\w* \w hand\w*, \w O\w* \w king\w*.  
+\v 18 \w But\w* \w even\w* \w if\w* \w He\w* \w does\w* \w not\w*, let \w it\w* \w be\w* \w known\w* \w to\w* \w you\w*, \w O\w* \w king\w*, \w that\w* \w we\w* \w will\w* \w not\w* \w serve\w* \w your\w* gods \w or\w* \w worship\w* \w the\w* \w golden\w* \w statue\w* \w you\w* \w have\w* \w set\w* \w up\w*.”   
+\s1 The Fiery Furnace  
+\b  
+\m
+\v 19 At \w this\w*, \w Nebuchadnezzar\w* \w was\w* \w filled\w* \w with\w* rage, \w and\w* \w the\w* \w expression\w* \w on\w* \w his\w* face \w changed\w* \w toward\w* \w Shadrach\w*, \w Meshach\w*, \w and\w* Abednego. \w He\w* gave orders \w to\w* heat \w the\w* furnace \w seven\w* \w times\w* \w hotter\w* \w than\w* usual,  
+\v 20 \w and\w* \w he\w* commanded some \w mighty\w* \w men\w* \w of\w* valor \w in\w* \w his\w* \w army\w* \w to\w* \w tie\w* \w up\w* \w Shadrach\w*, \w Meshach\w*, \w and\w* Abednego \w and\w* throw them \w into\w* \w the\w* \w blazing\w* \w fiery\w* furnace.   
+\b  
+\m
+\v 21 So they \w were\w* \w tied\w* \w up\w*, wearing robes, \w trousers\w*, \w turbans\w*, and other \w clothes\w*, and they \w were\w* thrown \w into\w* the \w blazing\w* \w fiery\w* furnace.   
+\b  
+\m
+\v 22 \w The\w* \w king\w*’s \w command\w* \w was\w* \w so\w* \w urgent\w* \w and\w* \w the\w* furnace \w so\w* hot \w that\w* \w the\w* \w fiery\w* \w flames\w* \w killed\w* \w the\w* \w men\w* \w who\w* carried \w up\w* \w Shadrach\w*, \w Meshach\w*, \w and\w* Abednego.  
+\v 23 \w And\w* these \w three\w* \w men\w*, \w Shadrach\w*, \w Meshach\w*, \w and\w* Abednego, firmly \w bound\w*, \w fell\w* \w into\w* the \w blazing\w* \w fiery\w* furnace.   
+\b  
+\m
+\v 24 Suddenly \w King\w* \w Nebuchadnezzar\w* jumped \w up\w* \w in\w* amazement \w and\w* asked \w his\w* advisers, “Did \w we\w* \w not\w* throw \w three\w* \w men\w*, firmly \w bound\w*, \w into\w* \w the\w* \w fire\w*?”  
+\b  
+\m “\w Certainly\w*, \w O\w* \w king\w*,” \w they\w* \w replied\w*.   
+\b  
+\m
+\v 25 “\w Look\w*!” \w he\w* \w exclaimed\w*. “\w I\w* \w see\w* four \w men\w*, unbound \w and\w* unharmed, \w walking\w* around \w in\w* \w the\w* \w fire\w*—\w and\w* \w the\w* \w fourth\w* looks \w like\w* \w a\w* \w son\w* \w of\w* \w the\w* gods!\f + \fr 3:25 \ft Or like the Son of God\f*”   
+\b  
+\m
+\v 26 \w Then\w* \w Nebuchadnezzar\w* \w approached\w* \w the\w* \w door\w* \w of\w* \w the\w* \w blazing\w* \w fiery\w* furnace \w and\w* called \w out\w*, “\w Shadrach\w*, \w Meshach\w*, \w and\w* Abednego, \w servants\w* \w of\w* \w the\w* \w Most\w* \w High\w* God, \w come\w* \w out\w*!”  
+\b  
+\m \w So\w* \w Shadrach\w*, \w Meshach\w*, \w and\w* Abednego \w came\w* \w out\w* \w of\w* \w the\w* \w fire\w*,  
+\v 27 \w and\w* \w when\w* \w the\w* satraps, \w prefects\w*, \w governors\w*, \w and\w* \w royal\w* advisers \w had\w* \w gathered\w* \w around\w*, \w they\w* \w saw\w* \w that\w* \w the\w* \w fire\w* \w had\w* \w no\w* \w effect\w* \w on\w* \w the\w* \w bodies\w* \w of\w* these \w men\w*. \w Not\w* \w a\w* \w hair\w* \w of\w* their \w heads\w* \w was\w* \w singed\w*, their robes \w were\w* unaffected, \w and\w* \w there\w* \w was\w* \w no\w* \w smell\w* \w of\w* \w fire\w* \w on\w* them.   
+\b  
+\m
+\v 28 \w Nebuchadnezzar\w* declared, “\w Blessed\w* \w be\w* \w the\w* God \w of\w* \w Shadrach\w*, \w Meshach\w*, \w and\w* Abednego, \w who\w* \w has\w* \w sent\w* \w His\w* \w angel\w* \f + \fr 3:28 \ft Or Angel\f* \w and\w* \w delivered\w* \w His\w* \w servants\w* \w who\w* \w trusted\w* \w in\w* \w Him\w*. \w They\w* violated \w the\w* \w king\w*’s \w command\w* \w and\w* risked \w their\w* lives rather \w than\w* \w serve\w* \w or\w* \w worship\w* \w any\w* god \w except\w* \w their\w* own God.  
+\v 29 \w Therefore\w* \w I\w* \w decree\w* \w that\w* \w the\w* \w people\w* \w of\w* \w any\w* nation \w or\w* \w language\w* \w who\w* say anything offensive \w against\w* \w the\w* God \w of\w* \w Shadrach\w*, \w Meshach\w*, \w and\w* Abednego \w will\w* \w be\w* \w cut\w* into \w pieces\w* \w and\w* \w their\w* \w houses\w* \w reduced\w* \w to\w* rubble. \w For\w* \w there\w* \w is\w* \w no\w* other god \w who\w* \w can\w* \w deliver\w* \w in\w* \w this\w* way.”   
+\b  
+\m
+\v 30 \w Then\w* \w the\w* \w king\w* \w promoted\w* \w Shadrach\w*, \w Meshach\w*, \w and\w* Abednego \w in\w* \w the\w* \w province\w* \w of\w* Babylon.   
+\c 4  
+\s1 Nebuchadnezzar Confesses God’s Kingdom  
+\m
+\v 1 King \w Nebuchadnezzar\w*,  
+\b  
+\m \w To\w* \w the\w* people \w of\w* every nation \w and\w* language who dwell \w in\w* all \w the\w* earth:  
+\b  
+\m May \w your\w* prosperity \w be\w* multiplied.  
+\v 2 I am pleased \w to\w* declare \w the\w* signs \w and\w* wonders \w that\w* \w the\w* Most High God has performed \w for\w* \w me\w*.   
+\b  
+\q1
+\v 3 How great \w are\w* \w His\w* signs,  
+\q2 how mighty \w His\w* wonders!  
+\q1 \w His\w* kingdom \w is\w* \w an\w* eternal kingdom;  
+\q2 \w His\w* dominion endures \w from\w* generation \w to\w* generation.   
+\s1 Nebuchadnezzar’s Dream of a Great Tree  
+\b  
+\m
+\v 4 I, Nebuchadnezzar, was at ease \w in\w* my house \w and\w* flourishing \w in\w* my palace.  
+\v 5 \w I\w* \w had\w* \w a\w* \w dream\w*, \w and\w* \w it\w* frightened \w me\w*; \w while\w* \w in\w* \w my\w* bed, \w the\w* images \w and\w* visions \w in\w* \w my\w* \w mind\w* alarmed \w me\w*.  
+\v 6 \w So\w* \w I\w* issued \w a\w* decree \w that\w* \w all\w* \w the\w* wise men \w of\w* Babylon \w be\w* brought before me \w to\w* interpret \w the\w* \w dream\w* \w for\w* me.  
+\v 7 When \w the\w* magicians, enchanters, astrologers,\f + \fr 4:7 \ft Or Chaldeans\f* \w and\w* diviners came \w in\w*, I told \w them\w* \w the\w* dream, \w and\w* they could not interpret \w it\w* \w for\w* \w me\w*.   
+\b  
+\m
+\v 8 \w But\w* at last, into my presence \w came\w* Daniel (\w whose\w* name \w is\w* Belteshazzar after \w the\w* name \w of\w* my god, \w and\w* \w in\w* whom \w is\w* \w the\w* spirit \w of\w* \w the\w* holy gods). \w And\w* I told him \w the\w* dream:  
+\v 9 “\w O\w* Belteshazzar, chief \w of\w* \w the\w* magicians, \w I\w* know \w that\w* \w the\w* spirit \w of\w* \w the\w* holy gods \w is\w* \w in\w* \w you\w* \w and\w* \w that\w* \w no\w* mystery baffles \w you\w*. \w So\w* explain \w to\w* \w me\w* \w the\w* visions \w I\w* saw \w in\w* \w my\w* dream, \w and\w* \w their\w* interpretation.  
+\v 10 \w In\w* \w these\w* \w visions\w* \w of\w* \w my\w* \w mind\w* as \w I\w* \w was\w* lying \w in\w* \w bed\w*, \w I\w* \w saw\w* \w this\w* come \w to\w* \w pass\w*:  
+\b  
+\q1 There \w was\w* \w a\w* tree \w in\w* \w the\w* midst \w of\w* \w the\w* land,  
+\q2 \w and\w* \w its\w* height \w was\w* great.   
+\q1
+\v 11 \w The\w* tree grew large \w and\w* strong;  
+\q2 \w its\w* top reached \w the\w* sky,  
+\q1 \w and\w* \w it\w* \w was\w* visible  
+\q2 \w to\w* \w the\w* ends \w of\w* \w the\w* earth.   
+\q1
+\v 12 Its leaves \w were\w* beautiful,  
+\q2 its fruit \w was\w* abundant,  
+\q2 \w and\w* upon it \w was\w* food \w for\w* all.  
+\q1 Under it \w the\w* \w beasts\w* \w of\w* \w the\w* \w field\w* found shelter,  
+\q2 \w in\w* its branches \w the\w* birds \w of\w* \w the\w* air nested,  
+\q2 \w and\w* \w from\w* it every creature \w was\w* fed.   
+\b  
+\m
+\v 13 As \w I\w* lay \w on\w* \w my\w* bed, \w I\w* \w also\w* saw \w in\w* \w the\w* visions \w of\w* \w my\w* \w mind\w* \w a\w* watcher,\f + \fr 4:13 \ft Or an angelic watcher or a messenger; also in verses 17 and 23\f* \w a\w* holy one, coming down \w from\w* heaven.  
+\v 14 \w He\w* called \w out\w* \w in\w* \w a\w* loud voice:  
+\b  
+\q1 ‘Cut down \w the\w* tree \w and\w* chop off \w its\w* branches;  
+\q2 strip off \w its\w* leaves \w and\w* scatter \w its\w* fruit.  
+\q1 Let \w the\w* beasts flee \w from\w* under \w it\w*,  
+\q2 \w and\w* \w the\w* birds \w from\w* \w its\w* branches.   
+\q1
+\v 15 \w But\w* leave \w the\w* stump \w with\w* \w its\w* roots \w in\w* \w the\w* ground,  
+\q2 \w and\w* \w a\w* band \w of\w* iron \w and\w* bronze around it,  
+\q2 \w in\w* \w the\w* tender grass \w of\w* \w the\w* field.  
+\b  
+\q1 Let him \w be\w* drenched \w with\w* \w the\w* dew \w of\w* heaven  
+\q2 \w and\w* graze \w with\w* \w the\w* beasts on \w the\w* grass \w of\w* \w the\w* earth.   
+\q1
+\v 16 Let \w his\w* mind \w be\w* changed \w from\w* \w that\w* \w of\w* \w a\w* man,  
+\q2 \w and\w* let him \w be\w* given \w the\w* mind \w of\w* \w a\w* beast  
+\q2 till \w seven\w* \w times\w* pass him by.   
+\q1
+\v 17 \w This\w* decision \w is\w* \w the\w* decree \w of\w* \w the\w* watchers,  
+\q2 \w the\w* verdict declared by \w the\w* holy ones,  
+\q2 \w so\w* \w that\w* \w the\w* living \w will\w* know  
+\q1 \w that\w* \w the\w* Most High rules over \w the\w* kingdom \w of\w* mankind  
+\q2 \w and\w* gives it \w to\w* \w whom\w* \w He\w* wishes,  
+\q2 setting over it \w the\w* lowliest \w of\w* men.’   
+\b  
+\m
+\v 18 \w This\w* \w is\w* \w the\w* dream \w that\w* I, King Nebuchadnezzar, saw. Now, Belteshazzar, tell me \w the\w* interpretation, \w because\w* \w none\w* \w of\w* \w the\w* wise men \w of\w* my kingdom can interpret \w it\w* \w for\w* me. \w But\w* you are able, \w because\w* \w the\w* spirit \w of\w* \w the\w* holy gods \w is\w* \w in\w* you.”   
+\s1 Daniel Interprets the Second Dream  
+\b  
+\m
+\v 19 \w For\w* \w a\w* time, Daniel, \w who\w* \w was\w* \w also\w* known \w as\w* Belteshazzar, \w was\w* perplexed, \w and\w* \w his\w* thoughts alarmed him.  
+\b  
+\m \w So\w* \w the\w* \w king\w* said, “Belteshazzar, \w do\w* not let \w the\w* dream \w or\w* its interpretation alarm \w you\w*.”  
+\b  
+\m “\w My\w* lord,” replied Belteshazzar, “may \w the\w* dream apply \w to\w* \w those\w* \w who\w* hate \w you\w*, \w and\w* its interpretation \w to\w* \w your\w* enemies!   
+\b  
+\m
+\v 20 \w The\w* tree \w you\w* \w saw\w* \w that\w* grew large \w and\w* strong, \w whose\w* top reached \w the\w* \w sky\w* \w and\w* \w was\w* visible \w to\w* all \w the\w* earth,  
+\v 21 \w whose\w* foliage \w was\w* beautiful \w and\w* \w whose\w* fruit \w was\w* abundant, providing food \w for\w* all, under \w which\w* \w the\w* beasts \w of\w* \w the\w* field lived, \w and\w* \w in\w* \w whose\w* branches \w the\w* birds \w of\w* \w the\w* air nested—  
+\v 22 \w you\w*, \w O\w* king, \w are\w* \w that\w* tree! \w For\w* \w you\w* \w have\w* become great \w and\w* strong; \w your\w* greatness \w has\w* grown \w to\w* reach \w the\w* \w sky\w*, \w and\w* \w your\w* dominion extends \w to\w* \w the\w* ends \w of\w* \w the\w* earth.   
+\b  
+\m
+\v 23 \w And\w* \w you\w*, \w O\w* king, saw \w a\w* watcher, \w a\w* holy one, coming down \w from\w* \w heaven\w* \w and\w* saying:  
+\b  
+\q1 ‘Cut down \w the\w* tree \w and\w* destroy \w it\w*,  
+\q2 \w but\w* \w leave\w* \w the\w* \w stump\w* with \w its\w* \w roots\w* \w in\w* \w the\w* ground,  
+\q1 \w and\w* \w a\w* band \w of\w* iron \w and\w* bronze around \w it\w*,  
+\q2 \w in\w* \w the\w* tender grass \w of\w* \w the\w* field.  
+\b  
+\q1 Let \w him\w* be drenched with \w the\w* dew \w of\w* \w heaven\w*,  
+\q2 \w and\w* graze with \w the\w* beasts \w of\w* \w the\w* field  
+\q2 till seven times pass \w him\w* \w by\w*.’   
+\b  
+\m
+\v 24 \w This\w* is \w the\w* interpretation, \w O\w* \w king\w*, \w and\w* \w this\w* is \w the\w* decree \w that\w* \w the\w* Most High \w has\w* issued \w against\w* \w my\w* lord \w the\w* \w king\w*:   
+\b  
+\m
+\v 25 \w You\w* \w will\w* be driven away from mankind, \w and\w* \w your\w* dwelling \w will\w* be \w with\w* \w the\w* beasts \w of\w* \w the\w* field. \w You\w* \w will\w* feed \w on\w* grass like \w an\w* ox \w and\w* be drenched \w with\w* \w the\w* dew \w of\w* heaven, \w and\w* seven times \w shall\w* pass \w you\w* by, until \w you\w* acknowledge \w that\w* \w the\w* Most High rules \w over\w* \w the\w* kingdom \w of\w* mankind \w and\w* gives \w it\w* \w to\w* whom \w He\w* wishes.   
+\b  
+\m
+\v 26 \w As\w* \w for\w* \w the\w* command \w to\w* leave \w the\w* stump \w of\w* \w the\w* tree \w with\w* its roots, \w your\w* \w kingdom\w* \w will\w* \w be\w* restored \w to\w* \w you\w* \w as\w* \w soon\w* \w as\w* \w you\w* acknowledge \w that\w* Heaven rules.  
+\v 27 Therefore, may \w my\w* advice \w be\w* pleasing \w to\w* \w you\w*, \w O\w* \w king\w*. Break away \w from\w* \w your\w* sins by doing \w what\w* \w is\w* right, \w and\w* \w from\w* \w your\w* iniquities by showing mercy \w to\w* \w the\w* oppressed. Perhaps \w there\w* \w will\w* \w be\w* \w an\w* extension \w of\w* \w your\w* prosperity.”   
+\s1 The Second Dream Fulfilled  
+\b  
+\m
+\v 28 All \w this\w* happened \w to\w* \w King\w* \w Nebuchadnezzar\w*.  
+\v 29 Twelve months later, \w as\w* \w he\w* \w was\w* walking \w on\w* \w the\w* roof \w of\w* \w the\w* \w royal\w* palace \w of\w* Babylon,  
+\v 30 \w the\w* king exclaimed, “\w Is\w* \w this\w* not Babylon \w the\w* \w Great\w*, \w which\w* \w I\w* myself \w have\w* built \w by\w* \w the\w* might \w of\w* \w my\w* power \w as\w* \w a\w* royal residence \w and\w* \w for\w* \w the\w* glory \w of\w* \w my\w* majesty?”   
+\b  
+\m
+\v 31 While \w the\w* words \w were\w* still \w in\w* \w the\w* king’s mouth, \w a\w* voice \w came\w* \w from\w* \w heaven\w*: “\w It\w* \w is\w* decreed \w to\w* \w you\w*, King \w Nebuchadnezzar\w*, \w that\w* \w the\w* \w kingdom\w* \w has\w* departed \w from\w* \w you\w*.  
+\v 32 \w You\w* \w will\w* \w be\w* driven away \w from\w* mankind \w to\w* \w live\w* \w with\w* \w the\w* beasts \w of\w* \w the\w* field, \w and\w* \w you\w* \w will\w* feed on grass like \w an\w* ox. \w And\w* seven times \w will\w* \w pass\w* \w you\w* by, until \w you\w* acknowledge \w that\w* \w the\w* \w Most\w* High rules over \w the\w* kingdom \w of\w* mankind \w and\w* gives it \w to\w* \w whom\w* \w He\w* \w wishes\w*.”   
+\b  
+\m
+\v 33 At \w that\w* moment \w the\w* sentence \w against\w* Nebuchadnezzar \w was\w* fulfilled. He \w was\w* driven away \w from\w* mankind. He ate grass like \w an\w* ox, \w and\w* \w his\w* body \w was\w* drenched \w with\w* \w the\w* dew \w of\w* heaven, until \w his\w* hair grew like \w the\w* feathers \w of\w* \w an\w* eagle \w and\w* \w his\w* nails like \w the\w* claws \w of\w* \w a\w* bird.   
+\s1 Nebuchadnezzar Restored  
+\b  
+\m
+\v 34 \w But\w* at \w the\w* end \w of\w* \w those\w* days \w I\w*, \w Nebuchadnezzar\w*, looked \w up\w* \w to\w* \w heaven\w*, \w and\w* \w my\w* sanity \w was\w* restored \w to\w* me. \w Then\w* \w I\w* \w praised\w* \w the\w* Most High, \w and\w* \w I\w* \w honored\w* \w and\w* \w glorified\w* Him \w who\w* lives forever:  
+\b  
+\q1 “\w For\w* \w His\w* dominion \w is\w* \w an\w* everlasting dominion,  
+\q2 \w and\w* \w His\w* kingdom endures \w from\w* generation \w to\w* generation.   
+\q1
+\v 35 All the peoples of the earth  
+\q2 are counted as nothing,  
+\q1 and He does as He pleases  
+\q2 with the army of heaven  
+\q2 and the peoples of the earth.  
+\q1 There is no one who can restrain His hand  
+\q2 or say to Him, ‘What have You done?’”   
+\b  
+\m
+\v 36 At the same time my sanity was restored, my honor and splendor returned to me for the glory of my kingdom. My advisers and nobles sought me out, and I was restored to my throne, and surpassing greatness was added to me.  
+\v 37 Now I, Nebuchadnezzar, praise and exalt and glorify the King of heaven, for all His works are true and all His ways are just. And He is able to humble those who walk in pride.   
+\c 5  
+\s1 Belshazzar’s Feast  
+\m
+\v 1 Later, \f + \fr 5:1 \ft Aramaic does not include Later. Some translators include Many years later to account for the time elapsed, probably about 30 years, since the previous chapter.\f* \w King\w* \w Belshazzar\w* \w held\w* \w a\w* \w great\w* \w feast\w* \w for\w* \w a\w* thousand \w of\w* his \w nobles\w*, \w and\w* \w he\w* \w drank\w* \w wine\w* \w with\w* them.  
+\v 2 \w Under\w* \w the\w* influence \w of\w* \w the\w* \w wine\w*, \w Belshazzar\w* gave orders \w to\w* bring \w in\w* \w the\w* \w gold\w* \w and\w* \w silver\w* \w vessels\w* \w that\w* \w Nebuchadnezzar\w* \w his\w* father \f + \fr 5:2 \ft Or predecessor or grandfather; also in verses 11, 13, and 18\f* \w had\w* \w taken\w* \w from\w* \w the\w* \w temple\w* \w in\w* \w Jerusalem\w*, \w so\w* \w that\w* \w the\w* \w king\w* \w could\w* \w drink\w* \w from\w* them, along with \w his\w* \w nobles\w*, \w his\w* \w wives\w*, \w and\w* \w his\w* \w concubines\w*.   
+\b  
+\m
+\v 3 Thus \w they\w* \w brought\w* \w in\w* \w the\w* \w gold\w* \w vessels\w* \w that\w* \w had\w* been \w taken\w* \w from\w* \w the\w* \w temple\w*, \w the\w* \w house\w* \w of\w* God \w in\w* \w Jerusalem\w*, \w and\w* \w the\w* \w king\w* \w drank\w* \w from\w* them, along with \w his\w* \w nobles\w*, \w his\w* \w wives\w*, \w and\w* \w his\w* \w concubines\w*.  
+\v 4 As they \w drank\w* \w the\w* \w wine\w*, they \w praised\w* their gods of \w gold\w* \w and\w* \w silver\w*, \w bronze\w* \w and\w* \w iron\w*, wood \w and\w* stone.   
+\s1 The Handwriting on the Wall  
+\b  
+\m
+\v 5 \w At\w* \w that\w* moment \w the\w* fingers \w of\w* \w a\w* human \w hand\w* \w appeared\w* \w and\w* \w wrote\w* \w on\w* \w the\w* \w plaster\w* \w of\w* \w the\w* \w wall\w*, near \w the\w* \w lampstand\w* \w in\w* \w the\w* \w royal\w* \w palace\w*. \w As\w* \w the\w* \w king\w* watched \w the\w* \w hand\w* \w that\w* \w was\w* \w writing\w*,  
+\v 6 his \w face\w* \w grew\w* \w pale\w* \w and\w* his \w thoughts\w* so alarmed him \w that\w* his hips gave way \w and\w* his knees knocked \w together\w*.   
+\b  
+\m
+\v 7 \w The\w* \w king\w* \w called\w* \w out\w* \w for\w* \w the\w* enchanters, astrologers,\f + \fr 5:7 \ft Or Chaldeans; also in verse 11\f* \w and\w* \w diviners\w* \w to\w* be \w brought\w* \w in\w*, \w and\w* \w he\w* \w said\w* \w to\w* \w these\w* \w wise\w* \w men\w* \w of\w* Babylon, “Whoever reads \w this\w* \w inscription\w* \w and\w* tells \w me\w* \w its\w* \w interpretation\w* \w will\w* be \w clothed\w* \w in\w* purple \w and\w* \w have\w* \w a\w* \w gold\w* \w chain\w* placed \w around\w* \w his\w* \w neck\w*, \w and\w* \w he\w* \w will\w* be \w made\w* \w the\w* \w third\w* highest \w ruler\w* \w in\w* \w the\w* \w kingdom\w*.”   
+\b  
+\m
+\v 8 So \w all\w* \w the\w* \w king\w*’s \w wise\w* \w men\w* \w came\w* \w in\w*, \w but\w* \w they\w* \w could\w* \w not\w* \w read\w* \w the\w* \w inscription\w* \w or\w* interpret it \w for\w* him.  
+\v 9 \w Then\w* \w King\w* \w Belshazzar\w* became even \w more\w* terrified, \w his\w* \w face\w* \w grew\w* even \w more\w* \w pale\w*, \w and\w* \w his\w* \w nobles\w* \w were\w* bewildered.   
+\b  
+\m
+\v 10 Hearing \w the\w* outcry \w of\w* \w the\w* \w king\w* \w and\w* \w his\w* \w nobles\w*, \w the\w* \w queen\w* \f + \fr 5:10 \ft Or queen mother\f* \w entered\w* \w the\w* \w banquet\w* \w hall\w*. “\w O\w* \w king\w*, may \w you\w* \w live\w* \w forever\w*!” \w she\w* \w said\w*. “Do not let your \w thoughts\w* terrify \w you\w*, \w or\w* your \w face\w* grow \w pale\w*.  
+\v 11 \w There\w* \w is\w* \w a\w* \w man\w* \w in\w* \w your\w* \w kingdom\w* \w who\w* \w has\w* \w the\w* \w spirit\w* \w of\w* \w the\w* \w holy\w* gods \w in\w* \w him\w*. \w In\w* \w the\w* \w days\w* \w of\w* \w your\w* father \w he\w* \w was\w* \w found\w* \w to\w* \w have\w* \w insight\w*, intelligence, \w and\w* \w wisdom\w* like \w that\w* \w of\w* \w the\w* gods.  
+\b  
+\m \w Your\w* father, \w King\w* \w Nebuchadnezzar\w*, \w appointed\w* \w him\w* \w chief\w* \w of\w* \w the\w* \w magicians\w*, enchanters, astrologers, \w and\w* \w diviners\w*. \w Your\w* own father, \w the\w* \w king\w*,  
+\v 12 did \w this\w* \w because\w* \w Daniel\w*, \w the\w* one \w he\w* \w named\w* \w Belteshazzar\w*, \w was\w* \w found\w* \w to\w* \w have\w* \w an\w* \w extraordinary\w* \w spirit\w*, \w as\w* well \w as\w* \w knowledge\w*, \w understanding\w*, \w and\w* \w the\w* ability \w to\w* interpret \w dreams\w*, explain riddles, \w and\w* \w solve\w* \w difficult\w* \w problems\w*. \w Summon\w* \w Daniel\w*, \w therefore\w*, \w and\w* \w he\w* \w will\w* \w give\w* \w you\w* \w the\w* \w interpretation\w*.”   
+\s1 Daniel Interprets the Handwriting  
+\b  
+\m
+\v 13 \w So\w* \w Daniel\w* \w was\w* \w brought\w* \w before\w* \w the\w* \w king\w*, \w who\w* asked \w him\w*, “\w Are\w* \w you\w* \w Daniel\w*, one \w of\w* \w the\w* \w exiles\w* \w my\w* father \w the\w* \w king\w* \w brought\w* \w from\w* \w Judah\w*?  
+\v 14 \w I\w* \w have\w* \w heard\w* \w that\w* \w the\w* \w spirit\w* \w of\w* \w the\w* gods \w is\w* \w in\w* \w you\w*, \w and\w* \w that\w* \w you\w* \w have\w* \w insight\w*, intelligence, \w and\w* \w extraordinary\w* \w wisdom\w*.   
+\b  
+\m
+\v 15 \w Now\w* \w the\w* \w wise\w* \w men\w* \w and\w* enchanters \w were\w* \w brought\w* \w before\w* \w me\w* \w to\w* \w read\w* \w this\w* \w inscription\w* \w and\w* interpret \w it\w* \w for\w* \w me\w*, \w but\w* \w they\w* \w could\w* \w not\w* give \w its\w* \w interpretation\w*.  
+\v 16 \w But\w* \w I\w* \w have\w* \w heard\w* \w about\w* \w you\w*, \w that\w* \w you\w* \w are\w* \w able\w* \w to\w* \w give\w* \w interpretations\w* \w and\w* \w solve\w* \w difficult\w* \w problems\w*. \w Therefore\w*, \w if\w* \w you\w* \w can\w* \w read\w* \w this\w* \w inscription\w* \w and\w* \w give\w* \w me\w* \w its\w* \w interpretation\w*, \w you\w* \w will\w* \w be\w* \w clothed\w* \w in\w* purple \w and\w* \w have\w* \w a\w* \w gold\w* \w chain\w* placed \w around\w* \w your\w* \w neck\w*, \w and\w* \w you\w* \w will\w* \w be\w* \w made\w* \w the\w* \w third\w* highest \w ruler\w* \w in\w* \w the\w* \w kingdom\w*.”   
+\b  
+\m
+\v 17 \w In\w* response, \w Daniel\w* \w said\w* \w to\w* \w the\w* \w king\w*, “You may keep \w your\w* \w gifts\w* \w for\w* yourself \w and\w* \w give\w* \w your\w* \w rewards\w* \w to\w* someone else. \w Nevertheless\w*, I \w will\w* \w read\w* \w the\w* \w inscription\w* \w for\w* \w the\w* \w king\w* \w and\w* interpret \w it\w* \w for\w* \w him\w*.  
+\v 18 \w As\w* for you, \w O\w* \w king\w*, \w the\w* \w Most\w* \w High\w* God \w gave\w* \w your\w* father \w Nebuchadnezzar\w* \w sovereignty\w* \w and\w* \w greatness\w*, \w glory\w* \w and\w* \w honor\w*.  
+\v 19 \w Because\w* \w of\w* \w the\w* \w greatness\w* \w that\w* \w He\w* \w bestowed\w* on \w him\w*, \w the\w* \w people\w* \w of\w* \w every\w* nation \w and\w* \w language\w* \w trembled\w* \w in\w* \w fear\w* \w before\w* \w him\w*. \w He\w* \w killed\w* \w whom\w* \w he\w* \w wished\w* \w and\w* \w kept\w* \w alive\w* \w whom\w* \w he\w* \w wished\w*; \w he\w* \w exalted\w* \w whom\w* \w he\w* \w wished\w* \w and\w* \w humbled\w* \w whom\w* \w he\w* \w wished\w*.   
+\b  
+\m
+\v 20 \w But\w* \w when\w* \w his\w* \w heart\w* \w became\w* arrogant \w and\w* \w his\w* \w spirit\w* \w was\w* \w hardened\w* with \w pride\w*, \w he\w* \w was\w* \w deposed\w* \w from\w* \w his\w* \w royal\w* \w throne\w*, \w and\w* \w his\w* \w glory\w* \w was\w* \w taken\w* \w from\w* \w him\w*.  
+\v 21 \w He\w* \w was\w* \w driven\w* \w away\w* \w from\w* mankind, \w and\w* \w his\w* \w mind\w* \w was\w* \w like\w* \w that\w* \w of\w* \w a\w* \w beast\w*. \w He\w* lived \w with\w* \w the\w* \w wild\w* \w donkeys\w* \w and\w* ate \w grass\w* \w like\w* \w an\w* ox, \w and\w* \w his\w* \w body\w* \w was\w* \w drenched\w* \w with\w* \w the\w* \w dew\w* \w of\w* \w heaven\w* \w until\w* \w he\w* acknowledged \w that\w* \w the\w* \w Most\w* \w High\w* God \w rules\w* \w over\w* \w the\w* \w kingdom\w* \w of\w* mankind, setting \w over\w* \w it\w* \w whom\w* \w He\w* \w wishes\w*.   
+\b  
+\m
+\v 22 \w But\w* \w you\w* \w his\w* \w son\w*,\f + \fr 5:22 \ft Or descendant or successor or grandson\f* \w O\w* \w Belshazzar\w*, \w have\w* \w not\w* \w humbled\w* \w your\w* \w heart\w*, \w even\w* \w though\w* \w you\w* \w knew\w* \w all\w* \w this\w*.  
+\v 23 \w Instead\w*, \w you\w* \w have\w* \w exalted\w* \w yourself\w* \w against\w* \w the\w* \w Lord\w* \w of\w* \w heaven\w*. \w The\w* \w vessels\w* \w from\w* \w His\w* \w house\w* \w were\w* brought \w to\w* \w you\w*, \w and\w* \w as\w* \w you\w* \w drank\w* \w wine\w* \w from\w* \w them\w* \w with\w* \w your\w* \w nobles\w*, \w wives\w*, \w and\w* \w concubines\w*, \w you\w* \w praised\w* \w your\w* gods \w of\w* \w silver\w* \w and\w* \w gold\w*, \w bronze\w* \w and\w* \w iron\w*, wood \w and\w* stone, \w which\w* \w cannot\w* \w see\w* \w or\w* \w hear\w* \w or\w* \w understand\w*. \w But\w* \w you\w* \w have\w* failed \w to\w* glorify \w the\w* God \w who\w* holds \w in\w* \w His\w* \w hand\w* \w your\w* very \w breath\w* \w and\w* \w all\w* \w your\w* ways.  
+\v 24 \w Therefore\w* \w He\w* \w sent\w* \w the\w* \w hand\w* \w that\w* wrote \w the\w* \w inscription\w*.   
+\b  
+\m
+\v 25 \w Now\w* \w this\w* \w is\w* \w the\w* \w inscription\w* \w that\w* \w was\w* \w written\w*:  
+\b  
+\pc \w MENE\w*, \w MENE\w*, \w TEKEL\w*, PARSIN.   
+\b  
+\m
+\v 26 \w And\w* \w this\w* \w is\w* \w the\w* \w interpretation\w* \w of\w* \w the\w* \w message\w*:  
+\b  
+\li1 MENE \f + \fr 5:26 \ft Mene sounds like the Aramaic for numbered.\f* means that God has numbered the days of your reign and brought it to an end.   
+\b  
+\li1
+\v 27 TEKEL \f + \fr 5:27 \ft Tekel sounds like the Aramaic for weighed.\f* means that you have been weighed on the scales and found deficient.   
+\b  
+\li1
+\v 28 PERES \f + \fr 5:28 \ft Peres (the singular of Parsin) sounds like the Aramaic for divided and for Persia.\f* means that your kingdom has been divided and given over to the Medes and Persians.”   
+\b  
+\m
+\v 29 \w Then\w* \w Belshazzar\w* gave \w the\w* command, \w and\w* \w they\w* \w clothed\w* \w Daniel\w* \w in\w* purple, placed \w a\w* \w gold\w* \w chain\w* \w around\w* \w his\w* \w neck\w*, \w and\w* \w proclaimed\w* \w him\w* \w the\w* \w third\w* highest \w ruler\w* \w in\w* \w the\w* \w kingdom\w*.   
+\b  
+\m
+\v 30 \w That\w* very \w night\w* \w Belshazzar\w* \w king\w* \w of\w* \w the\w* \w Chaldeans\w* \f + \fr 5:30 \ft That is, the Babylonians\f* \w was\w* \w slain\w*,  
+\v 31 and Darius the Mede received the kingdom at the age of sixty-two.   
+\c 6  
+\s1 The Plot against Daniel  
+\m
+\v 1 Now it pleased \w Darius\w* \w to\w* appoint 120 satraps \w to\w* rule throughout \w the\w* \w kingdom\w*,  
+\v 2 \w and\w* \w over\w* \w them\w* three administrators, including Daniel, \w to\w* \w whom\w* these satraps \w were\w* accountable \w so\w* \w that\w* \w the\w* king \w would\w* not suffer loss.  
+\v 3 \w Soon\w*, \w by\w* \w his\w* extraordinary spirit, \w Daniel\w* distinguished himself \w among\w* \w the\w* administrators \w and\w* satraps. \w So\w* \w the\w* \w king\w* planned \w to\w* set \w him\w* \w over\w* \w the\w* whole kingdom.   
+\b  
+\m
+\v 4 \w Thus\w* \w the\w* administrators \w and\w* satraps \w sought\w* \w a\w* charge \w against\w* \w Daniel\w* \w concerning\w* \w the\w* \w kingdom\w*, \w but\w* \w they\w* \w could\w* find \w no\w* charge \w or\w* corruption, \w because\w* \w he\w* \w was\w* trustworthy, \w and\w* \w no\w* negligence \w or\w* corruption \w was\w* found \w in\w* \w him\w*.  
+\v 5 Finally these \w men\w* said, “\w We\w* \w will\w* never \w find\w* \w any\w* charge \w against\w* \w this\w* \w Daniel\w*, unless \w we\w* \w find\w* something \w against\w* \w him\w* \w concerning\w* \w the\w* law \w of\w* \w his\w* God.”   
+\b  
+\m
+\v 6 \w So\w* \w the\w* administrators \w and\w* satraps \w went\w* together \w to\w* \w the\w* king \w and\w* said, “\w O\w* King Darius, may \w you\w* live forever!  
+\v 7 \w All\w* \w the\w* \w royal\w* administrators, prefects, satraps, advisers, \w and\w* governors \w have\w* agreed \w that\w* \w the\w* \w king\w* \w should\w* establish \w an\w* ordinance \w and\w* enforce \w a\w* decree \w that\w* \w for\w* thirty days anyone who petitions any god \w or\w* man except \w you\w*, \w O\w* \w king\w*, \w will\w* \w be\w* thrown into \w the\w* den \w of\w* lions.  
+\v 8 \w Therefore\w*, \w O\w* \w king\w*, \w establish\w* \w the\w* decree \w and\w* sign \w the\w* document \w so\w* \w that\w* \w it\w* cannot be changed—\w in\w* accordance with \w the\w* law \w of\w* \w the\w* Medes \w and\w* Persians, \w which\w* cannot be repealed.”   
+\b  
+\m
+\v 9 Therefore \w King\w* Darius \w signed\w* \w the\w* \w written\w* \w decree\w*.   
+\s1 Daniel in the Lions’ Den  
+\b  
+\m
+\v 10 \w Now\w* when Daniel learned \w that\w* \w the\w* \w document\w* \w had\w* been \w signed\w*, \w he\w* went into \w his\w* house, where \w the\w* windows \w of\w* \w his\w* upper room opened toward Jerusalem, \w and\w* three times \w a\w* day \w he\w* got down on \w his\w* knees, prayed, \w and\w* gave thanks \w to\w* \w his\w* God, \w just\w* \w as\w* \w he\w* \w had\w* done \w before\w*.  
+\v 11 \w Then\w* \w these\w* men \w went\w* \w as\w* \w a\w* group \w and\w* found \w Daniel\w* petitioning \w and\w* imploring \w his\w* God.  
+\v 12 So they approached \w the\w* king \w and\w* \w asked\w* about \w his\w* royal decree: “Did you not sign \w a\w* decree \w that\w* \w for\w* thirty days any \w man\w* who petitions any god or \w man\w* except you, \w O\w* king, will \w be\w* thrown into \w the\w* den \w of\w* lions?”  
+\b  
+\m \w The\w* king replied, “According \w to\w* \w the\w* law \w of\w* \w the\w* Medes \w and\w* Persians \w the\w* order stands, \w and\w* \w it\w* cannot \w be\w* repealed.”   
+\b  
+\m
+\v 13 \w Then\w* \w they\w* told \w the\w* \w king\w*, “Daniel, one \w of\w* \w the\w* exiles \w from\w* Judah, shows \w no\w* regard \w for\w* \w you\w*, \w O\w* \w king\w*, \w or\w* \w for\w* \w the\w* \w decree\w* \w that\w* \w you\w* \w have\w* \w signed\w*. \w He\w* still \w makes\w* \w his\w* \w petition\w* three times \w a\w* \w day\w*.”   
+\b  
+\m
+\v 14 \w As\w* \w soon\w* \w as\w* \w the\w* \w king\w* heard \w this\w*, \w he\w* \w was\w* deeply distressed \w and\w* \w set\w* \w his\w* mind \w on\w* delivering \w Daniel\w*, \w and\w* \w he\w* labored until sundown \w to\w* rescue \w him\w*.   
+\b  
+\m
+\v 15 \w Then\w* \w the\w* men approached \w the\w* \w king\w* together \w and\w* said \w to\w* \w him\w*, “Remember, \w O\w* \w king\w*, \w that\w* \w by\w* \w the\w* law \w of\w* \w the\w* Medes \w and\w* Persians no decree \w or\w* ordinance established \w by\w* \w the\w* \w king\w* \w can\w* \w be\w* changed.”   
+\b  
+\m
+\v 16 \w So\w* \w the\w* \w king\w* gave \w the\w* order, \w and\w* \w they\w* brought Daniel \w and\w* threw \w him\w* into \w the\w* den \w of\w* lions.  
+\b  
+\m \w The\w* \w king\w* said \w to\w* Daniel, “May \w your\w* God, \w whom\w* \w you\w* serve continually, deliver \w you\w*!”   
+\b  
+\m
+\v 17 \w A\w* stone \w was\w* \w brought\w* \w and\w* placed over \w the\w* mouth \w of\w* \w the\w* \w den\w*, \w and\w* \w the\w* \w king\w* sealed \w it\w* \w with\w* \w his\w* own signet ring \w and\w* \w with\w* \w the\w* rings \w of\w* \w his\w* nobles, \w so\w* \w that\w* nothing concerning \w Daniel\w* \w could\w* \w be\w* changed.   
+\b  
+\m
+\v 18 \w Then\w* \w the\w* \w king\w* \w went\w* \w to\w* \w his\w* palace \w and\w* spent \w the\w* night fasting. \w No\w* entertainment \w was\w* \w brought\w* \w before\w* \w him\w*, \w and\w* sleep fled \w from\w* \w him\w*.   
+\b  
+\m
+\v 19 At \w the\w* first light \w of\w* dawn, \w the\w* \w king\w* got \w up\w* \w and\w* hurried \w to\w* \w the\w* den \w of\w* lions.  
+\v 20 \w When\w* \w he\w* reached \w the\w* \w den\w*, \w he\w* cried \w out\w* \w in\w* \w a\w* voice \w of\w* anguish, “\w O\w* Daniel, servant \w of\w* \w the\w* living God, \w has\w* \w your\w* God, \w whom\w* \w you\w* serve continually, been able \w to\w* deliver \w you\w* \w from\w* \w the\w* lions?”   
+\b  
+\m
+\v 21 \w Then\w* \w Daniel\w* \w replied\w*, “\w O\w* \w king\w*, \w may\w* \w you\w* live forever!  
+\v 22 \w My\w* God sent His angel \w and\w* shut \w the\w* mouths \w of\w* \w the\w* lions. They \w have\w* not hurt me, \w for\w* I \w was\w* found innocent \w in\w* His sight, \w and\w* I \w have\w* done no wrong \w against\w* you, \w O\w* \w king\w*.”   
+\b  
+\m
+\v 23 \w The\w* \w king\w* \w was\w* overjoyed \w and\w* gave orders \w to\w* lift Daniel \w out\w* \w of\w* \w the\w* den, \w and\w* \w when\w* Daniel \w was\w* lifted \w out\w* \w of\w* \w the\w* den, \w no\w* wounds \w whatsoever\w* \w were\w* \w found\w* on \w him\w*, \w because\w* \w he\w* \w had\w* trusted \w in\w* \w his\w* God.   
+\b  
+\m
+\v 24 \w At\w* \w the\w* command \w of\w* \w the\w* \w king\w*, \w the\w* men \w who\w* \w had\w* falsely accused \w Daniel\w* \w were\w* \w brought\w* \w and\w* thrown into \w the\w* \w den\w* \w of\w* lions—\w they\w* \w and\w* \w their\w* children \w and\w* wives. \w And\w* \w before\w* \w they\w* \w had\w* reached \w the\w* bottom \w of\w* \w the\w* \w den\w*, \w the\w* lions overpowered \w them\w* \w and\w* crushed \w all\w* \w their\w* bones.   
+\s1 Darius Honors God  
+\b  
+\m
+\v 25 \w Then\w* \w King\w* Darius wrote \w to\w* \w the\w* \w people\w* \w of\w* \w every\w* nation \w and\w* language throughout \w the\w* land: “May \w your\w* prosperity abound.  
+\v 26 \w I\w* hereby decree \w that\w* \w in\w* \w every\w* part \w of\w* \w my\w* kingdom, men \w are\w* \w to\w* tremble \w in\w* fear before \w the\w* God \w of\w* Daniel:  
+\b  
+\q1 \w For\w* \w He\w* \w is\w* \w the\w* \w living\w* God,  
+\q2 \w and\w* \w He\w* endures forever;  
+\q1 \w His\w* kingdom \w will\w* never \w be\w* destroyed,  
+\q2 \w and\w* \w His\w* dominion \w will\w* never end.   
+\q1
+\v 27 \w He\w* delivers \w and\w* rescues;  
+\q2 \w He\w* performs signs \w and\w* wonders  
+\q2 \w in\w* \w the\w* heavens \w and\w* \w on\w* \w the\w* earth,  
+\q1 \w for\w* \w He\w* \w has\w* rescued \w Daniel\w*  
+\q2 \w from\w* \w the\w* power \w of\w* \w the\w* lions.”   
+\b  
+\m
+\v 28 \w So\w* \w Daniel\w* prospered during \w the\w* reign \w of\w* Darius \w and\w* \w the\w* reign \w of\w* Cyrus \f + \fr 6:28 \ft Or prospered during the reign of Darius, that is, the reign of Cyrus\f* \w the\w* Persian.   
+\c 7  
+\s1 Daniel’s Vision of the Four Beasts  
+\r (Revelation 13:1–10)  
+\m
+\v 1 \w In\w* \w the\w* \w first\w* \w year\w* \w of\w* \w the\w* \w reign\w* \w of\w* \w Belshazzar\w* \w over\w* Babylon, \w Daniel\w* \w had\w* \w a\w* \w dream\w*, \w and\w* \w visions\w* passed through \w his\w* \w mind\w* as \w he\w* lay \w on\w* \w his\w* \w bed\w*. \w He\w* \w wrote\w* \w down\w* \w the\w* \w dream\w*, \w and\w* \w this\w* \w is\w* \w the\w* \w summary\w* \w of\w* \w his\w* \w account\w*.   
+\b  
+\m
+\v 2 \w Daniel\w* declared: “\w In\w* my \w vision\w* \w in\w* \w the\w* \w night\w* I looked, \w and\w* suddenly \w the\w* four \w winds\w* \w of\w* \w heaven\w* \w were\w* churning \w up\w* \w the\w* \w great\w* \w sea\w*.\f + \fr 7:2 \ft Perhaps the Great Sea, that is, the Mediterranean Sea\f*  
+\v 3 Then four \w great\w* \w beasts\w* \w came\w* \w up\w* out \w of\w* \w the\w* \w sea\w*, each \w one\w* \w different\w* \w from\w* \w the\w* others:   
+\b  
+\li1
+\v 4 The first beast was like a lion, and it had the wings of an eagle. I watched until its wings were torn off and it was lifted up from the ground and made to stand on two feet like a man, and given the mind of a man.   
+\b  
+\li1
+\v 5 Suddenly another beast appeared, which looked like a bear. It was raised up on one of its sides, and it had three ribs in its mouth between its teeth. So it was told, ‘Get up and gorge yourself on flesh!’   
+\b  
+\li1
+\v 6 Next, as I watched, another beast appeared. It was like a leopard, and on its back it had four wings like those of a bird. The beast also had four heads, and it was given authority to rule.   
+\b  
+\li1
+\v 7 After this, as I watched in my vision in the night, suddenly a fourth beast appeared, and it was terrifying—dreadful and extremely strong—with large iron teeth. It devoured and crushed; then it trampled underfoot whatever was left. It was different from all the beasts before it, and it had ten horns.  
+\v 8 While I was contemplating the horns, suddenly another horn, a little one, came up among them, and three of the first horns were uprooted before it. This horn had eyes like those of a man and a mouth that spoke words of arrogance.   
+\s1 Daniel’s Vision of the Ancient of Days  
+\b  
+\m
+\v 9 \w As\w* \w I\w* \w continued\w* \w to\w* watch,  
+\b  
+\q1 \w thrones\w* \w were\w* \w set\w* \w in\w* \w place\w*,  
+\q2 \w and\w* \w the\w* \w Ancient\w* \w of\w* \w Days\w* \w took\w* \w His\w* \w seat\w*.  
+\q1 \w His\w* clothing \w was\w* \w white\w* \w as\w* \w snow\w*,  
+\q2 \w and\w* \w the\w* \w hair\w* \w of\w* \w His\w* \w head\w* \w was\w* \w like\w* \w pure\w* \w wool\w*.  
+\q1 \w His\w* \w throne\w* \w was\w* flaming \w with\w* \w fire\w*,  
+\q2 \w and\w* \w its\w* \w wheels\w* \w were\w* all \w ablaze\w*.   
+\q1
+\v 10 \w A\w* \w river\w* \w of\w* \w fire\w* \w was\w* \w flowing\w*,  
+\q2 \w coming\w* \w out\w* \w from\w* \w His\w* \w presence\w*.  
+\q1 Thousands \w upon\w* thousands attended \w Him\w*,  
+\q2 \w and\w* \w myriads\w* \w upon\w* \w myriads\w* \w stood\w* \w before\w* \w Him\w*.  
+\q1 \w The\w* \w court\w* \w was\w* \w convened\w*,  
+\q2 \w and\w* \w the\w* \w books\w* \w were\w* \w opened\w*.   
+\b  
+\m
+\v 11 \w Then\w* \w I\w* \w kept\w* \w watching\w* \w because\w* \w of\w* \w the\w* \w arrogant\w* \w words\w* \w the\w* \w horn\w* \w was\w* \w speaking\w*. \w As\w* \w I\w* \w continued\w* \w to\w* watch, \w the\w* \w beast\w* \w was\w* \w slain\w*, \w and\w* \w its\w* \w body\w* \w was\w* destroyed \w and\w* thrown into \w the\w* blazing fire.  
+\v 12 \w As\w* \w for\w* \w the\w* \w rest\w* \w of\w* \w the\w* \w beasts\w*, \w their\w* \w dominion\w* \w was\w* \w removed\w*, but they \w were\w* \w granted\w* \w an\w* extension \w of\w* \w life\w* \w for\w* \w a\w* \w season\w* \w and\w* \w a\w* \w time\w*.   
+\s1 Daniel’s Vision of the Son of Man  
+\b  
+\m
+\v 13 In my \w vision\w* in \w the\w* \w night\w* I \w continued\w* \w to\w* watch,  
+\b  
+\q1 \w and\w* I \w saw\w* One \w like\w* \w the\w* \w Son\w* \w of\w* Man \f + \fr 7:13 \ft Or one like a son of man\f*  
+\q2 coming \w with\w* \w the\w* \w clouds\w* \w of\w* \w heaven\w*.\f + \fr 7:13 \ft See Matthew 24:30, Matthew 26:64, Mark 13:26, Mark 14:62, Luke 21:27, Revelation 1:13, and Revelation 14:14.\f*  
+\q1 \w He\w* \w approached\w* \w the\w* \w Ancient\w* \w of\w* \w Days\w*  
+\q2 \w and\w* \w was\w* led into \w His\w* \w presence\w*.   
+\q1
+\v 14 \w And\w* \w He\w* \w was\w* \w given\w* \w dominion\w*,  
+\q2 \w glory\w*, \w and\w* kingship,  
+\q1 \w that\w* \w the\w* \w people\w* \w of\w* \w every\w* nation \w and\w* \w language\w*  
+\q2 should \w serve\w* \w Him\w*.  
+\q1 \w His\w* \w dominion\w* \w is\w* \w an\w* \w everlasting\w* \w dominion\w*  
+\q2 \w that\w* \w will\w* \w not\w* \w pass\w* \w away\w*,  
+\q1 \w and\w* \w His\w* \w kingdom\w* \w is\w* one  
+\q2 \w that\w* \w will\w* \w never\w* \w be\w* \w destroyed\w*.   
+\s1 Daniel’s Visions Interpreted  
+\b  
+\m
+\v 15 I, \w Daniel\w*, \w was\w* \w grieved\w* \w in\w* my \w spirit\w*, \w and\w* the \w visions\w* \w in\w* my \w mind\w* alarmed me.  
+\v 16 \w I\w* \w approached\w* \w one\w* \w of\w* those who were \w standing\w* there, \w and\w* \w I\w* \w asked\w* \w him\w* \w the\w* \w true\w* \w meaning\w* \w of\w* \w all\w* \w this\w*.  
+\b  
+\m \w So\w* he told \w me\w* \w the\w* \w interpretation\w* \w of\w* \w these\w* \w things\w*:  
+\v 17 ‘\w These\w* four \w great\w* \w beasts\w* \w are\w* four \w kings\w* \w who\w* \w will\w* \w arise\w* \w from\w* \w the\w* earth.  
+\v 18 But \w the\w* \w saints\w* \w of\w* \w the\w* Most \w High\w* \w will\w* \w receive\w* \w the\w* \w kingdom\w* \w and\w* \w possess\w* it \w forever\w*—yes, \w forever\w* \w and\w* \w ever\w*.’   
+\b  
+\m
+\v 19 \w Then\w* \w I\w* wanted \w to\w* \w know\w* \w the\w* true \w meaning\w* \w of\w* \w the\w* \w fourth\w* \w beast\w*, \w which\w* \w was\w* \w different\w* \w from\w* \w all\w* \w the\w* others—\w extremely\w* terrifying—devouring \w and\w* crushing \w with\w* \w iron\w* \w teeth\w* \w and\w* \w bronze\w* \w claws\w*, \w then\w* trampling underfoot \w whatever\w* \w was\w* left.  
+\v 20 \w I\w* \w also\w* wanted \w to\w* know \w about\w* \w the\w* \w ten\w* \w horns\w* \w on\w* \w its\w* \w head\w* \w and\w* \w the\w* other \w horn\w* \w that\w* \w came\w* \w up\w*, \w before\w* \w which\w* \w three\w* \w of\w* \w them\w* \w fell\w*—\w the\w* \w horn\w* \w whose\w* \w appearance\w* \w was\w* \w more\w* imposing \w than\w* \w the\w* others, \w with\w* \w eyes\w* \w and\w* \w with\w* \w a\w* \w mouth\w* \w that\w* \w spoke\w* words \w of\w* arrogance.  
+\v 21 As I watched, \w this\w* \w horn\w* \w was\w* \w waging\w* \w war\w* \w against\w* \w the\w* \w saints\w* \w and\w* prevailing \w against\w* \w them\w*,  
+\v 22 \w until\w* \w the\w* \w Ancient\w* \w of\w* \w Days\w* \w arrived\w* \w and\w* pronounced \w judgment\w* \w in\w* favor \w of\w* \w the\w* \w saints\w* \w of\w* \w the\w* Most \w High\w*, \w and\w* \w the\w* \w time\w* \w came\w* \w for\w* \w them\w* \w to\w* \w possess\w* \w the\w* \w kingdom\w*.   
+\b  
+\m
+\v 23 \w This\w* \w is\w* \w what\w* \w he\w* said: ‘\w The\w* \w fourth\w* \w beast\w* \w is\w* \w a\w* \w fourth\w* \w kingdom\w* \w that\w* \w will\w* appear on \w the\w* earth, \w different\w* \w from\w* \w all\w* \w the\w* other \w kingdoms\w*, \w and\w* \w it\w* \w will\w* devour \w the\w* \w whole\w* earth, trample \w it\w* \w down\w*, \w and\w* \w crush\w* \w it\w*.  
+\v 24 \w And\w* \w the\w* \w ten\w* \w horns\w* \w are\w* \w ten\w* \w kings\w* who \w will\w* \w rise\w* \w from\w* \w this\w* \w kingdom\w*. \w After\w* them another \w king\w*, \w different\w* \w from\w* \w the\w* earlier \w ones\w*, \w will\w* \w rise\w* \w and\w* \w subdue\w* \w three\w* \w kings\w*.  
+\v 25 \w He\w* \w will\w* \w speak\w* \w out\w* \w against\w* \w the\w* \w Most\w* \w High\w* \w and\w* oppress \w the\w* \w saints\w* \w of\w* \w the\w* \w Most\w* \w High\w*, intending \w to\w* \w change\w* \w the\w* \w appointed\w* \w times\w* \w and\w* \w laws\w*; \w and\w* \w the\w* \w saints\w* \w will\w* \w be\w* \w given\w* into \w his\w* \w hand\w* \w for\w* \w a\w* \w time\w*, \w and\w* \w times\w*, \w and\w* \w half\w* \w a\w* \w time\w*.   
+\b  
+\m
+\v 26 But \w the\w* \w court\w* \w will\w* convene, \w and\w* \w his\w* \w dominion\w* \w will\w* \w be\w* \w taken\w* \w away\w* \w and\w* completely \w destroyed\w* \w forever\w*.  
+\v 27 \w Then\w* \w the\w* \w sovereignty\w*, \w dominion\w*, \w and\w* \w greatness\w* \w of\w* \w the\w* \w kingdoms\w* \w under\w* \w all\w* \w of\w* \w heaven\w* \w will\w* \w be\w* \w given\w* \w to\w* \w the\w* \w people\w*, \w the\w* \w saints\w* \w of\w* \w the\w* Most \w High\w*. \w His\w* \w kingdom\w* \w will\w* \w be\w* \w an\w* \w everlasting\w* \w kingdom\w*, \w and\w* \w all\w* rulers \w will\w* \w serve\w* \w and\w* \w obey\w* \w Him\w*.’   
+\b  
+\m
+\v 28 Thus ends \w the\w* \w matter\w*. \w As\w* \w for\w* \w me\w*, \w Daniel\w*, \w my\w* \w thoughts\w* troubled \w me\w* \w greatly\w*, \w and\w* \w my\w* \w face\w* turned \w pale\w*. \w But\w* \w I\w* \w kept\w* \w the\w* \w matter\w* \w to\w* \w myself\w*.”   
+\c 8  
+\s1 Daniel’s Vision of the Ram and the Goat  
+\m
+\v 1 \w In\w* \w the\w* \w third\w* \w year\w* \w of\w* \w the\w* \w reign\w* \w of\w* \w King\w* \w Belshazzar\w*, \w a\w* \w vision\w* \w appeared\w* \w to\w* \w me\w*, \w Daniel\w*, subsequent \w to\w* \w the\w* \w one\w* \w that\w* \w had\w* \w appeared\w* \w to\w* \w me\w* earlier.  
+\v 2 \w And\w* \w in\w* \w the\w* \w vision\w* \w I\w* \w saw\w* myself \w in\w* \w the\w* \w citadel\w* \w of\w* \w Susa\w*, \w in\w* \w the\w* \w province\w* \w of\w* \w Elam\w*. \w I\w* \w saw\w* \w in\w* \w the\w* \w vision\w* \w that\w* \w I\w* \w was\w* \w beside\w* \w the\w* Ulai Canal.   
+\b  
+\m
+\v 3 \w Then\w* \w I\w* \w lifted\w* \w up\w* \w my\w* \w eyes\w* \w and\w* \w saw\w* \w a\w* ram \w with\w* \w two\w* \w horns\w* \w standing\w* \w beside\w* \w the\w* canal. \w The\w* \w horns\w* \w were\w* \w long\w*, \w but\w* \w one\w* \w was\w* \w longer\w* \w than\w* \w the\w* \w other\w*, \w and\w* \w the\w* \w longer\w* \w one\w* \w grew\w* \w up\w* \w later\w*.  
+\v 4 \w I\w* \w saw\w* \w the\w* ram charging \w toward\w* \w the\w* \w west\w* \w and\w* \w the\w* \w north\w* \w and\w* \w the\w* \w south\w*. \w No\w* \w animal\w* \w could\w* \w stand\w* \w against\w* \w him\w*, \w and\w* \w there\w* \w was\w* \w no\w* \w deliverance\w* \w from\w* \w his\w* \w power\w*. \w He\w* \w did\w* \w as\w* \w he\w* \w pleased\w* \w and\w* \w became\w* \w great\w*.   
+\b  
+\m
+\v 5 \w As\w* \w I\w* \w was\w* contemplating \w all\w* \w this\w*, \w suddenly\w* \w a\w* \w goat\w* \w with\w* \w a\w* prominent \w horn\w* \w between\w* \w his\w* \w eyes\w* \w came\w* \w out\w* \w of\w* \w the\w* \w west\w*, crossing \w the\w* \w surface\w* \w of\w* \w the\w* \w entire\w* earth \w without\w* \w touching\w* \w the\w* \w ground\w*.  
+\v 6 \w He\w* came \w toward\w* \w the\w* two-horned ram \w I\w* \w had\w* \w seen\w* \w standing\w* \w beside\w* \w the\w* canal \w and\w* \w rushed\w* \w at\w* \w him\w* \w with\w* \w furious\w* \w power\w*.  
+\v 7 \w I\w* \w saw\w* \w him\w* approach \w the\w* ram \w in\w* \w a\w* rage \w against\w* \w him\w*, \w and\w* \w he\w* \w struck\w* \w the\w* ram \w and\w* \w shattered\w* \w his\w* \w two\w* \w horns\w*. \w The\w* ram \w was\w* powerless \w to\w* \w stand\w* \w against\w* \w him\w*, \w and\w* \w the\w* goat \w threw\w* \w him\w* \w to\w* \w the\w* \w ground\w* \w and\w* \w trampled\w* \w him\w*, \w and\w* \w no\w* \w one\w* \w could\w* \w deliver\w* \w the\w* ram \w from\w* \w his\w* \w power\w*.   
+\b  
+\m
+\v 8 Thus \w the\w* \w goat\w* \w became\w* \w very\w* \w great\w*, \w but\w* \w at\w* \w the\w* \w height\w* \w of\w* \w his\w* \w power\w*, \w his\w* \w large\w* \w horn\w* \w was\w* \w broken\w* \w off\w*, \w and\w* four \w prominent\w* \w horns\w* \w came\w* \w up\w* \w in\w* \w its\w* \w place\w*, pointing \w toward\w* \w the\w* four \w winds\w* \w of\w* \w heaven\w*.   
+\b  
+\m
+\v 9 \w From\w* \w one\w* \w of\w* \w these\w* \w horns\w* \w a\w* \w little\w* \w horn\w* emerged \w and\w* \w grew\w* extensively \w toward\w* \w the\w* \w south\w* \w and\w* \w the\w* \w east\w* \w and\w* \w toward\w* \w the\w* \w Beautiful\w* Land.  
+\v 10 \w It\w* \w grew\w* \w as\w* \w high\w* \w as\w* \w the\w* \w host\w* \w of\w* \w heaven\w*, \w and\w* \w it\w* \w cast\w* \w down\w* \w some\w* \w of\w* \w the\w* \w host\w* \w and\w* \w some\w* \w of\w* \w the\w* \w stars\w* \w to\w* \w the\w* \w earth\w*, \w and\w* \w trampled\w* \w them\w*.  
+\v 11 \w It\w* \w magnified\w* \w itself\w*, \w even\w* \w to\w* \w the\w* \w Prince\w* \w of\w* \w the\w* \w host\w*; \w it\w* \w removed\w* \w His\w* \w daily\w* \w sacrifice\w* \w and\w* overthrew \w the\w* \w place\w* \w of\w* \w His\w* \w sanctuary\w*.  
+\v 12 \w And\w* \w in\w* \w the\w* \w rebellion\w*,\f + \fr 8:12 \ft Or on account of transgression\f* \w the\w* \w host\w* \w and\w* \w the\w* \w daily\w* \w sacrifice\w* \w were\w* \w given\w* \w over\w* \w to\w* \w the\w* horn, \w and\w* \w it\w* flung truth \w to\w* \w the\w* ground \w and\w* \w prospered\w* \w in\w* whatever \w it\w* \w did\w*.   
+\b  
+\m
+\v 13 \w Then\w* \w I\w* \w heard\w* \w a\w* \w holy\w* \w one\w* \w speaking\w*, \w and\w* another \w holy\w* \w one\w* \w said\w* \w to\w* \w him\w*, “\w How\w* \w long\w* \w until\w* \w the\w* fulfillment \w of\w* \w the\w* \w vision\w* \w of\w* \w the\w* \w daily\w* \w sacrifice\w*, \w the\w* \w rebellion\w* \w that\w* \w causes\w* \w desolation\w*, \w and\w* \w the\w* surrender \w of\w* \w the\w* \w sanctuary\w* \w and\w* \w of\w* \w the\w* \w host\w* \w to\w* \w be\w* \w trampled\w*?”   
+\b  
+\m
+\v 14 \w He\w* said \w to\w* \w me\w*, “\w It\w* \w will\w* take 2,300 \w evenings\w* \w and\w* \w mornings\w*; then \w the\w* \w sanctuary\w* \w will\w* \w be\w* \w properly\w* \w restored\w*.”   
+\s1 Gabriel Interprets Daniel’s Vision  
+\b  
+\m
+\v 15 \w While\w* \w I\w*, \w Daniel\w*, \w was\w* watching \w the\w* \w vision\w* \w and\w* trying \w to\w* \w understand\w* \w it\w*, \w there\w* \w stood\w* \w before\w* \w me\w* \w one\w* \w having\w* \w the\w* \w appearance\w* \w of\w* \w a\w* \w man\w*.  
+\v 16 \w And\w* \w I\w* \w heard\w* \w the\w* \w voice\w* \w of\w* \w a\w* man \w calling\w* \w from\w* \w between\w* \w the\w* banks \w of\w* \w the\w* Ulai: “\w Gabriel\w*, explain \w the\w* \w vision\w* \w to\w* \w this\w* man.”   
+\b  
+\m
+\v 17 \w As\w* \w he\w* \w came\w* \w near\w* \w to\w* \w where\w* \w I\w* \w stood\w*, \w I\w* \w was\w* \w terrified\w* \w and\w* \w fell\w* \w facedown\w*.  
+\b  
+\m “\w Son\w* \w of\w* \w man\w*,” \w he\w* said \w to\w* \w me\w*, “understand \w that\w* \w the\w* \w vision\w* concerns \w the\w* \w time\w* \w of\w* \w the\w* \w end\w*.”   
+\b  
+\m
+\v 18 \w While\w* \w he\w* \w was\w* \w speaking\w* \w with\w* \w me\w*, \w I\w* \w fell\w* \w into\w* \w a\w* \w deep\w* \w sleep\w*, \w with\w* \w my\w* \w face\w* \w to\w* \w the\w* \w ground\w*.  
+\b  
+\m \w Then\w* \w he\w* \w touched\w* \w me\w*, helped \w me\w* \w to\w* \w my\w* feet,  
+\v 19 \w and\w* said, “\w Behold\w*, \w I\w* \w will\w* \w make\w* \w known\w* \w to\w* \w you\w* \w what\w* \w will\w* \w happen\w* \w in\w* \w the\w* latter \w time\w* \w of\w* \w wrath\w*, \w because\w* \w it\w* concerns \w the\w* \w appointed\w* \w time\w* \w of\w* \w the\w* \w end\w*.   
+\b  
+\m
+\v 20 \w The\w* two-horned ram \w that\w* \w you\w* \w saw\w* represents \w the\w* \w kings\w* \w of\w* \w Media\w* \w and\w* \w Persia\w*.  
+\v 21 \w The\w* \w shaggy\w* \w goat\w* represents \w the\w* \w king\w* \w of\w* \w Greece\w*,\f + \fr 8:21 \ft Hebrew of Javan\f* \w and\w* \w the\w* \w large\w* \w horn\w* between \w his\w* \w eyes\w* \w is\w* \w the\w* \w first\w* \w king\w*.  
+\v 22 \w The\w* four horns \w that\w* \w replaced\w* \w the\w* \w broken\w* \w one\w* \w represent\w* four \w kingdoms\w* \w that\w* \w will\w* \w rise\w* \w from\w* \w that\w* \w nation\w*, \w but\w* \w will\w* \w not\w* \w have\w* \w the\w* same \w power\w*.   
+\b  
+\m
+\v 23 \w In\w* \w the\w* latter part \w of\w* \w their\w* \w reign\w*, \w when\w* \w the\w* \w rebellion\w* \w has\w* reached \w its\w* \w full\w* measure, \w an\w* \w insolent\w* \w king\w*, skilled \w in\w* \w intrigue\w*, \w will\w* \w come\w* \w to\w* \w the\w* \w throne\w*.  
+\v 24 \w His\w* \w power\w* \w will\w* \w be\w* \w great\w*, \w but\w* \w it\w* \w will\w* \w not\w* \w be\w* \w his\w* \w own\w*. \w He\w* \w will\w* \w cause\w* \w terrible\w* \w destruction\w* \w and\w* \w succeed\w* \w in\w* whatever \w he\w* \w does\w*. \w He\w* \w will\w* \w destroy\w* \w the\w* \w mighty\w* \w men\w* along \w with\w* \w the\w* \w holy\w* \w people\w*.  
+\v 25 \w Through\w* \w his\w* \w craft\w* \w and\w* \w by\w* \w his\w* \w hand\w*, \w he\w* \w will\w* cause \w deceit\w* \w to\w* \w prosper\w*, \w and\w* \w in\w* \w his\w* \w own\w* \w mind\w* \w he\w* \w will\w* \w make\w* \w himself\w* \w great\w*. \w In\w* \w a\w* \w time\w* \w of\w* \w peace\w* \w he\w* \w will\w* \w destroy\w* \w many\w*, \w and\w* \w he\w* \w will\w* \w even\w* \w stand\w* \w against\w* \w the\w* \w Prince\w* \w of\w* \w princes\w*. \w Yet\w* \w he\w* \w will\w* \w be\w* \w broken\w* \w off\w*, \w but\w* \w not\w* \w by\w* \w human\w* \w hands\w*.   
+\b  
+\m
+\v 26 \w The\w* \w vision\w* \w of\w* \w the\w* \w evenings\w* \w and\w* \w the\w* \w mornings\w* \w that\w* \w has\w* been spoken \w is\w* true. \w Now\w* \w you\w* must seal \w up\w* \w the\w* \w vision\w*, \w for\w* \w it\w* concerns \w the\w* distant future.”   
+\b  
+\m
+\v 27 \w I\w*, \w Daniel\w*, \w was\w* \w exhausted\w* \w and\w* \w lay\w* \w ill\w* \w for\w* \w days\w*. \w Then\w* \w I\w* \w got\w* \w up\w* \w and\w* \w went\w* \w about\w* \w the\w* \w king\w*’s \w business\w*. \w I\w* \w was\w* confounded \w by\w* \w the\w* \w vision\w*; \w it\w* \w was\w* \w beyond\w* understanding.   
+\c 9  
+\s1 Daniel’s Prayer for His People  
+\m
+\v 1 \w In\w* \w the\w* \w first\w* \w year\w* \w of\w* \w Darius\w* \w son\w* \w of\w* Xerxes,\f + \fr 9:1 \ft Hebrew Ahasuerus\f* \w a\w* Mede \w by\w* \w descent\w*, \w who\w* \w was\w* \w made\w* ruler \w over\w* \w the\w* \w kingdom\w* \w of\w* \w the\w* \w Chaldeans\w* \f + \fr 9:1 \ft That is, the Babylonians\f*—  
+\v 2 \w in\w* \w the\w* first \w year\w* \w of\w* \w his\w* \w reign\w*, \w I\w*, \w Daniel\w*, understood \w from\w* \w the\w* sacred \w books\w*, according \w to\w* \w the\w* \w word\w* \w of\w* \w the\w* \w LORD\w* \w to\w* \w Jeremiah\w* \w the\w* \w prophet\w*, \w that\w* \w the\w* \w desolation\w* \w of\w* \w Jerusalem\w* \w would\w* last \w seventy\w* \w years\w*.\f + \fr 9:2 \ft See Jeremiah 25:11–12 and Jeremiah 29:10.\f*  
+\v 3 \w So\w* \w I\w* \w turned\w* \w my\w* \w attention\w* \w to\w* \w the\w* Lord \w God\w* \w to\w* \w seek\w* \w Him\w* \w by\w* \w prayer\w* \w and\w* petition, \w with\w* \w fasting\w*, \w sackcloth\w*, \w and\w* ashes.   
+\b  
+\m
+\v 4 \w And\w* \w I\w* \w prayed\w* \w to\w* \w the\w* \w LORD\w* \w my\w* \w God\w* \w and\w* \w confessed\w*, “\w O\w*, \w Lord\w*, \w the\w* \w great\w* \w and\w* \w awesome\w* \w God\w*, \w who\w* \w keeps\w* \w His\w* \w covenant\w* \w of\w* loving \w devotion\w* \f + \fr 9:4 \ft Forms of the Hebrew chesed are translated here and in most cases throughout the Scriptures as loving devotion; the range of meaning includes love, goodness, kindness, faithfulness, and mercy, as well as loyalty to a covenant.\f* \w to\w* those \w who\w* \w love\w* \w Him\w* \w and\w* \w keep\w* \w His\w* \w commandments\w*,  
+\v 5 \w we\w* have \w sinned\w* \w and\w* \w done\w* \w wrong\w*. We have \w acted\w* \w wickedly\w* \w and\w* \w rebelled\w*. We have \w turned\w* \w away\w* \w from\w* \w Your\w* \w commandments\w* \w and\w* \w ordinances\w*.  
+\v 6 \w We\w* \w have\w* \w not\w* \w listened\w* \w to\w* \w Your\w* \w servants\w* \w the\w* \w prophets\w*, \w who\w* \w spoke\w* \w in\w* \w Your\w* \w name\w* \w to\w* \w our\w* \w kings\w*, \w leaders\w*, \w and\w* fathers, \w and\w* \w to\w* \w all\w* \w the\w* \w people\w* \w of\w* \w the\w* land.   
+\b  
+\m
+\v 7 \w To\w* \w You\w*, \w O\w* Lord, belongs \w righteousness\w*, \w but\w* \w this\w* \w day\w* \w we\w* \w are\w* covered \w with\w* \w shame\w*—\w the\w* \w men\w* \w of\w* \w Judah\w*, \w the\w* \w people\w* \w of\w* \w Jerusalem\w*, \w and\w* \w all\w* \w Israel\w* \w near\w* \w and\w* \w far\w*, \w in\w* \w all\w* \w the\w* countries \w to\w* \w which\w* \w You\w* \w have\w* \w driven\w* \w us\w* \w because\w* \w of\w* \w our\w* \w unfaithfulness\w* \w to\w* \w You\w*.  
+\v 8 \w O\w* \w LORD\w*, \w we\w* \w are\w* covered \w with\w* \w shame\w*—\w our\w* \w kings\w*, \w our\w* \w leaders\w*, \w and\w* \w our\w* fathers—\w because\w* \w we\w* \w have\w* \w sinned\w* \w against\w* \w You\w*.   
+\b  
+\m
+\v 9 \w To\w* \w the\w* Lord \w our\w* God belong \w compassion\w* \w and\w* \w forgiveness\w*, \w even\w* \w though\w* \w we\w* \w have\w* \w rebelled\w* \w against\w* \w Him\w*  
+\v 10 \w and\w* \w have\w* \w not\w* \w obeyed\w* \w the\w* \w voice\w* \w of\w* \w the\w* \w LORD\w* \w our\w* \w God\w* \w to\w* \w walk\w* \w in\w* \w His\w* \w laws\w*, \w which\w* \w He\w* \w set\w* \w before\w* \w us\w* \w through\w* \w His\w* \w servants\w* \w the\w* \w prophets\w*.   
+\b  
+\m
+\v 11 \w All\w* \w Israel\w* \w has\w* \w transgressed\w* \w Your\w* \w law\w* \w and\w* \w turned\w* \w away\w*, refusing \w to\w* \w obey\w* \w Your\w* \w voice\w*; \w so\w* \w the\w* \w oath\w* \w and\w* \w the\w* \w curse\w* \w written\w* \w in\w* \w the\w* \w Law\w* \w of\w* \w Moses\w* \w the\w* \w servant\w* \w of\w* God \w has\w* \w been\w* \w poured\w* \w out\w* \w on\w* \w us\w*, \w because\w* \w we\w* \w have\w* \w sinned\w* \w against\w* \w You\w*.  
+\v 12 \w You\w* \w have\w* \w carried\w* \w out\w* \w the\w* \w words\w* \w spoken\w* \w against\w* \w us\w* \w and\w* \w against\w* \w our\w* \w rulers\w* \w by\w* bringing \w upon\w* \w us\w* \w a\w* \w great\w* \w disaster\w*. \w For\w* \w under\w* \w all\w* \w of\w* \w heaven\w*, \w nothing\w* \w has\w* \w ever\w* \w been\w* \w done\w* \w like\w* \w what\w* \w has\w* \w been\w* \w done\w* \w to\w* \w Jerusalem\w*.   
+\b  
+\m
+\v 13 \w Just\w* \w as\w* \w it\w* \w is\w* \w written\w* \w in\w* \w the\w* \w Law\w* \w of\w* \w Moses\w*, \w all\w* \w this\w* \w disaster\w* \w has\w* \w come\w* \w upon\w* \w us\w*, \w yet\w* \w we\w* \w have\w* \w not\w* \w sought\w* \w the\w* \w favor\w* \w of\w* \w the\w* \w LORD\w* \w our\w* \w God\w* \w by\w* \w turning\w* \w from\w* \w our\w* \w iniquities\w* \w and\w* \w giving\w* \w attention\w* \w to\w* \w Your\w* \w truth\w*.  
+\v 14 \w Therefore\w* \w the\w* \w LORD\w* \w has\w* \w kept\w* \w the\w* \w calamity\w* \w in\w* \w store\w* \w and\w* \w brought\w* \w it\w* \w upon\w* \w us\w*. \w For\w* \w the\w* \w LORD\w* \w our\w* \w God\w* \w is\w* \w righteous\w* \w in\w* \w all\w* \w He\w* \w does\w*; \w yet\w* \w we\w* \w have\w* \w not\w* \w obeyed\w* \w His\w* \w voice\w*.   
+\b  
+\m
+\v 15 \w Now\w*, \w O\w* Lord \w our\w* \w God\w*, \w who\w* \w brought\w* \w Your\w* \w people\w* \w out\w* \w of\w* \w the\w* land \w of\w* \w Egypt\w* \w with\w* \w a\w* \w mighty\w* \w hand\w*, \w and\w* \w who\w* \w made\w* \w for\w* \w Yourself\w* \w a\w* \w name\w* \w renowned\w* \w to\w* \w this\w* \w day\w*, \w we\w* \w have\w* \w sinned\w*; \w we\w* \w have\w* \w acted\w* \w wickedly\w*.  
+\v 16 \w O\w* Lord, \w in\w* keeping \w with\w* \w all\w* \w Your\w* \w righteous\w* \w acts\w*, \w I\w* \w pray\w* \w that\w* \w Your\w* \w anger\w* \w and\w* \w wrath\w* \w may\w* \w turn\w* \w away\w* \w from\w* \w Your\w* \w city\w* \w Jerusalem\w*, \w Your\w* \w holy\w* \w mountain\w*; \w for\w* \w because\w* \w of\w* \w our\w* \w sins\w* \w and\w* \w the\w* \w iniquities\w* \w of\w* \w our\w* fathers, \w Jerusalem\w* \w and\w* \w Your\w* \w people\w* \w are\w* \w a\w* \w reproach\w* \w to\w* \w all\w* \w around\w* \w us\w*.   
+\b  
+\m
+\v 17 \w So\w* \w now\w*, \w our\w* God, \w hear\w* \w the\w* \w prayers\w* \w and\w* petitions \w of\w* \w Your\w* \w servant\w*. \w For\w* \w Your\w* \w sake\w*, \w O\w* Lord, cause \w Your\w* \w face\w* \w to\w* shine \w upon\w* \w Your\w* \w desolate\w* \w sanctuary\w*.  
+\v 18 \w Incline\w* \w Your\w* \w ear\w*, \w O\w* \w my\w* \w God\w*, \w and\w* \w hear\w*; \w open\w* \w Your\w* \w eyes\w* \w and\w* \w see\w* \w the\w* \w desolation\w* \w of\w* \w the\w* \w city\w* \w that\w* bears \w Your\w* \w name\w*. \w For\w* \w we\w* \w are\w* \w not\w* \w presenting\w* \w our\w* petitions \w before\w* \w You\w* \w because\w* \w of\w* \w our\w* \w righteous\w* \w acts\w*, \w but\w* \w because\w* \w of\w* \w Your\w* \w great\w* \w compassion\w*.   
+\b  
+\m
+\v 19 \w O\w* Lord, \w listen\w*! \w O\w* Lord, \w forgive\w*! \w O\w* Lord, \w hear\w* \w and\w* \w act\w*! \w For\w* \w Your\w* \w sake\w*, \w O\w* \w my\w* God, \w do\w* \w not\w* delay, \w because\w* \w Your\w* \w city\w* \w and\w* \w Your\w* \w people\w* \w bear\w* \w Your\w* \w name\w*.”   
+\s1 Gabriel’s Prophecy of the Seventy Weeks  
+\b  
+\m
+\v 20 \w While\w* \w I\w* \w was\w* \w speaking\w*, \w praying\w*, \w confessing\w* \w my\w* \w sin\w* \w and\w* \w that\w* \w of\w* \w my\w* \w people\w* \w Israel\w*, \w and\w* \w presenting\w* \w my\w* \w petition\w* \w before\w* \w the\w* \w LORD\w* \w my\w* \w God\w* \w concerning\w* \w His\w* \w holy\w* \w mountain\w*—  
+\v 21 \w while\w* \w I\w* \w was\w* \w still\w* \w praying\w*, \w Gabriel\w*, \w the\w* \w man\w* \w I\w* \w had\w* \w seen\w* \w in\w* \w the\w* earlier \w vision\w*, \w came\w* \w to\w* \w me\w* \w in\w* swift flight \w about\w* \w the\w* \w time\w* \w of\w* \w the\w* \w evening\w* \w sacrifice\w*.  
+\v 22 \w He\w* \w instructed\w* \w me\w* \w and\w* \w spoke\w* \w with\w* \w me\w*, \w saying\w*: “\w O\w* \w Daniel\w*, \w I\w* \w have\w* \w come\w* \w now\w* \w to\w* \w give\w* \w you\w* \w insight\w* \w and\w* \w understanding\w*.  
+\v 23 \w At\w* \w the\w* \w beginning\w* \w of\w* \w your\w* petitions, \w an\w* \w answer\w* \w went\w* \w out\w*, \w and\w* \w I\w* \w have\w* \w come\w* \w to\w* \w tell\w* \w you\w*, \w for\w* \w you\w* \w are\w* highly \w precious\w*. \w So\w* consider \w the\w* \w message\w* \w and\w* understand \w the\w* \w vision\w*:   
+\b  
+\m
+\v 24 \w Seventy\w* \w weeks\w* \f + \fr 9:24 \ft Or Seventy sevens; also twice in verse 25 and once in verse 26 \f* \w are\w* \w decreed\w* \w for\w* \w your\w* \w people\w* \w and\w* \w your\w* \w holy\w* \w city\w* \w to\w* \w stop\w* \w their\w* \w transgression\w*, \w to\w* put \w an\w* end \w to\w* \w sin\w*, \w to\w* \w make\w* \w atonement\w* \w for\w* \w iniquity\w*, \w to\w* bring \w in\w* \w everlasting\w* \w righteousness\w*, \w to\w* \w seal\w* \w up\w* \w vision\w* \w and\w* \w prophecy\w*, \w and\w* \w to\w* \w anoint\w* \w the\w* \w Most\w* \w Holy\w* \w Place\w*.\f + \fr 9:24 \ft Or the Holy of Holies or the Most Holy One; literally the Most Holy\f*   
+\b  
+\m
+\v 25 \w Know\w* \w and\w* \w understand\w* \w this\w*: \w From\w* \w the\w* issuance \w of\w* \w the\w* \w decree\w* \w to\w* \w restore\w* \w and\w* \w rebuild\w* \w Jerusalem\w*, \w until\w* \w the\w* \w Messiah\w*,\f + \fr 9:25 \ft Or the Anointed One; also in verse 26\f* \w the\w* \w Prince\w*, \w there\w* \w will\w* \w be\w* \w seven\w* \w weeks\w* \w and\w* \w sixty-two\w* \w weeks\w*. \w It\w* \w will\w* \w be\w* \w rebuilt\w* \w with\w* \w streets\w* \w and\w* \w a\w* trench, \w but\w* \w in\w* \w times\w* \w of\w* \w distress\w*.   
+\b  
+\m
+\v 26 Then \w after\w* \w the\w* \w sixty-two\w* \w weeks\w* \f + \fr 9:26 \ft Hebrew Then after sixty-two sevens\f* \w the\w* \w Messiah\w* \w will\w* \w be\w* \w cut\w* \w off\w* \w and\w* \w will\w* \w have\w* nothing.  
+\b  
+\m Then \w the\w* \w people\w* \w of\w* \w the\w* \w prince\w* \w who\w* \w is\w* \w to\w* \w come\w* \w will\w* \w destroy\w* \w the\w* \w city\w* \w and\w* \w the\w* \w sanctuary\w*. \w The\w* \w end\w* \w will\w* \w come\w* \w like\w* \w a\w* \w flood\w*, \w and\w* \w until\w* \w the\w* \w end\w* \w there\w* \w will\w* \w be\w* \w war\w*; \w desolations\w* \w have\w* \w been\w* \w decreed\w*.  
+\v 27 \w And\w* \w he\w* \w will\w* \w confirm\w* \w a\w* \w covenant\w* \w with\w* \w many\w* \w for\w* \w one\w* \w week\w*,\f + \fr 9:27 \ft Or for one seven; similarly again in this verse\f* \w but\w* \w in\w* \w the\w* \w middle\w* \w of\w* \w the\w* \w week\w* \w he\w* \w will\w* \w put\w* \w an\w* \w end\w* \w to\w* \w sacrifice\w* \w and\w* \w offering\w*. \w And\w* \w on\w* \w the\w* \w wing\w* \w of\w* \w the\w* temple \w will\w* come \w the\w* \w abomination\w* \w that\w* \w causes\w* \w desolation\w*,\f + \fr 9:27 \ft Literally And on the wing (will come) the abomination that causes desolation, or And on the wing of abominations (will come) one who causes desolation,\f* \w until\w* \w the\w* \w decreed\w* \w destruction\w* \w is\w* \w poured\w* \w out\w* \w upon\w* \w him\w*.\f + \fr 9:27 \ft Literally until the decreed consummation is poured out upon (him who) is desolate.\f*”   
+\c 10  
+\s1 Daniel’s Vision by the Tigris  
+\m
+\v 1 \w In\w* \w the\w* \w third\w* \w year\w* \w of\w* \w Cyrus\w* \w king\w* \w of\w* \w Persia\w*, \w a\w* \w message\w* \w was\w* \w revealed\w* \w to\w* \w Daniel\w*, \w who\w* \w was\w* \w called\w* \w Belteshazzar\w*. \w The\w* \w message\w* \w was\w* true, \w and\w* \w it\w* \w concerned\w* \w a\w* \w great\w* \w conflict\w*.\f + \fr 10:1 \ft Or true and greatly burdensome\f* \w And\w* \w the\w* understanding \w of\w* \w the\w* \w message\w* \w was\w* \w given\w* \w to\w* \w him\w* \w in\w* \w a\w* \w vision\w*.   
+\b  
+\m
+\v 2 \w In\w* \w those\w* \w days\w* \w I\w*, \w Daniel\w*, \w was\w* mourning \w for\w* \w three\w* \w full\w* \w weeks\w*.  
+\v 3 \w I\w* ate \w no\w* rich \w food\w*, \w no\w* \w meat\w* \w or\w* \w wine\w* \w entered\w* \w my\w* \w mouth\w*, \w and\w* \w I\w* \w did\w* \w not\w* \w anoint\w* \w myself\w* \w with\w* oil \w until\w* \w the\w* \w three\w* \w weeks\w* \w were\w* \w completed\w*.   
+\b  
+\m
+\v 4 \w On\w* \w the\w* \w twenty-fourth\w* \w day\w* \w of\w* \w the\w* \w first\w* \w month\w*, \w as\w* \w I\w* \w was\w* standing \w on\w* \w the\w* \w bank\w* \w of\w* \w the\w* \w great\w* \w river\w*, \w the\w* \w Tigris\w*,  
+\v 5 \w I\w* \w lifted\w* \w up\w* \w my\w* \w eyes\w*, \w and\w* \w behold\w*, \w there\w* \w was\w* \w a\w* certain \w man\w* \w dressed\w* \w in\w* linen, \w with\w* \w a\w* belt \w of\w* \w fine\w* \w gold\w* \w from\w* Uphaz around \w his\w* \w waist\w*.  
+\v 6 \w His\w* \w body\w* \w was\w* \w like\w* \w beryl\w*, \w his\w* \w face\w* \w like\w* \w the\w* brilliance \w of\w* \w lightning\w*, \w his\w* \w eyes\w* \w like\w* flaming \w torches\w*, \w his\w* \w arms\w* \w and\w* legs \w like\w* \w the\w* \w gleam\w* \w of\w* \w polished\w* \w bronze\w*, \w and\w* \w his\w* \w voice\w* \w like\w* \w the\w* \w sound\w* \w of\w* \w a\w* \w multitude\w*.   
+\b  
+\m
+\v 7 \w Only\w* \w I\w*, \w Daniel\w*, \w saw\w* \w the\w* \w vision\w*; \w the\w* \w men\w* \w with\w* \w me\w* \w did\w* \w not\w* \w see\w* \w it\w*, \w but\w* \w a\w* \w great\w* \w terror\w* \w fell\w* \w upon\w* \w them\w*, \w and\w* \w they\w* \w ran\w* \w and\w* \w hid\w* \w themselves\w*.   
+\b  
+\m
+\v 8 \w So\w* \w I\w* \w was\w* \w left\w* \w alone\w*, gazing \w at\w* \w this\w* \w great\w* \w vision\w*. \w No\w* \w strength\w* \w remained\w* \w in\w* \w me\w*; \w my\w* \w face\w* grew \w deathly\w* pale, \w and\w* \w I\w* \w was\w* powerless.  
+\v 9 \w I\w* \w heard\w* \w the\w* \w sound\w* \w of\w* \w his\w* \w words\w*, \w and\w* \w as\w* \w I\w* \w listened\w*, \w I\w* \w fell\w* \w into\w* \w a\w* \w deep\w* \w sleep\w*, \w with\w* \w my\w* \w face\w* \w to\w* \w the\w* \w ground\w*.   
+\b  
+\m
+\v 10 \w Suddenly\w*, \w a\w* \w hand\w* \w touched\w* \w me\w* \w and\w* \w set\w* \w me\w* \w trembling\w* \w on\w* \w my\w* \w hands\w* \w and\w* \w knees\w*.  
+\v 11 \w He\w* \w said\w* \w to\w* \w me\w*, “\w Daniel\w*, \w you\w* \w are\w* \w a\w* \w man\w* \w who\w* \w is\w* highly \w precious\w*. Consider carefully \w the\w* \w words\w* \w that\w* \w I\w* am \w about\w* \w to\w* \w say\w* \w to\w* \w you\w*. \w Stand\w* \w up\w*, \w for\w* \w I\w* \w have\w* \w now\w* \w been\w* \w sent\w* \w to\w* \w you\w*.”  
+\b  
+\m \w And\w* \w when\w* \w he\w* \w had\w* \w said\w* \w this\w* \w to\w* \w me\w*, \w I\w* \w stood\w* \w up\w* \w trembling\w*.   
+\b  
+\m
+\v 12 “\w Do\w* \w not\w* \w be\w* \w afraid\w*, \w Daniel\w*,” \w he\w* \w said\w*, “\w for\w* \w from\w* \w the\w* \w first\w* \w day\w* \w that\w* \w you\w* \w purposed\w* \w to\w* \w understand\w* \w and\w* \w to\w* \w humble\w* \w yourself\w* \w before\w* \w your\w* \w God\w*, \w your\w* \w words\w* \w were\w* \w heard\w*, \w and\w* \w I\w* \w have\w* come \w in\w* response \w to\w* \w them\w*.  
+\v 13 However, \w the\w* \w prince\w* \w of\w* \w the\w* \w kingdom\w* \w of\w* \w Persia\w* \w opposed\w* \w me\w* \w for\w* \w twenty-one\w* \w days\w*. \w Then\w* \w Michael\w*, \w one\w* \w of\w* \w the\w* \w chief\w* \w princes\w*, \w came\w* \w to\w* \w help\w* \w me\w*, \w for\w* \w I\w* \w had\w* been \w left\w* \w there\w* \w with\w* \w the\w* \w kings\w* \w of\w* \w Persia\w*.  
+\v 14 \w Now\w* \w I\w* \w have\w* \w come\w* \w to\w* explain \w to\w* \w you\w* \w what\w* \w will\w* \w happen\w* \w to\w* \w your\w* \w people\w* \w in\w* \w the\w* latter \w days\w*, \w for\w* \w the\w* \w vision\w* concerns \w those\w* \w days\w*.”   
+\b  
+\m
+\v 15 \w While\w* \w he\w* \w was\w* \w speaking\w* \w these\w* \w words\w* \w to\w* \w me\w*, \w I\w* \w set\w* \w my\w* \w face\w* \w toward\w* \w the\w* \w ground\w* \w and\w* \w became\w* speechless.  
+\v 16 \w And\w* \w suddenly\w* \w one\w* \w with\w* \w the\w* \w likeness\w* \w of\w* \w a\w* \w man\w* \f + \fr 10:16 \ft Most MT manuscripts; literally with the likeness of sons of man; DSS, LXX, and one MT manuscript with the likeness of the hand of a man\f* \w touched\w* \w my\w* \w lips\w*, \w and\w* \w I\w* \w opened\w* \w my\w* \w mouth\w* \w and\w* \w said\w* \w to\w* \w the\w* \w one\w* \w standing\w* \w before\w* \w me\w*, “\w My\w* lord, \w because\w* \w of\w* \w the\w* \w vision\w*, \w I\w* am overcome \w with\w* \w anguish\w*, \w and\w* \w I\w* \w have\w* \w no\w* \w strength\w*.  
+\v 17 \w How\w* \w can\w* \w I\w*, \w your\w* \w servant\w*, \w speak\w* \w with\w* \w you\w*, \w my\w* lord? \w Now\w* \w I\w* \w have\w* \w no\w* \w strength\w*, \w nor\w* \w is\w* \w any\w* \w breath\w* \w left\w* \w in\w* \w me\w*.”   
+\b  
+\m
+\v 18 \w Again\w* \w the\w* one with \w the\w* likeness \w of\w* \w a\w* man \w touched\w* \w me\w* \w and\w* \w strengthened\w* \w me\w*.  
+\v 19 “Do \w not\w* \w be\w* \w afraid\w*, \w you\w* \w who\w* \w are\w* highly \w precious\w*,” \w he\w* \w said\w*. “\w Peace\w* \w be\w* \w with\w* \w you\w*! \w Be\w* \w strong\w* \w now\w*; \w be\w* very \w strong\w*!”  
+\b  
+\m \w As\w* \w he\w* \w spoke\w* \w with\w* \w me\w*, \w I\w* \w was\w* \w strengthened\w* \w and\w* \w said\w*, “\w Speak\w*, \w my\w* lord, \w for\w* \w you\w* \w have\w* \w strengthened\w* \w me\w*.”   
+\b  
+\m
+\v 20 “\w Do\w* \w you\w* \w know\w* \w why\w* \w I\w* \w have\w* \w come\w* \w to\w* \w you\w*?” \w he\w* \w said\w*. “\w I\w* must \w return\w* \w at\w* \w once\w* \w to\w* \w fight\w* \w against\w* \w the\w* \w prince\w* \w of\w* \w Persia\w*, \w and\w* \w when\w* \w I\w* \w have\w* \w gone\w* \w forth\w*, \w behold\w*, \w the\w* \w prince\w* \w of\w* \w Greece\w* \f + \fr 10:20 \ft Hebrew of Javan\f* \w will\w* \w come\w*.  
+\v 21 \w But\w* first \w I\w* \w will\w* \w tell\w* \w you\w* \w what\w* \w is\w* \w inscribed\w* \w in\w* \w the\w* Book \w of\w* Truth. \w Yet\w* no \w one\w* \w has\w* \w the\w* \w courage\w* \w to\w* \w support\w* \w me\w* \w against\w* \w these\w*, \w except\w* \w Michael\w* \w your\w* \w prince\w*.   
+\c 11  
+\s1 Kings of the South and North  
+\m
+\v 1 “\w And\w* \w I\w*, \w in\w* \w the\w* first \w year\w* \w of\w* \w Darius\w* \w the\w* \w Mede\w*, \w stood\w* \w up\w* \w to\w* \w strengthen\w* \w and\w* protect \w him\w*.   
+\b  
+\m
+\v 2 \w Now\w* \w then\w*, \w I\w* \w will\w* \w tell\w* \w you\w* \w the\w* truth: \w Three\w* \w more\w* \w kings\w* \w will\w* \w arise\w* \w in\w* \w Persia\w*, \w and\w* \w then\w* \w a\w* \w fourth\w*, \w who\w* \w will\w* \w be\w* \w far\w* \w richer\w* \w than\w* \w all\w* \w the\w* others. \w By\w* \w the\w* power \w of\w* \w his\w* \w wealth\w*, \w he\w* \w will\w* \w stir\w* \w up\w* \w everyone\w* \w against\w* \w the\w* \w kingdom\w* \w of\w* \w Greece\w*.\f + \fr 11:2 \ft Hebrew of Javan\f*   
+\b  
+\m
+\v 3 \w Then\w* \w a\w* \w mighty\w* \w king\w* \w will\w* \w arise\w*, \w who\w* \w will\w* \w rule\w* \w with\w* \w great\w* \w authority\w* \w and\w* \w do\w* \w as\w* \w he\w* \w pleases\w*.  
+\v 4 \w But\w* \w as\w* \w soon\w* \w as\w* \w he\w* \w is\w* \w established\w*, \w his\w* \w kingdom\w* \w will\w* \w be\w* \w broken\w* \w up\w* \w and\w* \w parceled\w* \w out\w* toward \w the\w* four \w winds\w* \w of\w* \w heaven\w*. \w It\w* \w will\w* \w not\w* go \w to\w* \w his\w* descendants, \w nor\w* \w will\w* \w it\w* \w have\w* \w the\w* \w authority\w* \w with\w* \w which\w* \w he\w* \w ruled\w*, \w because\w* \w his\w* \w kingdom\w* \w will\w* \w be\w* \w uprooted\w* \w and\w* given \w to\w* others.   
+\b  
+\m
+\v 5 \w The\w* \w king\w* \w of\w* \w the\w* \w South\w* \w will\w* \w grow\w* \w strong\w*, \w but\w* \w one\w* \w of\w* \w his\w* \w commanders\w* \w will\w* \w grow\w* \w even\w* \w stronger\w* \w and\w* \w will\w* \w rule\w* \w his\w* \w own\w* \w kingdom\w* \w with\w* \w great\w* \w authority\w*.   
+\b  
+\m
+\v 6 \w After\w* \w some\w* \w years\w* \w they\w* \w will\w* \w form\w* \w an\w* \w alliance\w*, \w and\w* \w the\w* \w daughter\w* \w of\w* \w the\w* \w king\w* \w of\w* \w the\w* \w South\w* \w will\w* \w go\w* \w to\w* \w the\w* \w king\w* \w of\w* \w the\w* \w North\w* \w to\w* seal \w the\w* \w agreement\w*. \w But\w* \w his\w* \w daughter\w* \w will\w* \w not\w* \w retain\w* \w her\w* \w position\w* \w of\w* \w power\w*, \w nor\w* \w will\w* \w his\w* \w strength\w* \f + \fr 11:6 \ft Or offspring\f* \w endure\w*. \w At\w* \w that\w* \w time\w* \w she\w* \w will\w* \w be\w* \w given\w* \w up\w*, along \w with\w* \w her\w* \w royal\w* escort \w and\w* \w her\w* \w father\w* \f + \fr 11:6 \ft Or child; see Vulgate and Syriac.\f* \w and\w* \w the\w* \w one\w* \w who\w* \w supported\w* \w her\w*.   
+\b  
+\m
+\v 7 \w But\w* \w one\w* \w from\w* \w her\w* family \w line\w* \f + \fr 11:7 \ft Literally a branch from her roots\f* \w will\w* \w rise\w* \w up\w* \w in\w* \w his\w* \w place\w*, come \w against\w* \w the\w* \w army\w* \w of\w* \w the\w* \w king\w* \w of\w* \w the\w* \w North\w*, \w and\w* \w enter\w* \w his\w* \w fortress\w*, fighting \w and\w* prevailing.  
+\v 8 \w He\w* \w will\w* \w take\w* \w even\w* \w their\w* gods \w captive\w* \w to\w* \w Egypt\w*, \w with\w* \w their\w* \w metal\w* \w images\w* \w and\w* \w their\w* \w precious\w* \w vessels\w* \w of\w* \w silver\w* \w and\w* \w gold\w*. \w For\w* some \w years\w* \w he\w* \w will\w* \w stay\w* \w away\w* \w from\w* \w the\w* \w king\w* \w of\w* \w the\w* \w North\w*,  
+\v 9 \w who\w* \w will\w* invade \w the\w* \w realm\w* \w of\w* \w the\w* \w king\w* \w of\w* \w the\w* \w South\w* \w and\w* \w then\w* \w return\w* \w to\w* \w his\w* own land.   
+\b  
+\m
+\v 10 \w But\w* \w his\w* \w sons\w* \w will\w* stir \w up\w* strife \w and\w* assemble \w a\w* \w great\w* \w army\w*, \w which\w* \w will\w* advance forcefully, sweeping \w through\w* \w like\w* \w a\w* \w flood\w*, \w and\w* \w will\w* \w again\w* \w carry\w* \w the\w* battle \w as\w* \w far\w* \w as\w* \w his\w* \w fortress\w*.  
+\v 11 \w In\w* \w a\w* rage, \w the\w* \w king\w* \w of\w* \w the\w* \w South\w* \w will\w* \w march\w* \w out\w* \w to\w* \w fight\w* \w the\w* \w king\w* \w of\w* \w the\w* \w North\w*, \w who\w* \w will\w* \w raise\w* \w a\w* \w large\w* \w army\w*, \w but\w* \w it\w* \w will\w* \w be\w* \w delivered\w* \w into\w* \w the\w* \w hand\w* \w of\w* \w his\w* enemy.   
+\b  
+\m
+\v 12 \w When\w* \w the\w* \w army\w* \w is\w* \w carried\w* \w off\w*, \w the\w* king \w of\w* \w the\w* South \w will\w* \w be\w* \w proud\w* \w in\w* \w heart\w* \w and\w* \w will\w* \w cast\w* \w down\w* \w tens\w* \w of\w* \w thousands\w*, \w but\w* \w he\w* \w will\w* \w not\w* triumph.  
+\v 13 \w For\w* \w the\w* \w king\w* \w of\w* \w the\w* \w North\w* \w will\w* \w raise\w* \w another\w* \w army\w*, \w larger\w* \w than\w* \w the\w* \w first\w*, \w and\w* \w after\w* \w some\w* \w years\w* \f + \fr 11:13 \ft Hebrew at the end of the times\f* \w he\w* \w will\w* advance \w with\w* \w a\w* \w great\w* \w army\w* \w and\w* \w many\w* \w supplies\w*.   
+\b  
+\m
+\v 14 \w In\w* \w those\w* \w times\w* \w many\w* \w will\w* \w rise\w* \w up\w* \w against\w* \w the\w* \w king\w* \w of\w* \w the\w* \w South\w*. \w Violent\w* \w ones\w* \w among\w* \w your\w* \w own\w* \w people\w* \w will\w* \w exalt\w* \w themselves\w* \w in\w* fulfillment \w of\w* \w the\w* \w vision\w*, \w but\w* \w they\w* \w will\w* \w fail\w*.   
+\b  
+\m
+\v 15 \w Then\w* \w the\w* \w king\w* \w of\w* \w the\w* \w North\w* \w will\w* \w come\w*, build \w up\w* \w a\w* \w siege\w* \w ramp\w*, \w and\w* \w capture\w* \w a\w* \w fortified\w* \w city\w*. \w The\w* \w forces\w* \w of\w* \w the\w* \w South\w* \w will\w* \w not\w* \w stand\w*; \w even\w* \w their\w* best \w troops\w* \w will\w* \w not\w* \w be\w* \w able\w* \w to\w* \w resist\w*.  
+\v 16 \w The\w* invader \w will\w* \w do\w* \w as\w* \w he\w* \w pleases\w*, \w and\w* \w no\w* \w one\w* \w will\w* \w stand\w* \w against\w* \w him\w*. \w He\w* \w will\w* \w establish\w* \w himself\w* \w in\w* \w the\w* \w Beautiful\w* \w Land\w*, \w with\w* \w destruction\w* \w in\w* \w his\w* \w hand\w*.  
+\v 17 \w He\w* \w will\w* resolve \w to\w* \w come\w* \w with\w* \w the\w* \w strength\w* \w of\w* \w his\w* \w whole\w* \w kingdom\w*, \w and\w* \w will\w* \w reach\w* \w an\w* agreement \w with\w* \w the\w* \w king\w* \w of\w* \w the\w* South. \w He\w* \w will\w* \w give\w* \w him\w* \w a\w* \w daughter\w* \w in\w* marriage \w in\w* order \w to\w* overthrow \w the\w* \w kingdom\w*, \w but\w* \w his\w* plan \w will\w* \w not\w* succeed \w or\w* \w help\w* \w him\w*.\f + \fr 11:17 \ft Or but she will not stand with him or support him\f*   
+\b  
+\m
+\v 18 \w Then\w* \w he\w* \w will\w* \w turn\w* \w his\w* \w face\w* \w to\w* \w the\w* coastlands \w and\w* \w capture\w* \w many\w* \w of\w* \w them\w*. \w But\w* \w a\w* \w commander\w* \w will\w* \w put\w* \w an\w* \w end\w* \w to\w* \w his\w* \w reproach\w* \w and\w* \w will\w* \w turn\w* \w it\w* \w back\w* \w upon\w* \w him\w*.  
+\v 19 After \w this\w*, \w he\w* \w will\w* \w turn\w* \w back\w* \w toward\w* \w the\w* \w fortresses\w* \w of\w* \w his\w* \w own\w* \w land\w*, \w but\w* \w he\w* \w will\w* \w stumble\w* \w and\w* \w fall\w* \w and\w* \w be\w* \w no\w* \w more\w*.   
+\b  
+\m
+\v 20 \w In\w* \w his\w* \w place\w* \w one\w* \w will\w* \w arise\w* \w who\w* \w will\w* \w send\w* \w out\w* \w a\w* tax collector \w for\w* \w the\w* \w glory\w* \w of\w* \w the\w* \w kingdom\w*; \w but\w* \w within\w* \w a\w* few \w days\w* \w he\w* \w will\w* \w be\w* \w destroyed\w*, though \w not\w* \w in\w* \w anger\w* \w or\w* \w in\w* \w battle\w*.   
+\b  
+\m
+\v 21 \w In\w* \w his\w* \w place\w* \w a\w* despicable \w person\w* \w will\w* \w arise\w*; \w royal\w* honors \w will\w* \w not\w* \w be\w* \w given\w* \w to\w* \w him\w*, \w but\w* \w he\w* \w will\w* come \w in\w* \w a\w* \w time\w* \w of\w* \w peace\w* \w and\w* \w seize\w* \w the\w* \w kingdom\w* \w by\w* \w intrigue\w*.  
+\v 22 \w Then\w* \w a\w* \w flood\w* \w of\w* \w forces\w* \w will\w* \w be\w* swept \w away\w* \w before\w* \w him\w* \w and\w* \w destroyed\w*, \w along\w* \w with\w* \w a\w* \w prince\w* \w of\w* \w the\w* \w covenant\w*.   
+\b  
+\m
+\v 23 \w After\w* \w an\w* \w alliance\w* \w is\w* \w made\w* \w with\w* \w him\w*, \w he\w* \w will\w* \w act\w* \w deceitfully\w*; \w for\w* \w he\w* \w will\w* \w rise\w* \w to\w* \w power\w* \w with\w* only \w a\w* \w few\w* \w people\w*.  
+\v 24 \w In\w* \w a\w* \w time\w* \w of\w* \w peace\w*, \w he\w* \w will\w* invade \w the\w* \w richest\w* \w provinces\w* \w and\w* \w do\w* \w what\w* \w his\w* fathers \w and\w* forefathers \w never\w* \w did\w*. \w He\w* \w will\w* lavish \w plunder\w*, loot, \w and\w* \w wealth\w* \w on\w* \w his\w* followers, \w and\w* \w he\w* \w will\w* \w plot\w* \w against\w* \w the\w* \w strongholds\w*—\w but\w* \w only\w* \w for\w* \w a\w* \w time\w*.   
+\b  
+\m
+\v 25 \w And\w* \w with\w* \w a\w* \w large\w* \w army\w* \w he\w* \w will\w* \w stir\w* \w up\w* \w his\w* \w power\w* \w and\w* \w his\w* \w courage\w* \w against\w* \w the\w* \w king\w* \w of\w* \w the\w* \w South\w*, \w who\w* \w will\w* \w mobilize\w* \w a\w* \w very\w* \w large\w* \w and\w* \w powerful\w* \w army\w* \w but\w* \w will\w* \w not\w* \w withstand\w* \w the\w* \w plots\w* \w devised\w* \w against\w* \w him\w*.  
+\v 26 Those \w who\w* eat \w from\w* \w his\w* provisions \w will\w* seek \w to\w* \w destroy\w* \w him\w*; \w his\w* \w army\w* \w will\w* \w be\w* swept \w away\w*, \w and\w* \w many\w* \w will\w* \w fall\w* \w slain\w*.   
+\b  
+\m
+\v 27 \w And\w* \w the\w* \w two\w* \w kings\w*, \w with\w* \w their\w* \w hearts\w* bent \w on\w* evil, \w will\w* \w speak\w* \w lies\w* \w at\w* \w the\w* same \w table\w*, \w but\w* \w to\w* \w no\w* avail, \w for\w* \w still\w* \w the\w* \w end\w* \w will\w* \w come\w* \w at\w* \w the\w* \w appointed\w* \w time\w*.  
+\v 28 \w The\w* \w king\w* \w of\w* \w the\w* North \w will\w* \w return\w* \w to\w* \w his\w* land \w with\w* \w great\w* \w wealth\w*, \w but\w* \w his\w* \w heart\w* \w will\w* \w be\w* \w set\w* \w against\w* \w the\w* \w holy\w* \w covenant\w*; \w so\w* \w he\w* \w will\w* \w do\w* damage \w and\w* \w return\w* \w to\w* \w his\w* own land.   
+\b  
+\m
+\v 29 \w At\w* \w the\w* \w appointed\w* \w time\w* \w he\w* \w will\w* invade \w the\w* \w South\w* \w again\w*, \w but\w* \w this\w* \w time\w* \w will\w* \w not\w* \w be\w* \w like\w* \w the\w* \w first\w*.  
+\v 30 \w Ships\w* \w of\w* \w Kittim\w* \f + \fr 11:30 \ft Or western coastlands or Mediterranean islands\f* \w will\w* \w come\w* \w against\w* \w him\w*, \w and\w* \w he\w* \w will\w* lose heart. \w Then\w* \w he\w* \w will\w* \w turn\w* \w back\w* \w and\w* rage \w against\w* \w the\w* \w holy\w* \w covenant\w* \w and\w* \w do\w* damage. \w So\w* \w he\w* \w will\w* \w return\w* \w and\w* \w show\w* favor \w to\w* \w those\w* \w who\w* \w forsake\w* \w the\w* \w holy\w* \w covenant\w*.  
+\v 31 \w His\w* \w forces\w* \w will\w* \w rise\w* \w up\w* \w and\w* \w desecrate\w* \w the\w* \w temple\w* \w fortress\w*. \w They\w* \w will\w* abolish \w the\w* \w daily\w* \w sacrifice\w* \w and\w* \w set\w* \w up\w* \w the\w* \w abomination\w* \w of\w* \w desolation\w*.   
+\b  
+\m
+\v 32 \w With\w* flattery \w he\w* \w will\w* \w corrupt\w* \w those\w* \w who\w* violate \w the\w* \w covenant\w*, \w but\w* \w the\w* \w people\w* \w who\w* \w know\w* \w their\w* God \w will\w* \w firmly\w* \w resist\w* \w him\w*.  
+\v 33 \w Those\w* \w with\w* \w insight\w* \w will\w* \w instruct\w* \w many\w*, though \w for\w* \w a\w* \w time\w* \w they\w* \w will\w* \w fall\w* \w by\w* \w sword\w* \w or\w* \w flame\w*, \w or\w* \w be\w* \w captured\w* \w or\w* plundered.   
+\b  
+\m
+\v 34 \w Now\w* \w when\w* \w they\w* \w fall\w*, \w they\w* \w will\w* \w be\w* \w granted\w* \w a\w* \w little\w* \w help\w*, \w but\w* \w many\w* \w will\w* \w join\w* \w them\w* insincerely.  
+\v 35 \w Some\w* \w of\w* \w the\w* \w wise\w* \w will\w* \w fall\w*, \w so\w* \w that\w* \w they\w* \w may\w* \w be\w* \w refined\w*, \w purified\w*, \w and\w* made spotless \w until\w* \w the\w* \w time\w* \w of\w* \w the\w* \w end\w*, \w for\w* \w it\w* \w will\w* \w still\w* \w come\w* \w at\w* \w the\w* \w appointed\w* \w time\w*.   
+\s1 The King Who Exalts Himself  
+\b  
+\m
+\v 36 \w Then\w* \w the\w* \w king\w* \w will\w* \w do\w* \w as\w* \w he\w* \w pleases\w* \w and\w* \w will\w* \w exalt\w* \w and\w* \w magnify\w* \w himself\w* \w above\w* \w every\w* god, \w and\w* \w he\w* \w will\w* \w speak\w* \w monstrous\w* \w things\w* \w against\w* \w the\w* God \w of\w* gods. \w He\w* \w will\w* \w be\w* \w successful\w* \w until\w* \w the\w* \w time\w* \w of\w* \w wrath\w* \w is\w* \w completed\w*, \w for\w* \w what\w* \w has\w* \w been\w* \w decreed\w* must \w be\w* \w accomplished\w*.  
+\v 37 \w He\w* \w will\w* show \w no\w* \w regard\w* \w for\w* \w the\w* gods \w of\w* \w his\w* fathers, \w nor\w* \w for\w* \w the\w* \w one\w* \w desired\w* \w by\w* women, \w nor\w* \w for\w* \w any\w* \w other\w* \w god\w*, \w because\w* \w he\w* \w will\w* \w magnify\w* \w himself\w* \w above\w* \w them\w* \w all\w*.   
+\b  
+\m
+\v 38 \w And\w* \w in\w* \w their\w* \w place\w*, \w he\w* \w will\w* \w honor\w* \w a\w* \w god\w* \w of\w* \w fortresses\w*—\w a\w* \w god\w* \w his\w* fathers \w did\w* \w not\w* \w know\w*—\w with\w* \w gold\w*, \w silver\w*, \w precious\w* stones, \w and\w* riches.  
+\v 39 \w He\w* \w will\w* attack \w the\w* \w strongest\w* \w fortresses\w* \w with\w* \w the\w* \w help\w* \w of\w* \w a\w* \w foreign\w* god \w and\w* \w will\w* \w greatly\w* \w honor\w* \w those\w* \w who\w* \w acknowledge\w* \w him\w*, \w making\w* \w them\w* \w rulers\w* \w over\w* \w many\w* \w and\w* distributing \w the\w* land \w for\w* \w a\w* \w price\w*.\f + \fr 11:39 \ft Or for a reward\f*   
+\b  
+\m
+\v 40 \w At\w* \w the\w* \w time\w* \w of\w* \w the\w* \w end\w*, \w the\w* \w king\w* \w of\w* \w the\w* \w South\w* \w will\w* engage \w him\w* \w in\w* battle,\f + \fr 11:40 \ft Hebrew will thrust at him\f* \w but\w* \w the\w* \w king\w* \w of\w* \w the\w* \w North\w* \w will\w* \w storm\w* \w out\w* \w against\w* \w him\w* \w with\w* \w chariots\w*, \w horsemen\w*, \w and\w* \w many\w* ships, invading \w many\w* countries \w and\w* sweeping \w through\w* \w them\w* \w like\w* \w a\w* \w flood\w*.  
+\v 41 \w He\w* \w will\w* \w also\w* invade \w the\w* \w Beautiful\w* Land, \w and\w* \w many\w* countries \w will\w* \w fall\w*. \w But\w* these \w will\w* \w be\w* \w delivered\w* \w from\w* \w his\w* \w hand\w*: Edom, \w Moab\w*, \w and\w* \w the\w* leaders \w of\w* \w the\w* \w Ammonites\w*.   
+\b  
+\m
+\v 42 \w He\w* \w will\w* \w extend\w* \w his\w* \w power\w* \w over\w* \w many\w* countries, \w and\w* \w not\w* \w even\w* \w the\w* land \w of\w* \w Egypt\w* \w will\w* \w escape\w*.  
+\v 43 \w He\w* \w will\w* \w gain\w* \w control\w* \w of\w* \w the\w* \w treasures\w* \w of\w* \w gold\w* \w and\w* \w silver\w* \w and\w* \w over\w* \w all\w* \w the\w* riches \w of\w* \w Egypt\w*, \w and\w* \w the\w* \w Libyans\w* \w and\w* Cushites \f + \fr 11:43 \ft That is, people from the upper Nile region\f* \w will\w* also submit \w to\w* \w him\w*.   
+\b  
+\m
+\v 44 \w But\w* \w news\w* \w from\w* \w the\w* \w east\w* \w and\w* \w the\w* \w north\w* \w will\w* alarm \w him\w*, \w and\w* \w he\w* \w will\w* \w go\w* \w out\w* \w with\w* \w great\w* \w fury\w* \w to\w* \w destroy\w* \w many\w* \w and\w* \w devote\w* \w them\w* \w to\w* \w destruction\w*.\f + \fr 11:44 \ft Forms of the Hebrew cherem refer to the giving over of things or persons, either by destroying them or by giving them as an offering.\f*  
+\v 45 \w He\w* \w will\w* \w pitch\w* \w his\w* \w royal\w* tents \w between\w* \w the\w* \w sea\w* \w and\w* \w the\w* \w beautiful\w* \w holy\w* \w mountain\w*, \w but\w* \w he\w* \w will\w* meet \w his\w* \w end\w* \w with\w* no one \w to\w* \w help\w* \w him\w*.   
+\c 12  
+\s1 The End Times  
+\r (Revelation 1:1–3)  
+\m
+\v 1 “\w At\w* \w that\w* \w time\w* \w Michael\w*, \w the\w* \w great\w* \w prince\w* \w who\w* \w stands\w* watch \w over\w* \w your\w* \w people\w*, \w will\w* \w rise\w* \w up\w*. \w There\w* \w will\w* \w be\w* \w a\w* \w time\w* \w of\w* \w distress\w*, \w the\w* likes \w of\w* \w which\w* \w will\w* \w not\w* \w have\w* \w occurred\w* \w from\w* \w the\w* \w beginning\w* \w of\w* \w nations\w* \w until\w* \w that\w* \w time\w*. \w But\w* \w at\w* \w that\w* \w time\w* \w your\w* \w people\w*—\w everyone\w* \w whose\w* name \w is\w* \w found\w* \w written\w* \w in\w* \w the\w* \w book\w*—\w will\w* \w be\w* \w delivered\w*.   
+\b  
+\m
+\v 2 \w And\w* \w many\w* \w who\w* \w sleep\w* \w in\w* \w the\w* \w dust\w* \w of\w* \w the\w* \w earth\w* \w will\w* \w awake\w*, \w some\w* \w to\w* \w everlasting\w* \w life\w*, \w but\w* \w others\w* \w to\w* \w shame\w* \w and\w* \w everlasting\w* \w contempt\w*.\f + \fr 12:2 \ft See John 5:29 and Revelation 11:18.\f*  
+\v 3 Then \w the\w* \w wise\w* \w will\w* \w shine\w* \w like\w* \w the\w* \w brightness\w* \w of\w* \w the\w* heavens,\f + \fr 12:3 \ft Or expanse or firmament; see also Genesis 1:6–8.\f* \w and\w* those \w who\w* \w lead\w* \w many\w* \w to\w* \w righteousness\w* \w will\w* \w shine\w* \w like\w* \w the\w* \w stars\w* \w forever\w* \w and\w* \w ever\w*.\f + \fr 12:3 \ft See Matthew 13:43.\f*   
+\b  
+\m
+\v 4 \w But\w* \w you\w*, \w Daniel\w*, \w shut\w* \w up\w* \w these\w* \w words\w* \w and\w* \w seal\w* \w the\w* \w book\w* \w until\w* \w the\w* \w time\w* \w of\w* \w the\w* \w end\w*. \w Many\w* \w will\w* \w roam\w* \w to\w* \w and\w* \w fro\w*, \w and\w* \w knowledge\w* \w will\w* \w increase\w*.”   
+\b  
+\m
+\v 5 \w Then\w* \w I\w*, \w Daniel\w*, \w looked\w* \w and\w* \w saw\w* \w two\w* others \w standing\w* \w there\w*, \w one\w* \w on\w* \w this\w* \w bank\w* \w of\w* \w the\w* \w river\w* \w and\w* \w one\w* \w on\w* \w the\w* \w opposite\w* \w bank\w*.  
+\v 6 One \w of\w* \w them\w* said \w to\w* \w the\w* man \w dressed\w* \w in\w* linen, \w who\w* \w was\w* \w above\w* \w the\w* \w waters\w* \w of\w* \w the\w* \w river\w*, “\w How\w* \w long\w* \w until\w* \w the\w* fulfillment \w of\w* \w these\w* \w wonders\w*?”   
+\b  
+\m
+\v 7 \w And\w* \w the\w* \w man\w* \w dressed\w* \w in\w* linen, \w who\w* \w was\w* \w above\w* \w the\w* \w waters\w* \w of\w* \w the\w* \w river\w*, \w raised\w* \w his\w* \w right\w* \w hand\w* \w and\w* \w his\w* \w left\w* \w hand\w* \w toward\w* \w heaven\w*, \w and\w* \w I\w* \w heard\w* \w him\w* \w swear\w* \w by\w* \w Him\w* \w who\w* \w lives\w* \w forever\w*, saying, “\w It\w* \w will\w* \w be\w* \w for\w* \w a\w* \w time\w*, \w and\w* \w times\w*, \w and\w* \w half\w* \w a\w* \w time\w*. \w When\w* \w the\w* \w power\w* \w of\w* \w the\w* \w holy\w* \w people\w* \w has\w* finally \w been\w* \w shattered\w*, \w all\w* \w these\w* \w things\w* \w will\w* \w be\w* \w completed\w*.”   
+\b  
+\m
+\v 8 \w I\w* \w heard\w*, \w but\w* \w I\w* \w did\w* \w not\w* \w understand\w*. \w So\w* \w I\w* \w asked\w*, “\w My\w* lord, \w what\w* \w will\w* \w be\w* \w the\w* outcome \w of\w* \w these\w* \w things\w*?”   
+\b  
+\m
+\v 9 “\w Go\w* \w on\w* \w your\w* \w way\w*, \w Daniel\w*,” \w he\w* replied, “\w for\w* \w the\w* \w words\w* \w are\w* \w closed\w* \w up\w* \w and\w* \w sealed\w* \w until\w* \w the\w* \w time\w* \w of\w* \w the\w* \w end\w*.  
+\v 10 \w Many\w* \w will\w* \w be\w* \w purified\w*, \w made\w* spotless, \w and\w* \w refined\w*, \w but\w* \w the\w* \w wicked\w* \w will\w* continue \w to\w* \w act\w* \w wickedly\w*. \w None\w* \w of\w* \w the\w* \w wicked\w* \w will\w* \w understand\w*, \w but\w* \w the\w* \w wise\w* \w will\w* \w understand\w*.   
+\b  
+\m
+\v 11 \w And\w* \w from\w* \w the\w* \w time\w* \w the\w* \w daily\w* \w sacrifice\w* \w is\w* \w abolished\w* \w and\w* \w the\w* \w abomination\w* \w of\w* \w desolation\w* \w set\w* \w up\w*, \w there\w* \w will\w* \w be\w* 1,290 \w days\w*.  
+\v 12 Blessed \w is\w* \w he\w* who \w waits\w* \w and\w* reaches \w the\w* end \w of\w* \w the\w* 1,335 \w days\w*.   
+\b  
+\m
+\v 13 \w But\w* \w as\w* \w for\w* \w you\w*, \w go\w* \w on\w* \w your\w* \w way\w* \w until\w* \w the\w* \w end\w*. \w You\w* \w will\w* \w rest\w*, \w and\w* \w will\w* \w arise\w* \w to\w* \w your\w* inheritance \w at\w* \w the\w* \w end\w* \w of\w* \w the\w* \w days\w*.”   

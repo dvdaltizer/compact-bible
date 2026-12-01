@@ -1,0 +1,29 @@
+\id 3JN 64-3JN-web.sfm World English Bible (WEB) 
+\ide UTF-8
+\h 3 John 
+\toc1 John’s Third Letter 
+\toc2 3 John 
+\toc3 3Jn 
+\mt1 John’s Third Letter  
+\c 1  
+\p
+\v 1 \w The\w* \w elder\w* \w to\w* \w Gaius\w* \w the\w* beloved, \w whom\w* \w I\w* love \w in\w* truth.   
+\p
+\v 2 Beloved, \w I\w* \w pray\w* \w that\w* \w you\w* \w may\w* \w prosper\w* \w in\w* \w all\w* \w things\w* \w and\w* \w be\w* healthy, \w even\w* \w as\w* \w your\w* \w soul\w* \w prospers\w*.  
+\v 3 \w For\w* \w I\w* \w rejoiced\w* \w greatly\w* \w when\w* brothers \w came\w* \w and\w* \w testified\w* \w about\w* \w your\w* truth, \w even\w* \w as\w* \w you\w* \w walk\w* \w in\w* truth.  
+\v 4 \w I\w* \w have\w* \w no\w* \w greater\w* \w joy\w* \w than\w* \w this\w*: \w to\w* hear \w about\w* \w my\w* \w children\w* \w walking\w* \w in\w* truth.   
+\p
+\v 5 Beloved, \w you\w* \w do\w* \w a\w* \w faithful\w* \w work\w* \w in\w* \w whatever\w* \w you\w* \w accomplish\w* \w for\w* \w those\w* \w who\w* \w are\w* brothers \w and\w* \w strangers\w*.  
+\v 6 \w They\w* \w have\w* \w testified\w* \w about\w* \w your\w* love \w before\w* \w the\w* \w assembly\w*. \w You\w* \w will\w* \w do\w* \w well\w* \w to\w* \w send\w* \w them\w* forward \w on\w* \w their\w* \w journey\w* \w in\w* \w a\w* \w way\w* worthy \w of\w* \w God\w*,  
+\v 7 \w because\w* \w for\w* \w the\w* \w sake\w* \w of\w* \w the\w* \w Name\w* \w they\w* \w went\w* \w out\w*, \w taking\w* \w nothing\w* \w from\w* \w the\w* \w Gentiles\w*.  
+\v 8 \w We\w* \w therefore\w* \w ought\w* \w to\w* receive \w such\w*, \w that\w* \w we\w* \w may\w* \w be\w* \w fellow\w* \w workers\w* \w for\w* \w the\w* truth.   
+\p
+\v 9 \w I\w* \w wrote\w* \w to\w* \w the\w* \w assembly\w*, \w but\w* \w Diotrephes\w*, \w who\w* \w loves\w* \w to\w* \w be\w* \w first\w* \w among\w* \w them\w*, doesn’\w t\w* \w accept\w* \w what\w* \w we\w* \w say\w*.  
+\v 10 \w Therefore\w*, \w if\w* \w I\w* \w come\w*, \w I\w* \w will\w* \w call\w* \w attention\w* \w to\w* \w his\w* \w deeds\w* \w which\w* \w he\w* \w does\w*, \w unjustly\w* \w accusing\w* \w us\w* \w with\w* \w wicked\w* \w words\w*. \w Not\w* \w content\w* \w with\w* \w this\w*, \w he\w* doesn’\w t\w* \w receive\w* \w the\w* brothers himself, \w and\w* \w those\w* \w who\w* \w would\w*, \w he\w* \w forbids\w* \w and\w* \w throws\w* \w out\w* \w of\w* \w the\w* \w assembly\w*.   
+\p
+\v 11 Beloved, don’\w t\w* \w imitate\w* \w that\w* \w which\w* \w is\w* \w evil\w*, \w but\w* \w that\w* \w which\w* \w is\w* \w good\w*. \w He\w* \w who\w* \w does\w* \w good\w* \w is\w* \w of\w* \w God\w*. \w He\w* \w who\w* \w does\w* \w evil\w* hasn’\w t\w* \w seen\w* \w God\w*.  
+\v 12 \w Demetrius\w* \w has\w* \w the\w* \w testimony\w* \w of\w* \w all\w*, \w and\w* \w of\w* \w the\w* truth itself; \w yes\w*, \w we\w* \w also\w* \w testify\w*, \w and\w* \w you\w* \w know\w* \w that\w* \w our\w* \w testimony\w* \w is\w* \w true\w*.   
+\p
+\v 13 \w I\w* \w had\w* \w many\w* \w things\w* \w to\w* \w write\w* \w to\w* \w you\w*, \w but\w* \w I\w* \w am\w* \w unwilling\w* \w to\w* \w write\w* \w to\w* \w you\w* \w with\w* \w ink\w* \w and\w* \w pen\w*;  
+\v 14 \w but\w* \w I\w* \w hope\w* \w to\w* \w see\w* \w you\w* soon. \w Then\w* \w we\w* \w will\w* \w speak\w* \w face\w* \w to\w* \w face\w*.  
+\p Peace \w be\w* \w to\w* \w you\w*. \w The\w* friends greet \w you\w*. Greet \w the\w* friends \w by\w* name.   

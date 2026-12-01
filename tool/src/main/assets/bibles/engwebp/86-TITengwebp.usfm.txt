@@ -1,0 +1,67 @@
+\id TIT 56-TIT-web.sfm World English Bible (WEB) 
+\ide UTF-8
+\h Titus 
+\toc1 Paul’s Letter to Titus 
+\toc2 Titus 
+\toc3 Tit 
+\mt1 Paul’s Letter to Titus  
+\c 1  
+\p
+\v 1 \w Paul\w*, \w a\w* \w servant\w* \w of\w* \w God\w* \w and\w* \w an\w* apostle \w of\w* \w Jesus\w* \w Christ\w*,\f + \fr 1:1 \ft “Christ” means “Anointed One”.\f* \w according\w* \w to\w* \w the\w* \w faith\w* \w of\w* \w God\w*’s \w chosen\w* ones \w and\w* \w the\w* \w knowledge\w* \w of\w* \w the\w* truth \w which\w* \w is\w* \w according\w* \w to\w* \w godliness\w*,  
+\v 2 \w in\w* \w hope\w* \w of\w* eternal \w life\w*, \w which\w* \w God\w*, \w who\w* can’\w t\w* lie, \w promised\w* \w before\w* \w time\w* \w began\w*;  
+\v 3 \w but\w* \w in\w* \w his\w* \w own\w* \w time\w* \w revealed\w* \w his\w* \w word\w* \w in\w* \w the\w* \w message\w* \w with\w* \w which\w* \w I\w* \w was\w* \w entrusted\w* \w according\w* \w to\w* \w the\w* \w commandment\w* \w of\w* \w God\w* \w our\w* \w Savior\w*,  
+\v 4 \w to\w* \w Titus\w*, \w my\w* \w true\w* \w child\w* \w according\w* \w to\w* \w a\w* \w common\w* \w faith\w*: \w Grace\w*, mercy, \w and\w* \w peace\w* \w from\w* \w God\w* \w the\w* \w Father\w* \w and\w* \w the\w* \w Lord\w* \w Jesus\w* \w Christ\w* \w our\w* \w Savior\w*.   
+\p
+\v 5 \w I\w* \w left\w* \w you\w* \w in\w* \w Crete\w* \w for\w* \w this\w* \w reason\w*, \w that\w* \w you\w* \w would\w* \w set\w* \w in\w* \w order\w* \w the\w* \w things\w* \w that\w* \w were\w* \w lacking\w* \w and\w* \w appoint\w* \w elders\w* \w in\w* \w every\w* \w city\w*, \w as\w* \w I\w* \w directed\w* \w you\w*—  
+\v 6 \w if\w* \w anyone\w* \w is\w* blameless, \w the\w* husband \w of\w* \w one\w* \w wife\w*, \w having\w* \w children\w* \w who\w* \w believe\w*, \w who\w* \w are\w* \w not\w* \w accused\w* \w of\w* \w loose\w* \w or\w* unruly behavior.  
+\v 7 \w For\w* \w the\w* \w overseer\w* \w must\w* \w be\w* blameless, \w as\w* \w God\w*’s \w steward\w*, \w not\w* self-pleasing, \w not\w* easily angered, \w not\w* \w given\w* \w to\w* \w wine\w*, \w not\w* \w violent\w*, \w not\w* greedy \w for\w* dishonest gain;  
+\v 8 \w but\w* given \w to\w* \w hospitality\w*, a lover \w of\w* \w good\w*, \w sober\w* minded, fair, \w holy\w*, \w self-controlled\w*,  
+\v 9 holding \w to\w* \w the\w* \w faithful\w* \w word\w* \w which\w* \w is\w* \w according\w* \w to\w* \w the\w* \w teaching\w*, \w that\w* \w he\w* \w may\w* \w be\w* \w able\w* \w to\w* \w exhort\w* \w in\w* \w the\w* \w sound\w* \w doctrine\w*, \w and\w* \w to\w* \w convict\w* \w those\w* \w who\w* contradict \w him\w*.   
+\p
+\v 10 \w For\w* \w there\w* \w are\w* \w also\w* \w many\w* unruly \w men\w*, \w vain\w* \w talkers\w* \w and\w* \w deceivers\w*, \w especially\w* \w those\w* \w of\w* \w the\w* \w circumcision\w*,  
+\v 11 \w whose\w* \w mouths\w* \w must\w* \w be\w* \w stopped\w*: \w men\w* \w who\w* overthrow \w whole\w* \w houses\w*, \w teaching\w* \w things\w* \w which\w* \w they\w* \w ought\w* \w not\w*, \w for\w* dishonest \w gain\w*’s \w sake\w*.  
+\v 12 \w One\w* \w of\w* \w them\w*, \w a\w* \w prophet\w* \w of\w* \w their\w* \w own\w*, \w said\w*, “\w Cretans\w* \w are\w* always \w liars\w*, \w evil\w* \w beasts\w*, \w and\w* idle \w gluttons\w*.”  
+\v 13 \w This\w* \w testimony\w* \w is\w* \w true\w*. \w For\w* \w this\w* \w cause\w*, \w reprove\w* \w them\w* sharply, \w that\w* \w they\w* \w may\w* \w be\w* \w sound\w* \w in\w* \w the\w* \w faith\w*,  
+\v 14 \w not\w* \w paying\w* \w attention\w* \w to\w* \w Jewish\w* \w fables\w* \w and\w* \w commandments\w* \w of\w* \w men\w* \w who\w* turn away \w from\w* \w the\w* truth.  
+\v 15 \w To\w* \w the\w* \w pure\w*, \w all\w* \w things\w* \w are\w* \w pure\w*, \w but\w* \w to\w* \w those\w* \w who\w* \w are\w* \w defiled\w* \w and\w* unbelieving, \w nothing\w* \w is\w* \w pure\w*; \w but\w* \w both\w* \w their\w* \w mind\w* \w and\w* \w their\w* \w conscience\w* \w are\w* \w defiled\w*.  
+\v 16 \w They\w* \w profess\w* \w that\w* \w they\w* \w know\w* \w God\w*, \w but\w* \w by\w* \w their\w* \w deeds\w* \w they\w* \w deny\w* \w him\w*, \w being\w* abominable, disobedient, \w and\w* unfit \w for\w* \w any\w* \w good\w* \w work\w*.   
+\c 2  
+\p
+\v 1 \w But\w* \w say\w* \w the\w* \w things\w* \w which\w* fit \w sound\w* \w doctrine\w*,  
+\v 2 \w that\w* \w older\w* \w men\w* \w should\w* \w be\w* \w temperate\w*, \w sensible\w*, \w sober\w* minded, \w sound\w* \w in\w* \w faith\w*, \w in\w* love, \w and\w* \w in\w* \w perseverance\w*,  
+\v 3 \w and\w* \w that\w* \w older\w* \w women\w* \w likewise\w* \w be\w* \w reverent\w* \w in\w* \w behavior\w*, \w not\w* \w slanderers\w* \w nor\w* \w enslaved\w* \w to\w* \w much\w* \w wine\w*, teachers \w of\w* \w that\w* \w which\w* \w is\w* \w good\w*,  
+\v 4 \w that\w* \w they\w* \w may\w* train \w the\w* \w young\w* wives \w to\w* \w love\w* \w their\w* \w husbands\w*, \w to\w* \w love\w* \w their\w* \w children\w*,  
+\v 5 \w to\w* \w be\w* \w sober\w* minded, chaste, \w workers\w* \w at\w* \w home\w*, kind, \w being\w* \w in\w* \w subjection\w* \w to\w* \w their\w* \w own\w* husbands, \w that\w* \w God\w*’s \w word\w* \w may\w* \w not\w* \w be\w* blasphemed.   
+\p
+\v 6 \w Likewise\w*, \w exhort\w* \w the\w* \w younger\w* \w men\w* \w to\w* \w be\w* \w sober\w* \w minded\w*.  
+\v 7 \w In\w* \w all\w* \w things\w* \w show\w* \w yourself\w* \w an\w* \w example\w* \w of\w* \w good\w* \w works\w*. \w In\w* \w your\w* \w teaching\w*, \w show\w* integrity, seriousness, incorruptibility,  
+\v 8 \w and\w* soundness \w of\w* \w speech\w* \w that\w* \w can\w*’\w t\w* \w be\w* condemned, \w that\w* \w he\w* \w who\w* opposes \w you\w* \w may\w* \w be\w* \w ashamed\w*, \w having\w* \w no\w* \w evil\w* \w thing\w* \w to\w* \w say\w* \w about\w* \w us\w*.   
+\p
+\v 9 Exhort \w servants\w* \w to\w* \w be\w* \w in\w* \w subjection\w* \w to\w* \w their\w* \w own\w* \w masters\w* \w and\w* \w to\w* \w be\w* \w well-pleasing\w* \w in\w* \w all\w* \w things\w*, \w not\w* contradicting,  
+\v 10 \w not\w* stealing, \w but\w* \w showing\w* \w all\w* \w good\w* \w fidelity\w*, \w that\w* \w they\w* \w may\w* \w adorn\w* \w the\w* \w doctrine\w* \w of\w* \w God\w*, \w our\w* \w Savior\w*, \w in\w* \w all\w* \w things\w*.  
+\v 11 \w For\w* \w the\w* \w grace\w* \w of\w* \w God\w* \w has\w* \w appeared\w*, \w bringing\w* \w salvation\w* \w to\w* \w all\w* \w men\w*,  
+\v 12 \w instructing\w* \w us\w* \w to\w* \w the\w* intent \w that\w*, denying ungodliness \w and\w* \w worldly\w* \w lusts\w*, \w we\w* \w would\w* \w live\w* \w soberly\w*, \w righteously\w*, \w and\w* \w godly\w* \w in\w* \w this\w* \w present\w* age;  
+\v 13 \w looking\w* \w for\w* \w the\w* \w blessed\w* \w hope\w* \w and\w* \w appearing\w* \w of\w* \w the\w* \w glory\w* \w of\w* \w our\w* \w great\w* \w God\w* \w and\w* \w Savior\w*, \w Jesus\w* \w Christ\w*,  
+\v 14 \w who\w* \w gave\w* \w himself\w* \w for\w* \w us\w*, \w that\w* \w he\w* \w might\w* \w redeem\w* \w us\w* \w from\w* \w all\w* iniquity \w and\w* \w purify\w* \w for\w* \w himself\w* \w a\w* \w people\w* \w for\w* \w his\w* \w own\w* \w possession\w*, \w zealous\w* \w for\w* \w good\w* \w works\w*.   
+\p
+\v 15 \w Say\w* \w these\w* \w things\w* \w and\w* \w exhort\w* \w and\w* \w reprove\w* \w with\w* \w all\w* \w authority\w*. \w Let\w* \w no\w* \w one\w* \w despise\w* \w you\w*.   
+\c 3  
+\p
+\v 1 \w Remind\w* \w them\w* \w to\w* \w be\w* \w in\w* \w subjection\w* \w to\w* rulers \w and\w* \w to\w* \w authorities\w*, \w to\w* \w be\w* \w obedient\w*, \w to\w* \w be\w* \w ready\w* \w for\w* \w every\w* \w good\w* \w work\w*,  
+\v 2 \w to\w* speak \w evil\w* \w of\w* \w no\w* \w one\w*, \w not\w* \w to\w* \w be\w* contentious, \w to\w* \w be\w* \w gentle\w*, \w showing\w* \w all\w* \w humility\w* \w toward\w* \w all\w* \w men\w*.  
+\v 3 \w For\w* \w we\w* \w were\w* \w also\w* \w once\w* \w foolish\w*, disobedient, \w deceived\w*, \w serving\w* \w various\w* \w lusts\w* \w and\w* \w pleasures\w*, \w living\w* \w in\w* \w malice\w* \w and\w* \w envy\w*, \w hateful\w*, \w and\w* \w hating\w* \w one\w* \w another\w*.  
+\v 4 \w But\w* \w when\w* \w the\w* \w kindness\w* \w of\w* \w God\w* \w our\w* \w Savior\w* \w and\w* \w his\w* \w love\w* \w toward\w* \w mankind\w* \w appeared\w*,  
+\v 5 \w not\w* \w by\w* \w works\w* \w of\w* \w righteousness\w* \w which\w* \w we\w* \w did\w* \w ourselves\w*, \w but\w* \w according\w* \w to\w* \w his\w* \w mercy\w*, \w he\w* \w saved\w* \w us\w* \w through\w* \w the\w* \w washing\w* \w of\w* \w regeneration\w* \w and\w* renewing \w by\w* \w the\w* \w Holy\w* \w Spirit\w*,  
+\v 6 \w whom\w* \w he\w* \w poured\w* \w out\w* \w on\w* \w us\w* \w richly\w* \w through\w* \w Jesus\w* \w Christ\w* \w our\w* \w Savior\w*;  
+\v 7 \w that\w* \w being\w* \w justified\w* \w by\w* \w his\w* \w grace\w*, \w we\w* \w might\w* \w be\w* \w made\w* \w heirs\w* \w according\w* \w to\w* \w the\w* \w hope\w* \w of\w* eternal \w life\w*.  
+\v 8 \w This\w* \w saying\w* \w is\w* \w faithful\w*, \w and\w* \w concerning\w* \w these\w* \w things\w* \w I\w* \w desire\w* \w that\w* \w you\w* insist \w confidently\w*, \w so\w* \w that\w* \w those\w* \w who\w* \w have\w* \w believed\w* \w God\w* \w may\w* \w be\w* \w careful\w* \w to\w* \w maintain\w* \w good\w* \w works\w*. \w These\w* \w things\w* \w are\w* \w good\w* \w and\w* \w profitable\w* \w to\w* \w men\w*;  
+\v 9 \w but\w* \w shun\w* \w foolish\w* questionings, \w genealogies\w*, \w strife\w*, \w and\w* \w disputes\w* \w about\w* \w the\w* \w law\w*; \w for\w* \w they\w* \w are\w* unprofitable \w and\w* \w vain\w*.  
+\v 10 \w Avoid\w* \w a\w* factious \w man\w* \w after\w* \w a\w* \w first\w* \w and\w* \w second\w* \w warning\w*,  
+\v 11 \w knowing\w* \w that\w* \w such\w* \w a\w* \w one\w* \w is\w* \w perverted\w* \w and\w* sinful, \w being\w* self-condemned.   
+\p
+\v 12 \w When\w* \w I\w* \w send\w* Artemas \w to\w* \w you\w*, \w or\w* \w Tychicus\w*, \w be\w* \w diligent\w* \w to\w* \w come\w* \w to\w* \w me\w* \w to\w* \w Nicopolis\w*, \w for\w* \w I\w* \w have\w* \w determined\w* \w to\w* \w winter\w* \w there\w*.  
+\v 13 \w Send\w* \w Zenas\w* \w the\w* \w lawyer\w* \w and\w* Apollos \w on\w* \w their\w* \w journey\w* speedily, \w that\w* \w nothing\w* \w may\w* \w be\w* \w lacking\w* \w for\w* \w them\w*.  
+\v 14 \w Let\w* \w our\w* \w people\w* \w also\w* \w learn\w* \w to\w* \w maintain\w* \w good\w* \w works\w* \w to\w* \w meet\w* \w necessary\w* \w needs\w*, \w that\w* \w they\w* \w may\w* \w not\w* \w be\w* unfruitful.   
+\p
+\v 15 \w All\w* \w who\w* \w are\w* \w with\w* \w me\w* greet \w you\w*. Greet \w those\w* \w who\w* \w love\w* \w us\w* \w in\w* \w faith\w*.  
+\p \w Grace\w* \w be\w* \w with\w* \w you\w* \w all\w*. Amen.   

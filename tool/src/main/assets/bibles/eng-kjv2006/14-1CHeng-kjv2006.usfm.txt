@@ -1,0 +1,1112 @@
+\id 1CH  The First Book of Chronicles 
+\h 1 Chronicles 
+\toc1 The First Book of the Chronicles 
+\toc2 1 Chronicles 
+\toc3 1Ch 
+\mt1 The First Book of the Chronicles  
+\c 1  
+\p
+\v 1 \w Adam\w*, \w Sheth\w*, \w Enosh\w*,  
+\v 2 \w Kenan\w*, \w Mahalaleel\w*, \w Jered\w*,  
+\v 3 \w Henoch\w*, \w Methuselah\w*, \w Lamech\w*,  
+\v 4 \w Noah\w*, \w Shem\w*, \w Ham\w*, and \w Japheth\w*.   
+\p
+\v 5 ¶ The \w sons\w* of \w Japheth\w*; \w Gomer\w*, and \w Magog\w*, and \w Madai\w*, and \w Javan\w*, and \w Tubal\w*, and \w Meshech\w*, and \w Tiras\w*.  
+\v 6 And the \w sons\w* of \w Gomer\w*; \w Ashchenaz\w*, and \w Riphath\w*, and \w Togarmah\w*.\f + \fr 1.6 \ft Riphath: or, Diphath as it is in some copies\f*  
+\v 7 And the \w sons\w* of \w Javan\w*; \w Elishah\w*, and \w Tarshish\w*, \w Kittim\w*, and \w Dodanim\w*.\f + \fr 1.7 \ft Dodanim: or, Rodanim, according to some copies\f*   
+\p
+\v 8 ¶ The \w sons\w* of \w Ham\w*; \w Cush\w*, and \w Mizraim\w*, \w Put\w*, and \w Canaan\w*.  
+\v 9 And the \w sons\w* of \w Cush\w*; \w Seba\w*, and \w Havilah\w*, and \w Sabta\w*, and \w Raamah\w*, and \w Sabtecha\w*. And the \w sons\w* of \w Raamah\w*; \w Sheba\w*, and \w Dedan\w*.  
+\v 10 And \w Cush\w* \w begat\w* \w Nimrod\w*: he \w began\w* to be \w mighty\w* upon the \w earth\w*.  
+\v 11 And \w Mizraim\w* \w begat\w* \w Ludim\w*, and \w Anamim\w*, and \w Lehabim\w*, and \w Naphtuhim\w*,  
+\v 12 And \w Pathrusim\w*, and \w Casluhim\w*, (of whom \w came\w* the \w Philistines\w*,) and \w Caphthorim\w*.  
+\v 13 And \w Canaan\w* \w begat\w* \w Zidon\w* his \w firstborn\w*, and \w Heth\w*,  
+\v 14 The \w Jebusite\w* also, and the \w Amorite\w*, and the \w Girgashite\w*,  
+\v 15 And the \w Hivite\w*, and the \w Arkite\w*, and the \w Sinite\w*,  
+\v 16 And the \w Arvadite\w*, and the \w Zemarite\w*, and the \w Hamathite\w*.   
+\p
+\v 17 ¶ The \w sons\w* of \w Shem\w*; \w Elam\w*, and \w Asshur\w*, and \w Arphaxad\w*, and \w Lud\w*, and \w Aram\w*, and \w Uz\w*, and \w Hul\w*, and \w Gether\w*, and \w Meshech\w*.\f + \fr 1.17 \ft Meshech: or, Mash\f*  
+\v 18 And \w Arphaxad\w* \w begat\w* \w Shelah\w*, and \w Shelah\w* \w begat\w* \w Eber\w*.  
+\v 19 And unto \w Eber\w* were \w born\w* \w two\w* \w sons\w*: the \w name\w* of the \w one\w* \add was\add* \w Peleg\w*; because in his \w days\w* the \w earth\w* was \w divided\w*: and his \w brother’s\w* \w name\w* \add was\add* \w Joktan\w*.\f + \fr 1.19 \ft Peleg: that is, division\f*  
+\v 20 And \w Joktan\w* \w begat\w* \w Almodad\w*, and \w Sheleph\w*, and \w Hazarmaveth\w*, and \w Jerah\w*,  
+\v 21 \w Hadoram\w* also, and \w Uzal\w*, and \w Diklah\w*,  
+\v 22 And \w Ebal\w*, and \w Abimael\w*, and \w Sheba\w*,  
+\v 23 And \w Ophir\w*, and \w Havilah\w*, and \w Jobab\w*. All these \add were\add* the \w sons\w* of \w Joktan\w*.   
+\p
+\v 24 ¶ \w Shem\w*, \w Arphaxad\w*, \w Shelah\w*,  
+\v 25 \w Eber\w*, \w Peleg\w*, \w Reu\w*,  
+\v 26 \w Serug\w*, \w Nahor\w*, \w Terah\w*,  
+\v 27 \w Abram\w*; the same \add is\add* \w Abraham\w*.   
+\p
+\v 28 The \w sons\w* of \w Abraham\w*; \w Isaac\w*, and \w Ishmael\w*.   
+\p
+\v 29 ¶ These \add are\add* their \w generations\w*: The \w firstborn\w* of \w Ishmael\w*, \w Nebaioth\w*; then \w Kedar\w*, and \w Adbeel\w*, and \w Mibsam\w*,  
+\v 30 \w Mishma\w*, and \w Dumah\w*, \w Massa\w*, \w Hadad\w*, and \w Tema\w*,\f + \fr 1.30 \ft Hadad: also called, Hadar\f*  
+\v 31 \w Jetur\w*, \w Naphish\w*, and \w Kedemah\w*. These are the \w sons\w* of \w Ishmael\w*.   
+\p
+\v 32 ¶ Now the \w sons\w* of \w Keturah\w*, \w Abraham’s\w* \w concubine\w*: she \w bare\w* \w Zimran\w*, and \w Jokshan\w*, and \w Medan\w*, and \w Midian\w*, and \w Ishbak\w*, and \w Shuah\w*. And the \w sons\w* of \w Jokshan\w*; \w Sheba\w*, and \w Dedan\w*.  
+\v 33 And the \w sons\w* of \w Midian\w*; \w Ephah\w*, and \w Epher\w*, and \w Henoch\w*, and \w Abida\w*, and \w Eldaah\w*. All these \add are\add* the \w sons\w* of \w Keturah\w*.  
+\v 34 And \w Abraham\w* \w begat\w* \w Isaac\w*. The \w sons\w* of \w Isaac\w*; \w Esau\w* and \w Israel\w*.   
+\p
+\v 35 ¶ The \w sons\w* of \w Esau\w*; \w Eliphaz\w*, \w Reuel\w*, and \w Jeush\w*, and \w Jaalam\w*, and \w Korah\w*.  
+\v 36 The \w sons\w* of \w Eliphaz\w*; \w Teman\w*, and \w Omar\w*, \w Zephi\w*, and \w Gatam\w*, \w Kenaz\w*, and \w Timna\w*, and \w Amalek\w*.\f + \fr 1.36 \ft Zephi: or, Zepho\f*  
+\v 37 The \w sons\w* of \w Reuel\w*; \w Nahath\w*, \w Zerah\w*, \w Shammah\w*, and \w Mizzah\w*.  
+\v 38 And the \w sons\w* of \w Seir\w*; \w Lotan\w*, and \w Shobal\w*, and \w Zibeon\w*, and \w Anah\w*, and \w Dishon\w*, and \w Ezer\w*, and \w Dishan\w*.  
+\v 39 And the \w sons\w* of \w Lotan\w*; \w Hori\w*, and \w Homam\w*: and \w Timna\w* \add was\add* \w Lotan’s\w* \w sister\w*.\f + \fr 1.39 \ft Homam: or, Hemam\f*  
+\v 40 The \w sons\w* of \w Shobal\w*; \w Alian\w*, and \w Manahath\w*, and \w Ebal\w*, \w Shephi\w*, and \w Onam\w*. And the \w sons\w* of \w Zibeon\w*; \w Aiah\w*, and \w Anah\w*.\f + \fr 1.40 \ft Alian: also called, Alvan\f*\f + \fr 1.40 \ft Shephi: also called, Shepho\f*  
+\v 41 The \w sons\w* of \w Anah\w*; \w Dishon\w*. And the \w sons\w* of \w Dishon\w*; \w Amram\w*, and \w Eshban\w*, and \w Ithran\w*, and \w Cheran\w*.\f + \fr 1.41 \ft Amram: or, Hemdan\f*  
+\v 42 The \w sons\w* of \w Ezer\w*; \w Bilhan\w*, and \w Zavan\w*, \add and\add* \w Jakan\w*. The \w sons\w* of \w Dishan\w*; \w Uz\w*, and \w Aran\w*.\f + \fr 1.42 \ft Jakan: or, Akan\f*   
+\p
+\v 43 ¶ Now these \add are\add* the \w kings\w* that \w reigned\w* in the \w land\w* of \w Edom\w* \w before\w* \add any\add* \w king\w* \w reigned\w* over the \w children\w* of \w Israel\w*; \w Bela\w* the \w son\w* of \w Beor\w*: and the \w name\w* of his \w city\w* \add was\add* \w Dinhabah\w*.  
+\v 44 And when \w Bela\w* was \w dead\w*, \w Jobab\w* the \w son\w* of \w Zerah\w* of \w Bozrah\w* \w reigned\w* in his stead.  
+\v 45 And when \w Jobab\w* was \w dead\w*, \w Husham\w* of the \w land\w* of the \w Temanites\w* \w reigned\w* in his stead.  
+\v 46 And when \w Husham\w* was \w dead\w*, \w Hadad\w* the \w son\w* of \w Bedad\w*, which \w smote\w* \w Midian\w* in the \w field\w* of \w Moab\w*, \w reigned\w* in his stead: and the \w name\w* of his \w city\w* \add was\add* \w Avith\w*.  
+\v 47 And when \w Hadad\w* was \w dead\w*, \w Samlah\w* of \w Masrekah\w* \w reigned\w* in his stead.  
+\v 48 And when \w Samlah\w* was \w dead\w*, \w Shaul\w* of \w Rehoboth\w* by the \w river\w* \w reigned\w* in his stead.  
+\v 49 And when \w Shaul\w* was \w dead\w*, \w Baal-hanan\w* the \w son\w* of \w Achbor\w* \w reigned\w* in his stead.  
+\v 50 And when \w Baal-hanan\w* was \w dead\w*, \w Hadad\w* \w reigned\w* in his stead: and the \w name\w* of his \w city\w* \add was\add* \w Pai\w*; and his \w wife’s\w* \w name\w* \add was\add* \w Mehetabel\w*, the \w daughter\w* of \w Matred\w*, the \w daughter\w* of \w Mezahab\w*.\f + \fr 1.50 \ft Hadad: or, Hadar\f*\f + \fr 1.50 \ft Pai: or, Pau\f*   
+\p
+\v 51 ¶ \w Hadad\w* \w died\w* also. And the \w dukes\w* of \w Edom\w* were; \w duke\w* \w Timnah\w*, \w duke\w* \w Aliah\w*, \w duke\w* \w Jetheth\w*,  
+\v 52 \w Duke\w* \w Aholibamah\w*, \w duke\w* \w Elah\w*, \w duke\w* \w Pinon\w*,  
+\v 53 \w Duke\w* \w Kenaz\w*, \w duke\w* \w Teman\w*, \w duke\w* \w Mibzar\w*,  
+\v 54 \w Duke\w* \w Magdiel\w*, \w duke\w* \w Iram\w*. These \add are\add* the \w dukes\w* of \w Edom\w*.   
+\c 2  
+\p
+\v 1 These \add are\add* the \w sons\w* of \w Israel\w*; \w Reuben\w*, \w Simeon\w*, \w Levi\w*, and \w Judah\w*, \w Issachar\w*, and \w Zebulun\w*,\f + \fr 2.1 \ft Israel: or, Jacob\f*  
+\v 2 \w Dan\w*, \w Joseph\w*, and \w Benjamin\w*, \w Naphtali\w*, \w Gad\w*, and \w Asher\w*.   
+\p
+\v 3 ¶ The \w sons\w* of \w Judah\w*; \w Er\w*, and \w Onan\w*, and \w Shelah\w*: \add which\add* \w three\w* were \w born\w* unto him of the \w daughter\w* of \w Shua\w* the \w Canaanitess\w*. And \w Er\w*, the \w firstborn\w* of \w Judah\w*, was \w evil\w* in the \w sight\w* of the \nd \+w LORD\+w*\nd*; and he \w slew\w* him.  
+\v 4 And \w Tamar\w* his daughter in \w law\w* \w bare\w* him \w Pharez\w* and \w Zerah\w*. All the \w sons\w* of \w Judah\w* \add were\add* \w five\w*.  
+\v 5 The \w sons\w* of \w Pharez\w*; \w Hezron\w*, and \w Hamul\w*.  
+\v 6 And the \w sons\w* of \w Zerah\w*; \w Zimri\w*, and \w Ethan\w*, and \w Heman\w*, and \w Calcol\w*, and \w Dara\w*: \w five\w* of them in all.\f + \fr 2.6 \ft Zimri: or, Zabdi\f*\f + \fr 2.6 \ft Dara: or, Darda\f*  
+\v 7 And the \w sons\w* of \w Carmi\w*; \w Achar\w*, the \w troubler\w* of \w Israel\w*, who \w transgressed\w* in the thing \w accursed\w*.\f + \fr 2.7 \ft Achar: or, Achan\f*  
+\v 8 And the \w sons\w* of \w Ethan\w*; \w Azariah\w*.  
+\v 9 The \w sons\w* also of \w Hezron\w*, that were \w born\w* unto him; \w Jerahmeel\w*, and \w Ram\w*, and \w Chelubai\w*.\f + \fr 2.9 \ft Ram: Gr. Aram\f*\f + \fr 2.9 \ft Chelubai: or, Caleb\f*  
+\v 10 And \w Ram\w* \w begat\w* \w Amminadab\w*; and \w Amminadab\w* \w begat\w* \w Nahshon\w*, \w prince\w* of the \w children\w* of \w Judah\w*;  
+\v 11 And \w Nahshon\w* \w begat\w* \w Salma\w*, and \w Salma\w* \w begat\w* \w Boaz\w*,\f + \fr 2.11 \ft Salma: also called, Salmon\f*  
+\v 12 And \w Boaz\w* \w begat\w* \w Obed\w*, and \w Obed\w* \w begat\w* \w Jesse\w*,   
+\p
+\v 13 ¶ And \w Jesse\w* \w begat\w* his \w firstborn\w* \w Eliab\w*, and \w Abinadab\w* the \w second\w*, and \w Shimma\w* the \w third\w*,\f + \fr 2.13 \ft Shimma: or, Shammah\f*  
+\v 14 \w Nethaneel\w* the \w fourth\w*, \w Raddai\w* the \w fifth\w*,  
+\v 15 \w Ozem\w* the \w sixth\w*, \w David\w* the \w seventh\w*:  
+\v 16 Whose \w sisters\w* \add were\add* \w Zeruiah\w*, and \w Abigail\w*. And the \w sons\w* of \w Zeruiah\w*; \w Abishai\w*, and \w Joab\w*, and \w Asahel\w*, \w three\w*.  
+\v 17 And \w Abigail\w* \w bare\w* \w Amasa\w*: and the \w father\w* of \w Amasa\w* \add was\add* \w Jether\w* the \w Ishmeelite\w*.\f + \fr 2.17 \ft Jether…: also called, Ithra an Israelite\f*   
+\p
+\v 18 ¶ And \w Caleb\w* the \w son\w* of \w Hezron\w* \w begat\w* \add children\add* \w of\w* \w Azubah\w* \add his\add* \w wife\w*, and of \w Jerioth\w*: her \w sons\w* \add are\add* these; \w Jesher\w*, and \w Shobab\w*, and \w Ardon\w*.  
+\v 19 And when \w Azubah\w* was \w dead\w*, \w Caleb\w* \w took\w* unto him \w Ephrath\w*, which \w bare\w* him \w Hur\w*.  
+\v 20 And \w Hur\w* \w begat\w* \w Uri\w*, and \w Uri\w* \w begat\w* \w Bezaleel\w*.   
+\p
+\v 21 ¶ And \w afterward\w* \w Hezron\w* went \w in\w* to the \w daughter\w* of \w Machir\w* the \w father\w* of \w Gilead\w*, whom he \w married\w* when he \add was\add* \w threescore\w* \w years\w* \w old\w*; and she \w bare\w* him \w Segub\w*.\f + \fr 2.21 \ft married: Heb. took\f*  
+\v 22 And \w Segub\w* \w begat\w* \w Jair\w*, who had \w three\w* and \w twenty\w* \w cities\w* in the \w land\w* of \w Gilead\w*.  
+\v 23 And he \w took\w* \w Geshur\w*, and \w Aram\w*, with the \w towns\w* of \w Jair\w*, from them, with \w Kenath\w*, and the \w towns\w* thereof, \add even\add* \w threescore\w* \w cities\w*. All these \add belonged to\add* the \w sons\w* of \w Machir\w* the \w father\w* of \w Gilead\w*.  
+\v 24 And \w after\w* that \w Hezron\w* was \w dead\w* in \w Caleb-ephratah\w*, then \w Abiah\w* \w Hezron’s\w* \w wife\w* \w bare\w* him \w Ashur\w* the \w father\w* of \w Tekoa\w*.   
+\p
+\v 25 ¶ And the \w sons\w* of \w Jerahmeel\w* the \w firstborn\w* of \w Hezron\w* were, \w Ram\w* the \w firstborn\w*, and \w Bunah\w*, and \w Oren\w*, and \w Ozem\w*, \add and\add* \w Ahijah\w*.  
+\v 26 \w Jerahmeel\w* had also \w another\w* \w wife\w*, whose \w name\w* \add was\add* \w Atarah\w*; she \add was\add* the \w mother\w* of \w Onam\w*.  
+\v 27 And the \w sons\w* of \w Ram\w* the \w firstborn\w* of \w Jerahmeel\w* were, \w Maaz\w*, and \w Jamin\w*, and \w Eker\w*.  
+\v 28 And the \w sons\w* of \w Onam\w* were, \w Shammai\w*, and \w Jada\w*. And the \w sons\w* of \w Shammai\w*; \w Nadab\w*, and \w Abishur\w*.  
+\v 29 And the \w name\w* of the \w wife\w* of \w Abishur\w* \add was\add* \w Abihail\w*, and she \w bare\w* him \w Ahban\w*, and \w Molid\w*.  
+\v 30 And the \w sons\w* of \w Nadab\w*; \w Seled\w*, and \w Appaim\w*: but \w Seled\w* \w died\w* without \w children\w*.  
+\v 31 And the \w sons\w* of \w Appaim\w*; \w Ishi\w*. And the \w sons\w* of \w Ishi\w*; \w Sheshan\w*. And the \w children\w* of \w Sheshan\w*; \w Ahlai\w*.  
+\v 32 And the \w sons\w* of \w Jada\w* the \w brother\w* of \w Shammai\w*; \w Jether\w*, and \w Jonathan\w*: and \w Jether\w* \w died\w* without \w children\w*.  
+\v 33 And the \w sons\w* of \w Jonathan\w*; \w Peleth\w*, and \w Zaza\w*. These were the \w sons\w* of \w Jerahmeel\w*.   
+\p
+\v 34 ¶ Now \w Sheshan\w* had no \w sons\w*, but \w daughters\w*. And \w Sheshan\w* had a \w servant\w*, an \w Egyptian\w*, whose \w name\w* \add was\add* \w Jarha\w*.  
+\v 35 And \w Sheshan\w* \w gave\w* his \w daughter\w* to \w Jarha\w* his \w servant\w* to \w wife\w*; and she \w bare\w* him \w Attai\w*.  
+\v 36 And \w Attai\w* \w begat\w* \w Nathan\w*, and \w Nathan\w* \w begat\w* \w Zabad\w*,  
+\v 37 And \w Zabad\w* \w begat\w* \w Ephlal\w*, and \w Ephlal\w* \w begat\w* \w Obed\w*,  
+\v 38 And \w Obed\w* \w begat\w* \w Jehu\w*, and \w Jehu\w* \w begat\w* \w Azariah\w*,  
+\v 39 And \w Azariah\w* \w begat\w* \w Helez\w*, and \w Helez\w* \w begat\w* \w Eleasah\w*,  
+\v 40 And \w Eleasah\w* \w begat\w* \w Sisamai\w*, and \w Sisamai\w* \w begat\w* \w Shallum\w*,  
+\v 41 And \w Shallum\w* \w begat\w* \w Jekamiah\w*, and \w Jekamiah\w* \w begat\w* \w Elishama\w*.   
+\p
+\v 42 ¶ Now the \w sons\w* of \w Caleb\w* the \w brother\w* of \w Jerahmeel\w* \add were\add*, \w Mesha\w* his \w firstborn\w*, which was the \w father\w* of \w Ziph\w*; and the \w sons\w* of \w Mareshah\w* the \w father\w* of \w Hebron\w*.  
+\v 43 And the \w sons\w* of \w Hebron\w*; \w Korah\w*, and \w Tappuah\w*, and \w Rekem\w*, and \w Shema\w*.  
+\v 44 And \w Shema\w* \w begat\w* \w Raham\w*, the \w father\w* of \w Jorkoam\w*: and \w Rekem\w* \w begat\w* \w Shammai\w*.  
+\v 45 And the \w son\w* of \w Shammai\w* \add was\add* \w Maon\w*: and \w Maon\w* \add was\add* the \w father\w* of \w Beth-zur\w*.  
+\v 46 And \w Ephah\w*, \w Caleb’s\w* \w concubine\w*, \w bare\w* \w Haran\w*, and \w Moza\w*, and \w Gazez\w*: and \w Haran\w* \w begat\w* \w Gazez\w*.  
+\v 47 And the \w sons\w* of \w Jahdai\w*; \w Regem\w*, and \w Jotham\w*, and \w Geshan\w*, and \w Pelet\w*, and \w Ephah\w*, and \w Shaaph\w*.  
+\v 48 \w Maachah\w*, \w Caleb’s\w* \w concubine\w*, \w bare\w* \w Sheber\w*, and \w Tirhanah\w*.  
+\v 49 She \w bare\w* also \w Shaaph\w* the \w father\w* of \w Madmannah\w*, \w Sheva\w* the \w father\w* of \w Machbenah\w*, and the \w father\w* of \w Gibea\w*: and the \w daughter\w* of \w Caleb\w* \add was\add* \w Achsah\w*.   
+\p
+\v 50 ¶ These were the \w sons\w* of \w Caleb\w* the \w son\w* of \w Hur\w*, the \w firstborn\w* of \w Ephratah\w*; \w Shobal\w* the \w father\w* of \w Kirjath-jearim\w*,\f + \fr 2.50 \ft Ephratah: also called, Ephreth\f*  
+\v 51 \w Salma\w* the \w father\w* of \w Beth-lehem\w*, \w Hareph\w* the \w father\w* of \w Beth-gader\w*.  
+\v 52 And \w Shobal\w* the \w father\w* of \w Kirjath-jearim\w* had \w sons\w*; \w Haroeh\w*, \add and\add* \w half\w* of the \w Manahethites\w*.\f + \fr 2.52 \ft Haroeh: or, Reaiah\f*\f + \fr 2.52 \ft half…: or, half of the Menuchites, or, Hatsi-ham-menuchoth\f*  
+\v 53 And the \w families\w* of \w Kirjath-jearim\w*; the \w Ithrites\w*, and the \w Puhites\w*, and the \w Shumathites\w*, and the \w Mishraites\w*; of them \w came\w* the \w Zareathites\w*, and the \w Eshtaulites\w*.  
+\v 54 The \w sons\w* of \w Salma\w*; \w Beth-lehem\w*, and the \w Netophathites\w*, \w Ataroth\w*, the house of \w Joab\w*, and \w half\w* of the \w Manahethites\w*, the \w Zorites\w*.\f + \fr 2.54 \ft Ataroth…: or, Atarites, or, crowns of the house of Joab\f*  
+\v 55 And the \w families\w* of the \w scribes\w* which \w dwelt\w* at \w Jabez\w*; the \w Tirathites\w*, the \w Shimeathites\w*, \add and\add* \w Suchathites\w*. \w These\w* \add are\add* the \w Kenites\w* that \w came\w* of \w Hemath\w*, the \w father\w* of the \w house\w* of \w Rechab\w*.   
+\c 3  
+\p
+\v 1 Now these were the \w sons\w* of \w David\w*, which were \w born\w* unto him in \w Hebron\w*; the \w firstborn\w* \w Amnon\w*, of \w Ahinoam\w* the \w Jezreelitess\w*; the \w second\w* \w Daniel\w*, of \w Abigail\w* the \w Carmelitess\w*:\f + \fr 3.1 \ft Daniel: or, Chileab\f*  
+\v 2 The \w third\w*, \w Absalom\w* the \w son\w* of \w Maachah\w* the \w daughter\w* of \w Talmai\w* \w king\w* of \w Geshur\w*: the \w fourth\w*, \w Adonijah\w* the \w son\w* of \w Haggith\w*:  
+\v 3 The \w fifth\w*, \w Shephatiah\w* of \w Abital\w*: the \w sixth\w*, \w Ithream\w* by \w Eglah\w* his \w wife\w*.  
+\v 4 \add These\add* \w six\w* were \w born\w* unto him in \w Hebron\w*; and there he \w reigned\w* \w seven\w* \w years\w* and \w six\w* \w months\w*: and in \w Jerusalem\w* he \w reigned\w* \w thirty\w* and \w three\w* \w years\w*.  
+\v 5 And these were \w born\w* unto him in \w Jerusalem\w*; \w Shimea\w*, and \w Shobab\w*, and \w Nathan\w*, and \w Solomon\w*, \w four\w*, of \w Bath-shua\w* the \w daughter\w* of \w Ammiel\w*:\f + \fr 3.5 \ft Shimea: or, Shammua\f*\f + \fr 3.5 \ft Bath-shua: or, Bath-sheba\f*\f + \fr 3.5 \ft Ammiel: or, Eliam\f*  
+\v 6 \w Ibhar\w* also, and \w Elishama\w*, and \w Eliphelet\w*,\f + \fr 3.6 \ft Elishama: also called, Elishua\f*  
+\v 7 And \w Nogah\w*, and \w Nepheg\w*, and \w Japhia\w*,  
+\v 8 And \w Elishama\w*, and \w Eliada\w*, and \w Eliphelet\w*, \w nine\w*.\f + \fr 3.8 \ft Eliada: or, Beeliada\f*  
+\v 9 \add These were\add* all the \w sons\w* of \w David\w*, beside the \w sons\w* of the \w concubines\w*, and \w Tamar\w* their \w sister\w*.   
+\p
+\v 10 ¶ And \w Solomon’s\w* \w son\w* \add was\add* \w Rehoboam\w*, \w Abia\w* his \w son\w*, \w Asa\w* his \w son\w*, \w Jehoshaphat\w* his \w son\w*,\f + \fr 3.10 \ft Abia: or, Abijam\f*  
+\v 11 \w Joram\w* his \w son\w*, \w Ahaziah\w* his \w son\w*, \w Joash\w* his \w son\w*,\f + \fr 3.11 \ft Ahaziah: or, Azariah\f*  
+\v 12 \w Amaziah\w* his \w son\w*, \w Azariah\w* his \w son\w*, \w Jotham\w* his \w son\w*,\f + \fr 3.12 \ft Azariah: or, Uzziah\f*  
+\v 13 \w Ahaz\w* his \w son\w*, \w Hezekiah\w* his \w son\w*, \w Manasseh\w* his \w son\w*,  
+\v 14 \w Amon\w* his \w son\w*, \w Josiah\w* his \w son\w*.  
+\v 15 And the \w sons\w* of \w Josiah\w* \add were\add*, the \w firstborn\w* \w Johanan\w*, the \w second\w* \w Jehoiakim\w*, the \w third\w* \w Zedekiah\w*, the \w fourth\w* \w Shallum\w*.\f + \fr 3.15 \ft Johanan: or, Jehoahaz\f*\f + \fr 3.15 \ft Jehoiakim: or, Eliakim\f*\f + \fr 3.15 \ft Zedekiah: or, Mattaniah\f*  
+\v 16 And the \w sons\w* of \w Jehoiakim\w*: \w Jeconiah\w* his \w son\w*, \w Zedekiah\w* his \w son\w*.\f + \fr 3.16 \ft Jeconiah: also called, Jehoiachin or Coniah\f*   
+\p
+\v 17 ¶ And the \w sons\w* of \w Jeconiah\w*; \w Assir\w*, \w Salathiel\w* his \w son\w*,\f + \fr 3.17 \ft Salathiel: Heb. Shealtiel\f*  
+\v 18 \w Malchiram\w* also, and \w Pedaiah\w*, and \w Shenazar\w*, \w Jecamiah\w*, \w Hoshama\w*, and \w Nedabiah\w*.  
+\v 19 And the \w sons\w* of \w Pedaiah\w* \add were\add*, \w Zerubbabel\w*, and \w Shimei\w*: and the \w sons\w* of \w Zerubbabel\w*; \w Meshullam\w*, and \w Hananiah\w*, and \w Shelomith\w* their \w sister\w*:  
+\v 20 And \w Hashubah\w*, and \w Ohel\w*, and \w Berechiah\w*, and \w Hasadiah\w*, \w Jushab-hesed\w*, \w five\w*.  
+\v 21 And the \w sons\w* of \w Hananiah\w*; \w Pelatiah\w*, and \w Jesaiah\w*: the \w sons\w* of \w Rephaiah\w*, the \w sons\w* of \w Arnan\w*, the \w sons\w* of \w Obadiah\w*, the \w sons\w* of \w Shechaniah\w*.  
+\v 22 And the \w sons\w* of \w Shechaniah\w*; \w Shemaiah\w*: and the \w sons\w* of \w Shemaiah\w*; \w Hattush\w*, and \w Igeal\w*, and \w Bariah\w*, and \w Neariah\w*, and \w Shaphat\w*, \w six\w*.  
+\v 23 And the \w sons\w* of \w Neariah\w*; \w Elioenai\w*, and \w Hezekiah\w*, and \w Azrikam\w*, \w three\w*.\f + \fr 3.23 \ft Hezekiah: Heb. Hiskijah\f*  
+\v 24 And the \w sons\w* of \w Elioenai\w* \add were\add*, \w Hodaiah\w*, and \w Eliashib\w*, and \w Pelaiah\w*, and \w Akkub\w*, and \w Johanan\w*, and \w Dalaiah\w*, and \w Anani\w*, \w seven\w*.   
+\c 4  
+\p
+\v 1 The \w sons\w* of \w Judah\w*; \w Pharez\w*, \w Hezron\w*, and \w Carmi\w*, and \w Hur\w*, and \w Shobal\w*.\f + \fr 4.1 \ft Carmi: also called, Chelubai or Caleb\f*  
+\v 2 And \w Reaiah\w* the \w son\w* of \w Shobal\w* \w begat\w* \w Jahath\w*; and \w Jahath\w* \w begat\w* \w Ahumai\w*, and \w Lahad\w*. These \add are\add* the \w families\w* of the \w Zorathites\w*.\f + \fr 4.2 \ft Reaiah: or, Haroeh\f*  
+\v 3 And these \add were of\add* the \w father\w* of \w Etam\w*; \w Jezreel\w*, and \w Ishma\w*, and \w Idbash\w*: and the \w name\w* of their \w sister\w* \add was\add* \w Hazelelponi\w*:  
+\v 4 And \w Penuel\w* the \w father\w* of \w Gedor\w*, and \w Ezer\w* the \w father\w* of \w Hushah\w*. These \add are\add* the \w sons\w* of \w Hur\w*, the \w firstborn\w* of \w Ephratah\w*, the \w father\w* of \w Beth-lehem\w*.   
+\p
+\v 5 ¶ And \w Ashur\w* the \w father\w* of \w Tekoa\w* had \w two\w* \w wives\w*, \w Helah\w* and \w Naarah\w*.  
+\v 6 And \w Naarah\w* \w bare\w* him \w Ahuzam\w*, and \w Hepher\w*, and \w Temeni\w*, and \w Haahashtari\w*. These \add were\add* the \w sons\w* of \w Naarah\w*.  
+\v 7 And the \w sons\w* of \w Helah\w* \add were\add*, \w Zereth\w*, and \w Jezoar\w*, and \w Ethnan\w*.  
+\v 8 And \w Coz\w* \w begat\w* \w Anub\w*, and \w Zobebah\w*, and the \w families\w* of \w Aharhel\w* the \w son\w* of \w Harum\w*.   
+\p
+\v 9 ¶ And \w Jabez\w* was more \w honourable\w* than his \w brethren\w*: and his \w mother\w* \w called\w* his \w name\w* \w Jabez\w*, \w saying\w*, Because I \w bare\w* him with \w sorrow\w*.\f + \fr 4.9 \ft Jabez: that is, Sorrowful\f*  
+\v 10 And \w Jabez\w* \w called\w* on the \w God\w* of \w Israel\w*, \w saying\w*, Oh \w that\w* thou wouldest \w bless\w* me \w indeed\w*, and \w enlarge\w* my \w coast\w*, and that thine \w hand\w* might be with me, and that thou wouldest \w keep\w* \add me\add* from \w evil\w*, that it may not \w grieve\w* me! And \w God\w* \w granted\w* him that which he \w requested\w*.\f + \fr 4.10 \ft Oh…: Heb. If thou wilt, etc\f*\f + \fr 4.10 \ft keep…: Heb. do me\f*   
+\p
+\v 11 ¶ And \w Chelub\w* the \w brother\w* of \w Shuah\w* \w begat\w* \w Mehir\w*, which \add was\add* the \w father\w* of \w Eshton\w*.  
+\v 12 And \w Eshton\w* \w begat\w* \w Beth-rapha\w*, and \w Paseah\w*, and \w Tehinnah\w* the \w father\w* of \w Ir-nahash\w*. These \add are\add* the \w men\w* of \w Rechah\w*.\f + \fr 4.12 \ft Ir-nahash: or, the city of Nahash\f*  
+\v 13 And the \w sons\w* of \w Kenaz\w*; \w Othniel\w*, and \w Seraiah\w*: and the \w sons\w* of \w Othniel\w*; \w Hathath\w*.\f + \fr 4.13 \ft Hathath…: or, Hathath, and Meonothai, who begat, etc\f*  
+\v 14 And \w Meonothai\w* \w begat\w* \w Ophrah\w*: and \w Seraiah\w* \w begat\w* \w Joab\w*, the \w father\w* of the \w valley\w* of \w Charashim\w*; for they were \w craftsmen\w*.\f + \fr 4.14 \ft valley: or, inhabitants of the valley\f*\f + \fr 4.14 \ft Charashim: that is, craftsmen\f*\f + \fr 4.14 \ft Hathath…: or, Hathath, and Meonothai, who begat, etc\f*  
+\v 15 And the \w sons\w* of \w Caleb\w* the \w son\w* of \w Jephunneh\w*; \w Iru\w*, \w Elah\w*, and \w Naam\w*: and the \w sons\w* of \w Elah\w*, even \w Kenaz\w*.\f + \fr 4.15 \ft even Kenaz: or, Uknaz\f*  
+\v 16 And the \w sons\w* of \w Jehaleleel\w*; \w Ziph\w*, and \w Ziphah\w*, \w Tiria\w*, and \w Asareel\w*.  
+\v 17 And the \w sons\w* of \w Ezra\w* \add were\add*, \w Jether\w*, and \w Mered\w*, and \w Epher\w*, and \w Jalon\w*: and she \w bare\w* \w Miriam\w*, and \w Shammai\w*, and \w Ishbah\w* the \w father\w* of \w Eshtemoa\w*.  
+\v 18 And his \w wife\w* \w Jehudijah\w* \w bare\w* \w Jered\w* the \w father\w* of \w Gedor\w*, and \w Heber\w* the \w father\w* of \w Socho\w*, and \w Jekuthiel\w* the \w father\w* of \w Zanoah\w*. And these \add are\add* the \w sons\w* of \w Bithiah\w* the \w daughter\w* of \w Pharaoh\w*, which \w Mered\w* \w took\w*.\f + \fr 4.18 \ft Jehudijah: or, the Jewess\f*  
+\v 19 And the \w sons\w* of \add his\add* \w wife\w* \w Hodiah\w* the \w sister\w* of \w Naham\w*, the \w father\w* of \w Keilah\w* the \w Garmite\w*, and \w Eshtemoa\w* the \w Maachathite\w*.\f + \fr 4.19 \ft Hodiah: or, Jehudijah, mentioned before\f*  
+\v 20 And the \w sons\w* of \w Shimon\w* \add were\add*, \w Amnon\w*, and \w Rinnah\w*, \w Ben-hanan\w*, and \w Tilon\w*. And the \w sons\w* of \w Ishi\w* \add were\add*, \w Zoheth\w*, and \w Ben-zoheth\w*.   
+\p
+\v 21 ¶ The \w sons\w* of \w Shelah\w* the \w son\w* of \w Judah\w* \add were\add*, \w Er\w* the \w father\w* of \w Lecah\w*, and \w Laadah\w* the \w father\w* of \w Mareshah\w*, and the \w families\w* of the \w house\w* of them that \w wrought\w* fine \w linen\w*, of the \w house\w* of \w Ashbea\w*,  
+\v 22 And \w Jokim\w*, and the \w men\w* of \w Chozeba\w*, and \w Joash\w*, and \w Saraph\w*, who had the \w dominion\w* in \w Moab\w*, and \w Jashubi-lehem\w*. And \add these are\add* \w ancient\w* \w things\w*.  
+\v 23 These \add were\add* the \w potters\w*, and those that \w dwelt\w* among \w plants\w* and \w hedges\w*: there they \w dwelt\w* with the \w king\w* for his \w work\w*.   
+\p
+\v 24 ¶ The \w sons\w* of \w Simeon\w* \add were\add*, \w Nemuel\w*, and \w Jamin\w*, \w Jarib\w*, \w Zerah\w*, \add and\add* \w Shaul\w*:\f + \fr 4.24 \ft Nemuel: or, Jemuel\f*\f + \fr 4.24 \ft Jarib, Zerah: or, Jachin Zohar\f*  
+\v 25 \w Shallum\w* his \w son\w*, \w Mibsam\w* his \w son\w*, \w Mishma\w* his \w son\w*.  
+\v 26 And the \w sons\w* of \w Mishma\w*; \w Hamuel\w* his \w son\w*, \w Zacchur\w* his \w son\w*, \w Shimei\w* his \w son\w*.  
+\v 27 And \w Shimei\w* had \w sixteen\w* \w sons\w* and \w six\w* \w daughters\w*; but his \w brethren\w* had not \w many\w* \w children\w*, neither did all their \w family\w* \w multiply\w*, like to the \w children\w* of \w Judah\w*.\f + \fr 4.27 \ft like…: Heb. unto\f*  
+\v 28 And they \w dwelt\w* at \w Beer-sheba\w*, and \w Moladah\w*, and \w Hazar-shual\w*,  
+\v 29 And at \w Bilhah\w*, and at \w Ezem\w*, and at \w Tolad\w*,\f + \fr 4.29 \ft Bilhah: or, Balah\f*\f + \fr 4.29 \ft Tolad: or, Eltolad\f*  
+\v 30 And at \w Bethuel\w*, and at \w Hormah\w*, and at \w Ziklag\w*,  
+\v 31 And at \w Beth-marcaboth\w*, and \w Hazar-susim\w*, and at \w Beth-birei\w*, and at \w Shaaraim\w*. These \add were\add* their \w cities\w* unto the \w reign\w* of \w David\w*.\f + \fr 4.31 \ft Hazar-susim: or, Hazar-susah\f*  
+\v 32 And their \w villages\w* \add were\add*, \w Etam\w*, and \w Ain\w*, \w Rimmon\w*, and \w Tochen\w*, and \w Ashan\w*, \w five\w* \w cities\w*:\f + \fr 4.32 \ft Etam: or, Ether\f*  
+\v 33 And all their \w villages\w* that \add were\add* round \w about\w* the same \w cities\w*, unto \w Baal\w*. These \add were\add* their \w habitations\w*, and their \w genealogy\w*.\f + \fr 4.33 \ft Baal: or, Baalath-beer\f*\f + \fr 4.33 \ft their genealogy: or, as they divided themselves by nations among them\f*  
+\v 34 And \w Meshobab\w*, and \w Jamlech\w*, and \w Joshah\w* the \w son\w* of \w Amaziah\w*,  
+\v 35 And \w Joel\w*, and \w Jehu\w* the \w son\w* of \w Josibiah\w*, the \w son\w* of \w Seraiah\w*, the \w son\w* of \w Asiel\w*,  
+\v 36 And \w Elioenai\w*, and \w Jaakobah\w*, and \w Jeshohaiah\w*, and \w Asaiah\w*, and \w Adiel\w*, and \w Jesimiel\w*, and \w Benaiah\w*,  
+\v 37 And \w Ziza\w* the \w son\w* of \w Shiphi\w*, the \w son\w* of \w Allon\w*, the \w son\w* of \w Jedaiah\w*, the \w son\w* of \w Shimri\w*, the \w son\w* of \w Shemaiah\w*;  
+\v 38 These \w mentioned\w* by \add their\add* \w names\w* \add were\add* \w princes\w* in their \w families\w*: and the \w house\w* of their \w fathers\w* \w increased\w* \w greatly\w*.\f + \fr 4.38 \ft mentioned: Heb. coming\f*   
+\p
+\v 39 ¶ And they \w went\w* to the \w entrance\w* of \w Gedor\w*, \add even\add* unto the east \w side\w* of the \w valley\w*, to \w seek\w* \w pasture\w* for their \w flocks\w*.  
+\v 40 And they \w found\w* \w fat\w* \w pasture\w* and \w good\w*, and the \w land\w* \add was\add* \w wide\w*, and \w quiet\w*, and \w peaceable\w*; for \add they\add* of \w Ham\w* had \w dwelt\w* there of \w old\w*.  
+\v 41 And these \w written\w* by \w name\w* \w came\w* in the \w days\w* of \w Hezekiah\w* \w king\w* of \w Judah\w*, and \w smote\w* their \w tents\w*, and the \w habitations\w* that were \w found\w* there, and \w destroyed\w* them utterly unto this \w day\w*, and \w dwelt\w* in their rooms: because \add there was\add* \w pasture\w* there for their \w flocks\w*.  
+\v 42 And \add some\add* of them, \add even\add* of the \w sons\w* of \w Simeon\w*, \w five\w* \w hundred\w* \w men\w*, \w went\w* to \w mount\w* \w Seir\w*, having for their \w captains\w* \w Pelatiah\w*, and \w Neariah\w*, and \w Rephaiah\w*, and \w Uzziel\w*, the \w sons\w* of \w Ishi\w*.  
+\v 43 And they \w smote\w* the \w rest\w* of the \w Amalekites\w* that were \w escaped\w*, and \w dwelt\w* there unto this \w day\w*.   
+\c 5  
+\p
+\v 1 Now the \w sons\w* of \w Reuben\w* the \w firstborn\w* of \w Israel\w*, (for he \add was\add* the \w firstborn\w*; but, forasmuch as he \w defiled\w* his \w father’s\w* \w bed\w*, his \w birthright\w* was \w given\w* unto the \w sons\w* of \w Joseph\w* the \w son\w* of \w Israel\w*: and the genealogy is not to be \w reckoned\w* after the \w birthright\w*.  
+\v 2 For \w Judah\w* \w prevailed\w* above his \w brethren\w*, and of him \add came\add* the chief \w ruler\w*; but the \w birthright\w* \add was\add* \w Joseph’s\w*:)\f + \fr 5.2 \ft chief…: or, prince\f*  
+\v 3 The \w sons\w*, \add I say\add*, of \w Reuben\w* the \w firstborn\w* of \w Israel\w* \add were\add*, \w Hanoch\w*, and \w Pallu\w*, \w Hezron\w*, and \w Carmi\w*.  
+\v 4 The \w sons\w* of \w Joel\w*; \w Shemaiah\w* his \w son\w*, \w Gog\w* his \w son\w*, \w Shimei\w* his \w son\w*,  
+\v 5 \w Micah\w* his \w son\w*, \w Reaia\w* his \w son\w*, \w Baal\w* his \w son\w*,  
+\v 6 \w Beerah\w* his \w son\w*, whom \w Tilgath-pilneser\w* \w king\w* of \w Assyria\w* carried \w away\w* \add captive:\add* he \add was\add* \w prince\w* of the \w Reubenites\w*.\f + \fr 5.6 \ft Tilgath-pilneser: also called, Tiglath-pileser\f*  
+\v 7 And his \w brethren\w* by their \w families\w*, when the \w genealogy\w* of their \w generations\w* was \w reckoned\w*, \add were\add* the \w chief\w*, \w Jeiel\w*, and \w Zechariah\w*,  
+\v 8 And \w Bela\w* the \w son\w* of \w Azaz\w*, the \w son\w* of \w Shema\w*, the \w son\w* of \w Joel\w*, who \w dwelt\w* in \w Aroer\w*, even unto \w Nebo\w* and \w Baal-meon\w*:\f + \fr 5.8 \ft Shema: or, Shemaiah\f*  
+\v 9 And \w eastward\w* he \w inhabited\w* unto the \w entering\w* in of the \w wilderness\w* from the \w river\w* \w Euphrates\w*: because their \w cattle\w* were \w multiplied\w* in the \w land\w* of \w Gilead\w*.  
+\v 10 And in the \w days\w* of \w Saul\w* they \w made\w* \w war\w* with the \w Hagarites\w*, who \w fell\w* by their \w hand\w*: and they \w dwelt\w* in their \w tents\w* \w throughout\w* all the \w east\w* \add land\add* of \w Gilead\w*.\f + \fr 5.10 \ft throughout…: Heb. upon all the face of the east\f*   
+\p
+\v 11 ¶ And the \w children\w* of \w Gad\w* \w dwelt\w* over against them, in the \w land\w* of \w Bashan\w* unto \w Salchah\w*:  
+\v 12 \w Joel\w* the \w chief\w*, and \w Shapham\w* the \w next\w*, and \w Jaanai\w*, and \w Shaphat\w* in \w Bashan\w*.  
+\v 13 And their \w brethren\w* of the \w house\w* of their \w fathers\w* \add were\add*, \w Michael\w*, and \w Meshullam\w*, and \w Sheba\w*, and \w Jorai\w*, and \w Jachan\w*, and \w Zia\w*, and \w Heber\w*, \w seven\w*.  
+\v 14 These \add are\add* the \w children\w* of \w Abihail\w* the \w son\w* of \w Huri\w*, the \w son\w* of \w Jaroah\w*, the \w son\w* of \w Gilead\w*, the \w son\w* of \w Michael\w*, the \w son\w* of \w Jeshishai\w*, the \w son\w* of \w Jahdo\w*, the \w son\w* of \w Buz\w*;  
+\v 15 \w Ahi\w* the \w son\w* of \w Abdiel\w*, the \w son\w* of \w Guni\w*, \w chief\w* of the \w house\w* of their \w fathers\w*.  
+\v 16 And they \w dwelt\w* in \w Gilead\w* in \w Bashan\w*, and in her \w towns\w*, and in all the \w suburbs\w* of \w Sharon\w*, upon their \w borders\w*.\f + \fr 5.16 \ft their…: Heb. their goings forth\f*  
+\v 17 All these were reckoned by \w genealogies\w* in the \w days\w* of \w Jotham\w* \w king\w* of \w Judah\w*, and in the \w days\w* of \w Jeroboam\w* \w king\w* of \w Israel\w*.   
+\p
+\v 18 ¶ The \w sons\w* of \w Reuben\w*, and the \w Gadites\w*, and \w half\w* the \w tribe\w* of \w Manasseh\w*, of valiant \w men\w*, \w men\w* able to \w bear\w* \w buckler\w* and \w sword\w*, and to \w shoot\w* with \w bow\w*, and \w skilful\w* in \w war\w*, \add were\add* \w four\w* and \w forty\w* \w thousand\w* \w seven\w* \w hundred\w* and \w threescore\w*, that went \w out\w* to the \w war\w*.\f + \fr 5.18 \ft valiant…: Heb. sons of valour\f*  
+\v 19 And they \w made\w* \w war\w* with the \w Hagarites\w*, with \w Jetur\w*, and \w Nephish\w*, and \w Nodab\w*.  
+\v 20 And they were \w helped\w* against them, and the \w Hagarites\w* were \w delivered\w* into their \w hand\w*, and all that \add were\add* with them: for they \w cried\w* to \w God\w* in the \w battle\w*, and he was \w intreated\w* of them; because they put their \w trust\w* in him.  
+\v 21 And they took \w away\w* their \w cattle\w*; of their \w camels\w* \w fifty\w* \w thousand\w*, and of \w sheep\w* two \w hundred\w* and \w fifty\w* \w thousand\w*, and of \w asses\w* two \w thousand\w*, and of \w men\w* an \w hundred\w* \w thousand\w*.\f + \fr 5.21 \ft took…: Heb. led captive\f*\f + \fr 5.21 \ft men: Heb. souls of men\f*  
+\v 22 For there \w fell\w* down \w many\w* \w slain\w*, because the \w war\w* \add was\add* of \w God\w*. And they \w dwelt\w* in their steads until the \w captivity\w*.   
+\p
+\v 23 ¶ And the \w children\w* of the \w half\w* \w tribe\w* of \w Manasseh\w* \w dwelt\w* in the \w land\w*: they \w increased\w* from \w Bashan\w* unto \w Baal-hermon\w* and \w Senir\w*, and unto \w mount\w* \w Hermon\w*.  
+\v 24 And these \add were\add* the \w heads\w* of the \w house\w* of their \w fathers\w*, even \w Epher\w*, and \w Ishi\w*, and \w Eliel\w*, and \w Azriel\w*, and \w Jeremiah\w*, and \w Hodaviah\w*, and \w Jahdiel\w*, \w mighty\w* \w men\w* of \w valour\w*, \w famous\w* \w men\w*, \add and\add* \w heads\w* of the \w house\w* of their \w fathers\w*.\f + \fr 5.24 \ft famous…: Heb. men of names\f*   
+\p
+\v 25 ¶ And they \w transgressed\w* against the \w God\w* of their \w fathers\w*, and went a \w whoring\w* \w after\w* the \w gods\w* of the \w people\w* of the \w land\w*, whom \w God\w* \w destroyed\w* \w before\w* them.  
+\v 26 And the \w God\w* of \w Israel\w* stirred \w up\w* the \w spirit\w* of \w Pul\w* \w king\w* of \w Assyria\w*, and the \w spirit\w* of \w Tilgath-pilneser\w* \w king\w* of \w Assyria\w*, and he carried them \w away\w*, even the \w Reubenites\w*, and the \w Gadites\w*, and the \w half\w* \w tribe\w* of \w Manasseh\w*, and \w brought\w* them unto \w Halah\w*, and \w Habor\w*, and \w Hara\w*, and to the \w river\w* \w Gozan\w*, unto this \w day\w*.   
+\c 6  
+\p
+\v 1 The \w sons\w* of \w Levi\w*; \w Gershon\w*, \w Kohath\w*, and \w Merari\w*.\f + \fr 6.1 \ft Gershon: or, Gershom\f*  
+\v 2 And the \w sons\w* of \w Kohath\w*; \w Amram\w*, \w Izhar\w*, and \w Hebron\w*, and \w Uzziel\w*.  
+\v 3 And the \w children\w* of \w Amram\w*; \w Aaron\w*, and \w Moses\w*, and \w Miriam\w*. The \w sons\w* also of \w Aaron\w*; \w Nadab\w*, and \w Abihu\w*, \w Eleazar\w*, and \w Ithamar\w*.   
+\p
+\v 4 ¶ \w Eleazar\w* \w begat\w* \w Phinehas\w*, \w Phinehas\w* \w begat\w* \w Abishua\w*,  
+\v 5 And \w Abishua\w* \w begat\w* \w Bukki\w*, and \w Bukki\w* \w begat\w* \w Uzzi\w*,  
+\v 6 And \w Uzzi\w* \w begat\w* \w Zerahiah\w*, and \w Zerahiah\w* \w begat\w* \w Meraioth\w*,  
+\v 7 \w Meraioth\w* \w begat\w* \w Amariah\w*, and \w Amariah\w* \w begat\w* \w Ahitub\w*,  
+\v 8 And \w Ahitub\w* \w begat\w* \w Zadok\w*, and \w Zadok\w* \w begat\w* \w Ahimaaz\w*,  
+\v 9 And \w Ahimaaz\w* \w begat\w* \w Azariah\w*, and \w Azariah\w* \w begat\w* \w Johanan\w*,  
+\v 10 And \w Johanan\w* \w begat\w* \w Azariah\w*, (he \add it is\add* that executed the \w priest’s office\w* in the \w temple\w* that \w Solomon\w* \w built\w* in \w Jerusalem\w*:)\f + \fr 6.10 \ft in the temple: Heb. in the house\f*  
+\v 11 And \w Azariah\w* \w begat\w* \w Amariah\w*, and \w Amariah\w* \w begat\w* \w Ahitub\w*,  
+\v 12 And \w Ahitub\w* \w begat\w* \w Zadok\w*, and \w Zadok\w* \w begat\w* \w Shallum\w*,\f + \fr 6.12 \ft Shallum: or, Meshullam\f*  
+\v 13 And \w Shallum\w* \w begat\w* \w Hilkiah\w*, and \w Hilkiah\w* \w begat\w* \w Azariah\w*,  
+\v 14 And \w Azariah\w* \w begat\w* \w Seraiah\w*, and \w Seraiah\w* \w begat\w* \w Jehozadak\w*,  
+\v 15 And \w Jehozadak\w* \w went\w* \add into captivity\add*, when the \nd \+w LORD\+w*\nd* carried \w away\w* \w Judah\w* and \w Jerusalem\w* by the \w hand\w* of \w Nebuchadnezzar\w*.   
+\p
+\v 16 ¶ The \w sons\w* of \w Levi\w*; \w Gershom\w*, \w Kohath\w*, and \w Merari\w*.\f + \fr 6.16 \ft Gershom: or, Gershon\f*  
+\v 17 And these \add be\add* the \w names\w* of the \w sons\w* of \w Gershom\w*; \w Libni\w*, and \w Shimei\w*.  
+\v 18 And the \w sons\w* of \w Kohath\w* \add were\add*, \w Amram\w*, and \w Izhar\w*, and \w Hebron\w*, and \w Uzziel\w*.  
+\v 19 The \w sons\w* of \w Merari\w*; \w Mahli\w*, and \w Mushi\w*. And these \add are\add* the \w families\w* of the \w Levites\w* according to their \w fathers\w*.  
+\v 20 Of \w Gershom\w*; \w Libni\w* his \w son\w*, \w Jahath\w* his \w son\w*, \w Zimmah\w* his \w son\w*,  
+\v 21 \w Joah\w* his \w son\w*, \w Iddo\w* his \w son\w*, \w Zerah\w* his \w son\w*, \w Jeaterai\w* his \w son\w*.\f + \fr 6.21 \ft Joah: or, Ethan\f*\f + \fr 6.21 \ft Iddo: or, Adaiah\f*\f + \fr 6.21 \ft Jeaterai: also called, Ethni\f*  
+\v 22 The \w sons\w* of \w Kohath\w*; \w Amminadab\w* his \w son\w*, \w Korah\w* his \w son\w*, \w Assir\w* his \w son\w*,\f + \fr 6.22 \ft Amminadab: or, Izhar\f*  
+\v 23 \w Elkanah\w* his \w son\w*, and \w Ebiasaph\w* his \w son\w*, and \w Assir\w* his \w son\w*,  
+\v 24 \w Tahath\w* his \w son\w*, \w Uriel\w* his \w son\w*, \w Uzziah\w* his \w son\w*, and \w Shaul\w* his \w son\w*.  
+\v 25 And the \w sons\w* of \w Elkanah\w*; \w Amasai\w*, and \w Ahimoth\w*.  
+\v 26 \add As for\add* \w Elkanah\w*: the \w sons\w* of \w Elkanah\w*; \w Zophai\w* his \w son\w*, and \w Nahath\w* his \w son\w*,\f + \fr 6.26 \ft Zophai: or, Zuph\f*  
+\v 27 \w Eliab\w* his \w son\w*, \w Jeroham\w* his \w son\w*, \w Elkanah\w* his \w son\w*.  
+\v 28 And the \w sons\w* of \w Samuel\w*; the \w firstborn\w* \w Vashni\w*, and \w Abiah\w*.\f + \fr 6.28 \ft Vashni: called also Joel\f*  
+\v 29 The \w sons\w* of \w Merari\w*; \w Mahli\w*, \w Libni\w* his \w son\w*, \w Shimei\w* his \w son\w*, \w Uzza\w* his \w son\w*,  
+\v 30 \w Shimea\w* his \w son\w*, \w Haggiah\w* his \w son\w*, \w Asaiah\w* his \w son\w*.   
+\p
+\v 31 And these \add are they\add* whom \w David\w* \w set\w* over the \w service\w* of \w song\w* in the \w house\w* of the \nd \+w LORD\+w*\nd*, after that the \w ark\w* had \w rest\w*.  
+\v 32 And they \w ministered\w* \w before\w* the \w dwelling\w* place of the \w tabernacle\w* of the \w congregation\w* with \w singing\w*, until \w Solomon\w* had \w built\w* the \w house\w* of the \nd \+w LORD\+w*\nd* in \w Jerusalem\w*: and \add then\add* they \w waited\w* on their \w office\w* according to their \w order\w*.  
+\v 33 And these \add are\add* they that \w waited\w* with their \w children\w*. Of the \w sons\w* of the \w Kohathites\w*: \w Heman\w* a \w singer\w*, the \w son\w* of \w Joel\w*, the \w son\w* of \w Shemuel\w*,\f + \fr 6.33 \ft waited: Heb. stood\f*  
+\v 34 The \w son\w* of \w Elkanah\w*, the \w son\w* of \w Jeroham\w*, the \w son\w* of \w Eliel\w*, the \w son\w* of \w Toah\w*,  
+\v 35 The \w son\w* of \w Zuph\w*, the \w son\w* of \w Elkanah\w*, the \w son\w* of \w Mahath\w*, the \w son\w* of \w Amasai\w*,  
+\v 36 The \w son\w* of \w Elkanah\w*, the \w son\w* of \w Joel\w*, the \w son\w* of \w Azariah\w*, the \w son\w* of \w Zephaniah\w*,  
+\v 37 The \w son\w* of \w Tahath\w*, the \w son\w* of \w Assir\w*, the \w son\w* of \w Ebiasaph\w*, the \w son\w* of \w Korah\w*,  
+\v 38 The \w son\w* of \w Izhar\w*, the \w son\w* of \w Kohath\w*, the \w son\w* of \w Levi\w*, the \w son\w* of \w Israel\w*.  
+\v 39 And his \w brother\w* \w Asaph\w*, who \w stood\w* on his right \w hand\w*, \add even\add* \w Asaph\w* the \w son\w* of \w Berachiah\w*, the \w son\w* of \w Shimea\w*,  
+\v 40 The \w son\w* of \w Michael\w*, the \w son\w* of \w Baaseiah\w*, the \w son\w* of \w Malchiah\w*,  
+\v 41 The \w son\w* of \w Ethni\w*, the \w son\w* of \w Zerah\w*, the \w son\w* of \w Adaiah\w*,  
+\v 42 The \w son\w* of \w Ethan\w*, the \w son\w* of \w Zimmah\w*, the \w son\w* of \w Shimei\w*,  
+\v 43 The \w son\w* of \w Jahath\w*, the \w son\w* of \w Gershom\w*, the \w son\w* of \w Levi\w*.  
+\v 44 And their \w brethren\w* the \w sons\w* of \w Merari\w* \add stood\add* on the left \w hand\w*: \w Ethan\w* the \w son\w* of \w Kishi\w*, the \w son\w* of \w Abdi\w*, the \w son\w* of \w Malluch\w*,\f + \fr 6.44 \ft Kishi: or, Kushaiah\f*  
+\v 45 The \w son\w* of \w Hashabiah\w*, the \w son\w* of \w Amaziah\w*, the \w son\w* of \w Hilkiah\w*,  
+\v 46 The \w son\w* of \w Amzi\w*, the \w son\w* of \w Bani\w*, the \w son\w* of \w Shamer\w*,  
+\v 47 The \w son\w* of \w Mahli\w*, the \w son\w* of \w Mushi\w*, the \w son\w* of \w Merari\w*, the \w son\w* of \w Levi\w*.  
+\v 48 Their \w brethren\w* also the \w Levites\w* \add were\add* \w appointed\w* unto all manner of \w service\w* of the \w tabernacle\w* of the \w house\w* of \w God\w*.   
+\p
+\v 49 ¶ But \w Aaron\w* and his \w sons\w* \w offered\w* upon the \w altar\w* of the burnt \w offering\w*, and on the \w altar\w* of \w incense\w*, \add and were appointed\add* for all the \w work\w* of the \add place\add* \w most\w* \w holy\w*, and to make an \w atonement\w* for \w Israel\w*, according to all that \w Moses\w* the \w servant\w* of \w God\w* had \w commanded\w*.  
+\v 50 And these \add are\add* the \w sons\w* of \w Aaron\w*; \w Eleazar\w* his \w son\w*, \w Phinehas\w* his \w son\w*, \w Abishua\w* his \w son\w*,  
+\v 51 \w Bukki\w* his \w son\w*, \w Uzzi\w* his \w son\w*, \w Zerahiah\w* his \w son\w*,  
+\v 52 \w Meraioth\w* his \w son\w*, \w Amariah\w* his \w son\w*, \w Ahitub\w* his \w son\w*,  
+\v 53 \w Zadok\w* his \w son\w*, \w Ahimaaz\w* his \w son\w*.   
+\p
+\v 54 ¶ Now these \add are\add* their dwelling \w places\w* throughout their \w castles\w* in their \w coasts\w*, of the \w sons\w* of \w Aaron\w*, of the \w families\w* of the \w Kohathites\w*: for theirs was the \w lot\w*.  
+\v 55 And they \w gave\w* them \w Hebron\w* in the \w land\w* of \w Judah\w*, and the \w suburbs\w* thereof round \w about\w* it.  
+\v 56 But the \w fields\w* of the \w city\w*, and the \w villages\w* thereof, they \w gave\w* to \w Caleb\w* the \w son\w* of \w Jephunneh\w*.  
+\v 57 And to the \w sons\w* of \w Aaron\w* they \w gave\w* the \w cities\w* of Judah, \add namely\add*, \w Hebron\w*, \add the city\add* of \w refuge\w*, and \w Libnah\w* with her \w suburbs\w*, and \w Jattir\w*, and \w Eshtemoa\w*, with their \w suburbs\w*,  
+\v 58 And \w Hilen\w* with her \w suburbs\w*, \w Debir\w* with her \w suburbs\w*,\f + \fr 6.58 \ft Hilen: or, Holon\f*  
+\v 59 And \w Ashan\w* with her \w suburbs\w*, and \w Beth-shemesh\w* with her \w suburbs\w*:\f + \fr 6.59 \ft Ashan: or, Ain\f*  
+\v 60 And out of the \w tribe\w* of \w Benjamin\w*; \w Geba\w* with her \w suburbs\w*, and \w Alemeth\w* with her \w suburbs\w*, and \w Anathoth\w* with her \w suburbs\w*. All their \w cities\w* throughout their \w families\w* \add were\add* \w thirteen\w* \w cities\w*.\f + \fr 6.60 \ft Alemeth: or, Almon\f*  
+\v 61 And unto the \w sons\w* of \w Kohath\w*, \add which were\add* \w left\w* of the \w family\w* of that \w tribe\w*, \add were cities given\add* out of the \w half\w* \w tribe\w*, \add namely, out of\add* the \w half\w* \add tribe\add* of \w Manasseh\w*, by \w lot\w*, \w ten\w* \w cities\w*.  
+\v 62 And to the \w sons\w* of \w Gershom\w* throughout their \w families\w* out of the \w tribe\w* of \w Issachar\w*, and out of the \w tribe\w* of \w Asher\w*, and out of the \w tribe\w* of \w Naphtali\w*, and out of the \w tribe\w* of \w Manasseh\w* in \w Bashan\w*, \w thirteen\w* \w cities\w*.  
+\v 63 Unto the \w sons\w* of \w Merari\w* \add were given\add* by \w lot\w*, throughout their \w families\w*, out of the \w tribe\w* of \w Reuben\w*, and out of the \w tribe\w* of \w Gad\w*, and out of the \w tribe\w* of \w Zebulun\w*, \w twelve\w* \w cities\w*.  
+\v 64 And the \w children\w* of \w Israel\w* \w gave\w* to the \w Levites\w* \add these\add* \w cities\w* with their \w suburbs\w*.  
+\v 65 And they \w gave\w* by \w lot\w* out of the \w tribe\w* of the \w children\w* of \w Judah\w*, and out of the \w tribe\w* of the \w children\w* of \w Simeon\w*, and out of the \w tribe\w* of the \w children\w* of \w Benjamin\w*, these \w cities\w*, which are \w called\w* by \add their\add* \w names\w*.  
+\v 66 And \add the residue\add* of the \w families\w* of the \w sons\w* of \w Kohath\w* had \w cities\w* of their \w coasts\w* out of the \w tribe\w* of \w Ephraim\w*.  
+\v 67 And they \w gave\w* unto them, \add of\add* the \w cities\w* of \w refuge\w*, \w Shechem\w* in \w mount\w* \w Ephraim\w* with her \w suburbs\w*; \add they gave\add* also \w Gezer\w* with her \w suburbs\w*,  
+\v 68 And \w Jokmeam\w* with her \w suburbs\w*, and \w Beth-horon\w* with her \w suburbs\w*,  
+\v 69 And \w Aijalon\w* with her \w suburbs\w*, and \w Gath-rimmon\w* with her \w suburbs\w*:  
+\v 70 And out of the \w half\w* \w tribe\w* of \w Manasseh\w*; \w Aner\w* with her \w suburbs\w*, and \w Bileam\w* with her \w suburbs\w*, for the \w family\w* of the \w remnant\w* of the \w sons\w* of \w Kohath\w*.  
+\v 71 Unto the \w sons\w* of \w Gershom\w* \add were given\add* out of the \w family\w* of the \w half\w* \w tribe\w* of \w Manasseh\w*, \w Golan\w* in \w Bashan\w* with her \w suburbs\w*, and \w Ashtaroth\w* with her \w suburbs\w*:  
+\v 72 And out of the \w tribe\w* of \w Issachar\w*; \w Kedesh\w* with her \w suburbs\w*, \w Daberath\w* with her \w suburbs\w*,  
+\v 73 And \w Ramoth\w* with her \w suburbs\w*, and \w Anem\w* with her \w suburbs\w*:  
+\v 74 And out of the \w tribe\w* of \w Asher\w*; \w Mashal\w* with her \w suburbs\w*, and \w Abdon\w* with her \w suburbs\w*,  
+\v 75 And \w Hukok\w* with her \w suburbs\w*, and \w Rehob\w* with her \w suburbs\w*:  
+\v 76 And out of the \w tribe\w* of \w Naphtali\w*; \w Kedesh\w* in \w Galilee\w* with her \w suburbs\w*, and \w Hammon\w* with her \w suburbs\w*, and \w Kirjathaim\w* with her \w suburbs\w*.  
+\v 77 Unto the \w rest\w* of the \w children\w* of \w Merari\w* \add were given\add* out of the \w tribe\w* of \w Zebulun\w*, \w Rimmon\w* with her \w suburbs\w*, \w Tabor\w* with her \w suburbs\w*:  
+\v 78 And on the other \w side\w* \w Jordan\w* by \w Jericho\w*, on the east \w side\w* of \w Jordan\w*, \add were given them\add* out of the \w tribe\w* of \w Reuben\w*, \w Bezer\w* in the \w wilderness\w* with her \w suburbs\w*, and \w Jahzah\w* with her \w suburbs\w*,  
+\v 79 \w Kedemoth\w* also with her \w suburbs\w*, and \w Mephaath\w* with her \w suburbs\w*:  
+\v 80 And out of the \w tribe\w* of \w Gad\w*; \w Ramoth\w* in \w Gilead\w* with her \w suburbs\w*, and \w Mahanaim\w* with her \w suburbs\w*,  
+\v 81 And \w Heshbon\w* with her \w suburbs\w*, and \w Jazer\w* with her \w suburbs\w*.   
+\c 7  
+\p
+\v 1 Now the \w sons\w* of \w Issachar\w* \add were\add*, \w Tola\w*, and \w Puah\w*, \w Jashub\w*, and \w Shimron\w*, \w four\w*.  
+\v 2 And the \w sons\w* of \w Tola\w*; \w Uzzi\w*, and \w Rephaiah\w*, and \w Jeriel\w*, and \w Jahmai\w*, and \w Jibsam\w*, and \w Shemuel\w*, \w heads\w* of their \w father’s\w* \w house\w*, \add to wit\add*, of \w Tola\w*: \add they were\add* valiant \w men\w* of \w might\w* in their \w generations\w*; whose \w number\w* \add was\add* in the \w days\w* of \w David\w* \w two\w* and \w twenty\w* \w thousand\w* and \w six\w* \w hundred\w*.  
+\v 3 And the \w sons\w* of \w Uzzi\w*; \w Izrahiah\w*: and the \w sons\w* of \w Izrahiah\w*; \w Michael\w*, and \w Obadiah\w*, and \w Joel\w*, \w Ishiah\w*, \w five\w*: all of them chief \w men\w*.  
+\v 4 And with them, by their \w generations\w*, after the \w house\w* of their \w fathers\w*, \add were\add* \w bands\w* of \w soldiers\w* for \w war\w*, \w six\w* and \w thirty\w* \w thousand\w* \add men:\add* for they had \w many\w* \w wives\w* and \w sons\w*.  
+\v 5 And their \w brethren\w* among all the \w families\w* of \w Issachar\w* \add were\add* \w valiant\w* men of \w might\w*, reckoned in all by their \w genealogies\w* \w fourscore\w* and \w seven\w* \w thousand\w*.   
+\p
+\v 6 ¶ \add The sons\add* of \w Benjamin\w*; \w Bela\w*, and \w Becher\w*, and \w Jediael\w*, \w three\w*.  
+\v 7 And the \w sons\w* of \w Bela\w*; \w Ezbon\w*, and \w Uzzi\w*, and \w Uzziel\w*, and \w Jerimoth\w*, and \w Iri\w*, \w five\w*; \w heads\w* of the \w house\w* of \add their\add* \w fathers\w*, \w mighty\w* men of \w valour\w*; and were reckoned by their \w genealogies\w* \w twenty\w* and \w two\w* \w thousand\w* and \w thirty\w* and \w four\w*.  
+\v 8 And the \w sons\w* of \w Becher\w*; \w Zemira\w*, and \w Joash\w*, and \w Eliezer\w*, and \w Elioenai\w*, and \w Omri\w*, and \w Jerimoth\w*, and \w Abiah\w*, and \w Anathoth\w*, and \w Alameth\w*. All these \add are\add* the \w sons\w* of \w Becher\w*.  
+\v 9 And the \w number\w* of them, after their genealogy by their \w generations\w*, \w heads\w* of the \w house\w* of their \w fathers\w*, mighty \w men\w* of \w valour\w*, \add was\add* \w twenty\w* \w thousand\w* and two \w hundred\w*.  
+\v 10 The \w sons\w* also of \w Jediael\w*; \w Bilhan\w*: and the \w sons\w* of \w Bilhan\w*; \w Jeush\w*, and \w Benjamin\w*, and \w Ehud\w*, and \w Chenaanah\w*, and \w Zethan\w*, and \w Tharshish\w*, and \w Ahishahar\w*.  
+\v 11 All these the \w sons\w* of \w Jediael\w*, by the \w heads\w* of their \w fathers\w*, \w mighty\w* men of \w valour\w*, \add were\add* \w seventeen\w* \w thousand\w* and two \w hundred\w* \add soldiers\add*, fit to go \w out\w* for \w war\w* \add and\add* \w battle\w*.  
+\v 12 \w Shuppim\w* also, and \w Huppim\w*, the \w children\w* of \w Ir\w*, \add and\add* \w Hushim\w*, the \w sons\w* of \w Aher\w*.\f + \fr 7.12 \ft Ir: or, Iri\f*\f + \fr 7.12 \ft Aher: or, Ahiram\f*   
+\p
+\v 13 ¶ The \w sons\w* of \w Naphtali\w*; \w Jahziel\w*, and \w Guni\w*, and \w Jezer\w*, and \w Shallum\w*, the \w sons\w* of \w Bilhah\w*.   
+\p
+\v 14 ¶ The \w sons\w* of \w Manasseh\w*; \w Ashriel\w*, whom she \w bare\w*: (\add but\add* his \w concubine\w* the \w Aramitess\w* \w bare\w* \w Machir\w* the \w father\w* of \w Gilead\w*:  
+\v 15 And \w Machir\w* \w took\w* to \w wife\w* \add the sister\add* of \w Huppim\w* and \w Shuppim\w*, whose \w sister’s\w* \w name\w* \add was\add* \w Maachah\w*;) and the \w name\w* of the \w second\w* \add was\add* \w Zelophehad\w*: and \w Zelophehad\w* had \w daughters\w*.  
+\v 16 And \w Maachah\w* the \w wife\w* of \w Machir\w* \w bare\w* a \w son\w*, and she \w called\w* his \w name\w* \w Peresh\w*; and the \w name\w* of his \w brother\w* \add was\add* \w Sheresh\w*; and his \w sons\w* \add were\add* \w Ulam\w* and \w Rakem\w*.  
+\v 17 And the \w sons\w* of \w Ulam\w*; \w Bedan\w*. These \add were\add* the \w sons\w* of \w Gilead\w*, the \w son\w* of \w Machir\w*, the \w son\w* of \w Manasseh\w*.  
+\v 18 And his \w sister\w* \w Hammoleketh\w* \w bare\w* \w Ishod\w*, and \w Abiezer\w*, and \w Mahalah\w*.  
+\v 19 And the \w sons\w* of \w Shemida\w* were, \w Ahian\w*, and \w Shechem\w*, and \w Likhi\w*, and \w Aniam\w*.   
+\p
+\v 20 ¶ And the \w sons\w* of \w Ephraim\w*; \w Shuthelah\w*, and \w Bered\w* his \w son\w*, and \w Tahath\w* his \w son\w*, and \w Eladah\w* his \w son\w*, and \w Tahath\w* his \w son\w*,   
+\p
+\v 21 ¶ And \w Zabad\w* his \w son\w*, and \w Shuthelah\w* his \w son\w*, and \w Ezer\w*, and \w Elead\w*, whom the \w men\w* of \w Gath\w* \add that were\add* \w born\w* in \add that\add* \w land\w* \w slew\w*, because they came \w down\w* to take \w away\w* their \w cattle\w*.  
+\v 22 And \w Ephraim\w* their \w father\w* \w mourned\w* \w many\w* \w days\w*, and his \w brethren\w* \w came\w* to \w comfort\w* him.   
+\p
+\v 23 ¶ And when he went \w in\w* to his \w wife\w*, she \w conceived\w*, and \w bare\w* a \w son\w*, and he \w called\w* his \w name\w* \w Beriah\w*, because it went \w evil\w* with his \w house\w*.  
+\v 24 (And his \w daughter\w* \add was\add* \w Sherah\w*, who \w built\w* \w Beth-horon\w* the \w nether\w*, and the \w upper\w*, and \w Uzzen-sherah\w*.)  
+\v 25 And \w Rephah\w* \add was\add* his \w son\w*, also \w Resheph\w*, and \w Telah\w* his \w son\w*, and \w Tahan\w* his \w son\w*,  
+\v 26 \w Laadan\w* his \w son\w*, \w Ammihud\w* his \w son\w*, \w Elishama\w* his \w son\w*,  
+\v 27 \w Non\w* his \w son\w*, \w Jehoshua\w* his \w son\w*.\f + \fr 7.27 \ft Non: or, Nun\f*\f + \fr 7.27 \ft Jehoshua: or, Joshua\f*   
+\p
+\v 28 ¶ And their \w possessions\w* and \w habitations\w* \add were\add*, \w Beth-el\w* and the \w towns\w* thereof, and \w eastward\w* \w Naaran\w*, and \w westward\w* \w Gezer\w*, with the \w towns\w* thereof; \w Shechem\w* also and the \w towns\w* thereof, unto \w Gaza\w* and the \w towns\w* thereof:\f + \fr 7.28 \ft towns: Heb. daughters\f*\f + \fr 7.28 \ft unto Gaza: or, Adassa\f*  
+\v 29 And by the \w borders\w* of the \w children\w* of \w Manasseh\w*, \w Beth-shean\w* and her \w towns\w*, \w Taanach\w* and her \w towns\w*, \w Megiddo\w* and her \w towns\w*, \w Dor\w* and her \w towns\w*. In these \w dwelt\w* the \w children\w* of \w Joseph\w* the \w son\w* of \w Israel\w*.\f + \fr 7.29 \ft towns: Heb. daughters\f*   
+\p
+\v 30 ¶ The \w sons\w* of \w Asher\w*; \w Imnah\w*, and \w Isuah\w*, and \w Ishuai\w*, and \w Beriah\w*, and \w Serah\w* their \w sister\w*.  
+\v 31 And the \w sons\w* of \w Beriah\w*; \w Heber\w*, and \w Malchiel\w*, who \add is\add* the \w father\w* of \w Birzavith\w*.  
+\v 32 And \w Heber\w* \w begat\w* \w Japhlet\w*, and \w Shomer\w*, and \w Hotham\w*, and \w Shua\w* their \w sister\w*.  
+\v 33 And the \w sons\w* of \w Japhlet\w*; \w Pasach\w*, and \w Bimhal\w*, and \w Ashvath\w*. These \add are\add* the \w children\w* of \w Japhlet\w*.  
+\v 34 And the \w sons\w* of \w Shamer\w*; \w Ahi\w*, and \w Rohgah\w*, \w Jehubbah\w*, and \w Aram\w*.  
+\v 35 And the \w sons\w* of his \w brother\w* \w Helem\w*; \w Zophah\w*, and \w Imna\w*, and \w Shelesh\w*, and \w Amal\w*.  
+\v 36 The \w sons\w* of \w Zophah\w*; \w Suah\w*, and \w Harnepher\w*, and \w Shual\w*, and \w Beri\w*, and \w Imrah\w*,  
+\v 37 \w Bezer\w*, and \w Hod\w*, and \w Shamma\w*, and \w Shilshah\w*, and \w Ithran\w*, and \w Beera\w*.  
+\v 38 And the \w sons\w* of \w Jether\w*; \w Jephunneh\w*, and \w Pispah\w*, and \w Ara\w*.  
+\v 39 And the \w sons\w* of \w Ulla\w*; \w Arah\w*, and \w Haniel\w*, and \w Rezia\w*.  
+\v 40 All these \add were\add* the \w children\w* of \w Asher\w*, \w heads\w* of \add their\add* \w father’s\w* \w house\w*, \w choice\w* \add and\add* mighty \w men\w* of \w valour\w*, \w chief\w* of the \w princes\w*. And the \w number\w* throughout the \w genealogy\w* of them that were apt to the \w war\w* \add and\add* to \w battle\w* \add was\add* \w twenty\w* and \w six\w* \w thousand\w* \w men\w*.   
+\c 8  
+\p
+\v 1 Now \w Benjamin\w* \w begat\w* \w Bela\w* his \w firstborn\w*, \w Ashbel\w* the \w second\w*, and \w Aharah\w* the \w third\w*,  
+\v 2 \w Nohah\w* the \w fourth\w*, and \w Rapha\w* the \w fifth\w*.  
+\v 3 And the \w sons\w* of \w Bela\w* were, \w Addar\w*, and \w Gera\w*, and \w Abihud\w*,\f + \fr 8.3 \ft Addar: or, Ard\f*  
+\v 4 And \w Abishua\w*, and \w Naaman\w*, and \w Ahoah\w*,  
+\v 5 And \w Gera\w*, and \w Shephuphan\w*, and \w Huram\w*.\f + \fr 8.5 \ft Shephuphan: or, Shupham\f*  
+\v 6 And these \add are\add* the \w sons\w* of \w Ehud\w*: these are the \w heads\w* of the \w fathers\w* of the \w inhabitants\w* of \w Geba\w*, and they \w removed\w* them to \w Manahath\w*:  
+\v 7 And \w Naaman\w*, and \w Ahiah\w*, and \w Gera\w*, he \w removed\w* them, and \w begat\w* \w Uzza\w*, and \w Ahihud\w*.  
+\v 8 And \w Shaharaim\w* \w begat\w* \add children\add* in the \w country\w* of \w Moab\w*, \w after\w* he had sent them \w away\w*; \w Hushim\w* and \w Baara\w* \add were\add* his \w wives\w*.  
+\v 9 And he \w begat\w* of \w Hodesh\w* his \w wife\w*, \w Jobab\w*, and \w Zibia\w*, and \w Mesha\w*, and \w Malcham\w*,  
+\v 10 And \w Jeuz\w*, and \w Shachia\w*, and \w Mirma\w*. These \add were\add* his \w sons\w*, \w heads\w* of the \w fathers\w*.  
+\v 11 And of \w Hushim\w* he \w begat\w* \w Abitub\w*, and \w Elpaal\w*.  
+\v 12 The \w sons\w* of \w Elpaal\w*; \w Eber\w*, and \w Misham\w*, and \w Shamed\w*, who \w built\w* \w Ono\w*, and \w Lod\w*, with the \w towns\w* thereof:  
+\v 13 \w Beriah\w* also, and \w Shema\w*, \w who\w* \add were\add* \w heads\w* of the \w fathers\w* of the \w inhabitants\w* of \w Aijalon\w*, who drove \w away\w* the \w inhabitants\w* of \w Gath\w*:  
+\v 14 And \w Ahio\w*, \w Shashak\w*, and \w Jeremoth\w*,  
+\v 15 And \w Zebadiah\w*, and \w Arad\w*, and \w Ader\w*,  
+\v 16 And \w Michael\w*, and \w Ispah\w*, and \w Joha\w*, the \w sons\w* of \w Beriah\w*;  
+\v 17 And \w Zebadiah\w*, and \w Meshullam\w*, and \w Hezeki\w*, and \w Heber\w*,  
+\v 18 \w Ishmerai\w* also, and \w Jezliah\w*, and \w Jobab\w*, the \w sons\w* of \w Elpaal\w*;  
+\v 19 And \w Jakim\w*, and \w Zichri\w*, and \w Zabdi\w*,  
+\v 20 And \w Elienai\w*, and \w Zilthai\w*, and \w Eliel\w*,  
+\v 21 And \w Adaiah\w*, and \w Beraiah\w*, and \w Shimrath\w*, the \w sons\w* of \w Shimhi\w*;\f + \fr 8.21 \ft Shimhi: or, Shema\f*  
+\v 22 And \w Ishpan\w*, and \w Heber\w*, and \w Eliel\w*,  
+\v 23 And \w Abdon\w*, and \w Zichri\w*, and \w Hanan\w*,  
+\v 24 And \w Hananiah\w*, and \w Elam\w*, and \w Antothijah\w*,  
+\v 25 And \w Iphedeiah\w*, and \w Penuel\w*, the \w sons\w* of \w Shashak\w*;  
+\v 26 And \w Shamsherai\w*, and \w Shehariah\w*, and \w Athaliah\w*,  
+\v 27 And \w Jaresiah\w*, and \w Eliah\w*, and \w Zichri\w*, the \w sons\w* of \w Jeroham\w*.  
+\v 28 These \add were\add* \w heads\w* of the \w fathers\w*, by their \w generations\w*, \w chief\w* \add men\add*. These \w dwelt\w* in \w Jerusalem\w*.  
+\v 29 And at \w Gibeon\w* \w dwelt\w* the \w father\w* of \w Gibeon\w*; whose \w wife’s\w* \w name\w* \add was\add* \w Maachah\w*:\f + \fr 8.29 \ft father…: also called Jehiel\f*  
+\v 30 And his \w firstborn\w* \w son\w* \w Abdon\w*, and \w Zur\w*, and \w Kish\w*, and \w Baal\w*, and \w Nadab\w*,  
+\v 31 And \w Gedor\w*, and \w Ahio\w*, and \w Zacher\w*.\f + \fr 8.31 \ft Zacher: or, Zechariah\f*  
+\v 32 And \w Mikloth\w* \w begat\w* \w Shimeah\w*. And these \w also\w* \w dwelt\w* with their \w brethren\w* in \w Jerusalem\w*, over against \w them\w*.\f + \fr 8.32 \ft Shimeah: or, Shimeam\f*   
+\p
+\v 33 ¶ And \w Ner\w* \w begat\w* \w Kish\w*, and \w Kish\w* \w begat\w* \w Saul\w*, and \w Saul\w* \w begat\w* \w Jonathan\w*, and \w Malchi-shua\w*, and \w Abinadab\w*, and \w Esh-baal\w*.\f + \fr 8.33 \ft Abinadab: also called, Ishui\f*\f + \fr 8.33 \ft Esh-baal: or, Ish-bosheth\f*  
+\v 34 And the \w son\w* of \w Jonathan\w* \add was\add* \w Merib-baal\w*; and \w Merib-baal\w* \w begat\w* \w Micah\w*.\f + \fr 8.34 \ft Merib-baal: or, Mephibosheth\f*  
+\v 35 And the \w sons\w* of \w Micah\w* \add were\add*, \w Pithon\w*, and \w Melech\w*, and \w Tarea\w*, and \w Ahaz\w*.\f + \fr 8.35 \ft Tarea: or, Tahrea\f*  
+\v 36 And \w Ahaz\w* \w begat\w* \w Jehoadah\w*; and \w Jehoadah\w* \w begat\w* \w Alemeth\w*, and \w Azmaveth\w*, and \w Zimri\w*; and \w Zimri\w* \w begat\w* \w Moza\w*,\f + \fr 8.36 \ft Jehoadah: also called, Jarah\f*  
+\v 37 And \w Moza\w* \w begat\w* \w Binea\w*: \w Rapha\w* \add was\add* his \w son\w*, \w Eleasah\w* his \w son\w*, \w Azel\w* his \w son\w*:\f + \fr 8.37 \ft Rapha: also called, Rephaiah\f*  
+\v 38 And \w Azel\w* had \w six\w* \w sons\w*, whose \w names\w* \add are\add* these, \w Azrikam\w*, \w Bocheru\w*, and \w Ishmael\w*, and \w Sheariah\w*, and \w Obadiah\w*, and \w Hanan\w*. All these \add were\add* the \w sons\w* of \w Azel\w*.  
+\v 39 And the \w sons\w* of \w Eshek\w* his \w brother\w* \add were\add*, \w Ulam\w* his \w firstborn\w*, \w Jehush\w* the \w second\w*, and \w Eliphelet\w* the \w third\w*.  
+\v 40 And the \w sons\w* of \w Ulam\w* were \w mighty\w* \w men\w* of \w valour\w*, \w archers\w*, and had \w many\w* \w sons\w*, and \w sons’\w* \w sons\w*, an \w hundred\w* and \w fifty\w*. All these \add are\add* of the \w sons\w* of \w Benjamin\w*.   
+\c 9  
+\p
+\v 1 So all \w Israel\w* were reckoned by \w genealogies\w*; and, behold, they \add were\add* \w written\w* in the \w book\w* of the \w kings\w* of \w Israel\w* and \w Judah\w*, \add who\add* were carried \w away\w* to \w Babylon\w* for their \w transgression\w*.   
+\p
+\v 2 ¶ Now the \w first\w* \w inhabitants\w* that \add dwelt\add* in their \w possessions\w* in their \w cities\w* \add were\add*, the \w Israelites\w*, the \w priests\w*, \w Levites\w*, and the \w Nethinims\w*.  
+\v 3 And in \w Jerusalem\w* \w dwelt\w* of the \w children\w* of \w Judah\w*, and of the \w children\w* of \w Benjamin\w*, and of the \w children\w* of \w Ephraim\w*, and \w Manasseh\w*;  
+\v 4 \w Uthai\w* the \w son\w* of \w Ammihud\w*, the \w son\w* of \w Omri\w*, the \w son\w* of \w Imri\w*, the \w son\w* of \w Bani\w*, of the \w children\w* of \w Pharez\w* the \w son\w* of \w Judah\w*.  
+\v 5 And of the \w Shilonites\w*; \w Asaiah\w* the \w firstborn\w*, and his \w sons\w*.  
+\v 6 And of the \w sons\w* of \w Zerah\w*; \w Jeuel\w*, and their \w brethren\w*, \w six\w* \w hundred\w* and \w ninety\w*.  
+\v 7 And of the \w sons\w* of \w Benjamin\w*; \w Sallu\w* the \w son\w* of \w Meshullam\w*, the \w son\w* of \w Hodaviah\w*, the \w son\w* of \w Hasenuah\w*,  
+\v 8 And \w Ibneiah\w* the \w son\w* of \w Jeroham\w*, and \w Elah\w* the \w son\w* of \w Uzzi\w*, the \w son\w* of \w Michri\w*, and \w Meshullam\w* the \w son\w* of \w Shephathiah\w*, the \w son\w* of \w Reuel\w*, the \w son\w* of \w Ibnijah\w*;  
+\v 9 And their \w brethren\w*, according to their \w generations\w*, \w nine\w* \w hundred\w* and \w fifty\w* and \w six\w*. All these \w men\w* \add were\add* \w chief\w* of the \w fathers\w* in the \w house\w* of their \w fathers\w*.   
+\p
+\v 10 ¶ And of the \w priests\w*; \w Jedaiah\w*, and \w Jehoiarib\w*, and \w Jachin\w*,  
+\v 11 And \w Azariah\w* the \w son\w* of \w Hilkiah\w*, the \w son\w* of \w Meshullam\w*, the \w son\w* of \w Zadok\w*, the \w son\w* of \w Meraioth\w*, the \w son\w* of \w Ahitub\w*, the \w ruler\w* of the \w house\w* of \w God\w*;\f + \fr 9.11 \ft Azariah: also called, Seraiah\f*  
+\v 12 And \w Adaiah\w* the \w son\w* of \w Jeroham\w*, the \w son\w* of \w Pashur\w*, the \w son\w* of \w Malchijah\w*, and \w Maasiai\w* the \w son\w* of \w Adiel\w*, the \w son\w* of \w Jahzerah\w*, the \w son\w* of \w Meshullam\w*, the \w son\w* of \w Meshillemith\w*, the \w son\w* of \w Immer\w*;  
+\v 13 And their \w brethren\w*, \w heads\w* of the \w house\w* of their \w fathers\w*, a \w thousand\w* and \w seven\w* \w hundred\w* and \w threescore\w*; very \w able\w* \w men\w* for the \w work\w* of the \w service\w* of the \w house\w* of \w God\w*.\f + \fr 9.13 \ft very…: Heb. mighty men of valour\f*   
+\p
+\v 14 And of the \w Levites\w*; \w Shemaiah\w* the \w son\w* of \w Hasshub\w*, the \w son\w* of \w Azrikam\w*, the \w son\w* of \w Hashabiah\w*, of the \w sons\w* of \w Merari\w*;  
+\v 15 And \w Bakbakkar\w*, \w Heresh\w*, and \w Galal\w*, and \w Mattaniah\w* the \w son\w* of \w Micah\w*, the \w son\w* of \w Zichri\w*, the \w son\w* of \w Asaph\w*;  
+\v 16 And \w Obadiah\w* the \w son\w* of \w Shemaiah\w*, the \w son\w* of \w Galal\w*, the \w son\w* of \w Jeduthun\w*, and \w Berechiah\w* the \w son\w* of \w Asa\w*, the \w son\w* of \w Elkanah\w*, that \w dwelt\w* in the \w villages\w* of the \w Netophathites\w*.  
+\v 17 And the \w porters\w* \add were\add*, \w Shallum\w*, and \w Akkub\w*, and \w Talmon\w*, and \w Ahiman\w*, and their \w brethren\w*: \w Shallum\w* \add was\add* the \w chief\w*;  
+\v 18 Who hitherto \add waited\add* in the \w king’s\w* \w gate\w* \w eastward\w*: they \add were\add* \w porters\w* in the \w companies\w* of the \w children\w* of \w Levi\w*.  
+\v 19 And \w Shallum\w* the \w son\w* of \w Kore\w*, the \w son\w* of \w Ebiasaph\w*, the \w son\w* of \w Korah\w*, and his \w brethren\w*, of the \w house\w* of his \w father\w*, the \w Korahites\w*, \add were\add* over the \w work\w* of the \w service\w*, \w keepers\w* of the \w gates\w* of the \w tabernacle\w*: and their \w fathers\w*, \add being\add* over the \w host\w* of the \nd \+w LORD\+w*\nd*, \add were\add* \w keepers\w* of the \w entry\w*.\f + \fr 9.19 \ft gates: Heb. thresholds\f*  
+\v 20 And \w Phinehas\w* the \w son\w* of \w Eleazar\w* was the \w ruler\w* over them in time \w past\w*, \add and\add* the \nd \+w LORD\+w*\nd* \add was\add* with him.  
+\v 21 \add And\add* \w Zechariah\w* the \w son\w* of \w Meshelemiah\w* \add was\add* \w porter\w* of the \w door\w* of the \w tabernacle\w* of the \w congregation\w*.  
+\v 22 All these \add which were\add* \w chosen\w* to be \w porters\w* in the \w gates\w* \add were\add* two \w hundred\w* and \w twelve\w*. These were reckoned by their \w genealogy\w* in their \w villages\w*, \w whom\w* \w David\w* and \w Samuel\w* the \w seer\w* did \w ordain\w* in their set \w office\w*.\f + \fr 9.22 \ft did…: Heb. founded\f*\f + \fr 9.22 \ft set…: or, trust\f*  
+\v 23 So they and their \w children\w* \add had\add* the oversight of the \w gates\w* of the \w house\w* of the \nd \+w LORD\+w*\nd*, \add namely\add*, the \w house\w* of the \w tabernacle\w*, by \w wards\w*.  
+\v 24 In \w four\w* \w quarters\w* were the \w porters\w*, toward the \w east\w*, \w west\w*, \w north\w*, and \w south\w*.  
+\v 25 And their \w brethren\w*, \add which were\add* in their \w villages\w*, \add were\add* to \w come\w* after \w seven\w* \w days\w* from \w time\w* to \w time\w* with them.  
+\v 26 For these \w Levites\w*, the \w four\w* \w chief\w* \w porters\w*, were in \add their\add* set \w office\w*, and were over the \w chambers\w* and \w treasuries\w* of the \w house\w* of \w God\w*.\f + \fr 9.26 \ft set…: or, trust\f*\f + \fr 9.26 \ft chambers: or, storehouses\f*   
+\p
+\v 27 ¶ And they \w lodged\w* round \w about\w* the \w house\w* of \w God\w*, because the \w charge\w* \add was\add* upon them, and the \w opening\w* thereof every \w morning\w* \add pertained\add* to them.  
+\v 28 And \add certain\add* of them had the charge \w of\w* the \w ministering\w* \w vessels\w*, that they should bring them \w in\w* and \w out\w* by \w tale\w*.\f + \fr 9.28 \ft bring…: Heb. bring them in by tale, and carry them out by tale\f*  
+\v 29 \add Some\add* of them also \add were\add* \w appointed\w* to oversee the \w vessels\w*, and all the \w instruments\w* of the \w sanctuary\w*, and the fine \w flour\w*, and the \w wine\w*, and the \w oil\w*, and the \w frankincense\w*, and the \w spices\w*.\f + \fr 9.29 \ft instruments: or, vessels\f*  
+\v 30 And \add some\add* of the \w sons\w* of the \w priests\w* \w made\w* the \w ointment\w* of the \w spices\w*.  
+\v 31 And \w Mattithiah\w*, \add one\add* of the \w Levites\w*, who \add was\add* the \w firstborn\w* of \w Shallum\w* the \w Korahite\w*, had the set \w office\w* over the things that were \w made\w* in the \w pans\w*.\f + \fr 9.31 \ft set…: or, trust\f*\f + \fr 9.31 \ft in…: or, on flat plates, or, slices\f*  
+\v 32 And \add other\add* of their \w brethren\w*, of the \w sons\w* of the \w Kohathites\w*, \add were\add* over the \w shewbread\w*, to \w prepare\w* \add it\add* every \w sabbath\w*.\f + \fr 9.32 \ft shewbread: Heb. bread of ordering\f*  
+\v 33 And these \add are\add* the \w singers\w*, \w chief\w* of the \w fathers\w* of the \w Levites\w*, \add who remaining\add* in the \w chambers\w* \add were\add* \w free\w*: for they were employed in \add that\add* \w work\w* \w day\w* and \w night\w*.\f + \fr 9.33 \ft they…: Heb. upon them\f*  
+\v 34 These \w chief\w* \w fathers\w* of the \w Levites\w* \add were\add* \w chief\w* throughout their \w generations\w*; these \w dwelt\w* at \w Jerusalem\w*.   
+\p
+\v 35 ¶ And in \w Gibeon\w* \w dwelt\w* the \w father\w* of \w Gibeon\w*, \w Jehiel\w*, whose \w wife’s\w* \w name\w* \add was\add* \w Maachah\w*:  
+\v 36 And his \w firstborn\w* \w son\w* \w Abdon\w*, then \w Zur\w*, and \w Kish\w*, and \w Baal\w*, and \w Ner\w*, and \w Nadab\w*,  
+\v 37 And \w Gedor\w*, and \w Ahio\w*, and \w Zechariah\w*, and \w Mikloth\w*.  
+\v 38 And \w Mikloth\w* \w begat\w* \w Shimeam\w*. And they also \w dwelt\w* with their \w brethren\w* at \w Jerusalem\w*, over against their \w brethren\w*.  
+\v 39 And \w Ner\w* \w begat\w* \w Kish\w*; and \w Kish\w* \w begat\w* \w Saul\w*; and \w Saul\w* \w begat\w* \w Jonathan\w*, and \w Malchi-shua\w*, and \w Abinadab\w*, and \w Esh-baal\w*.  
+\v 40 And the \w son\w* of \w Jonathan\w* \add was\add* \w Merib-baal\w*: and \w Merib-baal\w* \w begat\w* \w Micah\w*.  
+\v 41 And the \w sons\w* of \w Micah\w* \add were\add*, \w Pithon\w*, and \w Melech\w*, and \w Tahrea\w*, \add and Ahaz\add*.  
+\v 42 And \w Ahaz\w* \w begat\w* \w Jarah\w*; and \w Jarah\w* \w begat\w* \w Alemeth\w*, and \w Azmaveth\w*, and \w Zimri\w*; and \w Zimri\w* \w begat\w* \w Moza\w*;  
+\v 43 And \w Moza\w* \w begat\w* \w Binea\w*; and \w Rephaiah\w* his \w son\w*, \w Eleasah\w* his \w son\w*, \w Azel\w* his \w son\w*.  
+\v 44 And \w Azel\w* had \w six\w* \w sons\w*, whose \w names\w* \add are\add* these, \w Azrikam\w*, \w Bocheru\w*, and \w Ishmael\w*, and \w Sheariah\w*, and \w Obadiah\w*, and \w Hanan\w*: these \add were\add* the \w sons\w* of \w Azel\w*.   
+\c 10  
+\p
+\v 1 Now the \w Philistines\w* \w fought\w* against \w Israel\w*; and the \w men\w* of \w Israel\w* \w fled\w* from \w before\w* the \w Philistines\w*, and fell \w down\w* \w slain\w* in \w mount\w* \w Gilboa\w*.\f + \fr 10.1 \ft slain: or, wounded\f*  
+\v 2 And the \w Philistines\w* followed \w hard\w* \w after\w* \w Saul\w*, and \w after\w* his \w sons\w*; and the \w Philistines\w* \w slew\w* \w Jonathan\w*, and \w Abinadab\w*, and \w Malchi-shua\w*, the \w sons\w* of \w Saul\w*.\f + \fr 10.2 \ft Abinadab: also called, Ishui\f*  
+\v 3 And the \w battle\w* went \w sore\w* against \w Saul\w*, and the \w archers\w* \w hit\w* him, and he was \w wounded\w* of the \w archers\w*.\f + \fr 10.3 \ft and the archers: Heb. and the shooters with bows\f*\f + \fr 10.3 \ft hit: Heb. found\f*  
+\v 4 Then \w said\w* \w Saul\w* to his \w armourbearer\w*, \w Draw\w* thy \w sword\w*, and \w thrust\w* me through therewith; lest these \w uncircumcised\w* \w come\w* and \w abuse\w* me. But his \w armourbearer\w* \w would\w* not; for he was \w sore\w* \w afraid\w*. So \w Saul\w* \w took\w* a \w sword\w*, and \w fell\w* upon it.\f + \fr 10.4 \ft abuse me: or, mock me\f*  
+\v 5 And when his \w armourbearer\w* \w saw\w* that \w Saul\w* was \w dead\w*, he \w fell\w* likewise on the \w sword\w*, and \w died\w*.  
+\v 6 So \w Saul\w* \w died\w*, and his \w three\w* \w sons\w*, and all his \w house\w* \w died\w* \w together\w*.  
+\v 7 And when all the \w men\w* of \w Israel\w* that \add were\add* in the \w valley\w* \w saw\w* that they \w fled\w*, and that \w Saul\w* and his \w sons\w* were \w dead\w*, then they \w forsook\w* their \w cities\w*, and \w fled\w*: and the \w Philistines\w* \w came\w* and \w dwelt\w* in them.   
+\p
+\v 8 ¶ And it came to pass on the \w morrow\w*, when the \w Philistines\w* \w came\w* to \w strip\w* the \w slain\w*, that they \w found\w* \w Saul\w* and his \w sons\w* \w fallen\w* in \w mount\w* \w Gilboa\w*.  
+\v 9 And when they had \w stripped\w* him, they \w took\w* his \w head\w*, and his \w armour\w*, and \w sent\w* into the \w land\w* of the \w Philistines\w* round \w about\w*, to carry \w tidings\w* unto their \w idols\w*, and to the \w people\w*.  
+\v 10 And they \w put\w* his \w armour\w* in the \w house\w* of their \w gods\w*, and \w fastened\w* his \w head\w* in the \w temple\w* of \w Dagon\w*.   
+\p
+\v 11 ¶ And when all \w Jabesh-gilead\w* \w heard\w* all that the \w Philistines\w* had \w done\w* to \w Saul\w*,  
+\v 12 They \w arose\w*, all the \w valiant\w* \w men\w*, and took \w away\w* the \w body\w* of \w Saul\w*, and the \w bodies\w* of his \w sons\w*, and \w brought\w* them to \w Jabesh\w*, and \w buried\w* their \w bones\w* under the \w oak\w* in \w Jabesh\w*, and \w fasted\w* \w seven\w* \w days\w*.   
+\p
+\v 13 ¶ So \w Saul\w* \w died\w* for his \w transgression\w* which he \w committed\w* against the \nd \+w LORD\+w*\nd*, \add even\add* against the \w word\w* of the \nd \+w LORD\+w*\nd*, which he \w kept\w* not, and also for \w asking\w* \add counsel\add* of \add one that had\add* a familiar \w spirit\w*, to \w enquire\w* \add of it;\add*\f + \fr 10.13 \ft committed: Heb. transgressed\f*  
+\v 14 And \w enquired\w* not of the \nd \+w LORD\+w*\nd*: therefore he \w slew\w* him, and \w turned\w* the \w kingdom\w* unto \w David\w* the \w son\w* of \w Jesse\w*.\f + \fr 10.14 \ft Jesse: Heb. Isai\f*   
+\c 11  
+\p
+\v 1 Then all \w Israel\w* \w gathered\w* themselves to \w David\w* unto \w Hebron\w*, \w saying\w*, Behold, we \add are\add* thy \w bone\w* and thy \w flesh\w*.  
+\v 2 And moreover in \w time\w* \w past\w*, even when \w Saul\w* was \w king\w*, thou \add wast\add* he that leddest \w out\w* and broughtest \w in\w* \w Israel\w*: and the \nd \+w LORD\+w*\nd* thy \w God\w* \w said\w* unto thee, Thou shalt \w feed\w* my \w people\w* \w Israel\w*, and thou shalt be \w ruler\w* over my \w people\w* \w Israel\w*.\f + \fr 11.2 \ft in time…: Heb. both yesterday and the third day\f*\f + \fr 11.2 \ft feed: or, rule\f*  
+\v 3 Therefore \w came\w* all the \w elders\w* of \w Israel\w* to the \w king\w* to \w Hebron\w*; and \w David\w* \w made\w* a \w covenant\w* with them in \w Hebron\w* \w before\w* the \nd \+w LORD\+w*\nd*; and they \w anointed\w* \w David\w* \w king\w* over \w Israel\w*, according to the \w word\w* of the \nd \+w LORD\+w*\nd* \w by\w* \w Samuel\w*.\f + \fr 11.3 \ft by: Heb. by the hand of\f*   
+\p
+\v 4 ¶ And \w David\w* and all \w Israel\w* \w went\w* to \w Jerusalem\w*, which \add is\add* \w Jebus\w*; where the \w Jebusites\w* \add were\add*, the \w inhabitants\w* of the \w land\w*.  
+\v 5 And the \w inhabitants\w* of \w Jebus\w* \w said\w* to \w David\w*, Thou shalt not \w come\w* hither. Nevertheless \w David\w* \w took\w* the \w castle\w* of \w Zion\w*, which \add is\add* the \w city\w* of \w David\w*.  
+\v 6 And \w David\w* \w said\w*, Whosoever \w smiteth\w* the \w Jebusites\w* \w first\w* shall be \w chief\w* and \w captain\w*. So \w Joab\w* the \w son\w* of \w Zeruiah\w* \w went\w* \w first\w* \w up\w*, and was \w chief\w*.\f + \fr 11.6 \ft chief: Heb. head\f*  
+\v 7 And \w David\w* \w dwelt\w* in the \w castle\w*; therefore they \w called\w* it the \w city\w* of \w David\w*.\f + \fr 11.7 \ft it: that is, Zion\f*  
+\v 8 And he \w built\w* the \w city\w* round \w about\w*, even from \w Millo\w* round \w about\w*: and \w Joab\w* \w repaired\w* the \w rest\w* of the \w city\w*.\f + \fr 11.8 \ft repaired: Heb. revived\f*  
+\v 9 So \w David\w* \w waxed\w* \w greater\w* and \w greater\w*: for the \nd \+w LORD\+w*\nd* of \w hosts\w* \add was\add* with him.\f + \fr 11.9 \ft waxed…: Heb. went in going and increasing\f*   
+\p
+\v 10 ¶ These also \add are\add* the \w chief\w* of the mighty \w men\w* whom \w David\w* had, who \w strengthened\w* themselves with him in his \w kingdom\w*, \add and\add* with all \w Israel\w*, to make him \w king\w*, according to the \w word\w* of the \nd \+w LORD\+w*\nd* concerning \w Israel\w*.\f + \fr 11.10 \ft strengthened…: or, held strongly with him\f*  
+\v 11 And this \add is\add* the \w number\w* of the mighty \w men\w* whom \w David\w* had; \w Jashobeam\w*, an \w Hachmonite\w*, the \w chief\w* of the \w captains\w*: he lifted \w up\w* his \w spear\w* against \w three\w* \w hundred\w* \w slain\w* \add by him\add* at \w one\w* \w time\w*.\f + \fr 11.11 \ft an Hachmonite: or, son of Hachmoni\f*  
+\v 12 And \w after\w* him \add was\add* \w Eleazar\w* the \w son\w* of \w Dodo\w*, the \w Ahohite\w*, who \add was one\add* of the \w three\w* \w mighties\w*.  
+\v 13 He was with \w David\w* at \w Pas-dammim\w*, and there the \w Philistines\w* were gathered \w together\w* to \w battle\w*, where was a \w parcel\w* of \w ground\w* \w full\w* of \w barley\w*; and the \w people\w* \w fled\w* from \w before\w* the \w Philistines\w*.\f + \fr 11.13 \ft Pas-dammim: also called, Ephes-dammim\f*  
+\v 14 And they \w set\w* themselves in the \w midst\w* of \add that\add* \w parcel\w*, and \w delivered\w* it, and \w slew\w* the \w Philistines\w*; and the \nd \+w LORD\+w*\nd* \w saved\w* \add them\add* by a \w great\w* \w deliverance\w*.\f + \fr 11.14 \ft set…: or, stood\f*\f + \fr 11.14 \ft deliverance: or, salvation\f*   
+\p
+\v 15 ¶ Now \w three\w* of the \w thirty\w* \w captains\w* went \w down\w* to the \w rock\w* to \w David\w*, into the \w cave\w* of \w Adullam\w*; and the \w host\w* of the \w Philistines\w* \w encamped\w* in the \w valley\w* of \w Rephaim\w*.\f + \fr 11.15 \ft three…: or, three captains over the thirty\f*  
+\v 16 And \w David\w* \add was\add* then in the \w hold\w*, and the \w Philistines’\w* \w garrison\w* \add was\add* then at \w Beth-lehem\w*.  
+\v 17 And \w David\w* \w longed\w*, and \w said\w*, Oh that one would give me \w drink\w* of the \w water\w* of the \w well\w* of \w Beth-lehem\w*, that \add is\add* at the \w gate\w*!  
+\v 18 And the \w three\w* brake \w through\w* the \w host\w* of the \w Philistines\w*, and \w drew\w* \w water\w* out of the \w well\w* of \w Beth-lehem\w*, that \add was\add* by the \w gate\w*, and \w took\w* \add it\add*, and \w brought\w* \add it\add* to \w David\w*: but \w David\w* \w would\w* not \w drink\w* \add of\add* it, but poured it \w out\w* to the \nd \+w LORD\+w*\nd*,  
+\v 19 And \w said\w*, My \w God\w* \w forbid\w* it me, that I should \w do\w* this \w thing\w*: shall I \w drink\w* the \w blood\w* of these \w men\w* that have put their lives in \w jeopardy\w*? for with \add the jeopardy of\add* their \w lives\w* they \w brought\w* it. Therefore he \w would\w* not \w drink\w* it. These things \w did\w* these \w three\w* \w mightiest\w*.\f + \fr 11.19 \ft that have…: Heb. with their lives?\f*   
+\p
+\v 20 ¶ And \w Abishai\w* the \w brother\w* of \w Joab\w*, he was \w chief\w* of the \w three\w*: for lifting \w up\w* his \w spear\w* against \w three\w* \w hundred\w*, he \w slew\w* \add them\add*, and had a \w name\w* among the \w three\w*.  
+\v 21 Of the \w three\w*, he was more \w honourable\w* than the \w two\w*; for he was their \w captain\w*: howbeit he \w attained\w* not to the \add first\add* \w three\w*.  
+\v 22 \w Benaiah\w* the \w son\w* of \w Jehoiada\w*, the \w son\w* of a \w valiant\w* \w man\w* of \w Kabzeel\w*, who had done \w many\w* \w acts\w*; he \w slew\w* \w two\w* lionlike \w men\w* of \w Moab\w*: also he went \w down\w* and \w slew\w* a \w lion\w* \w in\w* a \w pit\w* in a \w snowy\w* \w day\w*.\f + \fr 11.22 \ft who had…: Heb. great of deeds\f*  
+\v 23 And he \w slew\w* an \w Egyptian\w*, a \w man\w* of \add great\add* \w stature\w*, \w five\w* \w cubits\w* high; and in the \w Egyptian’s\w* \w hand\w* \add was\add* a \w spear\w* like a \w weaver’s\w* \w beam\w*; and he went \w down\w* to him with a \w staff\w*, and \w plucked\w* the \w spear\w* out of the \w Egyptian’s\w* \w hand\w*, and \w slew\w* him with his own \w spear\w*.\f + \fr 11.23 \ft great…: Heb. measure\f*  
+\v 24 These \add things\add* \w did\w* \w Benaiah\w* the \w son\w* of \w Jehoiada\w*, and had the \w name\w* among the \w three\w* \w mighties\w*.  
+\v 25 \w Behold\w*, he was \w honourable\w* among the \w thirty\w*, but \w attained\w* not to the \add first\add* \w three\w*: and \w David\w* \w set\w* him over his \w guard\w*.   
+\p
+\v 26 ¶ Also the valiant \w men\w* of the \w armies\w* \add were\add*, \w Asahel\w* the \w brother\w* of \w Joab\w*, \w Elhanan\w* the \w son\w* of \w Dodo\w* of \w Beth-lehem\w*,  
+\v 27 \w Shammoth\w* the \w Harorite\w*, \w Helez\w* the \w Pelonite\w*,\f + \fr 11.27 \ft Shammoth: or, Shammah\f*\f + \fr 11.27 \ft Harorite: or, Harodite\f*\f + \fr 11.27 \ft Pelonite: or, Paltite\f*  
+\v 28 \w Ira\w* the \w son\w* of \w Ikkesh\w* the \w Tekoite\w*, \w Abi-ezer\w* the \w Antothite\w*,  
+\v 29 \w Sibbecai\w* the \w Hushathite\w*, \w Ilai\w* the \w Ahohite\w*,\f + \fr 11.29 \ft Sibbecai: or, Mebunnai\f*\f + \fr 11.29 \ft Ilai: or, Zalmon\f*  
+\v 30 \w Maharai\w* the \w Netophathite\w*, \w Heled\w* the \w son\w* of \w Baanah\w* the \w Netophathite\w*,\f + \fr 11.30 \ft Heled: or, Heleb\f*  
+\v 31 \w Ithai\w* the \w son\w* of \w Ribai\w* of \w Gibeah\w*, \add that pertained\add* to the \w children\w* of \w Benjamin\w*, \w Benaiah\w* the \w Pirathonite\w*,  
+\v 32 \w Hurai\w* of the \w brooks\w* of \w Gaash\w*, \w Abiel\w* the \w Arbathite\w*,\f + \fr 11.32 \ft Hurai: or, Hiddai\f*\f + \fr 11.32 \ft Abiel: or, Abi-albon\f*  
+\v 33 \w Azmaveth\w* the \w Baharumite\w*, \w Eliahba\w* the \w Shaalbonite\w*,  
+\v 34 The \w sons\w* of \w Hashem\w* the \w Gizonite\w*, \w Jonathan\w* the \w son\w* of \w Shage\w* the \w Hararite\w*,\f + \fr 11.34 \ft Hashem: or, Jashen\f*  
+\v 35 \w Ahiam\w* the \w son\w* of \w Sacar\w* the \w Hararite\w*, \w Eliphal\w* the \w son\w* of \w Ur\w*,\f + \fr 11.35 \ft Sacar: or, Sharar\f*\f + \fr 11.35 \ft Eliphal: or, Eliphelet\f*\f + \fr 11.35 \ft Ur: or, Ahasbai\f*  
+\v 36 \w Hepher\w* the \w Mecherathite\w*, \w Ahijah\w* the \w Pelonite\w*,  
+\v 37 \w Hezro\w* the \w Carmelite\w*, \w Naarai\w* the \w son\w* of \w Ezbai\w*,\f + \fr 11.37 \ft Hezro: or Hezrai\f*\f + \fr 11.37 \ft Naarai: or Paarai the Arbite\f*  
+\v 38 \w Joel\w* the \w brother\w* of \w Nathan\w*, \w Mibhar\w* the \w son\w* of \w Haggeri\w*,\f + \fr 11.38 \ft the son…: or, the Haggerite\f*  
+\v 39 \w Zelek\w* the \w Ammonite\w*, \w Naharai\w* the \w Berothite\w*, the \w armourbearer\w* of \w Joab\w* the \w son\w* of \w Zeruiah\w*,  
+\v 40 \w Ira\w* the \w Ithrite\w*, \w Gareb\w* the \w Ithrite\w*,  
+\v 41 \w Uriah\w* the \w Hittite\w*, \w Zabad\w* the \w son\w* of \w Ahlai\w*,  
+\v 42 \w Adina\w* the \w son\w* of \w Shiza\w* the \w Reubenite\w*, a \w captain\w* of the \w Reubenites\w*, and \w thirty\w* with him,  
+\v 43 \w Hanan\w* the \w son\w* of \w Maachah\w*, and \w Joshaphat\w* the \w Mithnite\w*,  
+\v 44 \w Uzzia\w* the \w Ashterathite\w*, \w Shama\w* and \w Jehiel\w* the \w sons\w* of \w Hothan\w* the \w Aroerite\w*,  
+\v 45 \w Jediael\w* the \w son\w* of \w Shimri\w*, and \w Joha\w* his \w brother\w*, the \w Tizite\w*,\f + \fr 11.45 \ft son…: or, Shimrite\f*  
+\v 46 \w Eliel\w* the \w Mahavite\w*, and \w Jeribai\w*, and \w Joshaviah\w*, the \w sons\w* of \w Elnaam\w*, and \w Ithmah\w* the \w Moabite\w*,  
+\v 47 \w Eliel\w*, and \w Obed\w*, and \w Jasiel\w* the \w Mesobaite\w*.   
+\c 12  
+\p
+\v 1 Now these \add are\add* they that \w came\w* to \w David\w* to \w Ziklag\w*, while he yet kept himself \w close\w* \w because\w* of \w Saul\w* the \w son\w* of \w Kish\w*: and they \add were\add* among the mighty \w men\w*, \w helpers\w* of the \w war\w*.\f + \fr 12.1 \ft while…: Heb. being yet shut up\f*  
+\v 2 \add They were\add* \w armed\w* with \w bows\w*, and could use both the right \w hand\w* and the \w left\w* in \add hurling\add* \w stones\w* and \add shooting\add* \w arrows\w* out of a \w bow\w*, \add even\add* of \w Saul’s\w* \w brethren\w* of \w Benjamin\w*.  
+\v 3 The \w chief\w* \add was\add* \w Ahiezer\w*, then \w Joash\w*, the \w sons\w* of \w Shemaah\w* the \w Gibeathite\w*; and \w Jeziel\w*, and \w Pelet\w*, the \w sons\w* of \w Azmaveth\w*; and \w Berachah\w*, and \w Jehu\w* the \w Antothite\w*,\f + \fr 12.3 \ft Shemaah: or, Hasmaah\f*  
+\v 4 And \w Ismaiah\w* the \w Gibeonite\w*, a mighty \w man\w* among the \w thirty\w*, and over the \w thirty\w*; and \w Jeremiah\w*, and \w Jahaziel\w*, and \w Johanan\w*, and \w Josabad\w* the \w Gederathite\w*,  
+\v 5 \w Eluzai\w*, and \w Jerimoth\w*, and \w Bealiah\w*, and \w Shemariah\w*, and \w Shephatiah\w* the \w Haruphite\w*,  
+\v 6 \w Elkanah\w*, and \w Jesiah\w*, and \w Azareel\w*, and \w Joezer\w*, and \w Jashobeam\w*, the \w Korhites\w*,  
+\v 7 And \w Joelah\w*, and \w Zebadiah\w*, the \w sons\w* of \w Jeroham\w* of \w Gedor\w*.  
+\v 8 And of the \w Gadites\w* there \w separated\w* themselves unto \w David\w* into the \w hold\w* to the \w wilderness\w* \w men\w* of \w might\w*, \add and\add* \w men\w* of \w war\w* \add fit\add* for the \w battle\w*, that could \w handle\w* \w shield\w* and \w buckler\w*, whose \w faces\w* \add were like\add* the \w faces\w* of \w lions\w*, and \add were\add* as \w swift\w* as the \w roes\w* upon the \w mountains\w*;\f + \fr 12.8 \ft of war: Heb. of the host\f*\f + \fr 12.8 \ft as swift…: Heb. as the roes upon the mountains to make haste\f*  
+\v 9 \w Ezer\w* the \w first\w*, \w Obadiah\w* the \w second\w*, \w Eliab\w* the \w third\w*,  
+\v 10 \w Mishmannah\w* the \w fourth\w*, \w Jeremiah\w* the \w fifth\w*,  
+\v 11 \w Attai\w* the \w sixth\w*, \w Eliel\w* the \w seventh\w*,  
+\v 12 \w Johanan\w* the \w eighth\w*, \w Elzabad\w* the \w ninth\w*,  
+\v 13 \w Jeremiah\w* the \w tenth\w*, \w Machbanai\w* the \w eleventh\w*.  
+\v 14 These \add were\add* of the \w sons\w* of \w Gad\w*, \w captains\w* of the \w host\w*: \w one\w* of the \w least\w* \add was\add* over an \w hundred\w*, and the \w greatest\w* over a \w thousand\w*.\f + \fr 12.14 \ft one…: or, one that was least could resist an hundred, and the greatest a thousand\f*  
+\v 15 These \add are\add* they that went \w over\w* \w Jordan\w* in the \w first\w* \w month\w*, when it had \w overflown\w* all his \w banks\w*; and they put to \w flight\w* all \add them\add* of the \w valleys\w*, \add both\add* toward the \w east\w*, and toward the \w west\w*.\f + \fr 12.15 \ft overflown: Heb. filled over\f*  
+\v 16 And there \w came\w* of the \w children\w* of \w Benjamin\w* and \w Judah\w* to the \w hold\w* unto \w David\w*.  
+\v 17 And \w David\w* went \w out\w* to \w meet\w* them, and \w answered\w* and \w said\w* unto them, If ye be \w come\w* \w peaceably\w* unto me to \w help\w* me, mine \w heart\w* shall be \w knit\w* unto you: but if \add ye be come\add* to \w betray\w* me to mine \w enemies\w*, seeing \add there is\add* \w no\w* \w wrong\w* in mine \w hands\w*, the \w God\w* of our \w fathers\w* \w look\w* \add thereon\add*, and \w rebuke\w* \add it\add*.\f + \fr 12.17 \ft to meet…: Heb. before them\f*\f + \fr 12.17 \ft be knit: Heb. be one\f*\f + \fr 12.17 \ft wrong: or, violence\f*  
+\v 18 Then the \w spirit\w* \w came\w* upon \w Amasai\w*, \add who was\add* \w chief\w* of the \w captains\w*, \add and he said\add*, Thine \add are we\add*, \w David\w*, and on thy side, thou \w son\w* of \w Jesse\w*: \w peace\w*, \w peace\w* \add be\add* unto thee, and \w peace\w* \add be\add* to thine \w helpers\w*; for thy \w God\w* \w helpeth\w* thee. Then \w David\w* \w received\w* them, and \w made\w* them \w captains\w* of the \w band\w*.\f + \fr 12.18 \ft came…: Heb. clothed\f*  
+\v 19 And there \w fell\w* \add some\add* of \w Manasseh\w* to \w David\w*, when he \w came\w* with the \w Philistines\w* against \w Saul\w* to \w battle\w*: but they \w helped\w* them not: for the \w lords\w* of the \w Philistines\w* upon \w advisement\w* \w sent\w* him away, \w saying\w*, He will \w fall\w* to his \w master\w* \w Saul\w* to \add the jeopardy of\add* our \w heads\w*.\f + \fr 12.19 \ft to the…: Heb. on our heads\f*  
+\v 20 As he \w went\w* to \w Ziklag\w*, there \w fell\w* to him of \w Manasseh\w*, \w Adnah\w*, and \w Jozabad\w*, and \w Jediael\w*, and \w Michael\w*, and \w Jozabad\w*, and \w Elihu\w*, and \w Zilthai\w*, \w captains\w* of the \w thousands\w* that \add were\add* of \w Manasseh\w*.  
+\v 21 And they \w helped\w* \w David\w* against the \w band\w* \add of the rovers:\add* for they \add were\add* all mighty \w men\w* of \w valour\w*, and were \w captains\w* in the \w host\w*.\f + \fr 12.21 \ft against…: or, with a band\f*  
+\v 22 For at \add that\add* \w time\w* \w day\w* by \w day\w* there \w came\w* to \w David\w* to \w help\w* him, until \add it was\add* a \w great\w* \w host\w*, like the \w host\w* of \w God\w*.   
+\p
+\v 23 ¶ And these \add are\add* the \w numbers\w* of the \w bands\w* \add that were\add* ready \w armed\w* to the \w war\w*, \add and\add* \w came\w* to \w David\w* to \w Hebron\w*, to \w turn\w* the \w kingdom\w* of \w Saul\w* to him, according to the \w word\w* of the \nd \+w LORD\+w*\nd*.\f + \fr 12.23 \ft bands: or, captains, or, men: Heb. heads\f*  
+\v 24 The \w children\w* of \w Judah\w* that \w bare\w* \w shield\w* and \w spear\w* \add were\add* \w six\w* \w thousand\w* and \w eight\w* \w hundred\w*, ready \w armed\w* to the \w war\w*.\f + \fr 12.24 \ft armed: or, prepared\f*  
+\v 25 Of the \w children\w* of \w Simeon\w*, mighty \w men\w* of \w valour\w* for the \w war\w*, \w seven\w* \w thousand\w* and one \w hundred\w*.  
+\v 26 Of the \w children\w* of \w Levi\w* \w four\w* \w thousand\w* and \w six\w* \w hundred\w*.  
+\v 27 And \w Jehoiada\w* \add was\add* the \w leader\w* of the \w Aaronites\w*, and with him \add were\add* \w three\w* \w thousand\w* and \w seven\w* \w hundred\w*;  
+\v 28 And \w Zadok\w*, a young \w man\w* \w mighty\w* of \w valour\w*, and of his \w father’s\w* \w house\w* \w twenty\w* and \w two\w* \w captains\w*.  
+\v 29 And of the \w children\w* of \w Benjamin\w*, the \w kindred\w* of \w Saul\w*, \w three\w* \w thousand\w*: for hitherto the \w greatest\w* part of them had \w kept\w* the \w ward\w* of the \w house\w* of \w Saul\w*.\f + \fr 12.29 \ft kindred: Heb. brethren\f*\f + \fr 12.29 \ft the greatest…: Heb. a multitude of them\f*  
+\v 30 And of the \w children\w* of \w Ephraim\w* \w twenty\w* \w thousand\w* and \w eight\w* \w hundred\w*, \w mighty\w* \w men\w* of \w valour\w*, \w famous\w* throughout the \w house\w* of their \w fathers\w*.\f + \fr 12.30 \ft famous: Heb. men of names\f*  
+\v 31 And of the \w half\w* \w tribe\w* of \w Manasseh\w* \w eighteen\w* \w thousand\w*, which were \w expressed\w* by \w name\w*, to \w come\w* and make \w David\w* \w king\w*.  
+\v 32 And of the \w children\w* of \w Issachar\w*, \add which were men\add* that had \w understanding\w* of the \w times\w*, to \w know\w* what \w Israel\w* ought to \w do\w*; the \w heads\w* of them \add were\add* two \w hundred\w*; and all their \w brethren\w* \add were\add* at their \w commandment\w*.  
+\v 33 Of \w Zebulun\w*, such as went \w forth\w* to \w battle\w*, \w expert\w* in \w war\w*, with all \w instruments\w* of \w war\w*, \w fifty\w* \w thousand\w*, which could keep \w rank\w*: \add they were\add* not of \w double\w* \w heart\w*.\f + \fr 12.33 \ft expert…: or, rangers of battle, or, ranged in battle\f*\f + \fr 12.33 \ft keep…: or, set the battle in array\f*\f + \fr 12.33 \ft not…: Heb. without a heart and a heart\f*  
+\v 34 And of \w Naphtali\w* a \w thousand\w* \w captains\w*, and with them with \w shield\w* and \w spear\w* \w thirty\w* and \w seven\w* \w thousand\w*.  
+\v 35 And of the \w Danites\w* \w expert\w* in \w war\w* \w twenty\w* and \w eight\w* \w thousand\w* and \w six\w* \w hundred\w*.  
+\v 36 And of \w Asher\w*, such as went \w forth\w* to \w battle\w*, \w expert\w* in \w war\w*, \w forty\w* \w thousand\w*.\f + \fr 12.36 \ft expert: or, keeping their rank\f*  
+\v 37 And on the other \w side\w* of \w Jordan\w*, of the \w Reubenites\w*, and the \w Gadites\w*, and of the \w half\w* \w tribe\w* of \w Manasseh\w*, with all manner of \w instruments\w* of \w war\w* for the \w battle\w*, an \w hundred\w* and \w twenty\w* \w thousand\w*.  
+\v 38 All these \w men\w* of \w war\w*, that could \w keep\w* \w rank\w*, \w came\w* with a \w perfect\w* \w heart\w* to \w Hebron\w*, to make \w David\w* \w king\w* over all \w Israel\w*: and all the \w rest\w* also of \w Israel\w* \add were\add* of \w one\w* \w heart\w* to make \w David\w* \w king\w*.  
+\v 39 And there they were with \w David\w* \w three\w* \w days\w*, \w eating\w* and \w drinking\w*: for their \w brethren\w* had \w prepared\w* for them.  
+\v 40 Moreover they that were \w nigh\w* them, \add even\add* unto \w Issachar\w* and \w Zebulun\w* and \w Naphtali\w*, \w brought\w* \w bread\w* on \w asses\w*, and on \w camels\w*, and on \w mules\w*, and on \w oxen\w*, \add and\add* \w meat\w*, \w meal\w*, \w cakes\w* of figs, and bunches of \w raisins\w*, and \w wine\w*, and \w oil\w*, and \w oxen\w*, and \w sheep\w* \w abundantly\w*: for \add there was\add* \w joy\w* in \w Israel\w*.\f + \fr 12.40 \ft meat…: or, victual of meal\f*   
+\c 13  
+\p
+\v 1 And \w David\w* \w consulted\w* with the \w captains\w* of \w thousands\w* and \w hundreds\w*, \add and\add* with every \w leader\w*.  
+\v 2 And \w David\w* \w said\w* unto all the \w congregation\w* of \w Israel\w*, If \add it seem\add* \w good\w* unto you, and \add that it be\add* of the \nd \+w LORD\+w*\nd* our \w God\w*, let us \w send\w* \w abroad\w* unto our \w brethren\w* every where, \add that are\add* \w left\w* in all the \w land\w* of \w Israel\w*, and with them \add also\add* to the \w priests\w* and \w Levites\w* \add which are\add* in their \w cities\w* \add and\add* \w suburbs\w*, that they may \w gather\w* themselves unto us:\f + \fr 13.2 \ft send…: Heb. break forth and send\f*\f + \fr 13.2 \ft in their…: Heb. in the cities of their suburbs\f*  
+\v 3 And let us bring \w again\w* the \w ark\w* of our \w God\w* to us: for we \w enquired\w* not at it in the \w days\w* of \w Saul\w*.\f + \fr 13.3 \ft bring…: Heb. bring about\f*  
+\v 4 And all the \w congregation\w* \w said\w* that they would do \w so\w*: for the \w thing\w* was \w right\w* in the \w eyes\w* of all the \w people\w*.  
+\v 5 So \w David\w* \w gathered\w* all \w Israel\w* \w together\w*, from \w Shihor\w* of \w Egypt\w* even unto the \w entering\w* of \w Hemath\w*, to \w bring\w* the \w ark\w* of \w God\w* from \w Kirjath-jearim\w*.  
+\v 6 And \w David\w* went \w up\w*, and all \w Israel\w*, to \w Baalah\w*, \add that is\add*, to \w Kirjath-jearim\w*, which \add belonged\add* to \w Judah\w*, to bring \w up\w* thence the \w ark\w* of \w God\w* the \nd \+w LORD\+w*\nd*, that \w dwelleth\w* \add between\add* the \w cherubims\w*, whose \w name\w* is \w called\w* \add on it\add*.  
+\v 7 And they \w carried\w* the \w ark\w* of \w God\w* in a \w new\w* \w cart\w* out of the \w house\w* of \w Abinadab\w*: and \w Uzza\w* and \w Ahio\w* \w drave\w* the \w cart\w*.\f + \fr 13.7 \ft carried…: Heb. made the ark to ride\f*  
+\v 8 And \w David\w* and all \w Israel\w* \w played\w* \w before\w* \w God\w* with all \add their\add* \w might\w*, and with \w singing\w*, and with \w harps\w*, and with \w psalteries\w*, and with \w timbrels\w*, and with \w cymbals\w*, and with \w trumpets\w*.\f + \fr 13.8 \ft singing: Heb. songs\f*   
+\p
+\v 9 ¶ And when they \w came\w* unto the \w threshingfloor\w* of \w Chidon\w*, \w Uzza\w* put \w forth\w* his \w hand\w* to \w hold\w* the \w ark\w*; for the \w oxen\w* \w stumbled\w*.\f + \fr 13.9 \ft Chidon: also called Nachon\f*\f + \fr 13.9 \ft stumbled: or, shook it\f*  
+\v 10 And the \w anger\w* of the \nd \+w LORD\+w*\nd* was \w kindled\w* against \w Uzza\w*, and he \w smote\w* him, because he \w put\w* his \w hand\w* to the \w ark\w*: and there he \w died\w* \w before\w* \w God\w*.  
+\v 11 And \w David\w* was \w displeased\w*, because the \nd \+w LORD\+w*\nd* had \w made\w* a \w breach\w* upon \w Uzza\w*: wherefore that \w place\w* is \w called\w* \w Perez-uzza\w* to this \w day\w*.\f + \fr 13.11 \ft Perez-uzza: that is, The breach of Uzza\f*  
+\v 12 And \w David\w* was \w afraid\w* of \w God\w* that \w day\w*, \w saying\w*, \w How\w* shall I \w bring\w* the \w ark\w* of \w God\w* \add home\add* to me?  
+\v 13 So \w David\w* \w brought\w* not the \w ark\w* \add home\add* to himself to the \w city\w* of \w David\w*, but carried it \w aside\w* into the \w house\w* of \w Obed-edom\w* the \w Gittite\w*.\f + \fr 13.13 \ft brought: Heb. removed\f*  
+\v 14 And the \w ark\w* of \w God\w* \w remained\w* with the \w family\w* of \w Obed-edom\w* in his \w house\w* \w three\w* \w months\w*. And the \nd \+w LORD\+w*\nd* \w blessed\w* the \w house\w* of \w Obed-edom\w*, and all that he had.   
+\c 14  
+\p
+\v 1 Now \w Hiram\w* \w king\w* of \w Tyre\w* \w sent\w* \w messengers\w* to \w David\w*, and \w timber\w* of \w cedars\w*, with \w masons\w* and \w carpenters\w*, to \w build\w* him an \w house\w*.  
+\v 2 And \w David\w* \w perceived\w* that the \nd \+w LORD\+w*\nd* had \w confirmed\w* him \w king\w* over \w Israel\w*, for his \w kingdom\w* was lifted \w up\w* on \w high\w*, because of his \w people\w* \w Israel\w*.   
+\p
+\v 3 ¶ And \w David\w* \w took\w* more \w wives\w* at \w Jerusalem\w*: and \w David\w* \w begat\w* more \w sons\w* and \w daughters\w*.\f + \fr 14.3 \ft more: Heb. yet\f*  
+\v 4 Now these \add are\add* the \w names\w* of \add his\add* \w children\w* which he had in \w Jerusalem\w*; \w Shammua\w*, and \w Shobab\w*, \w Nathan\w*, and \w Solomon\w*,  
+\v 5 And \w Ibhar\w*, and \w Elishua\w*, and \w Elpalet\w*,  
+\v 6 And \w Nogah\w*, and \w Nepheg\w*, and \w Japhia\w*,  
+\v 7 And \w Elishama\w*, and \w Beeliada\w*, and \w Eliphalet\w*.\f + \fr 14.7 \ft Beeliada: also called, Eliada\f*   
+\p
+\v 8 ¶ And when the \w Philistines\w* \w heard\w* that \w David\w* was \w anointed\w* \w king\w* over all \w Israel\w*, all the \w Philistines\w* went \w up\w* to \w seek\w* \w David\w*. And \w David\w* \w heard\w* \add of it\add*, and went \w out\w* \w against\w* them.  
+\v 9 And the \w Philistines\w* \w came\w* and \w spread\w* themselves in the \w valley\w* of \w Rephaim\w*.  
+\v 10 And \w David\w* \w enquired\w* of \w God\w*, \w saying\w*, Shall I go \w up\w* against the \w Philistines\w*? and wilt thou \w deliver\w* them into mine \w hand\w*? And the \nd \+w LORD\+w*\nd* \w said\w* unto him, Go \w up\w*; for I will \w deliver\w* them into thine \w hand\w*.  
+\v 11 So they came \w up\w* to \w Baal-perazim\w*; and \w David\w* \w smote\w* them there. Then \w David\w* \w said\w*, \w God\w* hath broken \w in\w* upon mine \w enemies\w* by mine \w hand\w* like the breaking \w forth\w* of \w waters\w*: therefore they \w called\w* the \w name\w* of that \w place\w* \w Baal-perazim\w*.\f + \fr 14.11 \ft Baal-perazim: that is, A place of breaches\f*  
+\v 12 And when they had \w left\w* their \w gods\w* there, \w David\w* gave a \w commandment\w*, and they were \w burned\w* with \w fire\w*.  
+\v 13 And the \w Philistines\w* yet \w again\w* spread themselves \w abroad\w* in the \w valley\w*.  
+\v 14 Therefore \w David\w* \w enquired\w* again of \w God\w*; and \w God\w* \w said\w* unto him, Go not \w up\w* \w after\w* them; turn \w away\w* from them, and \w come\w* upon them over \w against\w* the mulberry \w trees\w*.  
+\v 15 And it shall be, when thou shalt \w hear\w* a \w sound\w* of \w going\w* in the \w tops\w* of the mulberry \w trees\w*, \add that\add* then thou shalt go \w out\w* to \w battle\w*: for \w God\w* is gone \w forth\w* \w before\w* thee to \w smite\w* the \w host\w* of the \w Philistines\w*.  
+\v 16 \w David\w* therefore \w did\w* as \w God\w* \w commanded\w* him: and they \w smote\w* the \w host\w* of the \w Philistines\w* from \w Gibeon\w* even to \w Gazer\w*.\f + \fr 14.16 \ft Gibeon: also called, Geba\f*  
+\v 17 And the \w fame\w* of \w David\w* went \w out\w* into all \w lands\w*; and the \nd \+w LORD\+w*\nd* \w brought\w* the \w fear\w* of him upon all \w nations\w*.   
+\c 15  
+\p
+\v 1 And \add David\add* \w made\w* him \w houses\w* in the \w city\w* of \w David\w*, and \w prepared\w* a \w place\w* for the \w ark\w* of \w God\w*, and \w pitched\w* for it a \w tent\w*.  
+\v 2 Then \w David\w* \w said\w*, None ought to \w carry\w* the \w ark\w* of \w God\w* but the \w Levites\w*: for them hath the \nd \+w LORD\+w*\nd* \w chosen\w* to \w carry\w* the \w ark\w* of \w God\w*, and to \w minister\w* unto him \w for\w* \w ever\w*.\f + \fr 15.2 \ft None…: Heb. It is not to carry the ark of God, but for the Levites\f*  
+\v 3 And \w David\w* \w gathered\w* all \w Israel\w* \w together\w* to \w Jerusalem\w*, to bring \w up\w* the \w ark\w* of the \nd \+w LORD\+w*\nd* unto his \w place\w*, which he had \w prepared\w* for it.  
+\v 4 And \w David\w* \w assembled\w* the \w children\w* of \w Aaron\w*, and the \w Levites\w*:  
+\v 5 Of the \w sons\w* of \w Kohath\w*; \w Uriel\w* the \w chief\w*, and his \w brethren\w* an \w hundred\w* and \w twenty\w*:\f + \fr 15.5 \ft brethren: or, kinsmen\f*  
+\v 6 Of the \w sons\w* of \w Merari\w*; \w Asaiah\w* the \w chief\w*, and his \w brethren\w* two \w hundred\w* and \w twenty\w*:  
+\v 7 Of the \w sons\w* of \w Gershom\w*; \w Joel\w* the \w chief\w*, and his \w brethren\w* an \w hundred\w* and \w thirty\w*:  
+\v 8 Of the \w sons\w* of \w Elizaphan\w*; \w Shemaiah\w* the \w chief\w*, and his \w brethren\w* two \w hundred\w*:  
+\v 9 Of the \w sons\w* of \w Hebron\w*; \w Eliel\w* the \w chief\w*, and his \w brethren\w* \w fourscore\w*:  
+\v 10 Of the \w sons\w* of \w Uzziel\w*; \w Amminadab\w* the \w chief\w*, and his \w brethren\w* an \w hundred\w* and \w twelve\w*.  
+\v 11 And \w David\w* \w called\w* for \w Zadok\w* and \w Abiathar\w* the \w priests\w*, and for the \w Levites\w*, for \w Uriel\w*, \w Asaiah\w*, and \w Joel\w*, \w Shemaiah\w*, and \w Eliel\w*, and \w Amminadab\w*,  
+\v 12 And \w said\w* unto them, Ye \add are\add* the \w chief\w* of the \w fathers\w* of the \w Levites\w*: \w sanctify\w* yourselves, \add both\add* ye and your \w brethren\w*, that ye may bring \w up\w* the \w ark\w* of the \nd \+w LORD\+w*\nd* \w God\w* of \w Israel\w* unto \add the place that\add* I have \w prepared\w* for it.  
+\v 13 For because ye \add did it\add* not at the \w first\w*, the \nd \+w LORD\+w*\nd* our \w God\w* made a \w breach\w* upon us, for that we \w sought\w* him not after the due \w order\w*.  
+\v 14 So the \w priests\w* and the \w Levites\w* \w sanctified\w* themselves to bring \w up\w* the \w ark\w* of the \nd \+w LORD\+w*\nd* \w God\w* of \w Israel\w*.  
+\v 15 And the \w children\w* of the \w Levites\w* \w bare\w* the \w ark\w* of \w God\w* upon their \w shoulders\w* with the \w staves\w* thereon, as \w Moses\w* \w commanded\w* according to the \w word\w* of the \nd \+w LORD\+w*\nd*.  
+\v 16 And \w David\w* \w spake\w* to the \w chief\w* of the \w Levites\w* to \w appoint\w* their \w brethren\w* \add to be\add* the \w singers\w* with \w instruments\w* of \w musick\w*, \w psalteries\w* and \w harps\w* and \w cymbals\w*, \w sounding\w*, by lifting \w up\w* the \w voice\w* with \w joy\w*.  
+\v 17 So the \w Levites\w* \w appointed\w* \w Heman\w* the \w son\w* of \w Joel\w*; and of his \w brethren\w*, \w Asaph\w* the \w son\w* of \w Berechiah\w*; and of the \w sons\w* of \w Merari\w* their \w brethren\w*, \w Ethan\w* the \w son\w* of \w Kushaiah\w*;  
+\v 18 And with them their \w brethren\w* of the \w second\w* \add degree\add*, \w Zechariah\w*, \w Ben\w*, and \w Jaaziel\w*, and \w Shemiramoth\w*, and \w Jehiel\w*, and \w Unni\w*, \w Eliab\w*, and \w Benaiah\w*, and \w Maaseiah\w*, and \w Mattithiah\w*, and \w Elipheleh\w*, and \w Mikneiah\w*, and \w Obed-edom\w*, and \w Jeiel\w*, the \w porters\w*.  
+\v 19 So the \w singers\w*, \w Heman\w*, \w Asaph\w*, and \w Ethan\w*, \add were appointed\add* to \w sound\w* with \w cymbals\w* of \w brass\w*;  
+\v 20 And \w Zechariah\w*, and \w Aziel\w*, and \w Shemiramoth\w*, and \w Jehiel\w*, and \w Unni\w*, and \w Eliab\w*, and \w Maaseiah\w*, and \w Benaiah\w*, with \w psalteries\w* on \w Alamoth\w*;  
+\v 21 And \w Mattithiah\w*, and \w Elipheleh\w*, and \w Mikneiah\w*, and \w Obed-edom\w*, and \w Jeiel\w*, and \w Azaziah\w*, with \w harps\w* on the \w Sheminith\w* to \w excel\w*.\f + \fr 15.21 \ft on the…: or, on the eighth to oversee\f*  
+\v 22 And \w Chenaniah\w*, \w chief\w* of the \w Levites\w*, \add was\add* for \w song\w*: he \w instructed\w* about the \w song\w*, because he \add was\add* \w skilful\w*.\f + \fr 15.22 \ft was for…: or, was for the carriage: he instructed about the carriage\f*\f + \fr 15.22 \ft song: Heb. lifting up\f*  
+\v 23 And \w Berechiah\w* and \w Elkanah\w* \add were\add* \w doorkeepers\w* for the \w ark\w*.  
+\v 24 And \w Shebaniah\w*, and \w Jehoshaphat\w*, and \w Nethaneel\w*, and \w Amasai\w*, and \w Zechariah\w*, and \w Benaiah\w*, and \w Eliezer\w*, the \w priests\w*, did \w blow\w* with the \w trumpets\w* \w before\w* the \w ark\w* of \w God\w*: and \w Obed-edom\w* and \w Jehiah\w* \add were\add* \w doorkeepers\w* for the \w ark\w*.   
+\p
+\v 25 ¶ So \w David\w*, and the \w elders\w* of \w Israel\w*, and the \w captains\w* over \w thousands\w*, \w went\w* to bring \w up\w* the \w ark\w* of the \w covenant\w* of the \nd \+w LORD\+w*\nd* out of the \w house\w* of \w Obed-edom\w* with \w joy\w*.  
+\v 26 And it came to pass, when \w God\w* \w helped\w* the \w Levites\w* that \w bare\w* the \w ark\w* of the \w covenant\w* of the \nd \+w LORD\+w*\nd*, that they \w offered\w* \w seven\w* \w bullocks\w* and \w seven\w* \w rams\w*.  
+\v 27 And \w David\w* \add was\add* \w clothed\w* with a \w robe\w* of fine \w linen\w*, and all the \w Levites\w* that \w bare\w* the \w ark\w*, and the \w singers\w*, and \w Chenaniah\w* the \w master\w* of the \w song\w* with the \w singers\w*: \w David\w* also \add had\add* upon him an \w ephod\w* of \w linen\w*.\f + \fr 15.27 \ft song: or, carriage\f*  
+\v 28 Thus all \w Israel\w* brought \w up\w* the \w ark\w* of the \w covenant\w* of the \nd \+w LORD\+w*\nd* with \w shouting\w*, and with \w sound\w* of the \w cornet\w*, and with \w trumpets\w*, and with \w cymbals\w*, making a \w noise\w* with \w psalteries\w* and \w harps\w*.   
+\p
+\v 29 ¶ And it came to pass, \add as\add* the \w ark\w* of the \w covenant\w* of the \nd \+w LORD\+w*\nd* \w came\w* to the \w city\w* of \w David\w*, that \w Michal\w* the \w daughter\w* of \w Saul\w* looking \w out\w* at a \w window\w* \w saw\w* \w king\w* \w David\w* \w dancing\w* and \w playing\w*: and she \w despised\w* him in her \w heart\w*.   
+\c 16  
+\p
+\v 1 So they \w brought\w* the \w ark\w* of \w God\w*, and \w set\w* it in the \w midst\w* of the \w tent\w* that \w David\w* had \w pitched\w* for it: and they \w offered\w* burnt \w sacrifices\w* and peace \w offerings\w* \w before\w* \w God\w*.  
+\v 2 And when \w David\w* had made an \w end\w* of \w offering\w* the burnt \w offerings\w* and the peace \w offerings\w*, he \w blessed\w* the \w people\w* in the \w name\w* of the \nd \+w LORD\+w*\nd*.  
+\v 3 And he \w dealt\w* to every \w one\w* of \w Israel\w*, both \w man\w* and \w woman\w*, to every \w one\w* a \w loaf\w* of \w bread\w*, and a good piece of \w flesh\w*, and a \w flagon\w* \add of wine\add*.   
+\p
+\v 4 ¶ And he \w appointed\w* \add certain\add* of the \w Levites\w* to \w minister\w* \w before\w* the \w ark\w* of the \nd \+w LORD\+w*\nd*, and to \w record\w*, and to \w thank\w* and \w praise\w* the \nd \+w LORD\+w*\nd* \w God\w* of \w Israel\w*:  
+\v 5 \w Asaph\w* the \w chief\w*, and \w next\w* to him \w Zechariah\w*, \w Jeiel\w*, and \w Shemiramoth\w*, and \w Jehiel\w*, and \w Mattithiah\w*, and \w Eliab\w*, and \w Benaiah\w*, and \w Obed-edom\w*: and \w Jeiel\w* with \w psalteries\w* and with \w harps\w*; but \w Asaph\w* made a \w sound\w* with \w cymbals\w*;\f + \fr 16.5 \ft with psalteries…: Heb. with instruments of psalteries and harps\f*  
+\v 6 \w Benaiah\w* also and \w Jahaziel\w* the \w priests\w* with \w trumpets\w* \w continually\w* \w before\w* the \w ark\w* of the \w covenant\w* of \w God\w*.   
+\p
+\v 7 ¶ Then on that \w day\w* \w David\w* \w delivered\w* \w first\w* \add this psalm\add* to \w thank\w* the \nd \+w LORD\+w*\nd* into the \w hand\w* of \w Asaph\w* and his \w brethren\w*.  
+\v 8 Give \w thanks\w* unto the \nd \+w LORD\+w*\nd*, \w call\w* upon his \w name\w*, make \w known\w* his \w deeds\w* among the \w people\w*.  
+\v 9 \w Sing\w* unto him, sing \w psalms\w* unto him, \w talk\w* ye of all his \w wondrous\w* works.  
+\v 10 \w Glory\w* ye in his \w holy\w* \w name\w*: let the \w heart\w* of them \w rejoice\w* that \w seek\w* the \nd \+w LORD\+w*\nd*.  
+\v 11 \w Seek\w* the \nd \+w LORD\+w*\nd* and his \w strength\w*, \w seek\w* his \w face\w* \w continually\w*.  
+\v 12 \w Remember\w* his \w marvellous\w* works that he hath \w done\w*, his \w wonders\w*, and the \w judgments\w* of his \w mouth\w*;  
+\v 13 O ye \w seed\w* of \w Israel\w* his \w servant\w*, ye \w children\w* of \w Jacob\w*, his chosen \w ones\w*.  
+\v 14 He \add is\add* the \nd \+w LORD\+w*\nd* our \w God\w*; his \w judgments\w* \add are\add* in all the \w earth\w*.  
+\v 15 Be ye \w mindful\w* \w always\w* of his \w covenant\w*; the \w word\w* \add which\add* he \w commanded\w* to a \w thousand\w* \w generations\w*;  
+\v 16 \add Even of the covenant\add* which he \w made\w* with \w Abraham\w*, and of his \w oath\w* unto \w Isaac\w*;  
+\v 17 And hath \w confirmed\w* the same to \w Jacob\w* for a \w law\w*, \add and\add* to \w Israel\w* \add for\add* an \w everlasting\w* \w covenant\w*,  
+\v 18 \w Saying\w*, Unto thee will I \w give\w* the \w land\w* of \w Canaan\w*, the \w lot\w* of your \w inheritance\w*;\f + \fr 16.18 \ft the lot: Heb. the cord\f*  
+\v 19 When ye were but \w few\w*, even a \w few\w*, and \w strangers\w* in it.\f + \fr 16.19 \ft few, even: Heb. men of number, etc\f*  
+\v 20 And \add when\add* they \w went\w* from \w nation\w* to \w nation\w*, and from \add one\add* \w kingdom\w* to \w another\w* \w people\w*;  
+\v 21 He \w suffered\w* no \w man\w* to do them \w wrong\w*: yea, he \w reproved\w* \w kings\w* for their sakes,  
+\v 22 \add Saying\add*, \w Touch\w* not mine \w anointed\w*, and do my \w prophets\w* no \w harm\w*.  
+\v 23 \w Sing\w* unto the \nd \+w LORD\+w*\nd*, all the \w earth\w*; shew \w forth\w* from \w day\w* to \w day\w* his \w salvation\w*.  
+\v 24 \w Declare\w* his \w glory\w* among the \w heathen\w*; his marvellous \w works\w* among all \w nations\w*.  
+\v 25 For \w great\w* \add is\add* the \nd \+w LORD\+w*\nd*, and \w greatly\w* to be \w praised\w*: he also \add is\add* to be \w feared\w* above all \w gods\w*.  
+\v 26 For all the \w gods\w* of the \w people\w* \add are\add* \w idols\w*: but the \nd \+w LORD\+w*\nd* \w made\w* the \w heavens\w*.  
+\v 27 \w Glory\w* and \w honour\w* \add are\add* in his \w presence\w*; \w strength\w* and \w gladness\w* \add are\add* in his \w place\w*.  
+\v 28 \w Give\w* unto the \nd \+w LORD\+w*\nd*, ye \w kindreds\w* of the \w people\w*, \w give\w* unto the \nd \+w LORD\+w*\nd* \w glory\w* and \w strength\w*.  
+\v 29 \w Give\w* unto the \nd \+w LORD\+w*\nd* the \w glory\w* \add due\add* unto his \w name\w*: \w bring\w* an \w offering\w*, and \w come\w* \w before\w* him: \w worship\w* the \nd \+w LORD\+w*\nd* in the \w beauty\w* of \w holiness\w*.  
+\v 30 \w Fear\w* \w before\w* him, all the \w earth\w*: the \w world\w* also shall be \w stable\w*, that it be not \w moved\w*.  
+\v 31 Let the \w heavens\w* be \w glad\w*, and let the \w earth\w* \w rejoice\w*: and let \add men\add* \w say\w* among the \w nations\w*, The \nd \+w LORD\+w*\nd* \w reigneth\w*.  
+\v 32 Let the \w sea\w* \w roar\w*, and the \w fulness\w* thereof: let the \w fields\w* \w rejoice\w*, and all that \add is\add* therein.  
+\v 33 Then shall the \w trees\w* of the \w wood\w* sing \w out\w* at the \w presence\w* of the \nd \+w LORD\+w*\nd*, because he \w cometh\w* to \w judge\w* the \w earth\w*.  
+\v 34 O give \w thanks\w* unto the \nd \+w LORD\+w*\nd*; for \add he is\add* \w good\w*; for his \w mercy\w* \add endureth\add* for \w ever\w*.  
+\v 35 And \w say\w* ye, \w Save\w* us, O \w God\w* of our \w salvation\w*, and gather us \w together\w*, and \w deliver\w* us from the \w heathen\w*, that we may give \w thanks\w* to thy \w holy\w* \w name\w*, \add and\add* \w glory\w* in thy \w praise\w*.  
+\v 36 \w Blessed\w* \add be\add* the \nd \+w LORD\+w*\nd* \w God\w* of \w Israel\w* for \w ever\w* and \w ever\w*. And all the \w people\w* \w said\w*, \w Amen\w*, and \w praised\w* the \nd \+w LORD\+w*\nd*.   
+\p
+\v 37 ¶ So he \w left\w* there \w before\w* the \w ark\w* of the \w covenant\w* of the \nd \+w LORD\+w*\nd* \w Asaph\w* and his \w brethren\w*, to \w minister\w* \w before\w* the \w ark\w* \w continually\w*, as every \w day’s\w* \w work\w* \w required\w*:  
+\v 38 And \w Obed-edom\w* with their \w brethren\w*, \w threescore\w* and \w eight\w*; \w Obed-edom\w* also the \w son\w* of \w Jeduthun\w* and \w Hosah\w* \add to be\add* \w porters\w*:  
+\v 39 And \w Zadok\w* the \w priest\w*, and his \w brethren\w* the \w priests\w*, \w before\w* the \w tabernacle\w* of the \nd \+w LORD\+w*\nd* in the high \w place\w* that \add was\add* at \w Gibeon\w*,  
+\v 40 To \w offer\w* burnt \w offerings\w* unto the \nd \+w LORD\+w*\nd* upon the \w altar\w* of the burnt \w offering\w* \w continually\w* \w morning\w* and \w evening\w*, and \add to do\add* according to all that is \w written\w* in the \w law\w* of the \nd \+w LORD\+w*\nd*, which he \w commanded\w* \w Israel\w*;\f + \fr 16.40 \ft morning…: Heb. in the morning, and in the evening\f*  
+\v 41 And with them \w Heman\w* and \w Jeduthun\w*, and the \w rest\w* that were \w chosen\w*, who were \w expressed\w* by \w name\w*, to give \w thanks\w* to the \nd \+w LORD\+w*\nd*, because his \w mercy\w* \add endureth\add* for \w ever\w*;  
+\v 42 And with them \w Heman\w* and \w Jeduthun\w* with \w trumpets\w* and \w cymbals\w* for those that should make a \w sound\w*, and with \w musical\w* \w instruments\w* of \w God\w*. And the \w sons\w* of \w Jeduthun\w* \add were\add* \w porters\w*.\f + \fr 16.42 \ft porters: Heb. for the gate\f*  
+\v 43 And all the \w people\w* \w departed\w* every \w man\w* to his \w house\w*: and \w David\w* \w returned\w* to \w bless\w* his \w house\w*.   
+\c 17  
+\p
+\v 1 Now it came to pass, as \w David\w* \w sat\w* in his \w house\w*, that \w David\w* \w said\w* to \w Nathan\w* the \w prophet\w*, Lo, I \w dwell\w* in an \w house\w* of \w cedars\w*, but the \w ark\w* of the \w covenant\w* of the \nd \+w LORD\+w*\nd* \add remaineth\add* under \w curtains\w*.  
+\v 2 Then \w Nathan\w* \w said\w* unto \w David\w*, \w Do\w* all that \add is\add* in thine \w heart\w*; for \w God\w* \add is\add* with thee.   
+\p
+\v 3 ¶ And it came to pass the same \w night\w*, that the \w word\w* of \w God\w* came to \w Nathan\w*, \w saying\w*,  
+\v 4 \w Go\w* and \w tell\w* \w David\w* my \w servant\w*, Thus \w saith\w* the \nd \+w LORD\+w*\nd*, Thou shalt not \w build\w* me an \w house\w* to dwell \w in\w*:  
+\v 5 For I have not dwelt \w in\w* an \w house\w* since the \w day\w* that I brought \w up\w* \w Israel\w* unto this \w day\w*; but have gone from \w tent\w* to \w tent\w*, and from \add one\add* \w tabernacle\w* \add to another\add*.\f + \fr 17.5 \ft have gone: Heb. have been\f*  
+\v 6 Wheresoever I have \w walked\w* with all \w Israel\w*, \w spake\w* I a \w word\w* to \w any\w* of the \w judges\w* of \w Israel\w*, whom I \w commanded\w* to \w feed\w* my \w people\w*, \w saying\w*, Why have ye not \w built\w* me an \w house\w* of \w cedars\w*?  
+\v 7 Now therefore thus shalt thou \w say\w* unto my \w servant\w* \w David\w*, Thus \w saith\w* the \nd \+w LORD\+w*\nd* of \w hosts\w*, I \w took\w* thee from the \w sheepcote\w*, \add even\add* from \w following\w* the \w sheep\w*, that thou shouldest be \w ruler\w* over my \w people\w* \w Israel\w*:\f + \fr 17.7 \ft from following: Heb. from after\f*  
+\v 8 And I have been with thee whithersoever thou hast \w walked\w*, and have cut \w off\w* all thine \w enemies\w* from \w before\w* thee, and have \w made\w* thee a \w name\w* like the \w name\w* of the great \w men\w* that \add are\add* in the \w earth\w*.  
+\v 9 Also I will \w ordain\w* a \w place\w* for my \w people\w* \w Israel\w*, and will \w plant\w* them, and they shall \w dwell\w* in their place, and shall be \w moved\w* no more; neither shall the \w children\w* of \w wickedness\w* \w waste\w* them any \w more\w*, as at the \w beginning\w*,  
+\v 10 And since the \w time\w* that I \w commanded\w* \w judges\w* \add to be\add* over my \w people\w* \w Israel\w*. Moreover I will \w subdue\w* all thine \w enemies\w*. Furthermore I \w tell\w* thee that the \nd \+w LORD\+w*\nd* will \w build\w* thee an \w house\w*.   
+\p
+\v 11 ¶ And it shall come to pass, when thy \w days\w* be \w expired\w* that thou must \w go\w* \add to be\add* with thy \w fathers\w*, that I will raise \w up\w* thy \w seed\w* \w after\w* thee, which shall be of thy \w sons\w*; and I will \w establish\w* his \w kingdom\w*.  
+\v 12 He shall \w build\w* me an \w house\w*, and I will \w stablish\w* his \w throne\w* \w for\w* \w ever\w*.  
+\v 13 I will be his \w father\w*, and he shall be my \w son\w*: and I will not \w take\w* my \w mercy\w* \w away\w* from him, as I \w took\w* \add it\add* from \add him\add* that was \w before\w* thee:  
+\v 14 But I will \w settle\w* him in mine \w house\w* and in my \w kingdom\w* for \w ever\w*: and his \w throne\w* shall be \w established\w* \w for\w* \w evermore\w*.  
+\v 15 According to all these \w words\w*, and according to all this \w vision\w*, so did \w Nathan\w* \w speak\w* unto \w David\w*.   
+\p
+\v 16 ¶ And \w David\w* the \w king\w* \w came\w* and \w sat\w* \w before\w* the \nd \+w LORD\+w*\nd*, and \w said\w*, Who \add am\add* I, O \nd \+w LORD\+w*\nd* \w God\w*, and what \add is\add* mine \w house\w*, that thou hast \w brought\w* me \w hitherto\w*?  
+\v 17 And \add yet\add* this was a small \w thing\w* in thine \w eyes\w*, O \w God\w*; for thou hast \add also\add* \w spoken\w* of thy \w servant’s\w* \w house\w* for a great while to \w come\w*, and hast \w regarded\w* me according to the \w estate\w* of a \w man\w* of high \w degree\w*, O \nd \+w LORD\+w*\nd* \w God\w*.  
+\v 18 What \w can\w* \w David\w* \add speak\add* \w more\w* to thee for the \w honour\w* of thy \w servant\w*? for thou \w knowest\w* thy \w servant\w*.  
+\v 19 O \nd \+w LORD\+w*\nd*, for thy \w servant’s\w* sake, and according to thine own \w heart\w*, hast thou \w done\w* all this \w greatness\w*, in making \w known\w* all \add these\add* great \w things\w*.\f + \fr 17.19 \ft great…: Heb. greatnesses\f*  
+\v 20 O \nd \+w LORD\+w*\nd*, \add there is\add* none like thee, neither \add is there any\add* \w God\w* \w beside\w* thee, according to all that we have \w heard\w* with our \w ears\w*.  
+\v 21 And what \w one\w* \w nation\w* in the \w earth\w* \add is\add* like thy \w people\w* \w Israel\w*, whom \w God\w* \w went\w* to \w redeem\w* \add to be\add* his own \w people\w*, to \w make\w* thee a \w name\w* of \w greatness\w* and \w terribleness\w*, by driving \w out\w* \w nations\w* from \w before\w* thy \w people\w*, whom thou hast \w redeemed\w* out of \w Egypt\w*?  
+\v 22 For thy \w people\w* \w Israel\w* didst thou \w make\w* thine own \w people\w* \w for\w* \w ever\w*; and thou, \nd \+w LORD\+w*\nd*, becamest their \w God\w*.  
+\v 23 Therefore now, \nd \+w LORD\+w*\nd*, let the \w thing\w* that thou hast \w spoken\w* concerning thy \w servant\w* and concerning his \w house\w* be \w established\w* \w for\w* \w ever\w*, and \w do\w* as thou hast \w said\w*.  
+\v 24 Let it even be \w established\w*, that thy \w name\w* may be \w magnified\w* \w for\w* \w ever\w*, \w saying\w*, The \nd \+w LORD\+w*\nd* of \w hosts\w* \add is\add* the \w God\w* of \w Israel\w*, \add even\add* a \w God\w* to \w Israel\w*: and \add let\add* the \w house\w* of \w David\w* thy \w servant\w* \add be\add* \w established\w* \w before\w* thee.  
+\v 25 For thou, O my \w God\w*, hast \w told\w* thy \w servant\w* that thou wilt \w build\w* him an \w house\w*: therefore thy \w servant\w* hath \w found\w* \add in his heart\add* to \w pray\w* \w before\w* thee.\f + \fr 17.25 \ft hast…: Heb. hast revealed the ear of thy servant\f*  
+\v 26 And now, \nd \+w LORD\+w*\nd*, thou art \w God\w*, and hast \w promised\w* this \w goodness\w* unto thy \w servant\w*:  
+\v 27 Now therefore let it \w please\w* thee to \w bless\w* the \w house\w* of thy \w servant\w*, that it may be \w before\w* thee for \w ever\w*: for thou \w blessest\w*, O \nd \+w LORD\+w*\nd*, and \add it shall be\add* \w blessed\w* for \w ever\w*.\f + \fr 17.27 \ft let…: or, it hath pleased thee\f*   
+\c 18  
+\p
+\v 1 Now after \w this\w* it came to pass, that \w David\w* \w smote\w* the \w Philistines\w*, and \w subdued\w* them, and \w took\w* \w Gath\w* and her \w towns\w* out of the \w hand\w* of the \w Philistines\w*.  
+\v 2 And he \w smote\w* \w Moab\w*; and the \w Moabites\w* became \w David’s\w* \w servants\w*, \add and\add* \w brought\w* \w gifts\w*.   
+\p
+\v 3 ¶ And \w David\w* \w smote\w* \w Hadarezer\w* \w king\w* of \w Zobah\w* unto \w Hamath\w*, as he \w went\w* to \w stablish\w* his \w dominion\w* by the \w river\w* \w Euphrates\w*.\f + \fr 18.3 \ft Hadarezer: or, Hadadezer\f*  
+\v 4 And \w David\w* \w took\w* from him a \w thousand\w* \w chariots\w*, and \w seven\w* \w thousand\w* \w horsemen\w*, and \w twenty\w* \w thousand\w* \w footmen\w*: \w David\w* also \w houghed\w* all the \w chariot\w* \add horses\add*, but \w reserved\w* of them an \w hundred\w* \w chariots\w*.\f + \fr 18.4 \ft seven…: or, seven hundred\f*  
+\v 5 And when the \w Syrians\w* of \w Damascus\w* \w came\w* to \w help\w* \w Hadarezer\w* \w king\w* of \w Zobah\w*, \w David\w* \w slew\w* of the \w Syrians\w* \w two\w* and \w twenty\w* \w thousand\w* \w men\w*.\f + \fr 18.5 \ft Damascus: Heb. Darmesek\f*  
+\v 6 Then \w David\w* \w put\w* \add garrisons\add* in \w Syria-damascus\w*; and the \w Syrians\w* became \w David’s\w* \w servants\w*, \add and\add* \w brought\w* \w gifts\w*. Thus the \nd \+w LORD\+w*\nd* \w preserved\w* \w David\w* whithersoever he \w went\w*.  
+\v 7 And \w David\w* \w took\w* the \w shields\w* of \w gold\w* that were on the \w servants\w* of \w Hadarezer\w*, and \w brought\w* them to \w Jerusalem\w*.  
+\v 8 Likewise from \w Tibhath\w*, and from \w Chun\w*, \w cities\w* of \w Hadarezer\w*, \w brought\w* \w David\w* \w very\w* \w much\w* \w brass\w*, wherewith \w Solomon\w* \w made\w* the \w brasen\w* \w sea\w*, and the \w pillars\w*, and the \w vessels\w* of \w brass\w*.\f + \fr 18.8 \ft Tibhath…: called in the book of Samuel Betah, and Berothai\f*   
+\p
+\v 9 ¶ Now when \w Tou\w* \w king\w* of \w Hamath\w* \w heard\w* how \w David\w* had \w smitten\w* all the \w host\w* of \w Hadarezer\w* \w king\w* of \w Zobah\w*;\f + \fr 18.9 \ft Tou: also called, Toi\f*  
+\v 10 He \w sent\w* \w Hadoram\w* his \w son\w* to \w king\w* \w David\w*, to \w enquire\w* of his \w welfare\w*, and to \w congratulate\w* him, because he had \w fought\w* against \w Hadarezer\w*, and \w smitten\w* him; (for \w Hadarezer\w* had \w war\w* with \w Tou\w*;) and \add with him\add* all manner of \w vessels\w* of \w gold\w* and \w silver\w* and \w brass\w*.\f + \fr 18.10 \ft Hadoram: also called, Joram\f*\f + \fr 18.10 \ft to enquire…: or, to salute\f*\f + \fr 18.10 \ft to congratulate: Heb. to bless\f*\f + \fr 18.10 \ft had war: Heb. was the man of wars\f*   
+\p
+\v 11 ¶ Them also \w king\w* \w David\w* \w dedicated\w* unto the \nd \+w LORD\+w*\nd*, with the \w silver\w* and the \w gold\w* that he \w brought\w* from all \add these\add* \w nations\w*; from \w Edom\w*, and from \w Moab\w*, and from the \w children\w* of \w Ammon\w*, and from the \w Philistines\w*, and from \w Amalek\w*.  
+\v 12 Moreover \w Abishai\w* the \w son\w* of \w Zeruiah\w* \w slew\w* of the \w Edomites\w* in the \w valley\w* of \w salt\w* \w eighteen\w* \w thousand\w*.\f + \fr 18.12 \ft Abishai: Heb. Abshai\f*   
+\p
+\v 13 ¶ And he \w put\w* \w garrisons\w* in \w Edom\w*; and all the \w Edomites\w* became \w David’s\w* \w servants\w*. Thus the \nd \+w LORD\+w*\nd* \w preserved\w* \w David\w* whithersoever he \w went\w*.   
+\p
+\v 14 ¶ So \w David\w* \w reigned\w* over all \w Israel\w*, and \w executed\w* \w judgment\w* and \w justice\w* among all his \w people\w*.  
+\v 15 And \w Joab\w* the \w son\w* of \w Zeruiah\w* \add was\add* over the \w host\w*; and \w Jehoshaphat\w* the \w son\w* of \w Ahilud\w*, \w recorder\w*.\f + \fr 18.15 \ft recorder: or, remembrancer\f*  
+\v 16 And \w Zadok\w* the \w son\w* of \w Ahitub\w*, and \w Abimelech\w* the \w son\w* of \w Abiathar\w*, \add were\add* the \w priests\w*; and \w Shavsha\w* was \w scribe\w*;\f + \fr 18.16 \ft Abimelech: also called, Ahimelech\f*\f + \fr 18.16 \ft Shavsha: also called Seraiah or Shisha\f*  
+\v 17 And \w Benaiah\w* the \w son\w* of \w Jehoiada\w* \add was\add* over the \w Cherethites\w* and the \w Pelethites\w*; and the \w sons\w* of \w David\w* \add were\add* \w chief\w* \w about\w* the \w king\w*.\f + \fr 18.17 \ft about…: Heb. at the hand of the king\f*   
+\c 19  
+\p
+\v 1 Now it came to pass after \w this\w*, that \w Nahash\w* the \w king\w* of the \w children\w* of \w Ammon\w* \w died\w*, and his \w son\w* \w reigned\w* in his stead.  
+\v 2 And \w David\w* \w said\w*, I will \w shew\w* \w kindness\w* unto \w Hanun\w* the \w son\w* of \w Nahash\w*, because his \w father\w* \w shewed\w* \w kindness\w* to me. And \w David\w* \w sent\w* \w messengers\w* to \w comfort\w* him concerning his \w father\w*. So the \w servants\w* of \w David\w* \w came\w* into the \w land\w* of the \w children\w* of \w Ammon\w* to \w Hanun\w*, to \w comfort\w* him.  
+\v 3 But the \w princes\w* of the \w children\w* of \w Ammon\w* \w said\w* to \w Hanun\w*, \w Thinkest\w* thou that \w David\w* doth \w honour\w* thy \w father\w*, that he hath \w sent\w* \w comforters\w* unto thee? are not his \w servants\w* \w come\w* unto thee for to \w search\w*, and to \w overthrow\w*, and to spy \w out\w* the \w land\w*?\f + \fr 19.3 \ft Thinkest…: Heb. In thine eyes doth David, etc\f*  
+\v 4 Wherefore \w Hanun\w* \w took\w* \w David’s\w* \w servants\w*, and \w shaved\w* them, and cut \w off\w* their \w garments\w* in the \w midst\w* hard by their \w buttocks\w*, and sent them \w away\w*.  
+\v 5 Then there \w went\w* \add certain\add*, and \w told\w* \w David\w* how the \w men\w* were served. And he \w sent\w* to \w meet\w* them: for the \w men\w* were \w greatly\w* \w ashamed\w*. And the \w king\w* \w said\w*, \w Tarry\w* at \w Jericho\w* until your \w beards\w* be \w grown\w*, and \add then\add* \w return\w*.   
+\p
+\v 6 ¶ And when the \w children\w* of \w Ammon\w* \w saw\w* that they had made themselves \w odious\w* to \w David\w*, \w Hanun\w* and the \w children\w* of \w Ammon\w* \w sent\w* a \w thousand\w* \w talents\w* of \w silver\w* to \w hire\w* them \w chariots\w* and \w horsemen\w* out of \w Mesopotamia\w*, and out of \w Syria-maachah\w*, and out of \w Zobah\w*.\f + \fr 19.6 \ft odious: Heb. to stink\f*  
+\v 7 So they \w hired\w* \w thirty\w* and \w two\w* \w thousand\w* \w chariots\w*, and the \w king\w* of \w Maachah\w* and his \w people\w*; who \w came\w* and \w pitched\w* \w before\w* \w Medeba\w*. And the \w children\w* of \w Ammon\w* gathered themselves \w together\w* from their \w cities\w*, and \w came\w* to \w battle\w*.  
+\v 8 And when \w David\w* \w heard\w* \add of it\add*, he \w sent\w* \w Joab\w*, and all the \w host\w* of the mighty \w men\w*.  
+\v 9 And the \w children\w* of \w Ammon\w* came \w out\w*, and put the \w battle\w* in \w array\w* before the \w gate\w* of the \w city\w*: and the \w kings\w* that were \w come\w* \add were\add* by themselves in the \w field\w*.  
+\v 10 Now when \w Joab\w* \w saw\w* that the \w battle\w* was set against him \w before\w* and \w behind\w*, he chose \w out\w* of all the \w choice\w* of \w Israel\w*, and put \add them\add* in \w array\w* \w against\w* the \w Syrians\w*.\f + \fr 19.10 \ft the battle…: Heb. the face of the battle was\f*\f + \fr 19.10 \ft choice: or, young men\f*  
+\v 11 And the \w rest\w* of the \w people\w* he \w delivered\w* unto the \w hand\w* of \w Abishai\w* his \w brother\w*, and they set \add themselves\add* in \w array\w* \w against\w* the \w children\w* of \w Ammon\w*.\f + \fr 19.11 \ft Abishai: Heb. Abshai\f*  
+\v 12 And he \w said\w*, If the \w Syrians\w* be too \w strong\w* for me, then thou shalt \w help\w* me: but if the \w children\w* of \w Ammon\w* be too \w strong\w* for thee, then I will \w help\w* thee.  
+\v 13 Be of good \w courage\w*, and let us behave ourselves \w valiantly\w* for our \w people\w*, and for the \w cities\w* of our \w God\w*: and let the \nd \+w LORD\+w*\nd* \w do\w* \add that which is\add* \w good\w* in his \w sight\w*.  
+\v 14 So \w Joab\w* and the \w people\w* that \add were\add* with him drew \w nigh\w* \w before\w* the \w Syrians\w* unto the \w battle\w*; and they \w fled\w* \w before\w* him.  
+\v 15 And when the \w children\w* of \w Ammon\w* \w saw\w* that the \w Syrians\w* were \w fled\w*, they likewise \w fled\w* \w before\w* \w Abishai\w* his \w brother\w*, and \w entered\w* into the \w city\w*. Then \w Joab\w* \w came\w* to \w Jerusalem\w*.   
+\p
+\v 16 ¶ And when the \w Syrians\w* \w saw\w* that they were put to the \w worse\w* \w before\w* \w Israel\w*, they \w sent\w* \w messengers\w*, and drew \w forth\w* the \w Syrians\w* that \add were\add* \w beyond\w* the \w river\w*: and \w Shophach\w* the \w captain\w* of the \w host\w* of \w Hadarezer\w* \add went\add* \w before\w* them.\f + \fr 19.16 \ft river: that is, Euphrates\f*\f + \fr 19.16 \ft Shophach: also called, Shobach\f*  
+\v 17 And it was \w told\w* \w David\w*; and he \w gathered\w* all \w Israel\w*, and passed \w over\w* \w Jordan\w*, and \w came\w* upon them, and set \add the battle\add* in \w array\w* against them. So when \w David\w* had put the \w battle\w* in \w array\w* \w against\w* the \w Syrians\w*, they \w fought\w* with him.  
+\v 18 But the \w Syrians\w* \w fled\w* \w before\w* \w Israel\w*; and \w David\w* \w slew\w* of the \w Syrians\w* \w seven\w* \w thousand\w* \add men which fought in\add* \w chariots\w*, and \w forty\w* \w thousand\w* \w footmen\w*, and \w killed\w* \w Shophach\w* the \w captain\w* of the \w host\w*.  
+\v 19 And when the \w servants\w* of \w Hadarezer\w* \w saw\w* that they were put to the \w worse\w* \w before\w* \w Israel\w*, they made \w peace\w* with \w David\w*, and became his \w servants\w*: neither \w would\w* the \w Syrians\w* \w help\w* the \w children\w* of \w Ammon\w* any more.   
+\c 20  
+\p
+\v 1 And it came to pass, that \w after\w* the \w year\w* was \w expired\w*, at the \w time\w* that \w kings\w* go \w out\w* \add to battle\add*, \w Joab\w* led \w forth\w* the \w power\w* of the \w army\w*, and \w wasted\w* the \w country\w* of the \w children\w* of \w Ammon\w*, and \w came\w* and \w besieged\w* \w Rabbah\w*. But \w David\w* \w tarried\w* at \w Jerusalem\w*. And \w Joab\w* \w smote\w* \w Rabbah\w*, and \w destroyed\w* it.\f + \fr 20.1 \ft after…: Heb. at the return of the year\f*  
+\v 2 And \w David\w* \w took\w* the \w crown\w* of their \w king\w* from off his \w head\w*, and \w found\w* it to \w weigh\w* a \w talent\w* of \w gold\w*, and \add there were\add* \w precious\w* \w stones\w* in it; and it was set upon \w David’s\w* \w head\w*: and he \w brought\w* also \w exceeding\w* \w much\w* \w spoil\w* out of the \w city\w*.\f + \fr 20.2 \ft to weigh: Heb. the weight of\f*  
+\v 3 And he brought \w out\w* the \w people\w* that \add were\add* in it, and \w cut\w* \add them\add* with \w saws\w*, and with \w harrows\w* of \w iron\w*, and with \w axes\w*. Even so \w dealt\w* \w David\w* with all the \w cities\w* of the \w children\w* of \w Ammon\w*. And \w David\w* and all the \w people\w* \w returned\w* to \w Jerusalem\w*.   
+\p
+\v 4 ¶ And it came to pass after \w this\w*, that there \w arose\w* \w war\w* at \w Gezer\w* with the \w Philistines\w*; at which \w time\w* \w Sibbechai\w* the \w Hushathite\w* \w slew\w* \w Sippai\w*, \add that was\add* of the \w children\w* of the \w giant\w*: and they were \w subdued\w*.\f + \fr 20.4 \ft arose: or, continued: Heb. stood\f*\f + \fr 20.4 \ft Gezer: also called, Gob\f*\f + \fr 20.4 \ft Sippai: also called, Saph\f*\f + \fr 20.4 \ft the giant: or, Rapha\f*  
+\v 5 And there was \w war\w* again with the \w Philistines\w*; and \w Elhanan\w* the \w son\w* of \w Jair\w* \w slew\w* \w Lahmi\w* the \w brother\w* of \w Goliath\w* the \w Gittite\w*, whose \w spear\w* \w staff\w* \add was\add* like a \w weaver’s\w* \w beam\w*.\f + \fr 20.5 \ft Jair: also called, Jaare-oregim\f*  
+\v 6 And yet again there was \w war\w* at \w Gath\w*, where was a \w man\w* of \add great\add* \w stature\w*, whose \w fingers\w* and \w toes\w* \add were\add* \w four\w* and \w twenty\w*, \w six\w* \add on each hand\add*, and \w six\w* \add on each foot:\add* and he also was the \w son\w* of the \w giant\w*.\f + \fr 20.6 \ft great…: Heb. measure\f*\f + \fr 20.6 \ft the son…: Heb. born to the giant, or, Rapha\f*  
+\v 7 But when he \w defied\w* \w Israel\w*, \w Jonathan\w* the \w son\w* of \w Shimea\w* \w David’s\w* \w brother\w* \w slew\w* him.\f + \fr 20.7 \ft defied: or, reproached\f*\f + \fr 20.7 \ft Shimea: also called Shammah\f*  
+\v 8 \w These\w* were \w born\w* unto the \w giant\w* in \w Gath\w*; and they \w fell\w* by the \w hand\w* of \w David\w*, and by the \w hand\w* of his \w servants\w*.   
+\c 21  
+\p
+\v 1 And \w Satan\w* stood \w up\w* against \w Israel\w*, and \w provoked\w* \w David\w* to \w number\w* \w Israel\w*.  
+\v 2 And \w David\w* \w said\w* to \w Joab\w* and to the \w rulers\w* of the \w people\w*, \w Go\w*, \w number\w* \w Israel\w* from \w Beer-sheba\w* even to \w Dan\w*; and \w bring\w* the \w number\w* of them to me, that I may \w know\w* \add it\add*.  
+\v 3 And \w Joab\w* \w answered\w*, The \nd \+w LORD\+w*\nd* make his \w people\w* an \w hundred\w* \w times\w* so many \w more\w* as \w they\w* \add be:\add* but, my \w lord\w* the \w king\w*, \add are\add* they not all my \w lord’s\w* \w servants\w*? why then doth my \w lord\w* \w require\w* this thing? why will he be a cause of \w trespass\w* to \w Israel\w*?  
+\v 4 Nevertheless the \w king’s\w* \w word\w* \w prevailed\w* against \w Joab\w*. Wherefore \w Joab\w* \w departed\w*, and \w went\w* throughout all \w Israel\w*, and \w came\w* to \w Jerusalem\w*.   
+\p
+\v 5 ¶ And \w Joab\w* \w gave\w* the \w sum\w* of the \w number\w* of the \w people\w* unto \w David\w*. And all \add they of\add* \w Israel\w* were a \w thousand\w* \w thousand\w* and an \w hundred\w* \w thousand\w* \w men\w* that \w drew\w* \w sword\w*: and \w Judah\w* \add was\add* \w four\w* \w hundred\w* threescore and \w ten\w* \w thousand\w* \w men\w* that \w drew\w* \w sword\w*.  
+\v 6 But \w Levi\w* and \w Benjamin\w* \w counted\w* he not \w among\w* them: for the \w king’s\w* \w word\w* was \w abominable\w* to \w Joab\w*.   
+\p
+\v 7 And \w God\w* was \w displeased\w* with this \w thing\w*; therefore he \w smote\w* \w Israel\w*.\f + \fr 21.7 \ft And…: Heb. And it was evil in the eyes of the \+nd LORD\+nd* concerning this thing\f*  
+\v 8 And \w David\w* \w said\w* unto \w God\w*, I have \w sinned\w* \w greatly\w*, because I have \w done\w* this \w thing\w*: but now, I beseech thee, do \w away\w* the \w iniquity\w* of thy \w servant\w*; for I have done \w very\w* \w foolishly\w*.   
+\p
+\v 9 ¶ And the \nd \+w LORD\+w*\nd* \w spake\w* unto \w Gad\w*, \w David’s\w* \w seer\w*, \w saying\w*,  
+\v 10 \w Go\w* and \w tell\w* \w David\w*, \w saying\w*, Thus \w saith\w* the \nd \+w LORD\+w*\nd*, I \w offer\w* thee \w three\w* \add things:\add* \w choose\w* thee \w one\w* of \w them\w*, that I may \w do\w* \add it\add* unto thee.\f + \fr 21.10 \ft offer: Heb. stretch out\f*  
+\v 11 So \w Gad\w* \w came\w* to \w David\w*, and \w said\w* unto him, Thus \w saith\w* the \nd \+w LORD\+w*\nd*, \w Choose\w* thee\f + \fr 21.11 \ft Choose…: Heb. Take to thee\f*  
+\v 12 Either \w three\w* \w years’\w* \w famine\w*; or \w three\w* \w months\w* to be \w destroyed\w* \w before\w* thy \w foes\w*, while that the \w sword\w* of thine \w enemies\w* \w overtaketh\w* \add thee;\add* \w or\w* else \w three\w* \w days\w* the \w sword\w* of the \nd \+w LORD\+w*\nd*, even the \w pestilence\w*, in the \w land\w*, and the \w angel\w* of the \nd \+w LORD\+w*\nd* \w destroying\w* throughout all the \w coasts\w* of \w Israel\w*. Now therefore \w advise\w* thyself what \w word\w* I shall bring \w again\w* to him that \w sent\w* me.  
+\v 13 And \w David\w* \w said\w* unto \w Gad\w*, I am in a \w great\w* \w strait\w*: let me \w fall\w* now into the \w hand\w* of the \nd \+w LORD\+w*\nd*; for \w very\w* \w great\w* \add are\add* his \w mercies\w*: but let me not \w fall\w* into the \w hand\w* of \w man\w*.\f + \fr 21.13 \ft very great: or, very many\f*   
+\p
+\v 14 ¶ So the \nd \+w LORD\+w*\nd* \w sent\w* \w pestilence\w* upon \w Israel\w*: and there \w fell\w* of \w Israel\w* \w seventy\w* \w thousand\w* \w men\w*.  
+\v 15 And \w God\w* \w sent\w* an \w angel\w* unto \w Jerusalem\w* to \w destroy\w* it: and as he was \w destroying\w*, the \nd \+w LORD\+w*\nd* \w beheld\w*, and he \w repented\w* him of the \w evil\w*, and \w said\w* to the \w angel\w* that \w destroyed\w*, It is \w enough\w*, \w stay\w* now thine \w hand\w*. And the \w angel\w* of the \nd \+w LORD\+w*\nd* \w stood\w* by the \w threshingfloor\w* of \w Ornan\w* the \w Jebusite\w*.\f + \fr 21.15 \ft Ornan: also called, Araunah\f*  
+\v 16 And \w David\w* lifted \w up\w* his \w eyes\w*, and \w saw\w* the \w angel\w* of the \nd \+w LORD\+w*\nd* \w stand\w* between the \w earth\w* and the \w heaven\w*, having a \w drawn\w* \w sword\w* in his \w hand\w* stretched \w out\w* over \w Jerusalem\w*. Then \w David\w* and the \w elders\w* \add of Israel, who were\add* \w clothed\w* in \w sackcloth\w*, \w fell\w* upon their \w faces\w*.  
+\v 17 And \w David\w* \w said\w* unto \w God\w*, \add Is it\add* not I \add that\add* \w commanded\w* the \w people\w* to be \w numbered\w*? even I it is that have \w sinned\w* and done \w evil\w* \w indeed\w*; but \add as for\add* these \w sheep\w*, what have they \w done\w*? let thine \w hand\w*, I pray thee, O \nd \+w LORD\+w*\nd* my \w God\w*, be on me, and on my \w father’s\w* \w house\w*; but not on thy \w people\w*, that they should be \w plagued\w*.   
+\p
+\v 18 ¶ Then the \w angel\w* of the \nd \+w LORD\+w*\nd* \w commanded\w* \w Gad\w* to \w say\w* to \w David\w*, that \w David\w* should go \w up\w*, and set \w up\w* an \w altar\w* unto the \nd \+w LORD\+w*\nd* in the \w threshingfloor\w* of \w Ornan\w* the \w Jebusite\w*.  
+\v 19 And \w David\w* went \w up\w* at the \w saying\w* of \w Gad\w*, which he \w spake\w* in the \w name\w* of the \nd \+w LORD\+w*\nd*.  
+\v 20 And \w Ornan\w* turned \w back\w*, and \w saw\w* the \w angel\w*; and his \w four\w* \w sons\w* with him \w hid\w* themselves. Now \w Ornan\w* was \w threshing\w* \w wheat\w*.\f + \fr 21.20 \ft And Ornan…: or, When Ornan turned back and saw the angel, then he and his four sons with him hid themselves\f*  
+\v 21 And as \w David\w* \w came\w* to \w Ornan\w*, \w Ornan\w* \w looked\w* and \w saw\w* \w David\w*, and went \w out\w* of the \w threshingfloor\w*, and \w bowed\w* himself to \w David\w* with \add his\add* \w face\w* to the \w ground\w*.  
+\v 22 Then \w David\w* \w said\w* to \w Ornan\w*, \w Grant\w* me the \w place\w* of \add this\add* \w threshingfloor\w*, that I may \w build\w* an \w altar\w* therein unto the \nd \+w LORD\+w*\nd*: thou shalt \w grant\w* it me for the \w full\w* \w price\w*: that the \w plague\w* may be \w stayed\w* from the \w people\w*.\f + \fr 21.22 \ft Grant: Heb. Give\f*  
+\v 23 And \w Ornan\w* \w said\w* unto \w David\w*, \w Take\w* \add it\add* to thee, and let my \w lord\w* the \w king\w* \w do\w* \add that which is\add* \w good\w* in his \w eyes\w*: \w lo\w*, I \w give\w* \add thee\add* the \w oxen\w* \add also\add* for burnt \w offerings\w*, and the threshing \w instruments\w* for \w wood\w*, and the \w wheat\w* for the meat \w offering\w*; I \w give\w* it all.  
+\v 24 And \w king\w* \w David\w* \w said\w* to \w Ornan\w*, Nay; but I will \w verily\w* \w buy\w* it for the \w full\w* \w price\w*: for I will not \w take\w* \add that\add* which \add is\add* thine for the \nd \+w LORD\+w*\nd*, nor \w offer\w* burnt \w offerings\w* without \w cost\w*.  
+\v 25 So \w David\w* \w gave\w* to \w Ornan\w* for the \w place\w* \w six\w* \w hundred\w* \w shekels\w* of \w gold\w* by \w weight\w*.  
+\v 26 And \w David\w* \w built\w* there an \w altar\w* unto the \nd \+w LORD\+w*\nd*, and \w offered\w* burnt \w offerings\w* and peace \w offerings\w*, and \w called\w* upon the \nd \+w LORD\+w*\nd*; and he \w answered\w* him from \w heaven\w* by \w fire\w* upon the \w altar\w* of burnt \w offering\w*.  
+\v 27 And the \nd \+w LORD\+w*\nd* \w commanded\w* the \w angel\w*; and he put \w up\w* his \w sword\w* \w again\w* into the \w sheath\w* thereof.   
+\p
+\v 28 ¶ At that \w time\w* when \w David\w* \w saw\w* that the \nd \+w LORD\+w*\nd* had \w answered\w* him in the \w threshingfloor\w* of \w Ornan\w* the \w Jebusite\w*, then he \w sacrificed\w* there.  
+\v 29 For the \w tabernacle\w* of the \nd \+w LORD\+w*\nd*, which \w Moses\w* \w made\w* in the \w wilderness\w*, and the \w altar\w* of the burnt \w offering\w*, \add were\add* at that \w season\w* in the high \w place\w* at \w Gibeon\w*.  
+\v 30 But \w David\w* \w could\w* not \w go\w* \w before\w* it to \w enquire\w* of \w God\w*: for he was \w afraid\w* \w because\w* of the \w sword\w* of the \w angel\w* of the \nd \+w LORD\+w*\nd*.   
+\c 22  
+\p
+\v 1 Then \w David\w* \w said\w*, This \add is\add* the \w house\w* of the \nd \+w LORD\+w*\nd* \w God\w*, and this \add is\add* the \w altar\w* of the burnt \w offering\w* for \w Israel\w*.  
+\v 2 And \w David\w* \w commanded\w* to gather \w together\w* the \w strangers\w* that \add were\add* in the \w land\w* of \w Israel\w*; and he \w set\w* \w masons\w* to \w hew\w* \w wrought\w* \w stones\w* to \w build\w* the \w house\w* of \w God\w*.  
+\v 3 And \w David\w* \w prepared\w* \w iron\w* in \w abundance\w* for the \w nails\w* for the \w doors\w* of the \w gates\w*, and for the \w joinings\w*; and \w brass\w* in \w abundance\w* without \w weight\w*;  
+\v 4 Also \w cedar\w* \w trees\w* in \w abundance\w*: for the \w Zidonians\w* and they of \w Tyre\w* \w brought\w* \w much\w* \w cedar\w* \w wood\w* to \w David\w*.  
+\v 5 And \w David\w* \w said\w*, \w Solomon\w* my \w son\w* \add is\add* \w young\w* and \w tender\w*, and the \w house\w* \add that is\add* to be \w builded\w* for the \nd \+w LORD\+w*\nd* \add must be\add* \w exceeding\w* \w magnifical\w*, of \w fame\w* and of \w glory\w* throughout all \w countries\w*: I will \add therefore\add* now make \w preparation\w* for it. So \w David\w* \w prepared\w* \w abundantly\w* \w before\w* his \w death\w*.   
+\p
+\v 6 ¶ Then he \w called\w* for \w Solomon\w* his \w son\w*, and \w charged\w* him to \w build\w* an \w house\w* for the \nd \+w LORD\+w*\nd* \w God\w* of \w Israel\w*.  
+\v 7 And \w David\w* \w said\w* to \w Solomon\w*, My \w son\w*, as for me, it was in my \w mind\w* to \w build\w* an \w house\w* unto the \w name\w* of the \nd \+w LORD\+w*\nd* my \w God\w*:  
+\v 8 But the \w word\w* of the \nd \+w LORD\+w*\nd* came to me, \w saying\w*, Thou hast \w shed\w* \w blood\w* \w abundantly\w*, and hast \w made\w* \w great\w* \w wars\w*: thou shalt not \w build\w* an \w house\w* unto my \w name\w*, because thou hast \w shed\w* \w much\w* \w blood\w* upon the \w earth\w* in my \w sight\w*.  
+\v 9 Behold, a \w son\w* shall be \w born\w* to thee, who shall be a \w man\w* of \w rest\w*; and I will give him \w rest\w* from all his \w enemies\w* round \w about\w*: for his \w name\w* shall be \w Solomon\w*, and I will \w give\w* \w peace\w* and \w quietness\w* unto \w Israel\w* in his \w days\w*.\f + \fr 22.9 \ft Solomon: that is, Peaceable\f*  
+\v 10 He shall \w build\w* an \w house\w* for my \w name\w*; and he shall be my \w son\w*, and I \add will be\add* his \w father\w*; and I will \w establish\w* the \w throne\w* of his \w kingdom\w* over \w Israel\w* \w for\w* \w ever\w*.  
+\v 11 Now, my \w son\w*, the \nd \+w LORD\+w*\nd* be with thee; and \w prosper\w* thou, and \w build\w* the \w house\w* of the \nd \+w LORD\+w*\nd* thy \w God\w*, as he hath \w said\w* of thee.  
+\v 12 Only the \nd \+w LORD\+w*\nd* \w give\w* thee \w wisdom\w* and \w understanding\w*, and give thee \w charge\w* concerning \w Israel\w*, that thou mayest \w keep\w* the \w law\w* of the \nd \+w LORD\+w*\nd* thy \w God\w*.  
+\v 13 Then shalt thou \w prosper\w*, if thou takest \w heed\w* to \w fulfil\w* the \w statutes\w* and \w judgments\w* which the \nd \+w LORD\+w*\nd* \w charged\w* \w Moses\w* with concerning \w Israel\w*: be \w strong\w*, and of good \w courage\w*; \w dread\w* not, nor be \w dismayed\w*.  
+\v 14 Now, behold, in my \w trouble\w* I have \w prepared\w* for the \w house\w* of the \nd \+w LORD\+w*\nd* an \w hundred\w* \w thousand\w* \w talents\w* of \w gold\w*, and a \w thousand\w* \w thousand\w* \w talents\w* of \w silver\w*; and of \w brass\w* and \w iron\w* without \w weight\w*; for it is in \w abundance\w*: \w timber\w* also and \w stone\w* have I \w prepared\w*; and thou mayest \w add\w* thereto.\f + \fr 22.14 \ft trouble: or, poverty\f*  
+\v 15 Moreover \add there are\add* \w workmen\w* with thee in \w abundance\w*, \w hewers\w* and \w workers\w* of \w stone\w* and \w timber\w*, and all manner of cunning \w men\w* for every manner of \w work\w*.\f + \fr 22.15 \ft workers…: that is, masons and carpenters\f*  
+\v 16 Of the \w gold\w*, the \w silver\w*, and the \w brass\w*, and the \w iron\w*, \add there is\add* no \w number\w*. \w Arise\w* \add therefore\add*, and be \w doing\w*, and the \nd \+w LORD\+w*\nd* be with thee.   
+\p
+\v 17 ¶ \w David\w* also \w commanded\w* all the \w princes\w* of \w Israel\w* to \w help\w* \w Solomon\w* his \w son\w*, \add saying\add*,  
+\v 18 \add Is\add* not the \nd \+w LORD\+w*\nd* your \w God\w* with you? and hath he \add not\add* given you \w rest\w* on every \w side\w*? for he hath \w given\w* the \w inhabitants\w* of the \w land\w* into mine \w hand\w*; and the \w land\w* is \w subdued\w* \w before\w* the \nd \+w LORD\+w*\nd*, and \w before\w* his \w people\w*.  
+\v 19 Now \w set\w* your \w heart\w* and your \w soul\w* to \w seek\w* the \nd \+w LORD\+w*\nd* your \w God\w*; \w arise\w* therefore, and \w build\w* ye the \w sanctuary\w* of the \nd \+w LORD\+w*\nd* \w God\w*, to \w bring\w* the \w ark\w* of the \w covenant\w* of the \nd \+w LORD\+w*\nd*, and the \w holy\w* \w vessels\w* of \w God\w*, into the \w house\w* that is to be \w built\w* to the \w name\w* of the \nd \+w LORD\+w*\nd*.   
+\c 23  
+\p
+\v 1 So when \w David\w* was \w old\w* and \w full\w* of \w days\w*, he made \w Solomon\w* his \w son\w* \w king\w* over \w Israel\w*.   
+\p
+\v 2 ¶ And he gathered \w together\w* all the \w princes\w* of \w Israel\w*, with the \w priests\w* and the \w Levites\w*.  
+\v 3 Now the \w Levites\w* were \w numbered\w* from the \w age\w* of \w thirty\w* \w years\w* and \w upward\w*: and their \w number\w* by their \w polls\w*, man by \w man\w*, was \w thirty\w* and \w eight\w* \w thousand\w*.  
+\v 4 Of \w which\w*, \w twenty\w* and \w four\w* \w thousand\w* \add were\add* to set \w forward\w* the \w work\w* of the \w house\w* of the \nd \+w LORD\+w*\nd*; and \w six\w* \w thousand\w* \add were\add* \w officers\w* and \w judges\w*:\f + \fr 23.4 \ft set…: or, oversee\f*  
+\v 5 Moreover \w four\w* \w thousand\w* \add were\add* \w porters\w*; and \w four\w* \w thousand\w* \w praised\w* the \nd \+w LORD\+w*\nd* with the \w instruments\w* which I \w made\w*, \add said David\add*, to \w praise\w* \add therewith\add*.  
+\v 6 And \w David\w* \w divided\w* them into \w courses\w* among the \w sons\w* of \w Levi\w*, \add namely\add*, \w Gershon\w*, \w Kohath\w*, and \w Merari\w*.\f + \fr 23.6 \ft courses: Heb. divisions\f*   
+\p
+\v 7 ¶ Of the \w Gershonites\w* \add were\add*, \w Laadan\w*, and \w Shimei\w*.\f + \fr 23.7 \ft Laadan: or, Libni\f*  
+\v 8 The \w sons\w* of \w Laadan\w*; the \w chief\w* \add was\add* \w Jehiel\w*, and \w Zetham\w*, and \w Joel\w*, \w three\w*.  
+\v 9 The \w sons\w* of \w Shimei\w*; \w Shelomith\w*, and \w Haziel\w*, and \w Haran\w*, \w three\w*. These \add were\add* the \w chief\w* of the \w fathers\w* of \w Laadan\w*.  
+\v 10 And the \w sons\w* of \w Shimei\w* \add were\add*, \w Jahath\w*, \w Zina\w*, and \w Jeush\w*, and \w Beriah\w*. These \w four\w* \add were\add* the \w sons\w* of \w Shimei\w*.\f + \fr 23.10 \ft Zina: or, Zizah\f*  
+\v 11 And \w Jahath\w* was the \w chief\w*, and \w Zizah\w* the \w second\w*: but \w Jeush\w* and \w Beriah\w* had not \w many\w* \w sons\w*; therefore they were in \w one\w* \w reckoning\w*, according to \add their\add* \w father’s\w* \w house\w*.\f + \fr 23.11 \ft had…: Heb. did not multiply sons\f*   
+\p
+\v 12 ¶ The \w sons\w* of \w Kohath\w*; \w Amram\w*, \w Izhar\w*, \w Hebron\w*, and \w Uzziel\w*, \w four\w*.  
+\v 13 The \w sons\w* of \w Amram\w*; \w Aaron\w* and \w Moses\w*: and \w Aaron\w* was \w separated\w*, that he should \w sanctify\w* the \w most\w* holy \w things\w*, he and his \w sons\w* \w for\w* \w ever\w*, to burn \w incense\w* \w before\w* the \nd \+w LORD\+w*\nd*, to \w minister\w* unto him, and to \w bless\w* in his \w name\w* \w for\w* \w ever\w*.  
+\v 14 Now \add concerning\add* \w Moses\w* the \w man\w* of \w God\w*, his \w sons\w* were \w named\w* of the \w tribe\w* of \w Levi\w*.  
+\v 15 The \w sons\w* of \w Moses\w* \add were\add*, \w Gershom\w*, and \w Eliezer\w*.  
+\v 16 Of the \w sons\w* of \w Gershom\w*, \w Shebuel\w* \add was\add* the \w chief\w*.\f + \fr 23.16 \ft Shebuel: also called, Shubael\f*  
+\v 17 And the \w sons\w* of \w Eliezer\w* \add were\add*, \w Rehabiah\w* the \w chief\w*. And \w Eliezer\w* had none \w other\w* \w sons\w*; but the \w sons\w* of \w Rehabiah\w* were \w very\w* \w many\w*.\f + \fr 23.17 \ft the chief: or, the first\f*\f + \fr 23.17 \ft very many: Heb. highly multiplied\f*  
+\v 18 Of the \w sons\w* of \w Izhar\w*; \w Shelomith\w* the \w chief\w*.\f + \fr 23.18 \ft Shelomith: also called, Shelomoth\f*  
+\v 19 Of the \w sons\w* of \w Hebron\w*; \w Jeriah\w* the \w first\w*, \w Amariah\w* the \w second\w*, \w Jahaziel\w* the \w third\w*, and \w Jekameam\w* the \w fourth\w*.  
+\v 20 Of the \w sons\w* of \w Uzziel\w*; \w Michah\w* the \w first\w*, and \w Jesiah\w* the \w second\w*.   
+\p
+\v 21 ¶ The \w sons\w* of \w Merari\w*; \w Mahli\w*, and \w Mushi\w*. The \w sons\w* of \w Mahli\w*; \w Eleazar\w*, and \w Kish\w*.  
+\v 22 And \w Eleazar\w* \w died\w*, and had no \w sons\w*, but \w daughters\w*: and their \w brethren\w* the \w sons\w* of \w Kish\w* \w took\w* them.\f + \fr 23.22 \ft brethren: or, kinsmen\f*  
+\v 23 The \w sons\w* of \w Mushi\w*; \w Mahli\w*, and \w Eder\w*, and \w Jeremoth\w*, \w three\w*.   
+\p
+\v 24 ¶ These \add were\add* the \w sons\w* of \w Levi\w* after the \w house\w* of their \w fathers\w*; \add even\add* the \w chief\w* of the \w fathers\w*, as they were \w counted\w* by \w number\w* of \w names\w* by their \w polls\w*, that \w did\w* the \w work\w* for the \w service\w* of the \w house\w* of the \nd \+w LORD\+w*\nd*, from the \w age\w* of \w twenty\w* \w years\w* and \w upward\w*.  
+\v 25 For \w David\w* \w said\w*, The \nd \+w LORD\+w*\nd* \w God\w* of \w Israel\w* hath given \w rest\w* unto his \w people\w*, that they may \w dwell\w* in \w Jerusalem\w* for \w ever\w*:\f + \fr 23.25 \ft that…: or, and he dwelleth in Jerusalem, etc\f*  
+\v 26 And also unto the \w Levites\w*; they shall no \add more\add* \w carry\w* the \w tabernacle\w*, nor any \w vessels\w* of it for the \w service\w* thereof.  
+\v 27 For by the \w last\w* \w words\w* of \w David\w* the \w Levites\w* \add were\add* \w numbered\w* from \w twenty\w* \w years\w* \w old\w* and \w above\w*:\f + \fr 23.27 \ft numbered: Heb. number\f*  
+\v 28 Because their \w office\w* \add was\add* to \w wait\w* on the \w sons\w* of \w Aaron\w* for the \w service\w* of the \w house\w* of the \nd \+w LORD\+w*\nd*, in the \w courts\w*, and in the \w chambers\w*, and in the \w purifying\w* of all holy \w things\w*, and the \w work\w* of the \w service\w* of the \w house\w* of \w God\w*;\f + \fr 23.28 \ft their…: Heb. their station was at the hand of the sons of Aaron\f*  
+\v 29 Both for the \w shewbread\w*, and for the fine \w flour\w* for meat \w offering\w*, and for the \w unleavened\w* \w cakes\w*, and for \add that which is baked in\add* the \w pan\w*, and for that which is \w fried\w*, and for all manner of \w measure\w* and \w size\w*;\f + \fr 23.29 \ft pan: or, flat plate\f*  
+\v 30 And to \w stand\w* every \w morning\w* to \w thank\w* and \w praise\w* the \nd \+w LORD\+w*\nd*, and likewise at \w even\w*;  
+\v 31 And to \w offer\w* all burnt \w sacrifices\w* unto the \nd \+w LORD\+w*\nd* in the \w sabbaths\w*, in the new \w moons\w*, and on the set \w feasts\w*, by \w number\w*, according to the \w order\w* commanded unto them, \w continually\w* \w before\w* the \nd \+w LORD\+w*\nd*:  
+\v 32 And that they should \w keep\w* the \w charge\w* of the \w tabernacle\w* of the \w congregation\w*, and the \w charge\w* of the \w holy\w* \add place\add*, and the \w charge\w* of the \w sons\w* of \w Aaron\w* their \w brethren\w*, in the \w service\w* of the \w house\w* of the \nd \+w LORD\+w*\nd*.   
+\c 24  
+\p
+\v 1 Now \add these are\add* the \w divisions\w* of the \w sons\w* of \w Aaron\w*. The \w sons\w* of \w Aaron\w*; \w Nadab\w*, and \w Abihu\w*, \w Eleazar\w*, and \w Ithamar\w*.  
+\v 2 But \w Nadab\w* and \w Abihu\w* \w died\w* \w before\w* their \w father\w*, and had no \w children\w*: therefore \w Eleazar\w* and \w Ithamar\w* executed the \w priest’s office\w*.  
+\v 3 And \w David\w* \w distributed\w* them, both \w Zadok\w* of the \w sons\w* of \w Eleazar\w*, and \w Ahimelech\w* of the \w sons\w* of \w Ithamar\w*, according to their \w offices\w* in their \w service\w*.  
+\v 4 And there were \w more\w* \w chief\w* \w men\w* \w found\w* of the \w sons\w* of \w Eleazar\w* than of the \w sons\w* of \w Ithamar\w*; and \add thus\add* were they \w divided\w*. Among the \w sons\w* of \w Eleazar\w* \add there were\add* \w sixteen\w* chief \w men\w* of the \w house\w* of \add their\add* \w fathers\w*, and \w eight\w* among the \w sons\w* of \w Ithamar\w* according to the \w house\w* of their \w fathers\w*.  
+\v 5 Thus were they \w divided\w* by \w lot\w*, one \w sort\w* with \w another\w*; for the \w governors\w* of the \w sanctuary\w*, and \w governors\w* \add of the house\add* of \w God\w*, were of the \w sons\w* of \w Eleazar\w*, and of the \w sons\w* of \w Ithamar\w*.  
+\v 6 And \w Shemaiah\w* the \w son\w* of \w Nethaneel\w* the \w scribe\w*, \add one\add* of the \w Levites\w*, \w wrote\w* them \w before\w* the \w king\w*, and the \w princes\w*, and \w Zadok\w* the \w priest\w*, and \w Ahimelech\w* the \w son\w* of \w Abiathar\w*, and \add before\add* the \w chief\w* of the \w fathers\w* of the \w priests\w* and \w Levites\w*: \w one\w* \w principal\w* \w household\w* being \w taken\w* for \w Eleazar\w*, and \add one\add* \w taken\w* for \w Ithamar\w*.\f + \fr 24.6 \ft principal…: Heb. house of the father\f*  
+\v 7 Now the \w first\w* \w lot\w* came \w forth\w* to \w Jehoiarib\w*, the \w second\w* to \w Jedaiah\w*,  
+\v 8 The \w third\w* to \w Harim\w*, the \w fourth\w* to \w Seorim\w*,  
+\v 9 The \w fifth\w* to \w Malchijah\w*, the \w sixth\w* to \w Mijamin\w*,  
+\v 10 The \w seventh\w* to \w Hakkoz\w*, the \w eighth\w* to \w Abijah\w*,  
+\v 11 The \w ninth\w* to \w Jeshua\w*, the \w tenth\w* to \w Shecaniah\w*,  
+\v 12 The \w eleventh\w* to \w Eliashib\w*, the \w twelfth\w* to \w Jakim\w*,  
+\v 13 The \w thirteenth\w* to \w Huppah\w*, the \w fourteenth\w* to \w Jeshebeab\w*,  
+\v 14 The \w fifteenth\w* to \w Bilgah\w*, the \w sixteenth\w* to \w Immer\w*,  
+\v 15 The \w seventeenth\w* to \w Hezir\w*, the \w eighteenth\w* to \w Aphses\w*,  
+\v 16 The \w nineteenth\w* to \w Pethahiah\w*, the \w twentieth\w* to \w Jehezekel\w*,  
+\v 17 The \w one\w* and \w twentieth\w* to \w Jachin\w*, the \w two\w* and \w twentieth\w* to \w Gamul\w*,  
+\v 18 The \w three\w* and \w twentieth\w* to \w Delaiah\w*, the \w four\w* and \w twentieth\w* to \w Maaziah\w*.  
+\v 19 These \add were\add* the \w orderings\w* of them in their \w service\w* to \w come\w* into the \w house\w* of the \nd \+w LORD\+w*\nd*, according to their \w manner\w*, \w under\w* \w Aaron\w* their \w father\w*, as the \nd \+w LORD\+w*\nd* \w God\w* of \w Israel\w* had \w commanded\w* him.   
+\p
+\v 20 ¶ And the \w rest\w* of the \w sons\w* of \w Levi\w* \add were these:\add* Of the \w sons\w* of \w Amram\w*; \w Shubael\w*: of the \w sons\w* of \w Shubael\w*; \w Jehdeiah\w*.\f + \fr 24.20 \ft Shubael: also called, Shebuel\f*  
+\v 21 Concerning \w Rehabiah\w*: of the \w sons\w* of \w Rehabiah\w*, the \w first\w* \add was\add* \w Isshiah\w*.  
+\v 22 Of the \w Izharites\w*; \w Shelomoth\w*: of the \w sons\w* of \w Shelomoth\w*; \w Jahath\w*.\f + \fr 24.22 \ft Shelomoth: also called, Shelomith\f*  
+\v 23 And the \w sons\w* \add of Hebron;\add* \w Jeriah\w* \add the first\add*, \w Amariah\w* the \w second\w*, \w Jahaziel\w* the \w third\w*, \w Jekameam\w* the \w fourth\w*.  
+\v 24 \add Of\add* the \w sons\w* of \w Uzziel\w*; \w Michah\w*: of the \w sons\w* of \w Michah\w*; \w Shamir\w*.  
+\v 25 The \w brother\w* of \w Michah\w* \add was\add* \w Isshiah\w*: of the \w sons\w* of \w Isshiah\w*; \w Zechariah\w*.  
+\v 26 The \w sons\w* of \w Merari\w* \add were\add* \w Mahli\w* and \w Mushi\w*: the \w sons\w* of \w Jaaziah\w*; \w Beno\w*.   
+\p
+\v 27 ¶ The \w sons\w* of \w Merari\w* by \w Jaaziah\w*; \w Beno\w*, and \w Shoham\w*, and \w Zaccur\w*, and \w Ibri\w*.  
+\v 28 Of \w Mahli\w* \add came\add* \w Eleazar\w*, who had no \w sons\w*.  
+\v 29 Concerning \w Kish\w*: the \w son\w* of \w Kish\w* \add was\add* \w Jerahmeel\w*.  
+\v 30 The \w sons\w* also of \w Mushi\w*; \w Mahli\w*, and \w Eder\w*, and \w Jerimoth\w*. These \add were\add* the \w sons\w* of the \w Levites\w* after the \w house\w* of their \w fathers\w*.  
+\v 31 These likewise \w cast\w* \w lots\w* over \w against\w* their \w brethren\w* the \w sons\w* of \w Aaron\w* in the \w presence\w* of \w David\w* the \w king\w*, and \w Zadok\w*, and \w Ahimelech\w*, and the \w chief\w* of the \w fathers\w* of the \w priests\w* and \w Levites\w*, even the \w principal\w* \w fathers\w* over \w against\w* their \w younger\w* \w brethren\w*.   
+\c 25  
+\p
+\v 1 Moreover \w David\w* and the \w captains\w* of the \w host\w* \w separated\w* to the \w service\w* of the \w sons\w* of \w Asaph\w*, and of \w Heman\w*, and of \w Jeduthun\w*, who should \w prophesy\w* with \w harps\w*, with \w psalteries\w*, and with \w cymbals\w*: and the \w number\w* of the \w workmen\w* according to their \w service\w* was:  
+\v 2 Of the \w sons\w* of \w Asaph\w*; \w Zaccur\w*, and \w Joseph\w*, and \w Nethaniah\w*, and \w Asarelah\w*, the \w sons\w* of \w Asaph\w* under the \w hands\w* of \w Asaph\w*, which \w prophesied\w* according to the \w order\w* of the \w king\w*.\f + \fr 25.2 \ft Asarelah: otherwise called Jesharelah\f*\f + \fr 25.2 \ft according…: Heb. by the hands of the king\f*  
+\v 3 Of \w Jeduthun\w*: the \w sons\w* of \w Jeduthun\w*; \w Gedaliah\w*, and \w Zeri\w*, and \w Jeshaiah\w*, \w Hashabiah\w*, and \w Mattithiah\w*, \w six\w*, under the \w hands\w* of their \w father\w* \w Jeduthun\w*, who \w prophesied\w* with a \w harp\w*, to give \w thanks\w* and to \w praise\w* the \nd \+w LORD\+w*\nd*.\f + \fr 25.3 \ft Zeri: or, Izri\f*  
+\v 4 Of \w Heman\w*: the \w sons\w* of \w Heman\w*; \w Bukkiah\w*, \w Mattaniah\w*, \w Uzziel\w*, \w Shebuel\w*, and \w Jerimoth\w*, \w Hananiah\w*, \w Hanani\w*, \w Eliathah\w*, \w Giddalti\w*, and \w Romamti-ezer\w*, \w Joshbekashah\w*, \w Mallothi\w*, \w Hothir\w*, \add and\add* \w Mahazioth\w*:\f + \fr 25.4 \ft Uzziel: also called, Azareel\f*\f + \fr 25.4 \ft Shebuel: also called, Shubael\f*  
+\v 5 All these \add were\add* the \w sons\w* of \w Heman\w* the \w king’s\w* \w seer\w* in the \w words\w* of \w God\w*, to lift \w up\w* the \w horn\w*. And \w God\w* \w gave\w* to \w Heman\w* \w fourteen\w* \w sons\w* and \w three\w* \w daughters\w*.\f + \fr 25.5 \ft words: or, matters\f*  
+\v 6 All these \add were\add* under the \w hands\w* of their \w father\w* for \w song\w* \add in\add* the \w house\w* of the \nd \+w LORD\+w*\nd*, with \w cymbals\w*, \w psalteries\w*, and \w harps\w*, for the \w service\w* of the \w house\w* of \w God\w*, according to the \w king’s\w* \w order\w* to \w Asaph\w*, \w Jeduthun\w*, and \w Heman\w*.\f + \fr 25.6 \ft according…: Heb. by the hands of the king\f*  
+\v 7 So the \w number\w* of them, with their \w brethren\w* that were \w instructed\w* in the \w songs\w* of the \nd \+w LORD\+w*\nd*, \add even\add* all that were \w cunning\w*, was two \w hundred\w* \w fourscore\w* and \w eight\w*.   
+\p
+\v 8 ¶ And they \w cast\w* \w lots\w*, \w ward\w* \w against\w* \add ward\add*, as well the \w small\w* as the \w great\w*, the \w teacher\w* as the \w scholar\w*.  
+\v 9 Now the \w first\w* \w lot\w* came \w forth\w* for \w Asaph\w* to \w Joseph\w*: the \w second\w* to \w Gedaliah\w*, who with his \w brethren\w* and \w sons\w* \add were\add* \w twelve\w*:  
+\v 10 The \w third\w* to \w Zaccur\w*, \add he\add*, his \w sons\w*, and his \w brethren\w*, \add were\add* \w twelve\w*:  
+\v 11 The \w fourth\w* to \w Izri\w*, \add he\add*, his \w sons\w*, and his \w brethren\w*, \add were\add* \w twelve\w*:  
+\v 12 The \w fifth\w* to \w Nethaniah\w*, \add he\add*, his \w sons\w*, and his \w brethren\w*, \add were\add* \w twelve\w*:  
+\v 13 The \w sixth\w* to \w Bukkiah\w*, \add he\add*, his \w sons\w*, and his \w brethren\w*, \add were\add* \w twelve\w*:  
+\v 14 The \w seventh\w* to \w Jesharelah\w*, \add he\add*, his \w sons\w*, and his \w brethren\w*, \add were\add* \w twelve\w*:  
+\v 15 The \w eighth\w* to \w Jeshaiah\w*, \add he\add*, his \w sons\w*, and his \w brethren\w*, \add were\add* \w twelve\w*:  
+\v 16 The \w ninth\w* to \w Mattaniah\w*, \add he\add*, his \w sons\w*, and his \w brethren\w*, \add were\add* \w twelve\w*:  
+\v 17 The \w tenth\w* to \w Shimei\w*, \add he\add*, his \w sons\w*, and his \w brethren\w*, \add were\add* \w twelve\w*:  
+\v 18 The \w eleventh\w* to \w Azareel\w*, \add he\add*, his \w sons\w*, and his \w brethren\w*, \add were\add* \w twelve\w*:  
+\v 19 The \w twelfth\w* to \w Hashabiah\w*, \add he\add*, his \w sons\w*, and his \w brethren\w*, \add were\add* \w twelve\w*:  
+\v 20 The \w thirteenth\w* to \w Shubael\w*, \add he\add*, his \w sons\w*, and his \w brethren\w*, \add were\add* \w twelve\w*:  
+\v 21 The \w fourteenth\w* to \w Mattithiah\w*, \add he\add*, his \w sons\w*, and his \w brethren\w*, \add were\add* \w twelve\w*:  
+\v 22 The \w fifteenth\w* to \w Jeremoth\w*, \add he\add*, his \w sons\w*, and his \w brethren\w*, \add were\add* \w twelve\w*:  
+\v 23 The \w sixteenth\w* to \w Hananiah\w*, \add he\add*, his \w sons\w*, and his \w brethren\w*, \add were\add* \w twelve\w*:  
+\v 24 The \w seventeenth\w* to \w Joshbekashah\w*, \add he\add*, his \w sons\w*, and his \w brethren\w*, \add were\add* \w twelve\w*:  
+\v 25 The \w eighteenth\w* to \w Hanani\w*, \add he\add*, his \w sons\w*, and his \w brethren\w*, \add were\add* \w twelve\w*:  
+\v 26 The \w nineteenth\w* to \w Mallothi\w*, \add he\add*, his \w sons\w*, and his \w brethren\w*, \add were\add* \w twelve\w*:  
+\v 27 The \w twentieth\w* to \w Eliathah\w*, \add he\add*, his \w sons\w*, and his \w brethren\w*, \add were\add* \w twelve\w*:  
+\v 28 The \w one\w* and \w twentieth\w* to \w Hothir\w*, \add he\add*, his \w sons\w*, and his \w brethren\w*, \add were\add* \w twelve\w*:  
+\v 29 The \w two\w* and \w twentieth\w* to \w Giddalti\w*, \add he\add*, his \w sons\w*, and his \w brethren\w*, \add were\add* \w twelve\w*:  
+\v 30 The \w three\w* and \w twentieth\w* to \w Mahazioth\w*, \add he\add*, his \w sons\w*, and his \w brethren\w*, \add were\add* \w twelve\w*:  
+\v 31 The \w four\w* and \w twentieth\w* to \w Romamti-ezer\w*, \add he\add*, his \w sons\w*, and his \w brethren\w*, \add were\add* \w twelve\w*.   
+\c 26  
+\p
+\v 1 Concerning the \w divisions\w* of the \w porters\w*: Of the \w Korhites\w* \add was\add* \w Meshelemiah\w* the \w son\w* of \w Kore\w*, of the \w sons\w* of \w Asaph\w*.\f + \fr 26.1 \ft Meshelemiah: also called, Shelemiah\f*\f + \fr 26.1 \ft Asaph: also called, Ebiasaph\f*  
+\v 2 And the \w sons\w* of \w Meshelemiah\w* \add were\add*, \w Zechariah\w* the \w firstborn\w*, \w Jediael\w* the \w second\w*, \w Zebadiah\w* the \w third\w*, \w Jathniel\w* the \w fourth\w*,  
+\v 3 \w Elam\w* the \w fifth\w*, \w Jehohanan\w* the \w sixth\w*, \w Elioenai\w* the \w seventh\w*.  
+\v 4 Moreover the \w sons\w* of \w Obed-edom\w* \add were\add*, \w Shemaiah\w* the \w firstborn\w*, \w Jehozabad\w* the \w second\w*, \w Joah\w* the \w third\w*, and \w Sacar\w* the \w fourth\w*, and \w Nethaneel\w* the \w fifth\w*,  
+\v 5 \w Ammiel\w* the \w sixth\w*, \w Issachar\w* the \w seventh\w*, \w Peulthai\w* the \w eighth\w*: for \w God\w* \w blessed\w* him.\f + \fr 26.5 \ft him: that is, Obed-edom\f*  
+\v 6 Also unto \w Shemaiah\w* his \w son\w* were \w sons\w* \w born\w*, that \w ruled\w* throughout the \w house\w* of their \w father\w*: for they \add were\add* mighty \w men\w* of \w valour\w*.  
+\v 7 The \w sons\w* of \w Shemaiah\w*; \w Othni\w*, and \w Rephael\w*, and \w Obed\w*, \w Elzabad\w*, whose \w brethren\w* \add were\add* \w strong\w* \w men\w*, \w Elihu\w*, and \w Semachiah\w*.  
+\v 8 All these of the \w sons\w* of \w Obed-edom\w*: they and their \w sons\w* and their \w brethren\w*, \w able\w* \w men\w* for \w strength\w* for the \w service\w*, \add were\add* \w threescore\w* and \w two\w* of \w Obed-edom\w*.  
+\v 9 And \w Meshelemiah\w* had \w sons\w* and \w brethren\w*, \w strong\w* \w men\w*, \w eighteen\w*.  
+\v 10 Also \w Hosah\w*, of the \w children\w* of \w Merari\w*, had \w sons\w*; \w Simri\w* the \w chief\w*, (for \add though\add* he was not the \w firstborn\w*, yet his \w father\w* \w made\w* him the \w chief\w*;)  
+\v 11 \w Hilkiah\w* the \w second\w*, \w Tebaliah\w* the \w third\w*, \w Zechariah\w* the \w fourth\w*: all the \w sons\w* and \w brethren\w* of \w Hosah\w* \add were\add* \w thirteen\w*.  
+\v 12 Among these \add were\add* the \w divisions\w* of the \w porters\w*, \add even\add* among the \w chief\w* \w men\w*, \add having\add* \w wards\w* one \w against\w* \w another\w*, to \w minister\w* in the \w house\w* of the \nd \+w LORD\+w*\nd*.   
+\p
+\v 13 ¶ And they \w cast\w* \w lots\w*, as well the \w small\w* as the \w great\w*, according to the \w house\w* of their \w fathers\w*, for every \w gate\w*.\f + \fr 26.13 \ft as well…: or, as well for the small as for the great\f*  
+\v 14 And the \w lot\w* \w eastward\w* \w fell\w* to \w Shelemiah\w*. Then for \w Zechariah\w* his \w son\w*, a \w wise\w* \w counsellor\w*, they \w cast\w* \w lots\w*; and his \w lot\w* came \w out\w* \w northward\w*.\f + \fr 26.14 \ft Shelemiah: also called Meshelemiah\f*  
+\v 15 To \w Obed-edom\w* \w southward\w*; and to his \w sons\w* the \w house\w* of \w Asuppim\w*.\f + \fr 26.15 \ft Asuppim: Heb. gatherings\f*  
+\v 16 To \w Shuppim\w* and \w Hosah\w* \add the lot came forth\add* \w westward\w*, with the \w gate\w* \w Shallecheth\w*, by the \w causeway\w* of the going \w up\w*, \w ward\w* \w against\w* \w ward\w*.  
+\v 17 \w Eastward\w* \add were\add* \w six\w* \w Levites\w*, \w northward\w* \w four\w* a \w day\w*, \w southward\w* \w four\w* a \w day\w*, and toward \w Asuppim\w* \w two\w* \add and\add* \w two\w*.  
+\v 18 At \w Parbar\w* \w westward\w*, \w four\w* at the \w causeway\w*, \add and\add* \w two\w* at \w Parbar\w*.  
+\v 19 These \add are\add* the \w divisions\w* of the \w porters\w* among the \w sons\w* of \w Kore\w*, and among the \w sons\w* of \w Merari\w*.   
+\p
+\v 20 ¶ And of the \w Levites\w*, \w Ahijah\w* \add was\add* over the \w treasures\w* of the \w house\w* of \w God\w*, and over the \w treasures\w* of the dedicated \w things\w*.\f + \fr 26.20 \ft dedicated…: Heb. holy things\f*  
+\v 21 \add As concerning\add* the \w sons\w* of \w Laadan\w*; the \w sons\w* of the \w Gershonite\w* \w Laadan\w*, \w chief\w* \w fathers\w*, \add even\add* of \w Laadan\w* the \w Gershonite\w*, \add were\add* \w Jehieli\w*.\f + \fr 26.21 \ft Laadan: also called, Libni\f*\f + \fr 26.21 \ft Jehieli: also called, Jehiel\f*  
+\v 22 The \w sons\w* of \w Jehieli\w*; \w Zetham\w*, and \w Joel\w* his \w brother\w*, \add which were\add* over the \w treasures\w* of the \w house\w* of the \nd \+w LORD\+w*\nd*.  
+\v 23 Of the \w Amramites\w*, \add and\add* the \w Izharites\w*, the \w Hebronites\w*, \add and\add* the \w Uzzielites\w*:  
+\v 24 And \w Shebuel\w* the \w son\w* of \w Gershom\w*, the \w son\w* of \w Moses\w*, \add was\add* \w ruler\w* of the \w treasures\w*.  
+\v 25 And his \w brethren\w* by \w Eliezer\w*; \w Rehabiah\w* his \w son\w*, and \w Jeshaiah\w* his \w son\w*, and \w Joram\w* his \w son\w*, and \w Zichri\w* his \w son\w*, and \w Shelomith\w* his \w son\w*.  
+\v 26 Which \w Shelomith\w* and his \w brethren\w* \add were\add* over all the \w treasures\w* of the dedicated \w things\w*, which \w David\w* the \w king\w*, and the \w chief\w* \w fathers\w*, the \w captains\w* over \w thousands\w* and \w hundreds\w*, and the \w captains\w* of the \w host\w*, had \w dedicated\w*.  
+\v 27 Out of the \w spoils\w* won in \w battles\w* did they \w dedicate\w* to \w maintain\w* the \w house\w* of the \nd \+w LORD\+w*\nd*.\f + \fr 26.27 \ft spoils…: Heb. battles and spoils\f*  
+\v 28 And all that \w Samuel\w* the \w seer\w*, and \w Saul\w* the \w son\w* of \w Kish\w*, and \w Abner\w* the \w son\w* of \w Ner\w*, and \w Joab\w* the \w son\w* of \w Zeruiah\w*, had \w dedicated\w*; \add and\add* whosoever had \w dedicated\w* \add any thing, it was\add* under the \w hand\w* of \w Shelomith\w*, and of his \w brethren\w*.   
+\p
+\v 29 ¶ Of the \w Izharites\w*, \w Chenaniah\w* and his \w sons\w* \add were\add* for the \w outward\w* \w business\w* over \w Israel\w*, for \w officers\w* and \w judges\w*.  
+\v 30 \add And\add* of the \w Hebronites\w*, \w Hashabiah\w* and his \w brethren\w*, \w men\w* of \w valour\w*, a \w thousand\w* and \w seven\w* \w hundred\w*, \add were\add* \w officers\w* among them of \w Israel\w* on this \w side\w* \w Jordan\w* \w westward\w* in all the \w business\w* of the \nd \+w LORD\+w*\nd*, and in the \w service\w* of the \w king\w*.\f + \fr 26.30 \ft officers…: Heb. over the charge\f*  
+\v 31 Among the \w Hebronites\w* \add was\add* \w Jerijah\w* the \w chief\w*, \add even\add* among the \w Hebronites\w*, according to the \w generations\w* of his \w fathers\w*. In the \w fortieth\w* \w year\w* of the \w reign\w* of \w David\w* they were \w sought\w* for, and there were \w found\w* among them mighty \w men\w* of \w valour\w* at \w Jazer\w* of \w Gilead\w*.  
+\v 32 And his \w brethren\w*, \w men\w* of \w valour\w*, \add were\add* two \w thousand\w* and \w seven\w* \w hundred\w* \w chief\w* \w fathers\w*, whom \w king\w* \w David\w* made \w rulers\w* over the \w Reubenites\w*, the \w Gadites\w*, and the \w half\w* \w tribe\w* of \w Manasseh\w*, for every \w matter\w* pertaining to \w God\w*, and \w affairs\w* of the \w king\w*.\f + \fr 26.32 \ft affairs: Heb. thing\f*   
+\c 27  
+\p
+\v 1 Now the \w children\w* of \w Israel\w* after their \w number\w*, \add to wit\add*, the \w chief\w* \w fathers\w* and \w captains\w* of \w thousands\w* and \w hundreds\w*, and their \w officers\w* that \w served\w* the \w king\w* in any \w matter\w* of the \w courses\w*, which came \w in\w* and went \w out\w* \w month\w* by \w month\w* throughout all the \w months\w* of the \w year\w*, of \w every\w* \w course\w* \add were\add* \w twenty\w* and \w four\w* \w thousand\w*.  
+\v 2 Over the \w first\w* \w course\w* for the \w first\w* \w month\w* \add was\add* \w Jashobeam\w* the \w son\w* of \w Zabdiel\w*: and in his \w course\w* \add were\add* \w twenty\w* and \w four\w* \w thousand\w*.  
+\v 3 Of the \w children\w* of \w Perez\w* \add was\add* the \w chief\w* of all the \w captains\w* of the \w host\w* for the \w first\w* \w month\w*.  
+\v 4 And over the \w course\w* of the \w second\w* \w month\w* \add was\add* \w Dodai\w* an \w Ahohite\w*, and of his \w course\w* \add was\add* \w Mikloth\w* also the \w ruler\w*: in his \w course\w* likewise \add were\add* \w twenty\w* and \w four\w* \w thousand\w*.\f + \fr 27.4 \ft Dodai: also called, Dodo\f*  
+\v 5 The \w third\w* \w captain\w* of the \w host\w* for the \w third\w* \w month\w* \add was\add* \w Benaiah\w* the \w son\w* of \w Jehoiada\w*, a \w chief\w* \w priest\w*: and in his \w course\w* \add were\add* \w twenty\w* and \w four\w* \w thousand\w*.\f + \fr 27.5 \ft chief…: or, principal officer\f*  
+\v 6 This \add is that\add* \w Benaiah\w*, \add who was\add* \w mighty\w* \add among\add* the \w thirty\w*, and above the \w thirty\w*: and in his \w course\w* \add was\add* \w Ammizabad\w* his \w son\w*.  
+\v 7 The \w fourth\w* \add captain\add* for the \w fourth\w* \w month\w* \add was\add* \w Asahel\w* the \w brother\w* of \w Joab\w*, and \w Zebadiah\w* his \w son\w* \w after\w* him: and in his \w course\w* \add were\add* \w twenty\w* and \w four\w* \w thousand\w*.  
+\v 8 The \w fifth\w* \w captain\w* for the \w fifth\w* \w month\w* \add was\add* \w Shamhuth\w* the \w Izrahite\w*: and in his \w course\w* \add were\add* \w twenty\w* and \w four\w* \w thousand\w*.  
+\v 9 The \w sixth\w* \add captain\add* for the \w sixth\w* \w month\w* \add was\add* \w Ira\w* the \w son\w* of \w Ikkesh\w* the \w Tekoite\w*: and in his \w course\w* \add were\add* \w twenty\w* and \w four\w* \w thousand\w*.  
+\v 10 The \w seventh\w* \add captain\add* for the \w seventh\w* \w month\w* \add was\add* \w Helez\w* the \w Pelonite\w*, of the \w children\w* of \w Ephraim\w*: and in his \w course\w* \add were\add* \w twenty\w* and \w four\w* \w thousand\w*.  
+\v 11 The \w eighth\w* \add captain\add* for the \w eighth\w* \w month\w* \add was\add* \w Sibbecai\w* the \w Hushathite\w*, of the \w Zarhites\w*: and in his \w course\w* \add were\add* \w twenty\w* and \w four\w* \w thousand\w*.  
+\v 12 The \w ninth\w* \add captain\add* for the \w ninth\w* \w month\w* \add was\add* \w Abi-ezer\w* the \w Anetothite\w*, of the \w Benjamites\w*: and in his \w course\w* \add were\add* \w twenty\w* and \w four\w* \w thousand\w*.  
+\v 13 The \w tenth\w* \add captain\add* for the \w tenth\w* \w month\w* \add was\add* \w Maharai\w* the \w Netophathite\w*, of the \w Zarhites\w*: and in his \w course\w* \add were\add* \w twenty\w* and \w four\w* \w thousand\w*.  
+\v 14 The \w eleventh\w* \add captain\add* for the \w eleventh\w* \w month\w* \add was\add* \w Benaiah\w* the \w Pirathonite\w*, of the \w children\w* of \w Ephraim\w*: and in his \w course\w* \add were\add* \w twenty\w* and \w four\w* \w thousand\w*.  
+\v 15 The \w twelfth\w* \add captain\add* for the \w twelfth\w* \w month\w* \add was\add* \w Heldai\w* the \w Netophathite\w*, of \w Othniel\w*: and in his \w course\w* \add were\add* \w twenty\w* and \w four\w* \w thousand\w*.\f + \fr 27.15 \ft Heldai: also called, Heled\f*   
+\p
+\v 16 ¶ Furthermore over the \w tribes\w* of \w Israel\w*: the \w ruler\w* of the \w Reubenites\w* \add was\add* \w Eliezer\w* the \w son\w* of \w Zichri\w*: of the \w Simeonites\w*, \w Shephatiah\w* the \w son\w* of \w Maachah\w*:  
+\v 17 Of the \w Levites\w*, \w Hashabiah\w* the \w son\w* of \w Kemuel\w*: of the \w Aaronites\w*, \w Zadok\w*:  
+\v 18 Of \w Judah\w*, \w Elihu\w*, \add one\add* of the \w brethren\w* of \w David\w*: of \w Issachar\w*, \w Omri\w* the \w son\w* of \w Michael\w*:\f + \fr 27.18 \ft Elihu: also called, Eliab\f*  
+\v 19 Of \w Zebulun\w*, \w Ishmaiah\w* the \w son\w* of \w Obadiah\w*: of \w Naphtali\w*, \w Jerimoth\w* the \w son\w* of \w Azriel\w*:  
+\v 20 Of the \w children\w* of \w Ephraim\w*, \w Hoshea\w* the \w son\w* of \w Azaziah\w*: of the \w half\w* \w tribe\w* of \w Manasseh\w*, \w Joel\w* the \w son\w* of \w Pedaiah\w*:  
+\v 21 Of the \w half\w* \add tribe\add* of \w Manasseh\w* in \w Gilead\w*, \w Iddo\w* the \w son\w* of \w Zechariah\w*: of \w Benjamin\w*, \w Jaasiel\w* the \w son\w* of \w Abner\w*:  
+\v 22 Of \w Dan\w*, \w Azareel\w* the \w son\w* of \w Jeroham\w*. These \add were\add* the \w princes\w* of the \w tribes\w* of \w Israel\w*.   
+\p
+\v 23 ¶ But \w David\w* \w took\w* not the \w number\w* of them from \w twenty\w* \w years\w* \w old\w* and \w under\w*: because the \nd \+w LORD\+w*\nd* had \w said\w* he would \w increase\w* \w Israel\w* like to the \w stars\w* of the \w heavens\w*.  
+\v 24 \w Joab\w* the \w son\w* of \w Zeruiah\w* \w began\w* to \w number\w*, but he \w finished\w* not, because there fell \w wrath\w* for \w it\w* against \w Israel\w*; neither was the \w number\w* \w put\w* in the \w account\w* of the \w chronicles\w* of \w king\w* \w David\w*.\f + \fr 27.24 \ft was: Heb. ascended\f*   
+\p
+\v 25 ¶ And over the \w king’s\w* \w treasures\w* \add was\add* \w Azmaveth\w* the \w son\w* of \w Adiel\w*: and over the \w storehouses\w* in the \w fields\w*, in the \w cities\w*, and in the \w villages\w*, and in the \w castles\w*, \add was\add* \w Jehonathan\w* the \w son\w* of \w Uzziah\w*:  
+\v 26 And over them that \w did\w* the \w work\w* of the \w field\w* for \w tillage\w* of the \w ground\w* \add was\add* \w Ezri\w* the \w son\w* of \w Chelub\w*:  
+\v 27 And over the \w vineyards\w* \add was\add* \w Shimei\w* the \w Ramathite\w*: over the increase of the \w vineyards\w* for the \w wine\w* \w cellars\w* \add was\add* \w Zabdi\w* the \w Shiphmite\w*:\f + \fr 27.27 \ft over the increase…: Heb. over that which was of the vineyards\f*  
+\v 28 And over the olive \w trees\w* and the sycomore \w trees\w* that \add were\add* in the low \w plains\w* \add was\add* \w Baal-hanan\w* the \w Gederite\w*: and over the \w cellars\w* of \w oil\w* \add was\add* \w Joash\w*:  
+\v 29 And over the \w herds\w* that \w fed\w* in \w Sharon\w* \add was\add* \w Shitrai\w* the \w Sharonite\w*: and over the \w herds\w* \add that were\add* in the \w valleys\w* \add was\add* \w Shaphat\w* the \w son\w* of \w Adlai\w*:  
+\v 30 Over the \w camels\w* also \add was\add* \w Obil\w* the \w Ishmaelite\w*: and over the \w asses\w* \add was\add* \w Jehdeiah\w* the \w Meronothite\w*:  
+\v 31 And over the \w flocks\w* \add was\add* \w Jaziz\w* the \w Hagerite\w*. All these \add were\add* the \w rulers\w* of the \w substance\w* which \add was\add* \w king\w* \w David’s\w*.  
+\v 32 Also \w Jonathan\w* \w David’s\w* \w uncle\w* was a \w counsellor\w*, a \w wise\w* \w man\w*, and a \w scribe\w*: and \w Jehiel\w* the \w son\w* of \w Hachmoni\w* \add was\add* with the \w king’s\w* \w sons\w*:\f + \fr 27.32 \ft scribe: or, secretary\f*\f + \fr 27.32 \ft son…: or, Hachmonite\f*  
+\v 33 And \w Ahithophel\w* \add was\add* the \w king’s\w* \w counsellor\w*: and \w Hushai\w* the \w Archite\w* \add was\add* the \w king’s\w* \w companion\w*:  
+\v 34 And \w after\w* \w Ahithophel\w* \add was\add* \w Jehoiada\w* the \w son\w* of \w Benaiah\w*, and \w Abiathar\w*: and the \w general\w* of the \w king’s\w* \w army\w* \add was\add* \w Joab\w*.   
+\c 28  
+\p
+\v 1 And \w David\w* \w assembled\w* all the \w princes\w* of \w Israel\w*, the \w princes\w* of the \w tribes\w*, and the \w captains\w* of the \w companies\w* that \w ministered\w* to the \w king\w* by \w course\w*, and the \w captains\w* over the \w thousands\w*, and \w captains\w* over the \w hundreds\w*, and the \w stewards\w* over all the \w substance\w* and \w possession\w* of the \w king\w*, and of his \w sons\w*, with the \w officers\w*, and with the mighty \w men\w*, and with all the valiant \w men\w*, unto \w Jerusalem\w*.\f + \fr 28.1 \ft possession: or, cattle\f*\f + \fr 28.1 \ft and of…: or, and his sons\f*\f + \fr 28.1 \ft officers: or, eunuchs\f*  
+\v 2 Then \w David\w* the \w king\w* stood \w up\w* upon his \w feet\w*, and \w said\w*, \w Hear\w* me, my \w brethren\w*, and my \w people\w*: \add As for me\add*, I \add had\add* in mine \w heart\w* to \w build\w* an \w house\w* of \w rest\w* for the \w ark\w* of the \w covenant\w* of the \nd \+w LORD\+w*\nd*, and for the \w footstool\w* of our \w God\w*, and had made \w ready\w* for the \w building\w*:  
+\v 3 But \w God\w* \w said\w* unto me, Thou shalt not \w build\w* an \w house\w* for my \w name\w*, because thou \add hast been\add* a \w man\w* of \w war\w*, and hast \w shed\w* \w blood\w*.\f + \fr 28.3 \ft blood: Heb. bloods\f*  
+\v 4 Howbeit the \nd \+w LORD\+w*\nd* \w God\w* of \w Israel\w* \w chose\w* me before all the \w house\w* of my \w father\w* to be \w king\w* over \w Israel\w* for \w ever\w*: for he hath \w chosen\w* \w Judah\w* \add to be\add* the \w ruler\w*; and of the \w house\w* of \w Judah\w*, the \w house\w* of my \w father\w*; and among the \w sons\w* of my \w father\w* he \w liked\w* me to make \add me\add* \w king\w* over all \w Israel\w*:  
+\v 5 And of all my \w sons\w*, (for the \nd \+w LORD\+w*\nd* hath \w given\w* me \w many\w* \w sons\w*,) he hath \w chosen\w* \w Solomon\w* my \w son\w* to \w sit\w* upon the \w throne\w* of the \w kingdom\w* of the \nd \+w LORD\+w*\nd* over \w Israel\w*.  
+\v 6 And he \w said\w* unto me, \w Solomon\w* thy \w son\w*, he shall \w build\w* my \w house\w* and my \w courts\w*: for I have \w chosen\w* him \add to be\add* my \w son\w*, and I will be his \w father\w*.  
+\v 7 Moreover I will \w establish\w* his \w kingdom\w* for \w ever\w*, if he be \w constant\w* to \w do\w* my \w commandments\w* and my \w judgments\w*, as at this \w day\w*.\f + \fr 28.7 \ft constant: Heb. strong\f*  
+\v 8 Now therefore in the \w sight\w* of all \w Israel\w* the \w congregation\w* of the \nd \+w LORD\+w*\nd*, and in the \w audience\w* of our \w God\w*, \w keep\w* and \w seek\w* for all the \w commandments\w* of the \nd \+w LORD\+w*\nd* your \w God\w*: that ye may \w possess\w* this \w good\w* \w land\w*, and leave \add it\add* for an \w inheritance\w* for your \w children\w* \w after\w* you \w for\w* \w ever\w*.   
+\p
+\v 9 ¶ And thou, \w Solomon\w* my \w son\w*, \w know\w* thou the \w God\w* of thy \w father\w*, and \w serve\w* him with a \w perfect\w* \w heart\w* and with a \w willing\w* \w mind\w*: for the \nd \+w LORD\+w*\nd* \w searcheth\w* all \w hearts\w*, and \w understandeth\w* all the \w imaginations\w* of the \w thoughts\w*: if thou \w seek\w* him, he will be \w found\w* of thee; but if thou \w forsake\w* him, he will cast thee \w off\w* for \w ever\w*.  
+\v 10 Take \w heed\w* now; for the \nd \+w LORD\+w*\nd* hath \w chosen\w* thee to \w build\w* an \w house\w* for the \w sanctuary\w*: be \w strong\w*, and \w do\w* \add it\add*.   
+\p
+\v 11 ¶ Then \w David\w* \w gave\w* to \w Solomon\w* his \w son\w* the \w pattern\w* of the \w porch\w*, and of the \w houses\w* thereof, and of the \w treasuries\w* thereof, and of the upper \w chambers\w* thereof, and of the \w inner\w* \w parlours\w* thereof, and of the \w place\w* of the mercy \w seat\w*,  
+\v 12 And the \w pattern\w* of all that he had by the \w spirit\w*, of the \w courts\w* of the \w house\w* of the \nd \+w LORD\+w*\nd*, and of all the \w chambers\w* round \w about\w*, of the \w treasuries\w* of the \w house\w* of \w God\w*, and of the \w treasuries\w* of the dedicated \w things\w*:\f + \fr 28.12 \ft of all that…: Heb. of all that was with him\f*  
+\v 13 Also for the \w courses\w* of the \w priests\w* and the \w Levites\w*, and for all the \w work\w* of the \w service\w* of the \w house\w* of the \nd \+w LORD\+w*\nd*, and for all the \w vessels\w* of \w service\w* in the \w house\w* of the \nd \+w LORD\+w*\nd*.  
+\v 14 \add He gave\add* of \w gold\w* by \w weight\w* for \add things\add* of \w gold\w*, for all \w instruments\w* of all manner of \w service\w*; \add silver also\add* for all \w instruments\w* of \w silver\w* by \w weight\w*, for all \w instruments\w* of every kind of \w service\w*:  
+\v 15 Even the \w weight\w* for the \w candlesticks\w* of \w gold\w*, and for their \w lamps\w* of \w gold\w*, by \w weight\w* for every \w candlestick\w*, and for the \w lamps\w* thereof: and for the \w candlesticks\w* of \w silver\w* by \w weight\w*, \add both\add* for the \w candlestick\w*, and \add also\add* for the \w lamps\w* thereof, according to the \w use\w* of every \w candlestick\w*.  
+\v 16 And by \w weight\w* \add he gave\add* \w gold\w* for the \w tables\w* of \w shewbread\w*, for every \w table\w*; and \add likewise\add* \w silver\w* for the \w tables\w* of \w silver\w*:  
+\v 17 Also \w pure\w* \w gold\w* for the \w fleshhooks\w*, and the \w bowls\w*, and the \w cups\w*: and for the \w golden\w* \w basons\w* \add he gave gold\add* by \w weight\w* for every \w bason\w*; and \add likewise silver\add* by \w weight\w* for every \w bason\w* of \w silver\w*:  
+\v 18 And for the \w altar\w* of \w incense\w* \w refined\w* \w gold\w* by \w weight\w*; and \w gold\w* for the \w pattern\w* of the \w chariot\w* of the \w cherubims\w*, that spread \w out\w* \add their wings\add*, and \w covered\w* the \w ark\w* of the \w covenant\w* of the \nd \+w LORD\+w*\nd*.  
+\v 19 All \add this, said David\add*, the \nd \+w LORD\+w*\nd* made me \w understand\w* in \w writing\w* by \add his\add* \w hand\w* upon me, \add even\add* all the \w works\w* of this \w pattern\w*.  
+\v 20 And \w David\w* \w said\w* to \w Solomon\w* his \w son\w*, Be \w strong\w* and of good \w courage\w*, and \w do\w* \add it:\add* \w fear\w* not, nor be \w dismayed\w*: for the \nd \+w LORD\+w*\nd* \w God\w*, \add even\add* my \w God\w*, \add will be\add* with thee; he will not \w fail\w* thee, nor \w forsake\w* thee, until thou hast \w finished\w* all the \w work\w* for the \w service\w* of the \w house\w* of the \nd \+w LORD\+w*\nd*.  
+\v 21 And, behold, the \w courses\w* of the \w priests\w* and the \w Levites\w*, \add even they shall be with thee\add* for all the \w service\w* of the \w house\w* of \w God\w*: and \add there shall be\add* with thee for all manner of \w workmanship\w* every \w willing\w* skilful \w man\w*, for any manner of \w service\w*: also the \w princes\w* and all the \w people\w* \add will be\add* wholly at thy \w commandment\w*.   
+\c 29  
+\p
+\v 1 Furthermore \w David\w* the \w king\w* \w said\w* unto all the \w congregation\w*, \w Solomon\w* my \w son\w*, whom \w alone\w* \w God\w* hath \w chosen\w*, \add is yet\add* \w young\w* and \w tender\w*, and the \w work\w* \add is\add* \w great\w*: for the \w palace\w* \add is\add* not for \w man\w*, but for the \nd \+w LORD\+w*\nd* \w God\w*.  
+\v 2 Now I have \w prepared\w* with all my \w might\w* for the \w house\w* of my \w God\w* the \w gold\w* for \add things to be made\add* of \w gold\w*, and the \w silver\w* for \add things\add* of \w silver\w*, and the \w brass\w* for \add things\add* of \w brass\w*, the \w iron\w* for \add things\add* of \w iron\w*, and \w wood\w* for \add things\add* of \w wood\w*; \w onyx\w* \w stones\w*, and \add stones\add* to be \w set\w*, \w glistering\w* \w stones\w*, and of divers \w colours\w*, and all manner of \w precious\w* \w stones\w*, and \w marble\w* \w stones\w* in \w abundance\w*.  
+\v 3 Moreover, because I have set my \w affection\w* to the \w house\w* of my \w God\w*, I \w have\w* of mine own proper \w good\w*, of \w gold\w* and \w silver\w*, \add which\add* I have \w given\w* to the \w house\w* of my \w God\w*, over and \w above\w* all that I have \w prepared\w* for the \w holy\w* \w house\w*,  
+\v 4 \add Even\add* \w three\w* \w thousand\w* \w talents\w* of \w gold\w*, of the \w gold\w* of \w Ophir\w*, and \w seven\w* \w thousand\w* \w talents\w* of \w refined\w* \w silver\w*, to \w overlay\w* the \w walls\w* of the \w houses\w* \add withal:\add*  
+\v 5 The \w gold\w* for \add things\add* of \w gold\w*, and the \w silver\w* for \add things\add* of \w silver\w*, and for all manner of \w work\w* \add to be made\add* by the \w hands\w* of \w artificers\w*. And who \add then\add* is \w willing\w* to \w consecrate\w* his \w service\w* this \w day\w* unto the \nd \+w LORD\+w*\nd*?\f + \fr 29.5 \ft consecrate his service: Heb. fill his hand\f*   
+\p
+\v 6 ¶ Then the \w chief\w* of the \w fathers\w* and \w princes\w* of the \w tribes\w* of \w Israel\w*, and the \w captains\w* of \w thousands\w* and of \w hundreds\w*, with the \w rulers\w* of the \w king’s\w* \w work\w*, offered \w willingly\w*,  
+\v 7 And \w gave\w* for the \w service\w* of the \w house\w* of \w God\w* of \w gold\w* \w five\w* \w thousand\w* \w talents\w* and ten \w thousand\w* \w drams\w*, and of \w silver\w* \w ten\w* \w thousand\w* \w talents\w*, and of \w brass\w* \w eighteen\w* \w thousand\w* \w talents\w*, and one \w hundred\w* \w thousand\w* \w talents\w* of \w iron\w*.  
+\v 8 And they with whom \add precious\add* \w stones\w* were \w found\w* \w gave\w* \add them\add* to the \w treasure\w* of the \w house\w* of the \nd \+w LORD\+w*\nd*, by the \w hand\w* of \w Jehiel\w* the \w Gershonite\w*.  
+\v 9 Then the \w people\w* \w rejoiced\w*, for that they offered \w willingly\w*, because with \w perfect\w* \w heart\w* they offered \w willingly\w* to the \nd \+w LORD\+w*\nd*: and \w David\w* the \w king\w* also \w rejoiced\w* with \w great\w* \w joy\w*.   
+\p
+\v 10 ¶ Wherefore \w David\w* \w blessed\w* the \nd \+w LORD\+w*\nd* \w before\w* all the \w congregation\w*: and \w David\w* \w said\w*, \w Blessed\w* \add be\add* thou, \nd \+w LORD\+w*\nd* \w God\w* of \w Israel\w* our \w father\w*, \w for\w* \w ever\w* and \w ever\w*.  
+\v 11 Thine, O \nd \+w LORD\+w*\nd*, \add is\add* the \w greatness\w*, and the \w power\w*, and the \w glory\w*, and the \w victory\w*, and the \w majesty\w*: for all \add that is\add* in the \w heaven\w* and in the \w earth\w* \add is thine;\add* thine \add is\add* the \w kingdom\w*, O \nd \+w LORD\+w*\nd*, and thou art \w exalted\w* as \w head\w* above all.  
+\v 12 Both \w riches\w* and \w honour\w* \add come\add* of \w thee\w*, and thou \w reignest\w* over all; and in thine \w hand\w* \add is\add* \w power\w* and \w might\w*; and in thine \w hand\w* \add it is\add* to make \w great\w*, and to give \w strength\w* unto all.  
+\v 13 Now therefore, our \w God\w*, we \w thank\w* thee, and \w praise\w* thy \w glorious\w* \w name\w*.  
+\v 14 But who \add am\add* I, and what \add is\add* my \w people\w*, that we should \w be\w* \w able\w* to offer so \w willingly\w* after this sort? for all things \add come\add* of thee, and of thine \w own\w* have we \w given\w* thee.\f + \fr 29.14 \ft be able: Heb. retain, or, obtain strength\f*\f + \fr 29.14 \ft of thine…: Heb. of thine hand\f*  
+\v 15 For we \add are\add* \w strangers\w* \w before\w* thee, and \w sojourners\w*, as \add were\add* all our \w fathers\w*: our \w days\w* on the \w earth\w* \add are\add* as a \w shadow\w*, and \add there is\add* none \w abiding\w*.\f + \fr 29.15 \ft abiding: Heb. expectation\f*  
+\v 16 O \nd \+w LORD\+w*\nd* our \w God\w*, all this \w store\w* that we have \w prepared\w* to \w build\w* thee an \w house\w* for thine \w holy\w* \w name\w* \add cometh\add* of thine \w hand\w*, and \add is\add* all thine own.  
+\v 17 I \w know\w* also, my \w God\w*, that thou \w triest\w* the \w heart\w*, and hast \w pleasure\w* in \w uprightness\w*. As for me, in the \w uprightness\w* of mine \w heart\w* I have willingly \w offered\w* all these things: and now have I \w seen\w* with \w joy\w* thy \w people\w*, which are \w present\w* here, to offer \w willingly\w* unto thee.\f + \fr 29.17 \ft present: Heb. found\f*  
+\v 18 O \nd \+w LORD\+w*\nd* \w God\w* of \w Abraham\w*, \w Isaac\w*, and of \w Israel\w*, our \w fathers\w*, \w keep\w* this for \w ever\w* in the \w imagination\w* of the \w thoughts\w* of the \w heart\w* of thy \w people\w*, and \w prepare\w* their \w heart\w* unto thee:\f + \fr 29.18 \ft prepare: or, stablish\f*  
+\v 19 And \w give\w* unto \w Solomon\w* my \w son\w* a \w perfect\w* \w heart\w*, to \w keep\w* thy \w commandments\w*, thy \w testimonies\w*, and thy \w statutes\w*, and to \w do\w* all \add these things\add*, and to \w build\w* the \w palace\w*, \add for\add* the which I have made \w provision\w*.   
+\p
+\v 20 ¶ And \w David\w* \w said\w* to all the \w congregation\w*, Now \w bless\w* the \nd \+w LORD\+w*\nd* your \w God\w*. And all the \w congregation\w* \w blessed\w* the \nd \+w LORD\+w*\nd* \w God\w* of their \w fathers\w*, and bowed down their \w heads\w*, and \w worshipped\w* the \nd \+w LORD\+w*\nd*, and the \w king\w*.  
+\v 21 And they \w sacrificed\w* \w sacrifices\w* unto the \nd \+w LORD\+w*\nd*, and \w offered\w* burnt \w offerings\w* unto the \nd \+w LORD\+w*\nd*, on the \w morrow\w* after that \w day\w*, \add even\add* a \w thousand\w* \w bullocks\w*, a \w thousand\w* \w rams\w*, \add and\add* a \w thousand\w* \w lambs\w*, with their drink \w offerings\w*, and \w sacrifices\w* in \w abundance\w* for all \w Israel\w*:  
+\v 22 And did \w eat\w* and \w drink\w* \w before\w* the \nd \+w LORD\+w*\nd* on that \w day\w* with \w great\w* \w gladness\w*. And they made \w Solomon\w* the \w son\w* of \w David\w* \w king\w* the second \w time\w*, and \w anointed\w* \add him\add* unto the \nd \+w LORD\+w*\nd* \add to be\add* the chief \w governor\w*, and \w Zadok\w* \add to be\add* \w priest\w*.   
+\p
+\v 23 Then \w Solomon\w* sat \w on\w* the \w throne\w* of the \nd \+w LORD\+w*\nd* as \w king\w* instead of \w David\w* his \w father\w*, and \w prospered\w*; and all \w Israel\w* \w obeyed\w* him.  
+\v 24 And all the \w princes\w*, and the mighty \w men\w*, and all the \w sons\w* likewise of \w king\w* \w David\w*, submitted \w themselves\w* unto \w Solomon\w* the \w king\w*.\f + \fr 29.24 \ft submitted…: Heb. gave the hand under Solomon\f*  
+\v 25 And the \nd \+w LORD\+w*\nd* \w magnified\w* \w Solomon\w* \w exceedingly\w* in the \w sight\w* of all \w Israel\w*, and \w bestowed\w* upon him \add such\add* \w royal\w* \w majesty\w* as had not been on any \w king\w* \w before\w* him in \w Israel\w*.   
+\p
+\v 26 ¶ Thus \w David\w* the \w son\w* of \w Jesse\w* \w reigned\w* over all \w Israel\w*.  
+\v 27 And the \w time\w* that he \w reigned\w* over \w Israel\w* \add was\add* \w forty\w* \w years\w*; \w seven\w* \w years\w* \w reigned\w* he in \w Hebron\w*, and \w thirty\w* and \w three\w* \add years\add* \w reigned\w* he in \w Jerusalem\w*.  
+\v 28 And he \w died\w* in a \w good\w* old \w age\w*, \w full\w* of \w days\w*, \w riches\w*, and \w honour\w*: and \w Solomon\w* his \w son\w* \w reigned\w* in his stead.  
+\v 29 Now the \w acts\w* of \w David\w* the \w king\w*, \w first\w* and \w last\w*, behold, they \add are\add* \w written\w* in the \w book\w* of \w Samuel\w* the \w seer\w*, and in the \w book\w* of \w Nathan\w* the \w prophet\w*, and in the \w book\w* of \w Gad\w* the \w seer\w*,\f + \fr 29.29 \ft book: or, history: Heb. words\f*  
+\v 30 With all his \w reign\w* and his \w might\w*, and the \w times\w* that went \w over\w* him, and over \w Israel\w*, and over all the \w kingdoms\w* of the \w countries\w*.   

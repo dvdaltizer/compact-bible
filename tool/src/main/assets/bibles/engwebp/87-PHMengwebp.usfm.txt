@@ -1,0 +1,41 @@
+\id PHM 57-PHM-web.sfm World English Bible (WEB) 
+\ide UTF-8
+\h Philemon 
+\toc1 Paul’s Letter to Philemon 
+\toc2 Philemon 
+\toc3 Phm 
+\mt1 Paul’s Letter to Philemon  
+\c 1  
+\p
+\v 1 \w Paul\w*, \w a\w* \w prisoner\w* \w of\w* \w Christ\w*\f + \fr 1:1 \ft “Christ” means “Anointed One”.\f* \w Jesus\w*, \w and\w* \w Timothy\w* \w our\w* brother, \w to\w* \w Philemon\w*, \w our\w* beloved \w fellow\w* \w worker\w*,  
+\v 2 \w to\w* \w the\w* beloved Apphia, \w to\w* Archippus \w our\w* \w fellow\w* \w soldier\w*, \w and\w* \w to\w* \w the\w* \w assembly\w* \w in\w* \w your\w* \w house\w*:  
+\v 3 \w Grace\w* \w to\w* \w you\w* \w and\w* \w peace\w* \w from\w* \w God\w* \w our\w* \w Father\w* \w and\w* \w the\w* \w Lord\w* \w Jesus\w* \w Christ\w*.   
+\p
+\v 4 \w I\w* \w thank\w* \w my\w* \w God\w* \w always\w*, \w making\w* \w mention\w* \w of\w* \w you\w* \w in\w* \w my\w* \w prayers\w*,  
+\v 5 hearing \w of\w* \w your\w* love \w and\w* \w of\w* \w the\w* \w faith\w* \w which\w* \w you\w* \w have\w* \w toward\w* \w the\w* \w Lord\w* \w Jesus\w* \w and\w* \w toward\w* \w all\w* \w the\w* saints,  
+\v 6 \w that\w* \w the\w* \w fellowship\w* \w of\w* \w your\w* \w faith\w* \w may\w* \w become\w* \w effective\w* \w in\w* \w the\w* \w knowledge\w* \w of\w* \w every\w* \w good\w* \w thing\w* \w which\w* \w is\w* \w in\w* \w us\w* \w in\w* \w Christ\w* \w Jesus\w*.  
+\v 7 \w For\w* \w we\w* \w have\w* \w much\w* \w joy\w* \w and\w* \w comfort\w* \w in\w* \w your\w* love, \w because\w* \w the\w* \w hearts\w* \w of\w* \w the\w* saints \w have\w* \w been\w* refreshed \w through\w* \w you\w*, brother.   
+\p
+\v 8 \w Therefore\w* \w though\w* \w I\w* \w have\w* \w all\w* \w boldness\w* \w in\w* \w Christ\w* \w to\w* \w command\w* \w you\w* \w that\w* \w which\w* \w is\w* appropriate,  
+\v 9 \w yet\w* \w for\w* love’s \w sake\w* \w I\w* \w rather\w* \w appeal\w* \w to\w* \w you\w*, \w being\w* \w such\w* \w a\w* \w one\w* \w as\w* \w Paul\w*, \w the\w* \w aged\w*, \w but\w* \w also\w* \w a\w* \w prisoner\w* \w of\w* \w Jesus\w* \w Christ\w*.  
+\v 10 \w I\w* \w appeal\w* \w to\w* \w you\w* \w for\w* \w my\w* \w child\w* \w Onesimus\w*, \w whom\w* \w I\w* \w have\w* become \w the\w* \w father\w* \w of\w* \w in\w* \w my\w* \w chains\w*,\f + \fr 1:10 \ft Onesimus means “useful”.\f*  
+\v 11 \w who\w* \w once\w* \w was\w* useless \w to\w* \w you\w*, \w but\w* \w now\w* \w is\w* \w useful\w* \w to\w* \w you\w* \w and\w* \w to\w* \w me\w*.  
+\v 12 \w I\w* \w am\w* sending \w him\w* back. Therefore receive \w him\w*, \w that\w* \w is\w*, \w my\w* \w own\w* \w heart\w*,  
+\v 13 \w whom\w* \w I\w* desired \w to\w* \w keep\w* \w with\w* \w me\w*, \w that\w* \w on\w* \w your\w* \w behalf\w* \w he\w* \w might\w* \w serve\w* \w me\w* \w in\w* \w my\w* \w chains\w* \w for\w* \w the\w* \w Good\w* \w News\w*.  
+\v 14 \w But\w* \w I\w* \w was\w* \w willing\w* \w to\w* \w do\w* \w nothing\w* \w without\w* \w your\w* \w consent\w*, \w that\w* \w your\w* goodness \w would\w* \w not\w* \w be\w* \w as\w* \w of\w* necessity, \w but\w* \w of\w* \w free\w* \w will\w*.  
+\v 15 \w For\w* \w perhaps\w* \w he\w* \w was\w* \w therefore\w* \w separated\w* \w from\w* \w you\w* \w for\w* \w a\w* \w while\w* \w that\w* \w you\w* would \w have\w* \w him\w* \w forever\w*,  
+\v 16 \w no\w* \w longer\w* \w as\w* \w a\w* \w slave\w*, \w but\w* \w more\w* \w than\w* \w a\w* \w slave\w*, \w a\w* beloved brother—\w especially\w* \w to\w* \w me\w*, \w but\w* \w how\w* \w much\w* \w rather\w* \w to\w* \w you\w*, \w both\w* \w in\w* \w the\w* \w flesh\w* \w and\w* \w in\w* \w the\w* \w Lord\w*.   
+\p
+\v 17 \w If\w* \w then\w* \w you\w* \w count\w* \w me\w* \w a\w* \w partner\w*, \w receive\w* \w him\w* \w as\w* \w you\w* would \w receive\w* \w me\w*.  
+\v 18 \w But\w* \w if\w* \w he\w* \w has\w* wronged \w you\w* \w at\w* \w all\w* \w or\w* \w owes\w* \w you\w* \w anything\w*, \w put\w* \w that\w* \w to\w* \w my\w* \w account\w*.  
+\v 19 \w I\w*, \w Paul\w*, \w write\w* \w this\w* \w with\w* \w my\w* \w own\w* \w hand\w*: \w I\w* \w will\w* repay \w it\w* (\w not\w* \w to\w* \w mention\w* \w to\w* \w you\w* \w that\w* \w you\w* \w owe\w* \w to\w* \w me\w* \w even\w* \w your\w* \w own\w* \w self\w* \w besides\w*).  
+\v 20 \w Yes\w*, brother, \w let\w* \w me\w* \w have\w* \w joy\w* \w from\w* \w you\w* \w in\w* \w the\w* \w Lord\w*. Refresh \w my\w* \w heart\w* \w in\w* \w the\w* \w Lord\w*.   
+\p
+\v 21 \w Having\w* \w confidence\w* \w in\w* \w your\w* \w obedience\w*, \w I\w* \w write\w* \w to\w* \w you\w*, \w knowing\w* \w that\w* \w you\w* \w will\w* \w do\w* \w even\w* \w beyond\w* \w what\w* \w I\w* \w say\w*.   
+\p
+\v 22 \w Also\w*, \w prepare\w* \w a\w* guest room \w for\w* \w me\w*, \w for\w* \w I\w* \w hope\w* \w that\w* \w through\w* \w your\w* \w prayers\w* \w I\w* \w will\w* \w be\w* restored \w to\w* \w you\w*.   
+\p
+\v 23 \w Epaphras\w*, \w my\w* \w fellow\w* \w prisoner\w* \w in\w* \w Christ\w* \w Jesus\w*, greets \w you\w*,  
+\v 24 \w as\w* \w do\w* \w Mark\w*, Aristarchus, \w Demas\w*, \w and\w* \w Luke\w*, \w my\w* \w fellow\w* \w workers\w*.   
+\p
+\v 25 \w The\w* \w grace\w* \w of\w* \w our\w* \w Lord\w* \w Jesus\w* \w Christ\w* \w be\w* \w with\w* \w your\w* \w spirit\w*. Amen.   

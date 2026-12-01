@@ -1,0 +1,105 @@
+\id JON 2-JON-web.sfm World English Bible (WEB) 
+\ide UTF-8
+\h Jonah 
+\toc1 The Book of Jonah 
+\toc2 Jonah 
+\toc3 Jon 
+\mt2 The Book of  
+\mt1 Jonah  
+\c 1  
+\p
+\v 1 \w Now\w* \w the\w* \w LORD\w*’s\f + \fr 1:1 \ft When rendered in ALL CAPITAL LETTERS, “LORD” or “GOD” is the translation of God’s Proper Name (Hebrew “\+wh יהוה\+wh*”, usually pronounced Yahweh).\f* \w word\w* \w came\w* \w to\w* \w Jonah\w* \w the\w* \w son\w* \w of\w* Amittai, \w saying\w*,  
+\v 2 “\w Arise\w*, \w go\w* \w to\w* \w Nineveh\w*, \w that\w* \w great\w* \w city\w*, \w and\w* \w preach\w* \w against\w* \w it\w*, \w for\w* \w their\w* \w wickedness\w* \w has\w* \w come\w* \w up\w* \w before\w* \w me\w*.”   
+\p
+\v 3 \w But\w* \w Jonah\w* \w rose\w* \w up\w* \w to\w* \w flee\w* \w to\w* \w Tarshish\w* \w from\w* \w the\w* \w presence\w* \w of\w* \w the\w* \w LORD\w*. \w He\w* \w went\w* \w down\w* \w to\w* \w Joppa\w*, \w and\w* \w found\w* \w a\w* ship \w going\w* \w to\w* \w Tarshish\w*; \w so\w* \w he\w* \w paid\w* \w its\w* \w fare\w*, \w and\w* \w went\w* \w down\w* \w into\w* \w it\w*, \w to\w* \w go\w* \w with\w* \w them\w* \w to\w* \w Tarshish\w* \w from\w* \w the\w* \w presence\w* \w of\w* \w the\w* \w LORD\w*.   
+\p
+\v 4 \w But\w* \w the\w* \w LORD\w* \w sent\w* \w out\w* \w a\w* \w great\w* \w wind\w* \w on\w* \w the\w* \w sea\w*, \w and\w* \w there\w* \w was\w* \w a\w* \w mighty\w* \w storm\w* \w on\w* \w the\w* \w sea\w*, \w so\w* \w that\w* \w the\w* ship \w was\w* likely \w to\w* \w break\w* \w up\w*.  
+\v 5 \w Then\w* \w the\w* \w mariners\w* \w were\w* \w afraid\w*, \w and\w* \w every\w* man \w cried\w* \w to\w* \w his\w* god. \w They\w* \w threw\w* \w the\w* \w cargo\w* \w that\w* \w was\w* \w in\w* \w the\w* \w ship\w* \w into\w* \w the\w* \w sea\w* \w to\w* \w lighten\w* \w the\w* \w ship\w*. \w But\w* \w Jonah\w* \w had\w* \w gone\w* \w down\w* \w into\w* \w the\w* \w innermost\w* \w parts\w* \w of\w* \w the\w* \w ship\w* \w and\w* \w he\w* \w was\w* laying \w down\w*, \w and\w* \w was\w* fast \w asleep\w*.  
+\v 6 \w So\w* \w the\w* ship \w master\w* \w came\w* \w to\w* \w him\w*, \w and\w* \w said\w* \w to\w* \w him\w*, “\w What\w* \w do\w* \w you\w* mean, \w sleeper\w*? \w Arise\w*, \w call\w* \w on\w* \w your\w* \w God\w*!\f + \fr 1:6 \ft or, gods\f* Maybe \w your\w* \w God\w*\f + \fr 1:6 \ft or, gods \f* \w will\w* notice \w us\w*, \w so\w* \w that\w* \w we\w* won’t perish.”   
+\p
+\v 7 \w They\w* \w all\w* said \w to\w* each \w other\w*, “\w Come\w*! \w Let\w*’s \w cast\w* \w lots\w*, \w that\w* \w we\w* \w may\w* \w know\w* \w who\w* \w is\w* responsible \w for\w* \w this\w* \w evil\w* \w that\w* \w is\w* \w on\w* \w us\w*.” \w So\w* \w they\w* \w cast\w* \w lots\w*, \w and\w* \w the\w* \w lot\w* \w fell\w* \w on\w* \w Jonah\w*.  
+\v 8 \w Then\w* \w they\w* \w asked\w* \w him\w*, “\w Tell\w* \w us\w*, \w please\w*, \w for\w* \w whose\w* \w cause\w* \w this\w* \w evil\w* \w is\w* \w on\w* \w us\w*. \w What\w* \w is\w* \w your\w* \w occupation\w*? \w Where\w* \w do\w* \w you\w* \w come\w* \w from\w*? \w What\w* \w is\w* \w your\w* country? \w Of\w* \w what\w* \w people\w* \w are\w* \w you\w*?”   
+\p
+\v 9 \w He\w* said \w to\w* \w them\w*, “\w I\w* \w am\w* \w a\w* \w Hebrew\w*, \w and\w* \w I\w* \w fear\w* \w the\w* \w LORD\w*, \w the\w* \w God\w*\f + \fr 1:9 \ft The Hebrew word rendered “God” is “\+wh אֱלֹהִ֑ים\+wh*” (Elohim).\f* \w of\w* \w heaven\w*, \w who\w* \w has\w* \w made\w* \w the\w* \w sea\w* \w and\w* \w the\w* \w dry\w* \w land\w*.”   
+\p
+\v 10 \w Then\w* \w the\w* \w men\w* \w were\w* \w exceedingly\w* \w afraid\w*, \w and\w* said \w to\w* \w him\w*, “\w What\w* \w have\w* \w you\w* \w done\w*?” \w For\w* \w the\w* \w men\w* \w knew\w* \w that\w* \w he\w* \w was\w* \w fleeing\w* \w from\w* \w the\w* \w presence\w* \w of\w* \w the\w* \w LORD\w*, \w because\w* \w he\w* \w had\w* \w told\w* \w them\w*.  
+\v 11 \w Then\w* \w they\w* said \w to\w* \w him\w*, “\w What\w* \w shall\w* \w we\w* \w do\w* \w to\w* \w you\w*, \w that\w* \w the\w* \w sea\w* \w may\w* \w be\w* \w calm\w* \w to\w* \w us\w*?” \w For\w* \w the\w* \w sea\w* \w grew\w* \w more\w* \w and\w* \w more\w* \w stormy\w*.   
+\p
+\v 12 \w He\w* said \w to\w* \w them\w*, “\w Take\w* \w me\w* \w up\w*, \w and\w* \w throw\w* \w me\w* \w into\w* \w the\w* \w sea\w*. \w Then\w* \w the\w* \w sea\w* \w will\w* \w be\w* \w calm\w* \w for\w* \w you\w*; \w for\w* \w I\w* \w know\w* \w that\w* \w because\w* \w of\w* \w me\w* \w this\w* \w great\w* \w storm\w* \w is\w* \w on\w* \w you\w*.”   
+\p
+\v 13 \w Nevertheless\w* \w the\w* \w men\w* \w rowed\w* \w hard\w* \w to\w* \w get\w* \w them\w* \w back\w* \w to\w* \w the\w* \w land\w*; \w but\w* \w they\w* \w could\w* \w not\w*, \w for\w* \w the\w* \w sea\w* \w grew\w* \w more\w* \w and\w* \w more\w* \w stormy\w* \w against\w* \w them\w*.  
+\v 14 \w Therefore\w* \w they\w* \w cried\w* \w to\w* \w the\w* \w LORD\w*, \w and\w* \w said\w*, “\w We\w* \w beg\w* \w you\w*, \w LORD\w*, \w we\w* \w beg\w* \w you\w*, don’t \w let\w* \w us\w* die \w for\w* \w this\w* \w man\w*’s \w life\w*, \w and\w* don’t \w lay\w* \w on\w* \w us\w* \w innocent\w* \w blood\w*; \w for\w* \w you\w*, \w LORD\w*, \w have\w* \w done\w* \w as\w* \w it\w* \w pleased\w* \w you\w*.”  
+\v 15 \w So\w* \w they\w* \w took\w* \w up\w* \w Jonah\w* \w and\w* \w threw\w* \w him\w* \w into\w* \w the\w* \w sea\w*; \w and\w* \w the\w* \w sea\w* \w ceased\w* \w its\w* \w raging\w*.  
+\v 16 \w Then\w* \w the\w* \w men\w* \w feared\w* \w the\w* \w LORD\w* \w exceedingly\w*; \w and\w* \w they\w* \w offered\w* \w a\w* \w sacrifice\w* \w to\w* \w the\w* \w LORD\w* \w and\w* \w made\w* \w vows\w*.   
+\p
+\v 17 The \w LORD\w* prepared \w a\w* huge fish to swallow up Jonah, and Jonah was in the belly of the fish three days and three nights.   
+\c 2  
+\p
+\v 1 \w Then\w* \w Jonah\w* prayed \w to\w* \w the\w* \w LORD\w*, \w his\w* \w God\w*, \w out\w* \w of\w* \w the\w* \w fish\w*’s \w belly\w*.  
+\v 2 \w He\w* said,  
+\q1 “\w I\w* called \w because\w* \w of\w* \w my\w* affliction \w to\w* \w the\w* \w LORD\w*.  
+\q2 \w He\w* answered me.  
+\q1 Out \w of\w* \w the\w* \w belly\w* \w of\w* Sheol\f + \fr 2:2 \ft Sheol is the place of the dead.\f* \w I\w* cried.  
+\q2 \w You\w* heard \w my\w* voice.   
+\q1
+\v 3 \w For\w* \w you\w* threw \w me\w* into \w the\w* depths,  
+\q2 \w in\w* \w the\w* \w heart\w* \w of\w* \w the\w* seas.  
+\q1 \w The\w* flood \w was\w* \w all\w* around \w me\w*.  
+\q2 \w All\w* \w your\w* waves \w and\w* \w your\w* billows \w passed\w* \w over\w* \w me\w*.   
+\q1
+\v 4 \w I\w* said, ‘\w I\w* \w have\w* \w been\w* banished \w from\w* \w your\w* sight;  
+\q2 \w yet\w* \w I\w* \w will\w* look \w again\w* \w toward\w* \w your\w* holy temple.’   
+\q1
+\v 5 \w The\w* waters surrounded \w me\w*,  
+\q2 \w even\w* \w to\w* \w the\w* soul.  
+\q1 \w The\w* deep was around \w me\w*.  
+\q2 \w The\w* weeds \w were\w* wrapped around \w my\w* head.   
+\q1
+\v 6 \w I\w* \w went\w* \w down\w* \w to\w* \w the\w* bottoms \w of\w* \w the\w* mountains.  
+\q2 \w The\w* earth barred \w me\w* \w in\w* \w forever\w*;  
+\q2 \w yet\w* \w you\w* \w have\w* \w brought\w* \w my\w* \w life\w* \w up\w* \w from\w* \w the\w* pit, \w LORD\w* \w my\w* God.   
+\b  
+\q1
+\v 7 “\w When\w* \w my\w* soul fainted \w within\w* \w me\w*, \w I\w* remembered \w the\w* \w LORD\w*.  
+\q2 \w My\w* prayer \w came\w* \w in\w* \w to\w* \w you\w*, \w into\w* \w your\w* holy temple.   
+\q1
+\v 8 \w Those\w* \w who\w* \w regard\w* vain idols forsake \w their\w* \w own\w* \w mercy\w*.   
+\q2
+\v 9 \w But\w* I \w will\w* sacrifice \w to\w* \w you\w* with \w the\w* voice \w of\w* thanksgiving.  
+\q2 I \w will\w* \w pay\w* \w that\w* \w which\w* I \w have\w* vowed.  
+\q1 Salvation belongs \w to\w* \w the\w* \w LORD\w*.”   
+\p
+\v 10 \w Then\w* \w the\w* \w LORD\w* spoke \w to\w* \w the\w* fish, \w and\w* \w it\w* vomited out Jonah \w on\w* \w the\w* dry land.   
+\c 3  
+\p
+\v 1 \w The\w* \w LORD\w*’s \w word\w* \w came\w* \w to\w* \w Jonah\w* \w the\w* \w second\w* \w time\w*, \w saying\w*,  
+\v 2 “\w Arise\w*, \w go\w* \w to\w* \w Nineveh\w*, \w that\w* \w great\w* \w city\w*, \w and\w* \w preach\w* \w to\w* \w it\w* \w the\w* message \w that\w* \w I\w* \w give\w* \w you\w*.”   
+\p
+\v 3 \w So\w* \w Jonah\w* \w arose\w*, \w and\w* \w went\w* \w to\w* \w Nineveh\w*, according \w to\w* \w the\w* \w LORD\w*’s \w word\w*. \w Now\w* \w Nineveh\w* \w was\w* \w an\w* \w exceedingly\w* \w great\w* \w city\w*, \w three\w* \w days\w*’ \w journey\w* across.  
+\v 4 \w Jonah\w* \w began\w* \w to\w* enter \w into\w* \w the\w* \w city\w* \w a\w* \w day\w*’s \w journey\w*, \w and\w* \w he\w* \w cried\w* out, \w and\w* \w said\w*, “\w In\w* forty \w days\w*, \w Nineveh\w* \w will\w* \w be\w* \w overthrown\w*!”   
+\p
+\v 5 \w The\w* people \w of\w* \w Nineveh\w* believed God; \w and\w* \w they\w* \w proclaimed\w* \w a\w* \w fast\w* \w and\w* \w put\w* \w on\w* \w sackcloth\w*, \w from\w* \w their\w* \w greatest\w* \w even\w* \w to\w* \w their\w* \w least\w*.  
+\v 6 \w The\w* news \w reached\w* \w the\w* \w king\w* \w of\w* \w Nineveh\w*, \w and\w* \w he\w* \w arose\w* \w from\w* \w his\w* \w throne\w*, \w took\w* \w off\w* \w his\w* \w royal\w* robe, \w covered\w* \w himself\w* \w with\w* \w sackcloth\w*, \w and\w* \w sat\w* \w in\w* ashes.  
+\v 7 \w He\w* made \w a\w* \w proclamation\w* \w and\w* published through \w Nineveh\w* \w by\w* \w the\w* \w decree\w* \w of\w* \w the\w* \w king\w* \w and\w* \w his\w* \w nobles\w*, saying, “Let \w neither\w* \w man\w* \w nor\w* animal, \w herd\w* \w nor\w* \w flock\w*, \w taste\w* \w anything\w*; let \w them\w* \w not\w* \w feed\w*, \w nor\w* \w drink\w* \w water\w*;  
+\v 8 \w but\w* \w let\w* \w them\w* \w be\w* \w covered\w* \w with\w* \w sackcloth\w*, \w both\w* \w man\w* \w and\w* animal, \w and\w* \w let\w* \w them\w* \w cry\w* \w mightily\w* \w to\w* God. Yes, \w let\w* \w them\w* \w turn\w* everyone \w from\w* \w his\w* \w evil\w* \w way\w* \w and\w* \w from\w* \w the\w* \w violence\w* \w that\w* \w is\w* \w in\w* \w his\w* \w hands\w*.  
+\v 9 \w Who\w* \w knows\w* \w whether\w* \w God\w* \w will\w* \w not\w* \w turn\w* \w and\w* \w relent\w*, \w and\w* \w turn\w* \w away\w* \w from\w* \w his\w* \w fierce\w* \w anger\w*, \w so\w* \w that\w* \w we\w* might \w not\w* perish?”   
+\p
+\v 10 \w God\w* \w saw\w* \w their\w* \w works\w*, \w that\w* \w they\w* \w turned\w* \w from\w* \w their\w* \w evil\w* \w way\w*. \w God\w* \w relented\w* \w of\w* \w the\w* \w disaster\w* \w which\w* \w he\w* \w said\w* \w he\w* \w would\w* \w do\w* \w to\w* \w them\w*, \w and\w* \w he\w* didn’t \w do\w* \w it\w*.   
+\c 4  
+\p
+\v 1 \w But\w* it \w displeased\w* \w Jonah\w* \w exceedingly\w*, \w and\w* he \w was\w* \w angry\w*.  
+\v 2 \w He\w* \w prayed\w* \w to\w* \w the\w* \w LORD\w*, \w and\w* \w said\w*, “\w Please\w*, \w LORD\w*, wasn’t \w this\w* \w what\w* \w I\w* \w said\w* \w when\w* \w I\w* \w was\w* \w still\w* \w in\w* \w my\w* \w own\w* country? \w Therefore\w* \w I\w* hurried \w to\w* \w flee\w* \w to\w* \w Tarshish\w*, \w for\w* \w I\w* \w knew\w* \w that\w* \w you\w* \w are\w* \w a\w* \w gracious\w* \w God\w* \w and\w* \w merciful\w*, slow \w to\w* anger, \w and\w* \w abundant\w* \w in\w* loving \w kindness\w*, \w and\w* \w you\w* \w relent\w* \w of\w* \w doing\w* \w harm\w*.  
+\v 3 \w Therefore\w* \w now\w*, \w LORD\w*, \w take\w*, \w I\w* \w beg\w* \w you\w*, \w my\w* \w life\w* \w from\w* \w me\w*, \w for\w* \w it\w* \w is\w* \w better\w* \w for\w* \w me\w* \w to\w* \w die\w* \w than\w* \w to\w* \w live\w*.”   
+\p
+\v 4 \w The\w* \w LORD\w* said, “\w Is\w* \w it\w* \w right\w* \w for\w* \w you\w* \w to\w* \w be\w* \w angry\w*?”   
+\p
+\v 5 \w Then\w* \w Jonah\w* \w went\w* \w out\w* \w of\w* \w the\w* \w city\w* \w and\w* \w sat\w* \w on\w* \w the\w* \w east\w* \w side\w* \w of\w* \w the\w* \w city\w*, \w and\w* \w there\w* \w made\w* \w himself\w* \w a\w* \w booth\w* \w and\w* \w sat\w* \w under\w* \w it\w* \w in\w* \w the\w* \w shade\w*, \w until\w* \w he\w* might \w see\w* \w what\w* \w would\w* \w become\w* \w of\w* \w the\w* \w city\w*.  
+\v 6 \w The\w* \w LORD\w* \w God\w* \w prepared\w* \w a\w* vine \w and\w* \w made\w* \w it\w* \w to\w* \w come\w* \w up\w* \w over\w* \w Jonah\w*, \w that\w* \w it\w* \w might\w* \w be\w* \w a\w* \w shade\w* \w over\w* \w his\w* \w head\w* \w to\w* \w deliver\w* \w him\w* \w from\w* \w his\w* discomfort. \w So\w* \w Jonah\w* \w was\w* \w exceedingly\w* \w glad\w* \w because\w* \w of\w* \w the\w* vine.  
+\v 7 \w But\w* God \w prepared\w* \w a\w* \w worm\w* \w at\w* \w dawn\w* \w the\w* \w next\w* \w day\w*, \w and\w* \w it\w* chewed \w on\w* \w the\w* vine \w so\w* \w that\w* \w it\w* \w withered\w*.  
+\v 8 \w When\w* \w the\w* \w sun\w* \w arose\w*, God \w prepared\w* \w a\w* sultry \w east\w* \w wind\w*; \w and\w* \w the\w* \w sun\w* \w beat\w* \w on\w* \w Jonah\w*’s \w head\w*, \w so\w* \w that\w* \w he\w* \w was\w* \w faint\w* \w and\w* \w requested\w* \w for\w* \w himself\w* \w that\w* \w he\w* \w might\w* \w die\w*. \w He\w* said, “\w It\w* \w is\w* \w better\w* \w for\w* \w me\w* \w to\w* \w die\w* \w than\w* \w to\w* \w live\w*.”   
+\p
+\v 9 \w God\w* said \w to\w* \w Jonah\w*, “\w Is\w* \w it\w* right \w for\w* \w you\w* \w to\w* be \w angry\w* \w about\w* \w the\w* vine?”  
+\p \w He\w* said, “\w I\w* am right \w to\w* be \w angry\w*, \w even\w* \w to\w* \w death\w*.”   
+\p
+\v 10 \w The\w* \w LORD\w* said, “\w You\w* \w have\w* \w been\w* \w concerned\w* \w for\w* \w the\w* vine, \w for\w* \w which\w* \w you\w* \w have\w* \w not\w* \w labored\w*, \w neither\w* \w made\w* \w it\w* \w grow\w*; \w which\w* \w came\w* \w up\w* \w in\w* \w a\w* \w night\w* \w and\w* perished \w in\w* \w a\w* \w night\w*.  
+\v 11 Shouldn’t \w I\w* \w be\w* \w concerned\w* \w for\w* \w Nineveh\w*, \w that\w* \w great\w* \w city\w*, \w in\w* \w which\w* \w are\w* \w more\w* \w than\w* \w one\w* hundred \w twenty\w* \w thousand\w* persons \w who\w* \w can\w*’t \w discern\w* \w between\w* \w their\w* \w right\w* \w hand\w* \w and\w* \w their\w* \w left\w* \w hand\w*, \w and\w* \w also\w* \w many\w* animals?”   

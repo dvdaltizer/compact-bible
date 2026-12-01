@@ -1,0 +1,69 @@
+\id NAM 34-NAM-web.sfm World English Bible (WEB) 
+\ide UTF-8
+\h Nahum 
+\toc1 The Book of Nahum 
+\toc2 Nahum 
+\toc3 Nah 
+\mt2 The Book of  
+\mt1 Nahum  
+\c 1  
+\p
+\v 1 \w A\w* revelation \w about\w* \w Nineveh\w*. \w The\w* \w book\w* \w of\w* \w the\w* \w vision\w* \w of\w* \w Nahum\w* \w the\w* Elkoshite.  
+\v 2 \w The\w* \w LORD\w*\f + \fr 1:2 \ft When rendered in ALL CAPITAL LETTERS, “LORD” or “GOD” is the translation of God’s Proper Name (Hebrew “\+wh יהוה\+wh*”, usually pronounced Yahweh).\f* \w is\w* \w a\w* \w jealous\w* \w God\w*\f + \fr 1:2 \ft The Hebrew word rendered “God” is “\+wh אֱלֹהִ֑ים\+wh*” (Elohim).\f* \w and\w* avenges. \w The\w* \w LORD\w* avenges \w and\w* \w is\w* full \w of\w* \w wrath\w*. \w The\w* \w LORD\w* \w takes\w* \w vengeance\w* \w on\w* \w his\w* \w adversaries\w*, \w and\w* \w he\w* maintains \w wrath\w* \w against\w* \w his\w* \w enemies\w*.  
+\v 3 \w The\w* \w LORD\w* \w is\w* slow \w to\w* anger, \w and\w* \w great\w* \w in\w* \w power\w*, \w and\w* \w will\w* \w by\w* \w no\w* \w means\w* \w leave\w* \w the\w* guilty \w unpunished\w*. \w The\w* \w LORD\w* \w has\w* \w his\w* \w way\w* \w in\w* \w the\w* \w whirlwind\w* \w and\w* \w in\w* \w the\w* \w storm\w*, \w and\w* \w the\w* \w clouds\w* \w are\w* \w the\w* dust \w of\w* \w his\w* \w feet\w*.  
+\v 4 \w He\w* \w rebukes\w* \w the\w* \w sea\w* \w and\w* \w makes\w* \w it\w* \w dry\w*, \w and\w* \w dries\w* \w up\w* \w all\w* \w the\w* \w rivers\w*. \w Bashan\w* \w and\w* \w Carmel\w* languish. \w The\w* \w flower\w* \w of\w* \w Lebanon\w* languishes.  
+\v 5 \w The\w* \w mountains\w* \w quake\w* \w before\w* \w him\w*, \w and\w* \w the\w* \w hills\w* \w melt\w* \w away\w*. \w The\w* earth trembles \w at\w* \w his\w* \w presence\w*, yes, \w the\w* \w world\w*, \w and\w* \w all\w* \w who\w* \w dwell\w* \w in\w* \w it\w*.  
+\v 6 \w Who\w* \w can\w* \w stand\w* \w before\w* \w his\w* \w indignation\w*? \w Who\w* \w can\w* \w endure\w* \w the\w* \w fierceness\w* \w of\w* \w his\w* \w anger\w*? \w His\w* \w wrath\w* \w is\w* \w poured\w* \w out\w* \w like\w* fire, \w and\w* \w the\w* \w rocks\w* \w are\w* \w broken\w* apart \w by\w* \w him\w*.  
+\v 7 \w The\w* \w LORD\w* \w is\w* \w good\w*, \w a\w* \w stronghold\w* \w in\w* \w the\w* \w day\w* \w of\w* \w trouble\w*; \w and\w* \w he\w* \w knows\w* those \w who\w* \w take\w* \w refuge\w* \w in\w* \w him\w*.  
+\v 8 \w But\w* \w with\w* \w an\w* \w overflowing\w* \w flood\w*, \w he\w* \w will\w* \w make\w* \w a\w* \w full\w* \w end\w* \w of\w* \w her\w* \w place\w*, \w and\w* \w will\w* \w pursue\w* \w his\w* enemies \w into\w* \w darkness\w*.  
+\v 9 \w What\w* \w do\w* \w you\w* \w plot\w* \w against\w* \w the\w* \w LORD\w*? \w He\w* \w will\w* \w make\w* \w a\w* \w full\w* \w end\w*. \w Affliction\w* won’t \w rise\w* \w up\w* \w the\w* second \w time\w*.  
+\v 10 \w For\w* \w entangled\w* \w like\w* \w thorns\w*, \w and\w* \w drunken\w* \w as\w* \w with\w* \w their\w* \w drink\w*, \w they\w* \w are\w* consumed \w utterly\w* \w like\w* \w dry\w* \w stubble\w*.  
+\v 11 \w One\w* \w has\w* \w gone\w* \w out\w* \w of\w* \w you\w* \w who\w* \w devises\w* \w evil\w* \w against\w* \w the\w* \w LORD\w*, \w who\w* counsels \w wickedness\w*.   
+\p
+\v 12 \w The\w* \w LORD\w* \w says\w*: “Though \w they\w* \w are\w* \w in\w* \w full\w* strength \w and\w* \w likewise\w* \w many\w*, \w even\w* \w so\w* \w they\w* \w will\w* \w be\w* \w cut\w* \w down\w* \w and\w* \w pass\w* \w away\w*. Though \w I\w* \w have\w* \w afflicted\w* \w you\w*, \w I\w* \w will\w* \w afflict\w* \w you\w* \w no\w* \w more\w*.  
+\v 13 \w Now\w* \w I\w* will \w break\w* \w his\w* \w yoke\w* \w from\w* \w off\w* \w you\w*, \w and\w* will \w burst\w* \w your\w* \w bonds\w* \w apart\w*.”   
+\p
+\v 14 \w The\w* \w LORD\w* \w has\w* \w commanded\w* \w concerning\w* \w you\w*: “\w No\w* \w more\w* descendants \w will\w* bear \w your\w* \w name\w*. \w Out\w* \w of\w* \w the\w* \w house\w* \w of\w* \w your\w* gods, \w I\w* \w will\w* \w cut\w* \w off\w* \w the\w* engraved \w image\w* \w and\w* \w the\w* \w molten\w* \w image\w*. \w I\w* \w will\w* \w make\w* \w your\w* \w grave\w*, \w for\w* \w you\w* \w are\w* \w vile\w*.”   
+\p
+\v 15 Behold,\f + \fr 1:15 \ft “Behold”, from “\+wh הִנֵּה\+wh*”, means look at, take notice, observe, see, or gaze at. It is often used as an interjection.\f* on the mountains the feet of him who brings good news, who publishes peace! Keep your feasts, Judah! Perform your vows, for the wicked one will no more pass through you. He is utterly cut off.   
+\c 2  
+\p
+\v 1 \w He\w* \w who\w* dashes \w in\w* pieces \w has\w* \w come\w* \w up\w* \w against\w* \w you\w*. \w Keep\w* \w the\w* fortress! \w Watch\w* \w the\w* \w way\w*! Strengthen \w your\w* waist! Fortify \w your\w* power mightily!   
+\p
+\v 2 \w For\w* \w the\w* \w LORD\w* restores \w the\w* excellency \w of\w* Jacob \w as\w* \w the\w* excellency \w of\w* Israel, \w for\w* \w the\w* destroyers \w have\w* destroyed \w them\w* \w and\w* ruined \w their\w* vine branches.   
+\p
+\v 3 \w The\w* shield \w of\w* \w his\w* mighty \w men\w* \w is\w* \w made\w* red. \w The\w* valiant \w men\w* \w are\w* \w in\w* scarlet. \w The\w* chariots flash \w with\w* steel \w in\w* \w the\w* day \w of\w* \w his\w* preparation, \w and\w* \w the\w* pine spears \w are\w* brandished.  
+\v 4 \w The\w* \w chariots\w* rage \w in\w* \w the\w* streets. \w They\w* rush back \w and\w* \w forth\w* \w in\w* \w the\w* wide ways. \w Their\w* appearance \w is\w* \w like\w* \w torches\w*. \w They\w* run \w like\w* \w the\w* lightnings.  
+\v 5 \w He\w* summons \w his\w* picked troops. \w They\w* stumble \w on\w* \w their\w* way. \w They\w* \w dash\w* \w to\w* \w its\w* wall, \w and\w* \w the\w* protective shield \w is\w* put \w in\w* place.  
+\v 6 \w The\w* gates \w of\w* \w the\w* rivers \w are\w* opened, \w and\w* \w the\w* palace is dissolved.  
+\v 7 \w It\w* \w is\w* decreed: she \w is\w* uncovered, she \w is\w* carried \w away\w*; \w and\w* \w her\w* servants moan \w as\w* \w with\w* \w the\w* voice \w of\w* doves, beating \w on\w* their breasts.  
+\v 8 \w But\w* \w Nineveh\w* has \w been\w* \w from\w* \w of\w* old \w like\w* \w a\w* pool \w of\w* water, \w yet\w* \w they\w* flee \w away\w*. “Stop! Stop!” \w they\w* \w cry\w*, \w but\w* \w no\w* \w one\w* looks \w back\w*.  
+\v 9 \w Take\w* \w the\w* plunder \w of\w* silver. \w Take\w* \w the\w* plunder \w of\w* gold, \w for\w* \w there\w* \w is\w* \w no\w* end \w of\w* treasure, an abundance \w of\w* \w every\w* precious \w thing\w*.  
+\v 10 \w She\w* \w is\w* empty, void, \w and\w* waste. \w The\w* heart melts, \w the\w* knees knock together, \w their\w* bodies \w and\w* faces \w have\w* grown pale.  
+\v 11 Where \w is\w* \w the\w* den \w of\w* \w the\w* lions, \w and\w* \w the\w* feeding \w place\w* \w of\w* \w the\w* young lions, where \w the\w* lion \w and\w* \w the\w* lioness walked \w with\w* \w the\w* lion’s cubs, \w and\w* \w no\w* \w one\w* \w made\w* \w them\w* afraid?  
+\v 12 \w The\w* \w lion\w* tore \w in\w* pieces enough \w for\w* \w his\w* \w cubs\w*, \w and\w* strangled prey \w for\w* \w his\w* \w lionesses\w*, \w and\w* filled \w his\w* caves \w with\w* \w the\w* kill \w and\w* \w his\w* dens \w with\w* prey.  
+\v 13 “Behold, \w I\w* am against \w you\w*,” says \w the\w* \w LORD\w* \w of\w* Armies, “\w and\w* \w I\w* will burn \w her\w* chariots \w in\w* \w the\w* smoke, \w and\w* \w the\w* sword will devour \w your\w* \w young\w* \w lions\w*; \w and\w* \w I\w* will cut off \w your\w* \w prey\w* \w from\w* \w the\w* earth, \w and\w* \w the\w* voice \w of\w* \w your\w* \w messengers\w* will no longer be heard.”   
+\c 3  
+\p
+\v 1 \w Woe\w* \w to\w* \w the\w* \w bloody\w* \w city\w*! \w It\w* \w is\w* \w all\w* \w full\w* \w of\w* \w lies\w* \w and\w* \w robbery\w*—\w no\w* end \w to\w* \w the\w* \w prey\w*.  
+\v 2 \w The\w* \w noise\w* \w of\w* \w the\w* \w whip\w*, \w the\w* \w noise\w* \w of\w* \w the\w* \w rattling\w* \w of\w* wheels, prancing \w horses\w*, \w and\w* \w bounding\w* \w chariots\w*,  
+\v 3 \w the\w* \w horseman\w* \w charging\w*, \w and\w* \w the\w* \w flashing\w* \w sword\w*, \w the\w* \w glittering\w* \w spear\w*, \w and\w* \w a\w* \w multitude\w* \w of\w* \w slain\w*, \w and\w* \w a\w* \w great\w* heap \w of\w* \w corpses\w*, \w and\w* \w there\w* \w is\w* \w no\w* \w end\w* \w of\w* \w the\w* \w bodies\w*. \w They\w* \w stumble\w* \w on\w* \w their\w* \w bodies\w*  
+\v 4 \w because\w* \w of\w* \w the\w* \w multitude\w* \w of\w* \w the\w* prostitution \w of\w* \w the\w* alluring \w prostitute\w*, \w the\w* \w mistress\w* \w of\w* witchcraft, \w who\w* \w sells\w* \w nations\w* through her prostitution, \w and\w* \w families\w* through her witchcraft.  
+\v 5 “\w Behold\w*, \w I\w* \w am\w* \w against\w* \w you\w*,” \w says\w* \w the\w* \w LORD\w* \w of\w* \w Armies\w*, “\w and\w* \w I\w* \w will\w* \w lift\w* \w your\w* \w skirts\w* \w over\w* \w your\w* \w face\w*. \w I\w* \w will\w* \w show\w* \w the\w* \w nations\w* \w your\w* \w nakedness\w*, \w and\w* \w the\w* \w kingdoms\w* \w your\w* \w shame\w*.  
+\v 6 \w I\w* will \w throw\w* \w abominable\w* \w filth\w* \w on\w* \w you\w* \w and\w* \w make\w* \w you\w* \w vile\w*, \w and\w* will \w make\w* \w you\w* \w a\w* \w spectacle\w*.  
+\v 7 \w It\w* \w will\w* \w happen\w* \w that\w* \w all\w* \w those\w* \w who\w* \w look\w* \w at\w* \w you\w* \w will\w* \w flee\w* \w from\w* \w you\w*, \w and\w* say, ‘\w Nineveh\w* \w is\w* laid \w waste\w*! \w Who\w* \w will\w* \w mourn\w* \w for\w* \w her\w*?’ \w Where\w* \w will\w* \w I\w* \w seek\w* \w comforters\w* \w for\w* \w you\w*?”   
+\p
+\v 8 \w Are\w* \w you\w* \w better\w* \w than\w* \w No-Amon\w*,\f + \fr 3:8 \ft or, Thebes\f* \w who\w* \w was\w* \w situated\w* \w among\w* \w the\w* \w rivers\w*,\f + \fr 3:8 \ft or, Nile\f* \w who\w* \w had\w* \w the\w* \w waters\w* \w around\w* \w her\w*, whose \w rampart\w* \w was\w* \w the\w* \w sea\w*, \w and\w* \w her\w* \w wall\w* \w was\w* \w of\w* \w the\w* \w sea\w*?  
+\v 9 \w Cush\w* \w and\w* \w Egypt\w* \w were\w* \w her\w* boundless \w strength\w*. \w Put\w* \w and\w* \w Libya\w* \w were\w* \w her\w* \w helpers\w*.  
+\v 10 \w Yet\w* \w was\w* \w she\w* \w carried\w* \w away\w*. \w She\w* \w went\w* \w into\w* \w captivity\w*. \w Her\w* young \w children\w* \w also\w* \w were\w* \w dashed\w* \w in\w* \w pieces\w* \w at\w* \w the\w* \w head\w* \w of\w* \w all\w* \w the\w* \w streets\w*, \w and\w* \w they\w* \w cast\w* \w lots\w* \w for\w* \w her\w* \w honorable\w* \w men\w*, \w and\w* \w all\w* \w her\w* \w great\w* \w men\w* \w were\w* \w bound\w* \w in\w* \w chains\w*.  
+\v 11 \w You\w* \w also\w* \w will\w* \w be\w* \w drunken\w*. \w You\w* \w will\w* \w be\w* \w hidden\w*. \w You\w* \w also\w* \w will\w* \w seek\w* \w a\w* \w stronghold\w* because \w of\w* \w the\w* enemy.  
+\v 12 \w All\w* \w your\w* \w fortresses\w* \w will\w* \w be\w* \w like\w* \w fig\w* \w trees\w* \w with\w* \w the\w* first-ripe \w figs\w*. If \w they\w* \w are\w* \w shaken\w*, \w they\w* \w fall\w* \w into\w* \w the\w* \w mouth\w* \w of\w* \w the\w* eater.  
+\v 13 \w Behold\w*, \w your\w* \w troops\w* \w among\w* \w you\w* \w are\w* women. \w The\w* \w gates\w* \w of\w* \w your\w* \w land\w* \w are\w* \w set\w* \w wide\w* \w open\w* \w to\w* \w your\w* enemies. \w The\w* fire \w has\w* devoured \w your\w* \w bars\w*.   
+\p
+\v 14 \w Draw\w* \w water\w* \w for\w* \w the\w* \w siege\w*. \w Strengthen\w* \w your\w* \w fortresses\w*. Go \w into\w* \w the\w* \w clay\w*, \w and\w* \w tread\w* \w the\w* \w mortar\w*. \w Make\w* \w the\w* \w brick\w* kiln \w strong\w*.  
+\v 15 \w There\w* \w the\w* fire \w will\w* devour \w you\w*. \w The\w* \w sword\w* \w will\w* \w cut\w* \w you\w* \w off\w*. \w It\w* \w will\w* devour \w you\w* \w like\w* \w the\w* grasshopper. \w Multiply\w* \w like\w* \w grasshoppers\w*. \w Multiply\w* \w like\w* \w the\w* \w locust\w*.  
+\v 16 \w You\w* have \w increased\w* \w your\w* \w merchants\w* \w more\w* \w than\w* \w the\w* \w stars\w* \w of\w* \w the\w* skies. \w The\w* grasshopper \w strips\w* \w and\w* flees \w away\w*.  
+\v 17 \w Your\w* \w guards\w* \w are\w* \w like\w* \w the\w* \w locusts\w*, \w and\w* \w your\w* officials \w like\w* \w the\w* swarms \w of\w* \w locusts\w*, \w which\w* settle \w on\w* \w the\w* \w walls\w* \w on\w* \w a\w* \w cold\w* \w day\w*, \w but\w* \w when\w* \w the\w* \w sun\w* appears, \w they\w* \w flee\w* \w away\w*, \w and\w* \w their\w* \w place\w* \w is\w* \w not\w* \w known\w* \w where\w* \w they\w* \w are\w*.   
+\p
+\v 18 \w Your\w* \w shepherds\w* \w slumber\w*, \w king\w* \w of\w* Assyria. \w Your\w* nobles \w lie\w* \w down\w*. \w Your\w* \w people\w* \w are\w* \w scattered\w* \w on\w* \w the\w* \w mountains\w*, \w and\w* \w there\w* \w is\w* no \w one\w* \w to\w* \w gather\w* \w them\w*.  
+\v 19 \w There\w* \w is\w* \w no\w* \w healing\w* \w your\w* \w wound\w*, \w for\w* \w your\w* \w injury\w* \w is\w* fatal. \w All\w* \w who\w* \w hear\w* \w the\w* \w report\w* \w of\w* \w you\w* \w clap\w* \w their\w* \w hands\w* \w over\w* \w you\w*, \w for\w* \w who\w* hasn’t felt \w your\w* endless \w cruelty\w*?   

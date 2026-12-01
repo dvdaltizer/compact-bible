@@ -1,0 +1,1254 @@
+\id JOB Job 
+\h Job 
+\toc1 The Book of Job 
+\toc2 Job 
+\toc3 Job 
+\mt1 The Book of Job  
+\c 1  
+\p
+\v 1 There was a \w man\w* in the \w land\w* of \w Uz\w*, whose \w name\w* \add was\add* \w Job\w*; and that \w man\w* was \w perfect\w* and \w upright\w*, and one that \w feared\w* \w God\w*, and \w eschewed\w* \w evil\w*.  
+\v 2 And there were \w born\w* unto him \w seven\w* \w sons\w* and \w three\w* \w daughters\w*.  
+\v 3 His \w substance\w* also was \w seven\w* \w thousand\w* \w sheep\w*, and \w three\w* \w thousand\w* \w camels\w*, and \w five\w* \w hundred\w* \w yoke\w* of \w oxen\w*, and \w five\w* \w hundred\w* she \w asses\w*, and a \w very\w* \w great\w* \w household\w*; so that this \w man\w* was the \w greatest\w* of all the \w men\w* of the \w east\w*.\f + \fr 1.3 \ft substance: or, cattle\f*\f + \fr 1.3 \ft household: or, husbandry\f*\f + \fr 1.3 \ft men: Heb. sons\f*   
+\p
+\v 4 And his \w sons\w* \w went\w* and \w feasted\w* \add in their\add* \w houses\w*, every \w one\w* his \w day\w*; and \w sent\w* and \w called\w* for their \w three\w* \w sisters\w* to \w eat\w* and to \w drink\w* with them.  
+\v 5 And it was so, when the \w days\w* of \add their\add* \w feasting\w* were gone \w about\w*, that \w Job\w* \w sent\w* and \w sanctified\w* them, and rose up \w early\w* in the \w morning\w*, and \w offered\w* burnt \w offerings\w* \add according\add* to the \w number\w* of them all: for \w Job\w* \w said\w*, It may \w be\w* that my \w sons\w* have \w sinned\w*, and \w cursed\w* \w God\w* in their \w hearts\w*. Thus \w did\w* \w Job\w* \w continually\w*.\f + \fr 1.5 \ft continually: Heb. all the days\f*   
+\p
+\v 6 ¶ Now there was a \w day\w* when the \w sons\w* of \w God\w* \w came\w* to \w present\w* themselves before the \nd \+w LORD\+w*\nd*, and \w Satan\w* \w came\w* also \w among\w* them.\f + \fr 1.6 \ft Satan: Heb. the adversary\f*\f + \fr 1.6 \ft among: Heb. in the midst of\f*  
+\v 7 And the \nd \+w LORD\+w*\nd* \w said\w* unto \w Satan\w*, \w Whence\w* \w comest\w* thou? Then \w Satan\w* \w answered\w* the \nd \+w LORD\+w*\nd*, and \w said\w*, From going to and \w fro\w* in the \w earth\w*, and from walking up and \w down\w* in it.  
+\v 8 And the \nd \+w LORD\+w*\nd* \w said\w* unto \w Satan\w*, Hast thou \w considered\w* my \w servant\w* \w Job\w*, that \add there is\add* none like him in the \w earth\w*, a \w perfect\w* and an \w upright\w* \w man\w*, one that \w feareth\w* \w God\w*, and \w escheweth\w* \w evil\w*?\f + \fr 1.8 \ft considered: Heb. set thy heart on\f*  
+\v 9 Then \w Satan\w* \w answered\w* the \nd \+w LORD\+w*\nd*, and \w said\w*, Doth \w Job\w* \w fear\w* \w God\w* for \w nought\w*?  
+\v 10 Hast not thou made an \w hedge\w* about him, and \w about\w* his \w house\w*, and about all that he hath on every \w side\w*? thou hast \w blessed\w* the \w work\w* of his \w hands\w*, and his \w substance\w* is \w increased\w* in the \w land\w*.\f + \fr 1.10 \ft substance: or, cattle\f*  
+\v 11 \w But\w* put \w forth\w* thine \w hand\w* now, and \w touch\w* all that he hath, and he will \w curse\w* thee to thy \w face\w*.\f + \fr 1.11 \ft and he…: Heb. if he curse thee not to thy face\f*  
+\v 12 And the \nd \+w LORD\+w*\nd* \w said\w* unto \w Satan\w*, Behold, all that he hath \add is\add* in thy \w power\w*; only upon himself put not \w forth\w* thine \w hand\w*. So \w Satan\w* went \w forth\w* from the \w presence\w* of the \nd \+w LORD\+w*\nd*.\f + \fr 1.12 \ft power: Heb. hand\f*   
+\p
+\v 13 ¶ And there was a \w day\w* when his \w sons\w* and his \w daughters\w* \add were\add* \w eating\w* and \w drinking\w* \w wine\w* in their \w eldest\w* \w brother’s\w* \w house\w*:  
+\v 14 And there \w came\w* a \w messenger\w* unto \w Job\w*, and \w said\w*, The \w oxen\w* were \w plowing\w*, and the \w asses\w* \w feeding\w* \w beside\w* them:  
+\v 15 And the \w Sabeans\w* \w fell\w* \add upon them\add*, and took them \w away\w*; yea, they have \w slain\w* the \w servants\w* with the \w edge\w* of the \w sword\w*; and I only am \w escaped\w* alone to \w tell\w* thee.  
+\v 16 While he \add was\add* yet \w speaking\w*, there \w came\w* also another, and \w said\w*, The \w fire\w* of \w God\w* is \w fallen\w* from \w heaven\w*, and hath burned \w up\w* the \w sheep\w*, and the \w servants\w*, and \w consumed\w* them; and I only am \w escaped\w* alone to \w tell\w* thee.\f + \fr 1.16 \ft The fire…: or, A great fire\f*  
+\v 17 While he \add was\add* yet \w speaking\w*, there \w came\w* also another, and \w said\w*, The \w Chaldeans\w* made \w out\w* \w three\w* \w bands\w*, and \w fell\w* upon the \w camels\w*, and have carried them \w away\w*, yea, and \w slain\w* the \w servants\w* with the \w edge\w* of the \w sword\w*; and I only am \w escaped\w* alone to \w tell\w* thee.\f + \fr 1.17 \ft fell: Heb. rushed\f*  
+\v 18 While he \add was\add* yet \w speaking\w*, there \w came\w* also another, and \w said\w*, Thy \w sons\w* and thy \w daughters\w* \add were\add* \w eating\w* and \w drinking\w* \w wine\w* in their \w eldest\w* \w brother’s\w* \w house\w*:  
+\v 19 And, behold, there \w came\w* a \w great\w* \w wind\w* \w from\w* the \w wilderness\w*, and \w smote\w* the \w four\w* \w corners\w* of the \w house\w*, and it \w fell\w* upon the young \w men\w*, and they are \w dead\w*; and I only am \w escaped\w* alone to \w tell\w* thee.\f + \fr 1.19 \ft from…: Heb. from aside, etc\f*   
+\p
+\v 20 Then \w Job\w* \w arose\w*, and \w rent\w* his \w mantle\w*, and \w shaved\w* his \w head\w*, and fell \w down\w* upon the \w ground\w*, and \w worshipped\w*,\f + \fr 1.20 \ft mantle: or, robe\f*  
+\v 21 And \w said\w*, \w Naked\w* came I \w out\w* of my \w mother’s\w* \w womb\w*, and \w naked\w* shall I \w return\w* thither: the \nd \+w LORD\+w*\nd* \w gave\w*, and the \nd \+w LORD\+w*\nd* hath taken \w away\w*; \w blessed\w* be the \w name\w* of the \nd \+w LORD\+w*\nd*.  
+\v 22 In all this \w Job\w* \w sinned\w* not, nor \w charged\w* \w God\w* \w foolishly\w*.\f + \fr 1.22 \ft charged…: or, attributed folly to God\f*   
+\c 2  
+\p
+\v 1 Again there was a \w day\w* when the \w sons\w* of \w God\w* \w came\w* to \w present\w* themselves before the \nd \+w LORD\+w*\nd*, and \w Satan\w* \w came\w* also \w among\w* them to \w present\w* himself before the \nd \+w LORD\+w*\nd*.  
+\v 2 And the \nd \+w LORD\+w*\nd* \w said\w* unto \w Satan\w*, From \w whence\w* \w comest\w* thou? And \w Satan\w* \w answered\w* the \nd \+w LORD\+w*\nd*, and \w said\w*, From going to and \w fro\w* in the \w earth\w*, and from walking up and \w down\w* in it.  
+\v 3 And the \nd \+w LORD\+w*\nd* \w said\w* unto \w Satan\w*, Hast \w thou\w* \w considered\w* my \w servant\w* \w Job\w*, that \add there is\add* none like him in the \w earth\w*, a \w perfect\w* and an \w upright\w* \w man\w*, one that \w feareth\w* \w God\w*, and \w escheweth\w* \w evil\w*? and still he holdeth \w fast\w* his \w integrity\w*, although thou \w movedst\w* me against him, to \w destroy\w* him without \w cause\w*.\f + \fr 2.3 \ft to destroy…: Heb. to swallow him up\f*  
+\v 4 And \w Satan\w* \w answered\w* the \nd \+w LORD\+w*\nd*, and \w said\w*, \w Skin\w* for \w skin\w*, yea, all that a \w man\w* hath will he \w give\w* for his \w life\w*.  
+\v 5 \w But\w* put \w forth\w* thine \w hand\w* now, and \w touch\w* his \w bone\w* and his \w flesh\w*, and he will \w curse\w* thee to thy \w face\w*.  
+\v 6 And the \nd \+w LORD\+w*\nd* \w said\w* unto \w Satan\w*, Behold, he \add is\add* in thine \w hand\w*; but \w save\w* his \w life\w*.\f + \fr 2.6 \ft but: or, only\f*   
+\p
+\v 7 ¶ So \w went\w* \w Satan\w* \w forth\w* from the \w presence\w* of the \nd \+w LORD\+w*\nd*, and \w smote\w* \w Job\w* with \w sore\w* \w boils\w* from the \w sole\w* of his \w foot\w* unto his \w crown\w*.  
+\v 8 And he \w took\w* him a \w potsherd\w* to \w scrape\w* himself withal; and he sat \w down\w* \w among\w* the \w ashes\w*.   
+\p
+\v 9 ¶ Then \w said\w* his \w wife\w* unto him, Dost thou still \w retain\w* thine \w integrity\w*? \w curse\w* \w God\w*, and \w die\w*.  
+\v 10 But he \w said\w* unto her, Thou \w speakest\w* as \w one\w* of the foolish \w women\w* \w speaketh\w*. \w What\w*? shall we \w receive\w* \w good\w* at the hand of \w God\w*, and shall we not \w receive\w* \w evil\w*? In all this did not \w Job\w* \w sin\w* with his \w lips\w*.   
+\p
+\v 11 ¶ Now when \w Job’s\w* \w three\w* \w friends\w* \w heard\w* of all this \w evil\w* that was \w come\w* upon him, they \w came\w* every \w one\w* from his own \w place\w*; \w Eliphaz\w* the \w Temanite\w*, and \w Bildad\w* the \w Shuhite\w*, and \w Zophar\w* the \w Naamathite\w*: for they had made an \w appointment\w* \w together\w* to \w come\w* to \w mourn\w* with him and to \w comfort\w* him.  
+\v 12 And when they lifted \w up\w* their \w eyes\w* afar \w off\w*, and \w knew\w* him not, they lifted \w up\w* their \w voice\w*, and \w wept\w*; and they \w rent\w* every \w one\w* his \w mantle\w*, and \w sprinkled\w* \w dust\w* upon their \w heads\w* toward \w heaven\w*.  
+\v 13 So they sat \w down\w* with him upon the \w ground\w* \w seven\w* \w days\w* and \w seven\w* \w nights\w*, and none \w spake\w* a \w word\w* unto him: for they \w saw\w* that \add his\add* \w grief\w* was \w very\w* \w great\w*.   
+\c 3  
+\p
+\v 1 \w After\w* this \w opened\w* \w Job\w* his \w mouth\w*, and \w cursed\w* his \w day\w*.  
+\v 2 And \w Job\w* \w spake\w*, and \w said\w*,\f + \fr 3.2 \ft spake: Heb. answered\f*  
+\v 3 Let the \w day\w* \w perish\w* wherein I was \w born\w*, and the \w night\w* \add in which\add* it was \w said\w*, There is a man \w child\w* \w conceived\w*.  
+\v 4 Let that \w day\w* be \w darkness\w*; let not \w God\w* \w regard\w* it from \w above\w*, neither let the \w light\w* \w shine\w* upon it.  
+\v 5 Let \w darkness\w* and the shadow of \w death\w* \w stain\w* it; let a \w cloud\w* \w dwell\w* upon it; let the \w blackness\w* of the \w day\w* \w terrify\w* it.\f + \fr 3.5 \ft stain: or, challenge\f*\f + \fr 3.5 \ft let the…: or, let them terrify it, as those who have a bitter day\f*  
+\v 6 As \add for\add* that \w night\w*, let \w darkness\w* \w seize\w* upon it; let it not be \w joined\w* unto the \w days\w* of the \w year\w*, let it not \w come\w* into the \w number\w* of the \w months\w*.\f + \fr 3.6 \ft let it not be…: or, let it not rejoice among the days\f*  
+\v 7 Lo, let that \w night\w* be \w solitary\w*, let no joyful \w voice\w* \w come\w* therein.  
+\v 8 Let them \w curse\w* it that \w curse\w* the \w day\w*, who are \w ready\w* to raise \w up\w* their \w mourning\w*.\f + \fr 3.8 \ft their…: or, leviathan\f*  
+\v 9 Let the \w stars\w* of the \w twilight\w* thereof be \w dark\w*; let it \w look\w* for \w light\w*, but \add have\add* none; neither let it \w see\w* the \w dawning\w* of the \w day\w*:\f + \fr 3.9 \ft the dawning…: Heb. the eyelids of the morning\f*  
+\v 10 Because it shut not \w up\w* the \w doors\w* of my \add mother’s\add* \w womb\w*, nor \w hid\w* \w sorrow\w* from mine \w eyes\w*.   
+\p
+\v 11 Why \w died\w* I not from the \w womb\w*? \add why\add* did I \add not\add* give up the \w ghost\w* when I came \w out\w* of the \w belly\w*?  
+\v 12 Why did the \w knees\w* \w prevent\w* me? or why the \w breasts\w* that I should \w suck\w*?  
+\v 13 For now should I have lain \w still\w* and been \w quiet\w*, I should have \w slept\w*: then had I been at \w rest\w*,  
+\v 14 With \w kings\w* and \w counsellors\w* of the \w earth\w*, which \w built\w* desolate \w places\w* for themselves;  
+\v 15 Or with \w princes\w* that had \w gold\w*, who \w filled\w* their \w houses\w* with \w silver\w*:  
+\v 16 Or as an \w hidden\w* untimely \w birth\w* I had not been; as \w infants\w* \add which\add* never \w saw\w* \w light\w*.  
+\v 17 There the \w wicked\w* \w cease\w* \add from\add* \w troubling\w*; and there the \w weary\w* be at \w rest\w*.\f + \fr 3.17 \ft weary: Heb. wearied in strength\f*  
+\v 18 \add There\add* the \w prisoners\w* \w rest\w* \w together\w*; they \w hear\w* not the \w voice\w* of the \w oppressor\w*.  
+\v 19 The \w small\w* and \w great\w* are there; and the \w servant\w* \add is\add* \w free\w* from his \w master\w*.   
+\p
+\v 20 Wherefore is \w light\w* \w given\w* to him that is in \w misery\w*, and \w life\w* unto the \w bitter\w* \add in\add* \w soul\w*;  
+\v 21 Which \w long\w* for \w death\w*, but it \add cometh\add* not; and \w dig\w* for it more than for hid \w treasures\w*;\f + \fr 3.21 \ft long: Heb. wait\f*  
+\v 22 Which \w rejoice\w* \w exceedingly\w*, \add and\add* are \w glad\w*, when they can \w find\w* the \w grave\w*?  
+\v 23 \add Why is light given\add* to a \w man\w* whose \w way\w* is \w hid\w*, and whom \w God\w* hath hedged \w in\w*?  
+\v 24 For my \w sighing\w* \w cometh\w* \w before\w* I \w eat\w*, and my \w roarings\w* are poured \w out\w* like the \w waters\w*.\f + \fr 3.24 \ft I eat: Heb. my meat\f*  
+\v 25 For the thing which I \w greatly\w* \w feared\w* is \w come\w* upon me, and that which I was \w afraid\w* of is \w come\w* unto me.\f + \fr 3.25 \ft the thing…: Heb. I feared a fear, and it came upon me\f*  
+\v 26 I was not in \w safety\w*, neither had I \w rest\w*, neither was I \w quiet\w*; yet \w trouble\w* \w came\w*.   
+\c 4  
+\p
+\v 1 Then \w Eliphaz\w* the \w Temanite\w* \w answered\w* and \w said\w*,  
+\v 2 \add If\add* we \w assay\w* to \w commune\w* with thee, wilt thou be \w grieved\w*? but who \w can\w* \w withhold\w* himself from \w speaking\w*?\f + \fr 4.2 \ft to…: Heb. a word\f*\f + \fr 4.2 \ft withhold…: Heb. refrain from words?\f*  
+\v 3 Behold, thou hast \w instructed\w* \w many\w*, and thou hast \w strengthened\w* the \w weak\w* \w hands\w*.  
+\v 4 Thy \w words\w* have \w upholden\w* him that was \w falling\w*, and thou hast \w strengthened\w* the \w feeble\w* \w knees\w*.  
+\v 5 But now it is \w come\w* upon thee, and thou \w faintest\w*; it \w toucheth\w* thee, and thou art \w troubled\w*.  
+\v 6 \add Is\add* not \add this\add* thy \w fear\w*, thy \w confidence\w*, thy \w hope\w*, and the \w uprightness\w* of thy \w ways\w*?   
+\p
+\v 7 \w Remember\w*, I pray thee, who \add ever\add* \w perished\w*, being \w innocent\w*? or \w where\w* were the \w righteous\w* cut \w off\w*?  
+\v 8 Even as I have \w seen\w*, they that \w plow\w* \w iniquity\w*, and \w sow\w* \w wickedness\w*, \w reap\w* the same.  
+\v 9 By the \w blast\w* of \w God\w* they \w perish\w*, and by the \w breath\w* of his \w nostrils\w* are they \w consumed\w*.\f + \fr 4.9 \ft by the breath…: that is, by his anger\f*  
+\v 10 The \w roaring\w* of the \w lion\w*, and the \w voice\w* of the fierce \w lion\w*, and the \w teeth\w* of the young \w lions\w*, are \w broken\w*.  
+\v 11 The old \w lion\w* \w perisheth\w* for \w lack\w* of \w prey\w*, and the stout \w lion’s\w* \w whelps\w* are scattered \w abroad\w*.   
+\p
+\v 12 Now a \w thing\w* was secretly \w brought\w* to me, and mine \w ear\w* \w received\w* a \w little\w* thereof.\f + \fr 4.12 \ft secretly: Heb. by stealth\f*  
+\v 13 In \w thoughts\w* from the \w visions\w* of the \w night\w*, when deep \w sleep\w* \w falleth\w* on \w men\w*,  
+\v 14 \w Fear\w* \w came\w* upon me, and \w trembling\w*, which made \w all\w* my \w bones\w* to \w shake\w*.\f + \fr 4.14 \ft came…: Heb. met\f*\f + \fr 4.14 \ft all: Heb. the multitude of\f*  
+\v 15 Then a \w spirit\w* \w passed\w* before my \w face\w*; the \w hair\w* of my \w flesh\w* stood \w up\w*:  
+\v 16 It stood \w still\w*, but I could not \w discern\w* the \w form\w* thereof: an \w image\w* \add was\add* before mine \w eyes\w*, \add there was\add* \w silence\w*, and I \w heard\w* a \w voice\w*, \add saying\add*,\f + \fr 4.16 \ft there…: or, I heard a still voice\f*  
+\v 17 Shall mortal \w man\w* be more \w just\w* than \w God\w*? shall a \w man\w* be more \w pure\w* than his \w maker\w*?  
+\v 18 Behold, he put no \w trust\w* in his \w servants\w*; and his \w angels\w* he \w charged\w* with \w folly\w*:\f + \fr 4.18 \ft and his…: or, nor in his angels, in whom he put light\f*  
+\v 19 How much \w less\w* \add in\add* them that \w dwell\w* in \w houses\w* of \w clay\w*, whose \w foundation\w* \add is\add* in the \w dust\w*, \add which\add* are \w crushed\w* \w before\w* the \w moth\w*?  
+\v 20 They are \w destroyed\w* from \w morning\w* to \w evening\w*: they \w perish\w* for \w ever\w* without any \w regarding\w* \add it\add*.\f + \fr 4.20 \ft destroyed: Heb. beaten in pieces\f*  
+\v 21 Doth not their \w excellency\w* \add which is\add* in them go \w away\w*? they \w die\w*, even without \w wisdom\w*.   
+\c 5  
+\p
+\v 1 \w Call\w* now, if there \w be\w* any that will \w answer\w* thee; and to which of the \w saints\w* wilt thou \w turn\w*?\f + \fr 5.1 \ft turn: or, look?\f*  
+\v 2 For \w wrath\w* \w killeth\w* the foolish \w man\w*, and \w envy\w* \w slayeth\w* the silly \w one\w*.\f + \fr 5.2 \ft envy: or, indignation\f*  
+\v 3 I have \w seen\w* the \w foolish\w* taking \w root\w*: but \w suddenly\w* I \w cursed\w* his \w habitation\w*.  
+\v 4 His \w children\w* are \w far\w* from \w safety\w*, and they are \w crushed\w* in the \w gate\w*, neither \add is there\add* any to \w deliver\w* \add them\add*.  
+\v 5 Whose \w harvest\w* the \w hungry\w* eateth \w up\w*, and \w taketh\w* it even \w out\w* of the \w thorns\w*, and the \w robber\w* swalloweth \w up\w* their \w substance\w*.   
+\p
+\v 6 Although \w affliction\w* cometh not \w forth\w* of the \w dust\w*, neither doth \w trouble\w* spring \w out\w* of the \w ground\w*;\f + \fr 5.6 \ft affliction: or, iniquity\f*  
+\v 7 Yet \w man\w* is \w born\w* unto \w trouble\w*, as the \w sparks\w* \w fly\w* \w upward\w*.\f + \fr 5.7 \ft trouble: or, labour\f*\f + \fr 5.7 \ft sparks…: Heb. the sons of the burning coal lift up to fly\f*  
+\v 8 I would \w seek\w* unto \w God\w*, and unto \w God\w* would I \w commit\w* my \w cause\w*:  
+\v 9 Which \w doeth\w* great \w things\w* and \w unsearchable\w*; marvellous \w things\w* without \w number\w*:\f + \fr 5.9 \ft unsearchable: Heb. there is no search\f*\f + \fr 5.9 \ft without…: Heb. till there be no number\f*  
+\v 10 Who \w giveth\w* \w rain\w* \w upon\w* the \w earth\w*, and \w sendeth\w* \w waters\w* \w upon\w* the \w fields\w*:\f + \fr 5.10 \ft fields: Heb. outplaces\f*  
+\v 11 To set \w up\w* on \w high\w* those that be \w low\w*; that those which \w mourn\w* may be \w exalted\w* to \w safety\w*.  
+\v 12 He \w disappointeth\w* the \w devices\w* of the \w crafty\w*, so that their \w hands\w* cannot \w perform\w* \add their\add* \w enterprise\w*.\f + \fr 5.12 \ft their enterprise: or, any thing\f*  
+\v 13 He \w taketh\w* the \w wise\w* in their own \w craftiness\w*: and the \w counsel\w* of the \w froward\w* is carried \w headlong\w*.  
+\v 14 They \w meet\w* with \w darkness\w* in the \w daytime\w*, and \w grope\w* in the \w noonday\w* as in the \w night\w*.\f + \fr 5.14 \ft meet…: or, run into\f*  
+\v 15 But he \w saveth\w* the \w poor\w* from the \w sword\w*, from their \w mouth\w*, and from the \w hand\w* of the \w mighty\w*.  
+\v 16 So the \w poor\w* hath \w hope\w*, and \w iniquity\w* \w stoppeth\w* her \w mouth\w*.   
+\p
+\v 17 Behold, \w happy\w* \add is\add* the \w man\w* whom \w God\w* \w correcteth\w*: therefore \w despise\w* not thou the \w chastening\w* of the \w Almighty\w*:  
+\v 18 For he maketh \w sore\w*, and bindeth \w up\w*: he \w woundeth\w*, and his \w hands\w* make \w whole\w*.  
+\v 19 He shall \w deliver\w* thee in \w six\w* \w troubles\w*: yea, in \w seven\w* there shall no \w evil\w* \w touch\w* thee.  
+\v 20 In \w famine\w* he shall \w redeem\w* thee from \w death\w*: and in \w war\w* from the \w power\w* of the \w sword\w*.\f + \fr 5.20 \ft power: Heb. hands\f*  
+\v 21 Thou shalt be \w hid\w* from the \w scourge\w* of the \w tongue\w*: neither shalt thou be \w afraid\w* of \w destruction\w* when it \w cometh\w*.\f + \fr 5.21 \ft from…: or, when the tongue scourgeth\f*  
+\v 22 At \w destruction\w* and \w famine\w* thou shalt \w laugh\w*: neither shalt thou be \w afraid\w* of the \w beasts\w* of the \w earth\w*.  
+\v 23 For thou shalt be in \w league\w* with the \w stones\w* of the \w field\w*: and the \w beasts\w* of the \w field\w* shall be at \w peace\w* with thee.  
+\v 24 And thou shalt \w know\w* that thy \w tabernacle\w* \add shall be\add* in \w peace\w*; and thou shalt \w visit\w* thy \w habitation\w*, and shalt not \w sin\w*.\f + \fr 5.24 \ft thy tabernacle…: or, peace is thy tabernacle\f*\f + \fr 5.24 \ft sin: or, err\f*  
+\v 25 Thou shalt \w know\w* also that thy \w seed\w* \add shall be\add* \w great\w*, and thine \w offspring\w* as the \w grass\w* of the \w earth\w*.\f + \fr 5.25 \ft great: or, much\f*  
+\v 26 Thou shalt \w come\w* to \add thy\add* \w grave\w* in a full \w age\w*, like as a shock of \w corn\w* cometh \w in\w* in his \w season\w*.\f + \fr 5.26 \ft cometh in: Heb. ascendeth\f*  
+\v 27 Lo this, we have \w searched\w* it, so it \add is;\add* \w hear\w* it, and \w know\w* thou \add it\add* for thy good.\f + \fr 5.27 \ft for…: Heb. for thyself\f*   
+\c 6  
+\p
+\v 1 But \w Job\w* \w answered\w* and \w said\w*,  
+\v 2 Oh \w that\w* my \w grief\w* were \w throughly\w* \w weighed\w*, and my \w calamity\w* \w laid\w* in the \w balances\w* \w together\w*!\f + \fr 6.2 \ft laid: Heb. lifted up\f*  
+\v 3 For now it would be \w heavier\w* than the \w sand\w* of the \w sea\w*: therefore my \w words\w* are swallowed \w up\w*.\f + \fr 6.3 \ft my words…: that is, I want words to express my grief\f*  
+\v 4 For the \w arrows\w* of the \w Almighty\w* \add are\add* \w within\w* me, the \w poison\w* whereof drinketh \w up\w* my \w spirit\w*: the \w terrors\w* of \w God\w* do set themselves in \w array\w* against me.  
+\v 5 Doth the wild \w ass\w* \w bray\w* when he hath \w grass\w*? or \w loweth\w* the \w ox\w* over his \w fodder\w*?\f + \fr 6.5 \ft when he…: Heb. at grass?\f*  
+\v 6 Can that which is \w unsavoury\w* be \w eaten\w* without \w salt\w*? or is \w there\w* \add any\add* \w taste\w* in the \w white\w* of an \w egg\w*?  
+\v 7 The things \add that\add* my \w soul\w* \w refused\w* to \w touch\w* \add are\add* as my \w sorrowful\w* \w meat\w*.   
+\p
+\v 8 Oh that I might \w have\w* my \w request\w*; and that \w God\w* would \w grant\w* \add me\add* the thing that I long \w for\w*!\f + \fr 6.8 \ft the thing…: Heb. my expectation\f*  
+\v 9 Even that it would \w please\w* \w God\w* to \w destroy\w* me; that he would let \w loose\w* his \w hand\w*, and cut me \w off\w*!  
+\v 10 Then should I yet have \w comfort\w*; yea, I would \w harden\w* myself in \w sorrow\w*: let him not \w spare\w*; for I have not \w concealed\w* the \w words\w* of the Holy \w One\w*.  
+\v 11 What \add is\add* my \w strength\w*, that I should \w hope\w*? and what \add is\add* mine \w end\w*, that I should \w prolong\w* my \w life\w*?  
+\v 12 \add Is\add* my \w strength\w* the \w strength\w* of \w stones\w*? or \add is\add* my \w flesh\w* of \w brass\w*?\f + \fr 6.12 \ft of brass: Heb. brasen?\f*  
+\v 13 \add Is\add* not my \w help\w* in me? and is \w wisdom\w* driven \w quite\w* from me?   
+\p
+\v 14 To him that is \w afflicted\w* \w pity\w* \add should be shewed\add* from his \w friend\w*; but he \w forsaketh\w* the \w fear\w* of the \w Almighty\w*.\f + \fr 6.14 \ft is afflicted: Heb. melteth\f*  
+\v 15 My \w brethren\w* have dealt \w deceitfully\w* as a \w brook\w*, \add and\add* as the \w stream\w* of \w brooks\w* they pass \w away\w*;  
+\v 16 Which are \w blackish\w* by reason of the \w ice\w*, \add and\add* wherein the \w snow\w* is \w hid\w*:  
+\v 17 What \w time\w* they wax \w warm\w*, they \w vanish\w*: when it is \w hot\w*, they are consumed \w out\w* of their \w place\w*.\f + \fr 6.17 \ft vanish: Heb. are cut off\f*\f + \fr 6.17 \ft when…: Heb. in the heat thereof\f*\f + \fr 6.17 \ft consumed: Heb. extinguished\f*  
+\v 18 The \w paths\w* of their \w way\w* are turned \w aside\w*; they \w go\w* to \w nothing\w*, and \w perish\w*.  
+\v 19 The \w troops\w* of \w Tema\w* \w looked\w*, the \w companies\w* of \w Sheba\w* \w waited\w* for them.  
+\v 20 They were \w confounded\w* because they had \w hoped\w*; they \w came\w* thither, and were \w ashamed\w*.  
+\v 21 For now ye are nothing; ye \w see\w* \add my\add* casting \w down\w*, and are \w afraid\w*.\f + \fr 6.21 \ft ye are…: or, ye are like to them: Heb. to it\f*\f + \fr 6.21 \ft nothing: Heb. not\f*   
+\p
+\v 22 Did I \w say\w*, \w Bring\w* unto me? or, Give a \w reward\w* for me of your \w substance\w*?  
+\v 23 Or, \w Deliver\w* me from the \w enemy’s\w* \w hand\w*? or, \w Redeem\w* me from the \w hand\w* of the \w mighty\w*?  
+\v 24 \w Teach\w* me, and I will hold my \w tongue\w*: and cause me to \w understand\w* wherein I have \w erred\w*.  
+\v 25 How \w forcible\w* are \w right\w* \w words\w*! but what doth your \w arguing\w* \w reprove\w*?  
+\v 26 Do ye \w imagine\w* to \w reprove\w* \w words\w*, and the \w speeches\w* of one that is \w desperate\w*, \add which are\add* as \w wind\w*?  
+\v 27 Yea, ye \w overwhelm\w* the \w fatherless\w*, and ye \w dig\w* \add a pit\add* for your \w friend\w*.\f + \fr 6.27 \ft ye overwhelm: Heb. ye cause to fall upon\f*  
+\v 28 Now therefore be \w content\w*, \w look\w* upon me; for \add it is\add* \w evident\w* unto you if I \w lie\w*.\f + \fr 6.28 \ft evident…: Heb. before your face\f*  
+\v 29 \w Return\w*, I pray you, let it not be \w iniquity\w*; yea, return \w again\w*, my \w righteousness\w* \add is\add* in it.\f + \fr 6.29 \ft in it: that is, in this matter\f*  
+\v 30 Is \w there\w* \w iniquity\w* in my \w tongue\w*? cannot my \w taste\w* \w discern\w* perverse \w things\w*?\f + \fr 6.30 \ft my taste: Heb. my palate\f*   
+\c 7  
+\p
+\v 1 \add Is there\add* not an appointed \w time\w* to \w man\w* upon \w earth\w*? \add are not\add* his \w days\w* also like the \w days\w* of an \w hireling\w*?\f + \fr 7.1 \ft an appointed…: or, a warfare\f*  
+\v 2 As a \w servant\w* earnestly \w desireth\w* the \w shadow\w*, and as an \w hireling\w* \w looketh\w* for \add the reward of\add* his \w work\w*:\f + \fr 7.2 \ft earnestly…: Heb. gapeth after\f*  
+\v 3 So am I made to \w possess\w* \w months\w* of \w vanity\w*, and \w wearisome\w* \w nights\w* are \w appointed\w* to me.  
+\v 4 When I lie \w down\w*, I \w say\w*, When shall I \w arise\w*, and the \w night\w* be \w gone\w*? and I am \w full\w* of tossings to and \w fro\w* unto the dawning of the \w day\w*.\f + \fr 7.4 \ft the night…: Heb. the evening be measured?\f*  
+\v 5 My \w flesh\w* is \w clothed\w* with \w worms\w* and \w clods\w* of \w dust\w*; my \w skin\w* is \w broken\w*, and become \w loathsome\w*.  
+\v 6 My \w days\w* are \w swifter\w* than a \w weaver’s shuttle\w*, and are \w spent\w* \w without\w* \w hope\w*.   
+\p
+\v 7 O \w remember\w* that my \w life\w* \add is\add* \w wind\w*: mine \w eye\w* shall no \w more\w* \w see\w* \w good\w*.\f + \fr 7.7 \ft shall…: Heb. shall not return\f*\f + \fr 7.7 \ft see: to see, that is, to enjoy\f*  
+\v 8 The \w eye\w* of him that hath \w seen\w* me shall \w see\w* me no \add more:\add* thine \w eyes\w* \add are\add* upon me, and I \add am\add* not.\f + \fr 7.8 \ft I am…: that is, I can live no longer\f*  
+\v 9 \add As\add* the \w cloud\w* is \w consumed\w* and vanisheth \w away\w*: so he that goeth \w down\w* to the \w grave\w* shall come \w up\w* no \add more\add*.  
+\v 10 He shall \w return\w* no more to his \w house\w*, neither shall his \w place\w* \w know\w* him any more.  
+\v 11 Therefore I will not \w refrain\w* my \w mouth\w*; I will \w speak\w* in the \w anguish\w* of my \w spirit\w*; I will \w complain\w* in the \w bitterness\w* of my \w soul\w*.  
+\v 12 \add Am\add* I a \w sea\w*, or a \w whale\w*, that thou \w settest\w* a \w watch\w* over me?  
+\v 13 When I \w say\w*, My \w bed\w* shall \w comfort\w* me, my \w couch\w* shall \w ease\w* my \w complaint\w*;  
+\v 14 Then thou \w scarest\w* me with \w dreams\w*, and \w terrifiest\w* me through \w visions\w*:  
+\v 15 So that my \w soul\w* \w chooseth\w* \w strangling\w*, \add and\add* \w death\w* rather than my \w life\w*.\f + \fr 7.15 \ft life: Heb. bones\f*  
+\v 16 I \w loathe\w* \add it;\add* I would not \w live\w* \w alway\w*: let me \w alone\w*; for my \w days\w* \add are\add* \w vanity\w*.   
+\p
+\v 17 What \add is\add* \w man\w*, that thou shouldest \w magnify\w* him? and that thou shouldest \w set\w* thine \w heart\w* upon him?  
+\v 18 And \add that\add* thou shouldest \w visit\w* him every \w morning\w*, \add and\add* \w try\w* him every \w moment\w*?  
+\v 19 How \w long\w* wilt thou not \w depart\w* from me, nor let me \w alone\w* till I swallow \w down\w* my \w spittle\w*?  
+\v 20 I have \w sinned\w*; what shall I \w do\w* unto thee, O thou \w preserver\w* of \w men\w*? why hast thou \w set\w* me as a \w mark\w* against thee, so that I am a \w burden\w* to myself?  
+\v 21 And why dost thou not \w pardon\w* my \w transgression\w*, and take \w away\w* mine \w iniquity\w*? for now shall I \w sleep\w* in the \w dust\w*; and thou shalt seek me in the \w morning\w*, but I \add shall\add* not \add be\add*.   
+\c 8  
+\p
+\v 1 Then \w answered\w* \w Bildad\w* the \w Shuhite\w*, and \w said\w*,  
+\v 2 \w How\w* \w long\w* wilt thou \w speak\w* these \add things\add*? and \add how long shall\add* the \w words\w* of thy \w mouth\w* \add be like\add* a \w strong\w* \w wind\w*?  
+\v 3 Doth \w God\w* \w pervert\w* \w judgment\w*? or doth the \w Almighty\w* \w pervert\w* \w justice\w*?  
+\v 4 If thy \w children\w* have \w sinned\w* against him, and he have cast them \w away\w* \w for\w* their \w transgression\w*;\f + \fr 8.4 \ft for…: Heb. in the hand of their transgression\f*  
+\v 5 If thou wouldest \w seek\w* unto \w God\w* \w betimes\w*, and make thy \w supplication\w* to the \w Almighty\w*;  
+\v 6 If thou \add wert\add* \w pure\w* and \w upright\w*; surely now he would \w awake\w* for thee, and make the \w habitation\w* of thy \w righteousness\w* \w prosperous\w*.  
+\v 7 Though thy \w beginning\w* was \w small\w*, yet thy latter \w end\w* should \w greatly\w* \w increase\w*.   
+\p
+\v 8 For \w enquire\w*, I pray thee, of the \w former\w* \w age\w*, and \w prepare\w* thyself to the \w search\w* of their \w fathers\w*:  
+\v 9 (For we \add are but of\add* \w yesterday\w*, and \w know\w* nothing, because our \w days\w* upon \w earth\w* \add are\add* a \w shadow\w*:)\f + \fr 8.9 \ft nothing: Heb. not\f*  
+\v 10 Shall not they \w teach\w* thee, \add and\add* \w tell\w* thee, and \w utter\w* \w words\w* out of their \w heart\w*?  
+\v 11 Can the \w rush\w* grow \w up\w* without \w mire\w*? \w can\w* the \w flag\w* \w grow\w* \w without\w* \w water\w*?  
+\v 12 Whilst it \add is\add* yet in his \w greenness\w*, \add and\add* not cut \w down\w*, it \w withereth\w* \w before\w* any \add other\add* \w herb\w*.  
+\v 13 So \add are\add* the \w paths\w* of all that \w forget\w* \w God\w*; and the \w hypocrite’s\w* \w hope\w* shall \w perish\w*:  
+\v 14 Whose \w hope\w* shall be cut \w off\w*, and whose \w trust\w* \add shall be\add* a \w spider’s\w* \w web\w*.\f + \fr 8.14 \ft web: Heb. house\f*  
+\v 15 He shall \w lean\w* upon his \w house\w*, but it shall not \w stand\w*: he shall \w hold\w* it fast, but it shall not \w endure\w*.  
+\v 16 He \add is\add* \w green\w* \w before\w* the \w sun\w*, and his \w branch\w* shooteth \w forth\w* in his \w garden\w*.  
+\v 17 His \w roots\w* are wrapped \w about\w* the \w heap\w*, \add and\add* \w seeth\w* the \w place\w* of \w stones\w*.  
+\v 18 If he \w destroy\w* him from his \w place\w*, then \add it\add* shall \w deny\w* him, \add saying\add*, I have not \w seen\w* thee.  
+\v 19 Behold, this \add is\add* the \w joy\w* of his \w way\w*, and out of the \w earth\w* shall \w others\w* \w grow\w*.   
+\p
+\v 20 Behold, \w God\w* will not cast \w away\w* a \w perfect\w* \add man\add*, neither will he \w help\w* the evil \w doers\w*:\f + \fr 8.20 \ft help…: Heb. take the ungodly by the hand\f*\f + \fr 8.20 \ft come: Heb. shall not be\f*  
+\v 21 Till he \w fill\w* thy \w mouth\w* with \w laughing\w*, and thy \w lips\w* with \w rejoicing\w*.\f + \fr 8.21 \ft rejoicing: Heb. shouting for joy\f*  
+\v 22 They that \w hate\w* thee shall be \w clothed\w* with \w shame\w*; and the \w dwelling\w* place of the \w wicked\w* shall come to \w nought\w*.\f + \fr 8.22 \ft shall come…: Heb. shall not be\f*   
+\c 9  
+\p
+\v 1 Then \w Job\w* \w answered\w* and \w said\w*,  
+\v 2 I \w know\w* \add it is\add* so of a \w truth\w*: but how should \w man\w* be \w just\w* with \w God\w*?\f + \fr 9.2 \ft with God: or, before God?\f*  
+\v 3 If he \w will\w* \w contend\w* with him, he cannot \w answer\w* him \w one\w* of a \w thousand\w*.  
+\v 4 \add He is\add* \w wise\w* in \w heart\w*, and \w mighty\w* in \w strength\w*: who hath \w hardened\w* \add himself\add* against him, and hath \w prospered\w*?  
+\v 5 Which \w removeth\w* the \w mountains\w*, and they \w know\w* not: which \w overturneth\w* them in his \w anger\w*.  
+\v 6 Which \w shaketh\w* the \w earth\w* out of her \w place\w*, and the \w pillars\w* thereof \w tremble\w*.  
+\v 7 Which \w commandeth\w* the \w sun\w*, and it \w riseth\w* not; and sealeth \w up\w* the \w stars\w*.  
+\v 8 Which alone spreadeth \w out\w* the \w heavens\w*, and \w treadeth\w* upon the \w waves\w* of the \w sea\w*.\f + \fr 9.8 \ft waves: Heb. heights\f*  
+\v 9 Which \w maketh\w* \w Arcturus\w*, \w Orion\w*, and \w Pleiades\w*, and the \w chambers\w* of the \w south\w*.\f + \fr 9.9 \ft Arcturus…: Heb. Ash, Cesil, and Cimah\f*  
+\v 10 Which \w doeth\w* great \w things\w* \w past\w* finding \w out\w*; yea, and \w wonders\w* without \w number\w*.  
+\v 11 Lo, he \w goeth\w* by me, and I \w see\w* \add him\add* not: he passeth \w on\w* also, but I \w perceive\w* him not.  
+\v 12 Behold, he taketh \w away\w*, who can \w hinder\w* him? who will \w say\w* unto him, What \w doest\w* thou?\f + \fr 9.12 \ft hinder…: Heb. turn him away?\f*  
+\v 13 \add If\add* \w God\w* will not \w withdraw\w* his \w anger\w*, the \w proud\w* \w helpers\w* do \w stoop\w* under him.\f + \fr 9.13 \ft proud…: Heb. helpers of pride, or, strength\f*   
+\p
+\v 14 How much less shall I \w answer\w* him, \add and\add* choose \w out\w* my \w words\w* \add to reason\add* with him?  
+\v 15 Whom, though I were \w righteous\w*, \add yet\add* would I not \w answer\w*, \add but\add* I would make \w supplication\w* to my \w judge\w*.  
+\v 16 If I had \w called\w*, and he had \w answered\w* me; \add yet\add* would I not \w believe\w* that he had \w hearkened\w* unto my \w voice\w*.  
+\v 17 For he \w breaketh\w* me with a \w tempest\w*, and \w multiplieth\w* my \w wounds\w* without \w cause\w*.  
+\v 18 He will not \w suffer\w* me to \w take\w* my \w breath\w*, but \w filleth\w* me with \w bitterness\w*.  
+\v 19 If \add I speak\add* of \w strength\w*, lo, \add he is\add* \w strong\w*: and if of \w judgment\w*, who shall \w set\w* me a time \add to plead\add*?  
+\v 20 If I \w justify\w* myself, mine own \w mouth\w* shall \w condemn\w* me: \add if I say\add*, I \add am\add* \w perfect\w*, it shall also prove me \w perverse\w*.  
+\v 21 \add Though\add* I \add were\add* \w perfect\w*, \add yet\add* would I not \w know\w* my \w soul\w*: I would \w despise\w* my \w life\w*.   
+\p
+\v 22 This \add is\add* \w one\w* \add thing\add*, therefore I \w said\w* \add it\add*, He \w destroyeth\w* the \w perfect\w* and the \w wicked\w*.  
+\v 23 If the \w scourge\w* \w slay\w* \w suddenly\w*, he will \w laugh\w* at the \w trial\w* of the \w innocent\w*.  
+\v 24 The \w earth\w* is \w given\w* into the \w hand\w* of the \w wicked\w*: he \w covereth\w* the \w faces\w* of the \w judges\w* thereof; if not, \w where\w*, \add and\add* who \add is\add* he?   
+\p
+\v 25 Now my \w days\w* are \w swifter\w* than a \w post\w*: they flee \w away\w*, they \w see\w* no \w good\w*.  
+\v 26 They are passed \w away\w* \w as\w* the \w swift\w* \w ships\w*: as the \w eagle\w* \add that\add* \w hasteth\w* to the \w prey\w*.\f + \fr 9.26 \ft swift…: or, ships of Ebeh: Heb. ships of desire\f*  
+\v 27 If I \w say\w*, I will \w forget\w* my \w complaint\w*, I will leave \w off\w* my \w heaviness\w*, and \w comfort\w* \add myself:\add*  
+\v 28 I am \w afraid\w* of all my \w sorrows\w*, I \w know\w* that thou wilt not hold me \w innocent\w*.  
+\v 29 \add If\add* I be \w wicked\w*, why then \w labour\w* I in \w vain\w*?  
+\v 30 If I \w wash\w* myself \w with\w* snow \w water\w*, and make my \w hands\w* \w never\w* so \w clean\w*;  
+\v 31 \w Yet\w* shalt thou \w plunge\w* me in the \w ditch\w*, and mine own \w clothes\w* shall \w abhor\w* me.\f + \fr 9.31 \ft abhor…: or, make me to be abhorred\f*  
+\v 32 For \add he is\add* not a \w man\w*, as I \add am, that\add* I should \w answer\w* him, \add and\add* we should \w come\w* \w together\w* in \w judgment\w*.  
+\v 33 Neither \w is\w* there any \w daysman\w* betwixt us, \add that\add* might \w lay\w* his \w hand\w* upon us \w both\w*.\f + \fr 9.33 \ft any…: Heb. one that should argue\f*\f + \fr 9.33 \ft daysman: or, umpire\f*  
+\v 34 Let him \w take\w* his \w rod\w* \w away\w* from me, and let not his \w fear\w* \w terrify\w* me:  
+\v 35 \add Then\add* would I \w speak\w*, and not \w fear\w* him; but \add it is\add* not so with me.\f + \fr 9.35 \ft it is…: Heb. I am not so with myself\f*   
+\c 10  
+\p
+\v 1 My \w soul\w* is \w weary\w* of my \w life\w*; I will \w leave\w* my \w complaint\w* upon myself; I will \w speak\w* in the \w bitterness\w* of my \w soul\w*.\f + \fr 10.1 \ft weary…: or, cut off while I live\f*  
+\v 2 I will \w say\w* unto \w God\w*, Do not \w condemn\w* me; \w shew\w* me wherefore thou \w contendest\w* with me.  
+\v 3 \add Is it\add* \w good\w* unto thee that thou shouldest \w oppress\w*, that thou shouldest \w despise\w* the \w work\w* of thine \w hands\w*, and \w shine\w* upon the \w counsel\w* of the \w wicked\w*?\f + \fr 10.3 \ft work: Heb. labour\f*  
+\v 4 Hast thou \w eyes\w* of \w flesh\w*? or \w seest\w* thou as \w man\w* \w seeth\w*?  
+\v 5 \add Are\add* thy \w days\w* as the \w days\w* of \w man\w*? \add are\add* thy \w years\w* as \w man’s\w* \w days\w*,  
+\v 6 That thou \w enquirest\w* after mine \w iniquity\w*, and \w searchest\w* after my \w sin\w*?  
+\v 7 Thou \w knowest\w* that I am not \w wicked\w*; and \add there is\add* none that can \w deliver\w* out of thine \w hand\w*.\f + \fr 10.7 \ft Thou…: Heb. It is upon thy knowledge\f*   
+\p
+\v 8 Thine \w hands\w* have \w made\w* me and \w fashioned\w* me \w together\w* round \w about\w*; yet thou dost \w destroy\w* me.\f + \fr 10.8 \ft have…: Heb. took pains about me\f*  
+\v 9 \w Remember\w*, I beseech thee, that thou hast \w made\w* me as the \w clay\w*; and wilt thou \w bring\w* me into \w dust\w* \w again\w*?  
+\v 10 Hast thou not poured me \w out\w* as \w milk\w*, and \w curdled\w* me like \w cheese\w*?  
+\v 11 Thou hast \w clothed\w* me with \w skin\w* and \w flesh\w*, and hast \w fenced\w* me with \w bones\w* and \w sinews\w*.\f + \fr 10.11 \ft fenced: Heb. hedged\f*  
+\v 12 Thou hast \w granted\w* me \w life\w* and \w favour\w*, and thy \w visitation\w* hath \w preserved\w* my \w spirit\w*.  
+\v 13 And these \add things\add* hast thou \w hid\w* in thine \w heart\w*: I \w know\w* that this \add is\add* with thee.   
+\p
+\v 14 If I \w sin\w*, then thou \w markest\w* me, and thou wilt not \w acquit\w* me from mine \w iniquity\w*.  
+\v 15 If I be \w wicked\w*, \w woe\w* unto me; and \add if\add* I be \w righteous\w*, \add yet\add* will I not lift \w up\w* my \w head\w*. \add I am\add* \w full\w* of \w confusion\w*; therefore \w see\w* thou mine \w affliction\w*;  
+\v 16 For it \w increaseth\w*. Thou \w huntest\w* me as a fierce \w lion\w*: and \w again\w* thou shewest thyself \w marvellous\w* upon me.  
+\v 17 Thou \w renewest\w* thy \w witnesses\w* against me, and \w increasest\w* thine \w indignation\w* upon \w me\w*; \w changes\w* and \w war\w* \add are\add* against me.\f + \fr 10.17 \ft witnesses: that is, plagues\f*  
+\v 18 Wherefore then hast thou brought me \w forth\w* out of the \w womb\w*? Oh that I had given up the \w ghost\w*, and no \w eye\w* had \w seen\w* me!  
+\v 19 I should have been as though I had not been; I should have been \w carried\w* from the \w womb\w* to the \w grave\w*.  
+\v 20 \add Are\add* not my \w days\w* \w few\w*? \w cease\w* \add then, and\add* let me \w alone\w*, that I may take \w comfort\w* a \w little\w*,  
+\v 21 Before I \w go\w* \add whence\add* I shall not \w return\w*, \add even\add* to the \w land\w* of \w darkness\w* and the shadow of \w death\w*;  
+\v 22 A \w land\w* of \w darkness\w*, as \w darkness\w* \add itself; and\add* of the shadow of \w death\w*, without any \w order\w*, and \add where\add* the \w light\w* \add is\add* as \w darkness\w*.   
+\c 11  
+\p
+\v 1 Then \w answered\w* \w Zophar\w* the \w Naamathite\w*, and \w said\w*,  
+\v 2 Should not the \w multitude\w* of \w words\w* be \w answered\w*? and should a \w man\w* full of \w talk\w* be \w justified\w*?\f + \fr 11.2 \ft full…: Heb. of lips\f*  
+\v 3 Should thy \w lies\w* \w make\w* \w men\w* hold their \w peace\w*? and when thou \w mockest\w*, shall no man make thee \w ashamed\w*?\f + \fr 11.3 \ft lies: or, devices\f*  
+\v 4 For thou hast \w said\w*, My \w doctrine\w* \add is\add* \w pure\w*, and I am \w clean\w* in thine \w eyes\w*.  
+\v 5 \w But\w* oh \w that\w* \w God\w* would \w speak\w*, and \w open\w* his \w lips\w* against thee;  
+\v 6 And that he would \w shew\w* thee the \w secrets\w* of \w wisdom\w*, that \add they are\add* \w double\w* to that which \w is\w*! \w Know\w* therefore that \w God\w* \w exacteth\w* of thee \add less\add* than thine \w iniquity\w* \add deserveth\add*.   
+\p
+\v 7 Canst thou by \w searching\w* find \w out\w* \w God\w*? canst thou \w find\w* out the \w Almighty\w* unto \w perfection\w*?  
+\v 8 \add It is\add* as \w high\w* as \w heaven\w*; what canst thou \w do\w*? \w deeper\w* than \w hell\w*; what canst thou \w know\w*?\f + \fr 11.8 \ft as high…: Heb. the heights of heaven\f*  
+\v 9 The \w measure\w* thereof \add is\add* \w longer\w* than the \w earth\w*, and \w broader\w* than the \w sea\w*.  
+\v 10 If he cut \w off\w*, and shut \w up\w*, or gather \w together\w*, then who can \w hinder\w* him?\f + \fr 11.10 \ft cut…: or, make a change\f*\f + \fr 11.10 \ft hinder…: Heb. turn him away?\f*  
+\v 11 For he \w knoweth\w* \w vain\w* \w men\w*: he \w seeth\w* \w wickedness\w* also; will he not then \w consider\w* \add it\add*?  
+\v 12 For \w vain\w* \w man\w* would be \w wise\w*, though \w man\w* be \w born\w* \add like\add* a wild \w ass’s\w* \w colt\w*.\f + \fr 11.12 \ft vain: Heb. empty\f*   
+\p
+\v 13 If thou \w prepare\w* thine \w heart\w*, and \w stretch\w* out thine \w hands\w* toward him;  
+\v 14 If \w iniquity\w* \add be\add* in thine \w hand\w*, put it far \w away\w*, and let not \w wickedness\w* \w dwell\w* in thy \w tabernacles\w*.  
+\v 15 For then shalt thou lift \w up\w* thy \w face\w* without \w spot\w*; yea, thou shalt be \w stedfast\w*, and shalt not \w fear\w*:  
+\v 16 Because thou shalt \w forget\w* \add thy\add* \w misery\w*, \add and\add* \w remember\w* \add it\add* as \w waters\w* \add that\add* pass \w away\w*:  
+\v 17 And \add thine\add* \w age\w* shall be \w clearer\w* than the \w noonday\w*; thou shalt shine \w forth\w*, thou shalt be as the \w morning\w*.\f + \fr 11.17 \ft be clearer…: Heb. arise above\f*  
+\v 18 And thou shalt be \w secure\w*, because there \w is\w* \w hope\w*; yea, thou shalt \w dig\w* \add about thee, and\add* thou shalt take thy \w rest\w* in \w safety\w*.  
+\v 19 Also thou shalt lie \w down\w*, and none shall make \add thee\add* \w afraid\w*; yea, \w many\w* shall make \w suit\w* unto \w thee\w*.\f + \fr 11.19 \ft make suit…: Heb. intreat thy face\f*  
+\v 20 But the \w eyes\w* of the \w wicked\w* shall \w fail\w*, and they shall not \w escape\w*, and their \w hope\w* \add shall be as\add* the giving \w up\w* of the \w ghost\w*.\f + \fr 11.20 \ft they shall…: Heb. flight shall perish from them\f*\f + \fr 11.20 \ft the giving…: or, a puff of breath\f*   
+\c 12  
+\p
+\v 1 And \w Job\w* \w answered\w* and \w said\w*,  
+\v 2 No \w doubt\w* but ye \add are\add* the \w people\w*, and \w wisdom\w* shall \w die\w* with you.  
+\v 3 \w But\w* I have \w understanding\w* as well as you; I \add am\add* not \w inferior\w* to you: yea, who knoweth not such \w things\w* as these?\f + \fr 12.3 \ft understanding: Heb. an heart\f*\f + \fr 12.3 \ft I am…: Heb. I fall not lower than you\f*\f + \fr 12.3 \ft who…: Heb. with whom are not such as these?\f*  
+\v 4 I am \add as\add* one \w mocked\w* of his \w neighbour\w*, who \w calleth\w* upon \w God\w*, and he \w answereth\w* him: the \w just\w* \w upright\w* \add man is\add* laughed to \w scorn\w*.  
+\v 5 He that is \w ready\w* to \w slip\w* with \add his\add* \w feet\w* \add is as\add* a \w lamp\w* \w despised\w* in the \w thought\w* of him that is at \w ease\w*.   
+\p
+\v 6 The \w tabernacles\w* of \w robbers\w* \w prosper\w*, and they that \w provoke\w* \w God\w* are \w secure\w*; into whose \w hand\w* \w God\w* \w bringeth\w* \add abundantly\add*.  
+\v 7 \w But\w* \w ask\w* now the \w beasts\w*, and they shall \w teach\w* thee; and the \w fowls\w* of the \w air\w*, and they shall \w tell\w* thee:  
+\v 8 Or \w speak\w* to the \w earth\w*, and it shall \w teach\w* thee: and the \w fishes\w* of the \w sea\w* shall \w declare\w* unto thee.  
+\v 9 Who \w knoweth\w* not in all these that the \w hand\w* of the \nd \+w LORD\+w*\nd* hath \w wrought\w* this?  
+\v 10 In whose \w hand\w* \add is\add* the \w soul\w* of every living \w thing\w*, and the \w breath\w* of all \w mankind\w*.\f + \fr 12.10 \ft soul: or, life\f*\f + \fr 12.10 \ft all…: Heb. all flesh of man\f*  
+\v 11 Doth not the \w ear\w* \w try\w* \w words\w*? and the \w mouth\w* \w taste\w* his \w meat\w*?\f + \fr 12.11 \ft mouth: Heb. palate\f*   
+\p
+\v 12 With the \w ancient\w* \add is\add* \w wisdom\w*; and in \w length\w* of \w days\w* \w understanding\w*.  
+\v 13 With him \add is\add* \w wisdom\w* and \w strength\w*, he hath \w counsel\w* and \w understanding\w*.\f + \fr 12.13 \ft With…: that is, With God\f*  
+\v 14 Behold, he breaketh \w down\w*, and it cannot be built \w again\w*: he shutteth \w up\w* a \w man\w*, and there can be no \w opening\w*.\f + \fr 12.14 \ft up: Heb. upon\f*  
+\v 15 Behold, he \w withholdeth\w* the \w waters\w*, and they dry \w up\w*: also he sendeth them \w out\w*, and they \w overturn\w* the \w earth\w*.  
+\v 16 With him \add is\add* \w strength\w* and \w wisdom\w*: the \w deceived\w* and the \w deceiver\w* \add are\add* his.  
+\v 17 He \w leadeth\w* \w counsellors\w* away \w spoiled\w*, and maketh the \w judges\w* \w fools\w*.  
+\v 18 He \w looseth\w* the \w bond\w* of \w kings\w*, and \w girdeth\w* their \w loins\w* with a \w girdle\w*.  
+\v 19 He \w leadeth\w* \w princes\w* away \w spoiled\w*, and \w overthroweth\w* the \w mighty\w*.  
+\v 20 He removeth \w away\w* the \w speech\w* of the \w trusty\w*, and taketh \w away\w* the \w understanding\w* of the \w aged\w*.\f + \fr 12.20 \ft speech…: Heb. lip of the faithful\f*  
+\v 21 He \w poureth\w* \w contempt\w* upon \w princes\w*, and \w weakeneth\w* the \w strength\w* of the \w mighty\w*.\f + \fr 12.21 \ft weakeneth…: or, looseth the girdle of the strong\f*  
+\v 22 He \w discovereth\w* deep \w things\w* out of \w darkness\w*, and bringeth \w out\w* to \w light\w* the shadow of \w death\w*.  
+\v 23 He \w increaseth\w* the \w nations\w*, and \w destroyeth\w* them: he \w enlargeth\w* the \w nations\w*, and \w straiteneth\w* them \add again\add*.\f + \fr 12.23 \ft straiteneth: Heb. leadeth in\f*  
+\v 24 He taketh \w away\w* the \w heart\w* of the \w chief\w* of the \w people\w* of the \w earth\w*, and causeth them to \w wander\w* in a \w wilderness\w* \add where there is\add* no \w way\w*.  
+\v 25 They \w grope\w* in the \w dark\w* without \w light\w*, and he maketh them to \w stagger\w* like \add a\add* \w drunken\w* \add man\add*.\f + \fr 12.25 \ft stagger: Heb. wander\f*   
+\c 13  
+\p
+\v 1 Lo, mine \w eye\w* hath \w seen\w* all \add this\add*, mine \w ear\w* hath \w heard\w* and \w understood\w* it.  
+\v 2 What ye \w know\w*, \add the same\add* do I \w know\w* also: I \add am\add* not \w inferior\w* unto you.  
+\v 3 \w Surely\w* I would \w speak\w* to the \w Almighty\w*, and I \w desire\w* to \w reason\w* with \w God\w*.  
+\v 4 \w But\w* ye \add are\add* \w forgers\w* of \w lies\w*, ye \add are\add* all \w physicians\w* of no \w value\w*.  
+\v 5 O \w that\w* ye would \w altogether\w* hold your \w peace\w*! and it should be your \w wisdom\w*.  
+\v 6 \w Hear\w* now my \w reasoning\w*, and \w hearken\w* to the \w pleadings\w* of my \w lips\w*.  
+\v 7 Will ye \w speak\w* \w wickedly\w* for \w God\w*? and \w talk\w* \w deceitfully\w* for him?  
+\v 8 Will ye \w accept\w* his \w person\w*? will ye \w contend\w* for \w God\w*?  
+\v 9 Is it \w good\w* that he should search you \w out\w*? or as one \w man\w* \w mocketh\w* another, do ye \add so\add* \w mock\w* him?  
+\v 10 He will \w surely\w* \w reprove\w* you, if ye do \w secretly\w* \w accept\w* \w persons\w*.  
+\v 11 Shall not his \w excellency\w* make you \w afraid\w*? and his \w dread\w* \w fall\w* upon you?  
+\v 12 Your \w remembrances\w* \add are\add* \w like\w* unto \w ashes\w*, your \w bodies\w* to \w bodies\w* of \w clay\w*.   
+\p
+\v 13 Hold your \w peace\w*, let me alone, that I may \w speak\w*, and let \w come\w* on me what \add will\add*.\f + \fr 13.13 \ft Hold…: Heb. Be silent from me\f*  
+\v 14 Wherefore do I \w take\w* my \w flesh\w* in my \w teeth\w*, and \w put\w* my \w life\w* in mine \w hand\w*?  
+\v 15 \w Though\w* he \w slay\w* me, yet will I \w trust\w* in him: but I will \w maintain\w* mine own \w ways\w* \w before\w* him.\f + \fr 13.15 \ft maintain: Heb. prove, or, argue\f*  
+\v 16 He also \add shall be\add* my \w salvation\w*: for an \w hypocrite\w* shall not \w come\w* \w before\w* him.  
+\v 17 \w Hear\w* \w diligently\w* my \w speech\w*, and my \w declaration\w* with your \w ears\w*.  
+\v 18 Behold now, I have \w ordered\w* \add my\add* \w cause\w*; I \w know\w* that I shall be \w justified\w*.  
+\v 19 Who \add is\add* he \add that\add* will \w plead\w* with me? for now, if I hold my \w tongue\w*, I shall give up the \w ghost\w*.  
+\v 20 Only \w do\w* not \w two\w* \add things\add* unto me: then will I not \w hide\w* myself from \w thee\w*.  
+\v 21 \w Withdraw\w* thine \w hand\w* \w far\w* from me: and let not thy \w dread\w* make me \w afraid\w*.  
+\v 22 Then \w call\w* thou, and I will \w answer\w*: or let me \w speak\w*, and \w answer\w* thou me.   
+\p
+\v 23 How many \add are\add* mine \w iniquities\w* and \w sins\w*? make me to \w know\w* my \w transgression\w* and my \w sin\w*.  
+\v 24 Wherefore \w hidest\w* thou thy \w face\w*, and \w holdest\w* me for thine \w enemy\w*?  
+\v 25 Wilt thou \w break\w* a \w leaf\w* driven to and \w fro\w*? and wilt thou \w pursue\w* the \w dry\w* \w stubble\w*?  
+\v 26 For thou \w writest\w* bitter \w things\w* against me, and makest me to \w possess\w* the \w iniquities\w* of my \w youth\w*.  
+\v 27 Thou \w puttest\w* my \w feet\w* also in the \w stocks\w*, and lookest \w narrowly\w* unto all my \w paths\w*; thou settest a \w print\w* upon the \w heels\w* of my \w feet\w*.\f + \fr 13.27 \ft lookest…: Heb. observest\f*\f + \fr 13.27 \ft heels: Heb. roots\f*  
+\v 28 And he, as a rotten \w thing\w*, \w consumeth\w*, as a \w garment\w* that is \w moth\w* \w eaten\w*.   
+\c 14  
+\p
+\v 1 \w Man\w* \add that is\add* \w born\w* of a \w woman\w* \add is\add* of \w few\w* \w days\w*, and \w full\w* of \w trouble\w*.\f + \fr 14.1 \ft few…: Heb. short of days\f*  
+\v 2 He cometh \w forth\w* like a \w flower\w*, and is cut \w down\w*: he \w fleeth\w* also as a \w shadow\w*, and \w continueth\w* not.  
+\v 3 And dost thou \w open\w* thine \w eyes\w* upon such an \w one\w*, and \w bringest\w* me into \w judgment\w* with thee?  
+\v 4 Who can \w bring\w* a \w clean\w* \add thing\add* out of an \w unclean\w*? not \w one\w*.\f + \fr 14.4 \ft can…: Heb. will give\f*  
+\v 5 \w Seeing\w* his \w days\w* \add are\add* \w determined\w*, the \w number\w* of his \w months\w* \add are\add* with thee, thou hast \w appointed\w* his \w bounds\w* that he cannot \w pass\w*;  
+\v 6 \w Turn\w* from him, that he may \w rest\w*, till he shall \w accomplish\w*, as an \w hireling\w*, his \w day\w*.\f + \fr 14.6 \ft rest: Heb. cease\f*   
+\p
+\v 7 For there \w is\w* \w hope\w* of a \w tree\w*, if it be cut \w down\w*, that it will sprout \w again\w*, and that the tender \w branch\w* thereof will not \w cease\w*.  
+\v 8 Though the \w root\w* thereof wax \w old\w* in the \w earth\w*, and the \w stock\w* thereof \w die\w* in the \w ground\w*;  
+\v 9 \add Yet\add* through the \w scent\w* of \w water\w* it will \w bud\w*, and bring \w forth\w* \w boughs\w* like a \w plant\w*.  
+\v 10 But \w man\w* \w dieth\w*, and wasteth \w away\w*: yea, \w man\w* giveth up the \w ghost\w*, and where \add is\add* he?\f + \fr 14.10 \ft wasteth…: Heb. is weakened, or, cut off\f*  
+\v 11 \add As\add* the \w waters\w* \w fail\w* from the \w sea\w*, and the \w flood\w* \w decayeth\w* and drieth \w up\w*:  
+\v 12 So \w man\w* lieth \w down\w*, and \w riseth\w* not: till the \w heavens\w* \add be\add* no \w more\w*, they shall not \w awake\w*, nor be raised \w out\w* of their \w sleep\w*.  
+\v 13 O \w that\w* thou wouldest \w hide\w* me in the \w grave\w*, that thou wouldest keep me \w secret\w*, until thy \w wrath\w* be \w past\w*, that thou wouldest \w appoint\w* me a set \w time\w*, and \w remember\w* me!  
+\v 14 If a \w man\w* \w die\w*, shall he \w live\w* \add again\add*? all the \w days\w* of my appointed \w time\w* will I \w wait\w*, till my \w change\w* \w come\w*.  
+\v 15 Thou shalt \w call\w*, and I will \w answer\w* thee: thou wilt have a \w desire\w* to the \w work\w* of thine \w hands\w*.   
+\p
+\v 16 For now thou \w numberest\w* my \w steps\w*: dost thou not \w watch\w* over my \w sin\w*?  
+\v 17 My \w transgression\w* \add is\add* sealed \w up\w* in a \w bag\w*, and thou sewest \w up\w* mine \w iniquity\w*.  
+\v 18 And \w surely\w* the \w mountain\w* \w falling\w* cometh to \w nought\w*, and the \w rock\w* is \w removed\w* out of his \w place\w*.\f + \fr 14.18 \ft cometh…: Heb. fadeth\f*  
+\v 19 The \w waters\w* \w wear\w* the \w stones\w*: thou washest \w away\w* the things which \w grow\w* \add out\add* of the \w dust\w* of the \w earth\w*; and thou \w destroyest\w* the \w hope\w* of \w man\w*.\f + \fr 14.19 \ft washest…: Heb. overflowest\f*  
+\v 20 Thou \w prevailest\w* for \w ever\w* against him, and he \w passeth\w*: thou \w changest\w* his \w countenance\w*, and sendest him \w away\w*.  
+\v 21 His \w sons\w* come to \w honour\w*, and he \w knoweth\w* \add it\add* not; and they are brought \w low\w*, but he \w perceiveth\w* \add it\add* not of them.  
+\v 22 But his \w flesh\w* upon him shall have \w pain\w*, and his \w soul\w* within him shall \w mourn\w*.   
+\c 15  
+\p
+\v 1 Then \w answered\w* \w Eliphaz\w* the \w Temanite\w*, and \w said\w*,  
+\v 2 Should a wise \w man\w* \w utter\w* \w vain\w* \w knowledge\w*, and \w fill\w* his \w belly\w* with the east \w wind\w*?\f + \fr 15.2 \ft vain…: Heb. knowledge of wind\f*  
+\v 3 Should he \w reason\w* with \w unprofitable\w* \w talk\w*? or with \w speeches\w* wherewith he can do no \w good\w*?  
+\v 4 Yea, thou castest \w off\w* \w fear\w*, and \w restrainest\w* \w prayer\w* \w before\w* \w God\w*.\f + \fr 15.4 \ft castest…: Heb. makest void\f*\f + \fr 15.4 \ft prayer: or, speech\f*  
+\v 5 For thy \w mouth\w* \w uttereth\w* thine \w iniquity\w*, and thou \w choosest\w* the \w tongue\w* of the \w crafty\w*.\f + \fr 15.5 \ft uttereth: Heb. teacheth\f*  
+\v 6 Thine own \w mouth\w* \w condemneth\w* thee, and not I: yea, thine own \w lips\w* \w testify\w* against thee.  
+\v 7 \add Art\add* thou the \w first\w* \w man\w* \add that\add* was \w born\w*? or wast thou \w made\w* \w before\w* the \w hills\w*?  
+\v 8 Hast thou \w heard\w* the \w secret\w* of \w God\w*? and dost thou \w restrain\w* \w wisdom\w* to thyself?  
+\v 9 What \w knowest\w* thou, that we \w know\w* not? \add what\add* \w understandest\w* thou, which \add is\add* not in us?  
+\v 10 With us \add are\add* both the \w grayheaded\w* and very \w aged\w* men, \w much\w* \w elder\w* than thy \w father\w*.  
+\v 11 \add Are\add* the \w consolations\w* of \w God\w* \w small\w* with thee? is there any \w secret\w* \w thing\w* with thee?  
+\v 12 Why doth thine \w heart\w* carry thee \w away\w*? and what do thy \w eyes\w* wink \w at\w*,  
+\v 13 That thou \w turnest\w* thy \w spirit\w* against \w God\w*, and lettest \add such\add* \w words\w* go \w out\w* of thy \w mouth\w*?  
+\v 14 What \add is\add* \w man\w*, that he should be \w clean\w*? and \add he which is\add* \w born\w* of a \w woman\w*, that he should be \w righteous\w*?  
+\v 15 Behold, he putteth no \w trust\w* in his \w saints\w*; yea, the \w heavens\w* are not \w clean\w* in his \w sight\w*.  
+\v 16 How much more \w abominable\w* and \w filthy\w* \add is\add* \w man\w*, which \w drinketh\w* \w iniquity\w* like \w water\w*?   
+\p
+\v 17 I will \w shew\w* thee, \w hear\w* me; and that \add which\add* I have \w seen\w* I will \w declare\w*;  
+\v 18 Which \w wise\w* men have \w told\w* from their \w fathers\w*, and have not \w hid\w* \add it:\add*  
+\v 19 Unto whom alone the \w earth\w* was \w given\w*, and no \w stranger\w* \w passed\w* \w among\w* them.  
+\v 20 The \w wicked\w* man \w travaileth\w* with pain all \add his\add* \w days\w*, and the \w number\w* of \w years\w* is \w hidden\w* to the \w oppressor\w*.  
+\v 21 A \w dreadful\w* \w sound\w* \add is\add* in his \w ears\w*: in \w prosperity\w* the \w destroyer\w* shall \w come\w* upon him.\f + \fr 15.21 \ft A dreadful…: Heb. A sound of fears\f*  
+\v 22 He \w believeth\w* not that he shall \w return\w* out of \w darkness\w*, and he is \w waited\w* for of the \w sword\w*.  
+\v 23 He wandereth \w abroad\w* for \w bread\w*, \add saying\add*, Where \add is it\add*? he \w knoweth\w* that the \w day\w* of \w darkness\w* is \w ready\w* at his \w hand\w*.  
+\v 24 \w Trouble\w* and \w anguish\w* shall make him \w afraid\w*; they shall \w prevail\w* against him, as a \w king\w* \w ready\w* to the \w battle\w*.  
+\v 25 For he stretcheth \w out\w* his \w hand\w* against \w God\w*, and \w strengtheneth\w* himself against the \w Almighty\w*.  
+\v 26 He \w runneth\w* upon him, \add even\add* on \add his\add* \w neck\w*, upon the \w thick\w* \w bosses\w* of his \w bucklers\w*:  
+\v 27 Because he \w covereth\w* his \w face\w* with his \w fatness\w*, and \w maketh\w* collops of \w fat\w* on \add his\add* \w flanks\w*.  
+\v 28 And he \w dwelleth\w* in \w desolate\w* \w cities\w*, \add and\add* in \w houses\w* which no man \w inhabiteth\w*, which are \w ready\w* to become \w heaps\w*.  
+\v 29 He shall not be \w rich\w*, neither shall his \w substance\w* \w continue\w*, neither shall he \w prolong\w* the \w perfection\w* thereof upon the \w earth\w*.  
+\v 30 He shall not \w depart\w* out of \w darkness\w*; the \w flame\w* shall dry \w up\w* his \w branches\w*, and by the \w breath\w* of his \w mouth\w* shall he go \w away\w*.  
+\v 31 Let not him that is \w deceived\w* \w trust\w* in \w vanity\w*: for \w vanity\w* shall be his \w recompence\w*.  
+\v 32 It shall be \w accomplished\w* \w before\w* his \w time\w*, and his \w branch\w* shall not be \w green\w*.\f + \fr 15.32 \ft accomplished: or, cut off\f*  
+\v 33 He shall shake \w off\w* his unripe \w grape\w* as the \w vine\w*, and shall cast \w off\w* his \w flower\w* as the \w olive\w*.  
+\v 34 For the \w congregation\w* of \w hypocrites\w* \add shall be\add* \w desolate\w*, and \w fire\w* shall \w consume\w* the \w tabernacles\w* of \w bribery\w*.  
+\v 35 They \w conceive\w* \w mischief\w*, and bring \w forth\w* \w vanity\w*, and their \w belly\w* \w prepareth\w* \w deceit\w*.\f + \fr 15.35 \ft vanity: or, iniquity\f*   
+\c 16  
+\p
+\v 1 Then \w Job\w* \w answered\w* and \w said\w*,  
+\v 2 I have \w heard\w* many such \w things\w*: \w miserable\w* \w comforters\w* \add are\add* ye all.\f + \fr 16.2 \ft miserable: or, troublesome\f*  
+\v 3 Shall \w vain\w* \w words\w* have an \w end\w*? or what \w emboldeneth\w* thee that thou \w answerest\w*?\f + \fr 16.3 \ft vain…: Heb. words of wind\f*  
+\v 4 I also could \w speak\w* as ye \add do:\add* \w if\w* your \w soul\w* \w were\w* in my \w soul’s\w* stead, I could heap \w up\w* \w words\w* against you, and \w shake\w* mine \w head\w* \w at\w* you.  
+\v 5 \add But\add* I would \w strengthen\w* you \w with\w* my \w mouth\w*, and the \w moving\w* of my \w lips\w* should \w asswage\w* \add your grief\add*.   
+\p
+\v 6 Though I \w speak\w*, my \w grief\w* is not \w asswaged\w*: and \add though\add* I \w forbear\w*, what am I \w eased\w*?\f + \fr 16.6 \ft what…: Heb. what goeth from me?\f*  
+\v 7 But now he hath made me \w weary\w*: thou hast made \w desolate\w* all my \w company\w*.  
+\v 8 And thou hast filled me with \w wrinkles\w*, \add which\add* is a \w witness\w* \add against me:\add* and my \w leanness\w* rising \w up\w* in me beareth \w witness\w* to my \w face\w*.  
+\v 9 He \w teareth\w* \add me\add* in his \w wrath\w*, who \w hateth\w* me: he \w gnasheth\w* upon me with his \w teeth\w*; mine \w enemy\w* \w sharpeneth\w* his \w eyes\w* upon me.  
+\v 10 They have \w gaped\w* upon me with their \w mouth\w*; they have \w smitten\w* me upon the \w cheek\w* \w reproachfully\w*; they have \w gathered\w* themselves \w together\w* against me.  
+\v 11 \w God\w* hath \w delivered\w* me to the \w ungodly\w*, and turned me \w over\w* into the \w hands\w* of the \w wicked\w*.\f + \fr 16.11 \ft hath…: Heb. hath shut me up\f*  
+\v 12 I was at \w ease\w*, but he hath broken me \w asunder\w*: he hath also \w taken\w* \add me\add* by my \w neck\w*, and shaken me to \w pieces\w*, and set me \w up\w* for his \w mark\w*.  
+\v 13 His \w archers\w* compass me round \w about\w*, he \w cleaveth\w* my \w reins\w* \w asunder\w*, and doth not \w spare\w*; he poureth \w out\w* my \w gall\w* upon the \w ground\w*.  
+\v 14 He \w breaketh\w* me with \w breach\w* \w upon\w* \w breach\w*, he \w runneth\w* upon me like a \w giant\w*.  
+\v 15 I have \w sewed\w* \w sackcloth\w* upon my \w skin\w*, and \w defiled\w* my \w horn\w* in the \w dust\w*.  
+\v 16 My \w face\w* is \w foul\w* with \w weeping\w*, and on my \w eyelids\w* \add is\add* the shadow of \w death\w*;   
+\p
+\v 17 Not for \add any\add* \w injustice\w* in mine \w hands\w*: also my \w prayer\w* \add is\add* \w pure\w*.  
+\v 18 O \w earth\w*, \w cover\w* not thou my \w blood\w*, and let my \w cry\w* have no \w place\w*.  
+\v 19 Also now, behold, my \w witness\w* \add is\add* in \w heaven\w*, and my \w record\w* \add is\add* on \w high\w*.\f + \fr 16.19 \ft on high: Heb. in the high places\f*  
+\v 20 My \w friends\w* \w scorn\w* me: \add but\add* mine \w eye\w* poureth \w out\w* \add tears\add* unto \w God\w*.\f + \fr 16.20 \ft scorn me: Heb. are my scorners\f*  
+\v 21 O that one might \w plead\w* for a \w man\w* with \w God\w*, as a \w man\w* \add pleadeth\add* for his \w neighbour\w*!\f + \fr 16.21 \ft neighbour: or, friend\f*  
+\v 22 When a \w few\w* \w years\w* are \w come\w*, then I shall \w go\w* the \w way\w* \add whence\add* I shall not \w return\w*.\f + \fr 16.22 \ft a few…: Heb. years of number\f*   
+\c 17  
+\p
+\v 1 My \w breath\w* is \w corrupt\w*, my \w days\w* are \w extinct\w*, the \w graves\w* \add are ready\add* for me.\f + \fr 17.1 \ft breath…: or, spirit is spent\f*  
+\v 2 \add Are there\add* not \w mockers\w* with me? and doth not mine \w eye\w* \w continue\w* in their \w provocation\w*?\f + \fr 17.2 \ft continue: Heb. lodge\f*  
+\v 3 Lay \w down\w* now, put me in a \w surety\w* with thee; who \add is\add* he \add that\add* will \w strike\w* \w hands\w* with me?  
+\v 4 For thou hast \w hid\w* their \w heart\w* from \w understanding\w*: therefore shalt thou not \w exalt\w* \add them\add*.  
+\v 5 He that \w speaketh\w* \w flattery\w* to \add his\add* \w friends\w*, even the \w eyes\w* of his \w children\w* shall \w fail\w*.  
+\v 6 He hath \w made\w* me also a \w byword\w* of the \w people\w*; and \w aforetime\w* I was as a \w tabret\w*.\f + \fr 17.6 \ft aforetime: or, before them\f*  
+\v 7 Mine \w eye\w* also is \w dim\w* by reason of \w sorrow\w*, and all my \w members\w* \add are\add* as a \w shadow\w*.\f + \fr 17.7 \ft my members: or, my thoughts\f*  
+\v 8 \w Upright\w* \add men\add* shall be \w astonied\w* at this, and the \w innocent\w* shall stir \w up\w* himself against the \w hypocrite\w*.  
+\v 9 The \w righteous\w* also shall \w hold\w* on his \w way\w*, and he that hath \w clean\w* \w hands\w* shall \w be\w* stronger and \w stronger\w*.\f + \fr 17.9 \ft be…: Heb. add strength\f*   
+\p
+\v 10 \w But\w* as for you all, do ye \w return\w*, and come \w now\w*: for I cannot \w find\w* \add one\add* \w wise\w* \add man\add* among you.  
+\v 11 My \w days\w* are \w past\w*, my \w purposes\w* are broken \w off\w*, \add even\add* the \w thoughts\w* of my \w heart\w*.\f + \fr 17.11 \ft the thoughts: Heb. the possessions\f*  
+\v 12 They \w change\w* the \w night\w* into \w day\w*: the \w light\w* \add is\add* \w short\w* \w because\w* of \w darkness\w*.\f + \fr 17.12 \ft short: Heb. near\f*  
+\v 13 If I \w wait\w*, the \w grave\w* \add is\add* mine \w house\w*: I have \w made\w* my \w bed\w* in the \w darkness\w*.  
+\v 14 I have \w said\w* to \w corruption\w*, Thou \add art\add* my \w father\w*: to the \w worm\w*, \add Thou art\add* my \w mother\w*, and my \w sister\w*.\f + \fr 17.14 \ft said: Heb. cried, or, called\f*  
+\v 15 And where \add is\add* \w now\w* my \w hope\w*? as for my \w hope\w*, who shall \w see\w* it?  
+\v 16 They shall go \w down\w* to the \w bars\w* of the \w pit\w*, when \add our\add* \w rest\w* \w together\w* \add is\add* in the \w dust\w*.   
+\c 18  
+\p
+\v 1 Then \w answered\w* \w Bildad\w* the \w Shuhite\w*, and \w said\w*,  
+\v 2 How \w long\w* \add will it be ere\add* ye \w make\w* an \w end\w* of \w words\w*? \w mark\w*, and \w afterwards\w* we will \w speak\w*.  
+\v 3 Wherefore are we \w counted\w* as \w beasts\w*, \add and\add* reputed \w vile\w* in your \w sight\w*?  
+\v 4 He \w teareth\w* \w himself\w* in his \w anger\w*: shall the \w earth\w* be \w forsaken\w* for thee? and shall the \w rock\w* be \w removed\w* out of his \w place\w*?\f + \fr 18.4 \ft himself: Heb. his soul\f*   
+\p
+\v 5 Yea, the \w light\w* of the \w wicked\w* shall be put \w out\w*, and the \w spark\w* of his \w fire\w* shall not \w shine\w*.  
+\v 6 The \w light\w* shall be \w dark\w* in his \w tabernacle\w*, and his \w candle\w* shall be put \w out\w* with him.\f + \fr 18.6 \ft candle: or, lamp\f*  
+\v 7 The \w steps\w* of his \w strength\w* shall be \w straitened\w*, and his own \w counsel\w* shall cast him \w down\w*.  
+\v 8 For he is \w cast\w* into a \w net\w* by his own \w feet\w*, and he \w walketh\w* upon a \w snare\w*.  
+\v 9 The \w gin\w* shall \w take\w* \add him\add* by the \w heel\w*, \add and\add* the \w robber\w* shall \w prevail\w* against him.  
+\v 10 The \w snare\w* \add is\add* \w laid\w* for him in the \w ground\w*, and a \w trap\w* for him in the \w way\w*.\f + \fr 18.10 \ft laid: Heb. hidden\f*   
+\p
+\v 11 \w Terrors\w* shall make him \w afraid\w* on every \w side\w*, and shall \w drive\w* him to his \w feet\w*.\f + \fr 18.11 \ft drive: Heb. scatter\f*  
+\v 12 His \w strength\w* shall be \w hungerbitten\w*, and \w destruction\w* \add shall be\add* \w ready\w* at his \w side\w*.  
+\v 13 It shall \w devour\w* the \w strength\w* of his \w skin\w*: \add even\add* the \w firstborn\w* of \w death\w* shall \w devour\w* his \w strength\w*.\f + \fr 18.13 \ft strength: Heb. bars\f*  
+\v 14 His \w confidence\w* shall be rooted \w out\w* of his \w tabernacle\w*, and it shall \w bring\w* him to the \w king\w* of \w terrors\w*.  
+\v 15 It shall \w dwell\w* in his \w tabernacle\w*, because \add it is\add* \w none\w* of his: \w brimstone\w* shall be \w scattered\w* upon his \w habitation\w*.  
+\v 16 His \w roots\w* shall be dried \w up\w* beneath, and \w above\w* shall his \w branch\w* be cut \w off\w*.  
+\v 17 His \w remembrance\w* shall \w perish\w* from the \w earth\w*, and he shall have no \w name\w* in the \w street\w*.  
+\v 18 He shall be \w driven\w* from \w light\w* into \w darkness\w*, and \w chased\w* out of the \w world\w*.\f + \fr 18.18 \ft He…: Heb. They shall drive him\f*  
+\v 19 He shall neither have \w son\w* nor \w nephew\w* among his \w people\w*, nor any \w remaining\w* in his \w dwellings\w*.  
+\v 20 They that come \w after\w* \add him\add* shall be \w astonied\w* at his \w day\w*, as they that went \w before\w* were \w affrighted\w*.\f + \fr 18.20 \ft went…: or, lived with him\f*\f + \fr 18.20 \ft were…: Heb. laid hold on horror\f*  
+\v 21 Surely such \add are\add* the \w dwellings\w* of the \w wicked\w*, and this \add is\add* the \w place\w* \add of him that\add* \w knoweth\w* not \w God\w*.   
+\c 19  
+\p
+\v 1 Then \w Job\w* \w answered\w* and \w said\w*,  
+\v 2 How long will ye \w vex\w* my \w soul\w*, and \w break\w* me in pieces with \w words\w*?  
+\v 3 These \w ten\w* \w times\w* have ye \w reproached\w* me: ye are not \w ashamed\w* \add that\add* ye make yourselves \w strange\w* to me.\f + \fr 19.3 \ft make…: or, harden yourselves against me\f*  
+\v 4 And be it \w indeed\w* \add that\add* I have \w erred\w*, mine \w error\w* \w remaineth\w* with myself.  
+\v 5 If \w indeed\w* ye will \w magnify\w* \add yourselves\add* against me, and \w plead\w* against me my \w reproach\w*:  
+\v 6 \w Know\w* \w now\w* that \w God\w* hath \w overthrown\w* me, and hath \w compassed\w* me with his \w net\w*.  
+\v 7 Behold, I cry \w out\w* of \w wrong\w*, but I am not \w heard\w*: I cry \w aloud\w*, but \add there is\add* no \w judgment\w*.\f + \fr 19.7 \ft wrong: or, violence\f*   
+\p
+\v 8 He hath fenced \w up\w* my \w way\w* that I cannot \w pass\w*, and he hath \w set\w* \w darkness\w* in my \w paths\w*.  
+\v 9 He hath \w stripped\w* me of my \w glory\w*, and \w taken\w* the \w crown\w* \add from\add* my \w head\w*.  
+\v 10 He hath \w destroyed\w* me on every \w side\w*, and I am \w gone\w*: and mine \w hope\w* hath he \w removed\w* like a \w tree\w*.  
+\v 11 He hath also \w kindled\w* his \w wrath\w* against me, and he \w counteth\w* me unto him as \add one of\add* his \w enemies\w*.  
+\v 12 His \w troops\w* \w come\w* \w together\w*, and raise \w up\w* their \w way\w* against me, and \w encamp\w* round \w about\w* my \w tabernacle\w*.  
+\v 13 He hath \w put\w* my \w brethren\w* \w far\w* from me, and mine \w acquaintance\w* are verily \w estranged\w* from me.  
+\v 14 My \w kinsfolk\w* have \w failed\w*, and my familiar \w friends\w* have \w forgotten\w* me.  
+\v 15 They that \w dwell\w* in mine \w house\w*, and my \w maids\w*, \w count\w* me for a \w stranger\w*: I am an \w alien\w* in their \w sight\w*.  
+\v 16 I \w called\w* my \w servant\w*, and he gave \add me\add* no \w answer\w*; I \w intreated\w* him \w with\w* my \w mouth\w*.  
+\v 17 My \w breath\w* is \w strange\w* to my \w wife\w*, though I \w intreated\w* for the \w children’s\w* \add sake\add* of mine own \w body\w*.\f + \fr 19.17 \ft mine…: Heb. my belly\f*  
+\v 18 Yea, young \w children\w* \w despised\w* me; I \w arose\w*, and they \w spake\w* against me.\f + \fr 19.18 \ft young…: or, the wicked\f*  
+\v 19 All my \w inward\w* \w friends\w* \w abhorred\w* me: and they whom I \w loved\w* are \w turned\w* against me.\f + \fr 19.19 \ft my…: Heb. the men of my secret\f*  
+\v 20 My \w bone\w* \w cleaveth\w* to my \w skin\w* and to my \w flesh\w*, and I am \w escaped\w* with the \w skin\w* of my \w teeth\w*.\f + \fr 19.20 \ft and to: or, as to\f*  
+\v 21 Have \w pity\w* upon me, have \w pity\w* upon me, O ye my \w friends\w*; for the \w hand\w* of \w God\w* hath \w touched\w* me.  
+\v 22 Why do ye \w persecute\w* me as \w God\w*, and are not \w satisfied\w* with my \w flesh\w*?   
+\p
+\v 23 Oh \w that\w* my \w words\w* were \w now\w* \w written\w*! oh \w that\w* they were \w printed\w* in a \w book\w*!\f + \fr 19.23 \ft Oh…: Heb. Who will give, etc\f*  
+\v 24 That they were \w graven\w* with an \w iron\w* \w pen\w* and \w lead\w* in the \w rock\w* for \w ever\w*!  
+\v 25 For I \w know\w* \add that\add* my \w redeemer\w* \w liveth\w*, and \add that\add* he shall \w stand\w* at the \w latter\w* \add day\add* upon the \w earth\w*:  
+\v 26 And \add though\add* \w after\w* my \w skin\w* \add worms\add* \w destroy\w* this \add body\add*, yet in my \w flesh\w* shall I \w see\w* \w God\w*:\f + \fr 19.26 \ft And…: or, After I shall awake, though this body be destroyed, yet out of my flesh\f*  
+\v 27 Whom I shall \w see\w* for myself, and mine \w eyes\w* shall \w behold\w*, and not \w another\w*; \add though\add* my \w reins\w* be \w consumed\w* \w within\w* me.\f + \fr 19.27 \ft another: Heb. a stranger\f*\f + \fr 19.27 \ft though…: or, my reins within me are consumed with earnest desire (for that day)\f*\f + \fr 19.27 \ft within…: Heb. in my bosom\f*  
+\v 28 But ye should \w say\w*, Why \w persecute\w* we him, seeing the \w root\w* of the \w matter\w* is \w found\w* in me?\f + \fr 19.28 \ft seeing…: or, and what root of matter is found in me?\f*  
+\v 29 Be ye \w afraid\w* of the \w sword\w*: for \w wrath\w* \add bringeth\add* the \w punishments\w* \w of\w* the \w sword\w*, that ye may \w know\w* \add there is\add* a \w judgment\w*.   
+\c 20  
+\p
+\v 1 Then \w answered\w* \w Zophar\w* the \w Naamathite\w*, and \w said\w*,  
+\v 2 Therefore do my \w thoughts\w* cause me to \w answer\w*, and for \add this\add* I make \w haste\w*.\f + \fr 20.2 \ft I make…: Heb. my haste is in me\f*  
+\v 3 I have \w heard\w* the \w check\w* of my \w reproach\w*, and the \w spirit\w* of my \w understanding\w* causeth me to \w answer\w*.  
+\v 4 \w Knowest\w* thou \add not\add* this of \w old\w*, since \w man\w* was \w placed\w* upon \w earth\w*,  
+\v 5 That the \w triumphing\w* of the \w wicked\w* \add is\add* \w short\w*, and the \w joy\w* of the \w hypocrite\w* \add but\add* for a \w moment\w*?\f + \fr 20.5 \ft short: Heb. from near\f*  
+\v 6 Though his \w excellency\w* mount \w up\w* to the \w heavens\w*, and his \w head\w* \w reach\w* unto the \w clouds\w*;\f + \fr 20.6 \ft clouds: Heb. cloud\f*  
+\v 7 \add Yet\add* he shall \w perish\w* for \w ever\w* like his own \w dung\w*: they which have \w seen\w* him shall \w say\w*, \w Where\w* \add is\add* he?  
+\v 8 He shall fly \w away\w* as a \w dream\w*, and shall not be \w found\w*: yea, he shall be chased \w away\w* as a \w vision\w* of the \w night\w*.  
+\v 9 The \w eye\w* also \add which\add* \w saw\w* him shall \add see him\add* no \w more\w*; neither shall his \w place\w* any more \w behold\w* him.   
+\p
+\v 10 His \w children\w* shall seek to \w please\w* the \w poor\w*, and his \w hands\w* shall \w restore\w* their \w goods\w*.\f + \fr 20.10 \ft His children…: or, The poor shall oppress his children\f*  
+\v 11 His \w bones\w* are \w full\w* \add of the sin\add* of his \w youth\w*, which shall lie \w down\w* with him in the \w dust\w*.  
+\v 12 Though \w wickedness\w* be \w sweet\w* in his \w mouth\w*, \add though\add* he \w hide\w* it under his \w tongue\w*;  
+\v 13 \add Though\add* he \w spare\w* it, and \w forsake\w* it not; but keep it \w still\w* \w within\w* his \w mouth\w*:\f + \fr 20.13 \ft within…: Heb. in the midst of his palate\f*  
+\v 14 \add Yet\add* his \w meat\w* in his \w bowels\w* is \w turned\w*, \add it is\add* the \w gall\w* of \w asps\w* \w within\w* him.  
+\v 15 He hath swallowed \w down\w* \w riches\w*, and he shall vomit them up \w again\w*: \w God\w* shall cast them \w out\w* of his \w belly\w*.  
+\v 16 He shall \w suck\w* the \w poison\w* of \w asps\w*: the \w viper’s\w* \w tongue\w* shall \w slay\w* him.  
+\v 17 He shall not \w see\w* the \w rivers\w*, the \w floods\w*, the \w brooks\w* of \w honey\w* and \w butter\w*.\f + \fr 20.17 \ft the floods…: or, streaming brooks\f*  
+\v 18 That which he \w laboured\w* for shall he \w restore\w*, and shall not swallow \add it\add* \w down\w*: according to \add his\add* \w substance\w* \add shall\add* the \w restitution\w* \add be\add*, and he shall not \w rejoice\w* \add therein\add*.\f + \fr 20.18 \ft his…: Heb. the substance of his exchange\f*  
+\v 19 Because he hath \w oppressed\w* \add and\add* hath \w forsaken\w* the \w poor\w*; \add because\add* he hath violently taken \w away\w* an \w house\w* which he \w builded\w* not;\f + \fr 20.19 \ft oppressed: Heb. crushed\f*  
+\v 20 Surely he shall not \w feel\w* \w quietness\w* in his \w belly\w*, he shall not \w save\w* of that which he \w desired\w*.\f + \fr 20.20 \ft feel: Heb. know\f*  
+\v 21 There shall none of his \w meat\w* be \w left\w*; therefore shall no man \w look\w* for his \w goods\w*.\f + \fr 20.21 \ft none…: or, be none left for his meat\f*  
+\v 22 In the \w fulness\w* of his \w sufficiency\w* he shall be in \w straits\w*: every \w hand\w* of the \w wicked\w* shall \w come\w* upon him.\f + \fr 20.22 \ft wicked: or, troublesome\f*   
+\p
+\v 23 \add When\add* he is about to \w fill\w* his \w belly\w*, \add God\add* shall \w cast\w* the \w fury\w* of his \w wrath\w* upon him, and shall \w rain\w* \add it\add* upon him while he is \w eating\w*.  
+\v 24 He shall \w flee\w* from the \w iron\w* \w weapon\w*, \add and\add* the \w bow\w* of \w steel\w* shall strike him \w through\w*.  
+\v 25 It is \w drawn\w*, and cometh \w out\w* of the \w body\w*; yea, the glittering \w sword\w* cometh \w out\w* of his \w gall\w*: \w terrors\w* \add are\add* upon him.  
+\v 26 All \w darkness\w* \add shall be\add* \w hid\w* in his secret \w places\w*: a \w fire\w* not \w blown\w* shall \w consume\w* him; it shall go \w ill\w* with him that is \w left\w* in his \w tabernacle\w*.  
+\v 27 The \w heaven\w* shall \w reveal\w* his \w iniquity\w*; and the \w earth\w* shall rise \w up\w* against him.  
+\v 28 The \w increase\w* of his \w house\w* shall \w depart\w*, \add and his goods\add* shall flow \w away\w* in the \w day\w* of his \w wrath\w*.  
+\v 29 This \add is\add* the \w portion\w* of a \w wicked\w* \w man\w* from \w God\w*, and the \w heritage\w* \w appointed\w* unto him by \w God\w*.\f + \fr 20.29 \ft appointed…: Heb. of his decree from God\f*   
+\c 21  
+\p
+\v 1 But \w Job\w* \w answered\w* and \w said\w*,  
+\v 2 \w Hear\w* \w diligently\w* my \w speech\w*, and let this be your \w consolations\w*.  
+\v 3 \w Suffer\w* me that I may \w speak\w*; and \w after\w* that I have \w spoken\w*, mock \w on\w*.  
+\v 4 As for me, \add is\add* my \w complaint\w* to \w man\w*? and if \add it were so\add*, why should not my \w spirit\w* be \w troubled\w*?\f + \fr 21.4 \ft troubled: Heb. shortened?\f*  
+\v 5 \w Mark\w* me, and be \w astonished\w*, and \w lay\w* \add your\add* \w hand\w* upon \add your\add* \w mouth\w*.\f + \fr 21.5 \ft Mark…: Heb. Look unto me\f*  
+\v 6 Even when I \w remember\w* I am \w afraid\w*, and \w trembling\w* taketh hold \w on\w* my \w flesh\w*.   
+\p
+\v 7 Wherefore do the \w wicked\w* \w live\w*, become \w old\w*, yea, are \w mighty\w* in \w power\w*?  
+\v 8 Their \w seed\w* is \w established\w* in their \w sight\w* with them, and their \w offspring\w* before their \w eyes\w*.  
+\v 9 Their \w houses\w* \add are\add* \w safe\w* from \w fear\w*, neither \add is\add* the \w rod\w* of \w God\w* upon them.\f + \fr 21.9 \ft safe…: Heb. peace from\f*  
+\v 10 Their \w bull\w* \w gendereth\w*, and \w faileth\w* not; their \w cow\w* \w calveth\w*, and casteth not her \w calf\w*.  
+\v 11 They send \w forth\w* their little \w ones\w* like a \w flock\w*, and their \w children\w* \w dance\w*.  
+\v 12 They \w take\w* the \w timbrel\w* and \w harp\w*, and \w rejoice\w* at the \w sound\w* of the \w organ\w*.  
+\v 13 They \w spend\w* their \w days\w* in \w wealth\w*, and in a \w moment\w* go \w down\w* to the \w grave\w*.\f + \fr 21.13 \ft in wealth: or, in mirth\f*  
+\v 14 Therefore they \w say\w* unto \w God\w*, \w Depart\w* from us; for we \w desire\w* not the \w knowledge\w* of thy \w ways\w*.  
+\v 15 What \add is\add* the \w Almighty\w*, that we should \w serve\w* him? and what \w profit\w* should we have, if we \w pray\w* unto him?  
+\v 16 Lo, their \w good\w* \add is\add* not in their \w hand\w*: the \w counsel\w* of the \w wicked\w* is \w far\w* from me.   
+\p
+\v 17 How oft is the \w candle\w* of the \w wicked\w* put \w out\w*! and \add how oft\add* \w cometh\w* their \w destruction\w* upon them! \add God\add* \w distributeth\w* \w sorrows\w* in his \w anger\w*.\f + \fr 21.17 \ft candle: or, lamp\f*  
+\v 18 They are as \w stubble\w* \w before\w* the \w wind\w*, and as \w chaff\w* that the \w storm\w* carrieth \w away\w*.\f + \fr 21.18 \ft carrieth: Heb. stealeth\f*  
+\v 19 \w God\w* layeth \w up\w* his \w iniquity\w* for his \w children\w*: he \w rewardeth\w* him, and he shall \w know\w* \add it\add*.\f + \fr 21.19 \ft his iniquity: that is, the punishment of his iniquity\f*  
+\v 20 His \w eyes\w* shall \w see\w* his \w destruction\w*, and he shall \w drink\w* of the \w wrath\w* of the \w Almighty\w*.  
+\v 21 For what \w pleasure\w* \add hath\add* he in his \w house\w* \w after\w* him, when the \w number\w* of his \w months\w* is cut off in the \w midst\w*?  
+\v 22 Shall \add any\add* \w teach\w* \w God\w* \w knowledge\w*? seeing he \w judgeth\w* those that are \w high\w*.  
+\v 23 One \w dieth\w* in his \w full\w* \w strength\w*, being wholly at \w ease\w* and \w quiet\w*.\f + \fr 21.23 \ft his…: Heb. his very, or, the strength of, his perfection\f*  
+\v 24 His \w breasts\w* are \w full\w* of \w milk\w*, and his \w bones\w* are \w moistened\w* with \w marrow\w*.\f + \fr 21.24 \ft breasts: or, milk pails\f*  
+\v 25 And another \w dieth\w* in the \w bitterness\w* of his \w soul\w*, and never \w eateth\w* with \w pleasure\w*.  
+\v 26 They shall lie \w down\w* \w alike\w* in the \w dust\w*, and the \w worms\w* shall \w cover\w* them.   
+\p
+\v 27 Behold, I \w know\w* your \w thoughts\w*, and the \w devices\w* \add which\add* ye wrongfully \w imagine\w* against me.  
+\v 28 For ye \w say\w*, Where \add is\add* the \w house\w* of the \w prince\w*? and where \add are\add* the \w dwelling\w* \w places\w* of the \w wicked\w*?\f + \fr 21.28 \ft the dwelling…: Heb. the tent of the tabernacles\f*  
+\v 29 Have ye not \w asked\w* them that \w go\w* by the \w way\w*? and do ye not \w know\w* their \w tokens\w*,  
+\v 30 That the \w wicked\w* is \w reserved\w* to the \w day\w* of \w destruction\w*? they shall be brought \w forth\w* to the \w day\w* of \w wrath\w*.\f + \fr 21.30 \ft wrath: Heb. wraths\f*  
+\v 31 Who shall \w declare\w* his \w way\w* to his \w face\w*? and who shall \w repay\w* him \add what\add* he hath \w done\w*?  
+\v 32 Yet shall he be \w brought\w* to the \w grave\w*, and shall \w remain\w* in the \w tomb\w*.\f + \fr 21.32 \ft grave: Heb. graves\f*\f + \fr 21.32 \ft remain…: Heb. watch in the heap\f*  
+\v 33 The \w clods\w* of the \w valley\w* shall be \w sweet\w* unto him, and every \w man\w* shall \w draw\w* \w after\w* him, as \add there are\add* \w innumerable\w* \w before\w* him.  
+\v 34 How then \w comfort\w* ye me in \w vain\w*, seeing in your \w answers\w* there \w remaineth\w* \w falsehood\w*?\f + \fr 21.34 \ft falsehood: Heb. transgression?\f*   
+\c 22  
+\p
+\v 1 Then \w Eliphaz\w* the \w Temanite\w* \w answered\w* and \w said\w*,  
+\v 2 Can a \w man\w* be \w profitable\w* unto \w God\w*, \w as\w* he that is \w wise\w* may be \w profitable\w* unto himself?\f + \fr 22.2 \ft as he…: or, if he may be profitable, doth his good success depend thereon?\f*  
+\v 3 \add Is it\add* any \w pleasure\w* to the \w Almighty\w*, that thou art \w righteous\w*? or \add is it\add* \w gain\w* \add to him\add*, that thou makest thy \w ways\w* \w perfect\w*?  
+\v 4 Will he \w reprove\w* thee for \w fear\w* of thee? will he \w enter\w* with thee into \w judgment\w*?   
+\p
+\v 5 \add Is\add* not thy \w wickedness\w* \w great\w*? and thine \w iniquities\w* \w infinite\w*?  
+\v 6 For thou hast taken a \w pledge\w* from thy \w brother\w* for \w nought\w*, and \w stripped\w* the \w naked\w* of their \w clothing\w*.\f + \fr 22.6 \ft the naked…: Heb. the clothes of the naked\f*  
+\v 7 Thou hast not given \w water\w* to the \w weary\w* to \w drink\w*, and thou hast \w withholden\w* \w bread\w* from the \w hungry\w*.  
+\v 8 But \add as for\add* the \w mighty\w* \w man\w*, he had the \w earth\w*; and the honourable \w man\w* \w dwelt\w* in it.\f + \fr 22.8 \ft mighty…: Heb. man of arm\f*\f + \fr 22.8 \ft honourable…: Heb. eminent, or, accepted for countenance\f*  
+\v 9 Thou hast \w sent\w* \w widows\w* away \w empty\w*, and the \w arms\w* of the \w fatherless\w* have been \w broken\w*.  
+\v 10 Therefore \w snares\w* \add are\add* round \w about\w* thee, and \w sudden\w* \w fear\w* \w troubleth\w* thee;  
+\v 11 Or \w darkness\w*, \add that\add* thou canst not \w see\w*; and \w abundance\w* of \w waters\w* \w cover\w* thee.  
+\v 12 \add Is\add* not \w God\w* in the \w height\w* of \w heaven\w*? and \w behold\w* the \w height\w* of the \w stars\w*, how \w high\w* they are!\f + \fr 22.12 \ft height of the stars: Heb. head of the stars\f*  
+\v 13 And thou \w sayest\w*, How doth \w God\w* \w know\w*? can he \w judge\w* through the dark \w cloud\w*?\f + \fr 22.13 \ft How: or, What\f*  
+\v 14 Thick \w clouds\w* \add are\add* a \w covering\w* to him, that he \w seeth\w* not; and he \w walketh\w* in the \w circuit\w* of \w heaven\w*.   
+\p
+\v 15 Hast thou \w marked\w* the \w old\w* \w way\w* which \w wicked\w* \w men\w* have \w trodden\w*?  
+\v 16 Which were cut \w down\w* out of \w time\w*, whose \w foundation\w* was \w overflown\w* with a \w flood\w*:\f + \fr 22.16 \ft whose…: Heb. a flood was poured upon their foundation\f*  
+\v 17 Which \w said\w* unto \w God\w*, \w Depart\w* from us: and what can the \w Almighty\w* \w do\w* for them?\f + \fr 22.17 \ft for: or, to\f*  
+\v 18 Yet he \w filled\w* their \w houses\w* with \w good\w* \add things:\add* but the \w counsel\w* of the \w wicked\w* is \w far\w* from me.  
+\v 19 The \w righteous\w* \w see\w* \add it\add*, and are \w glad\w*: and the \w innocent\w* laugh them to \w scorn\w*.  
+\v 20 \w Whereas\w* our \w substance\w* is not cut \w down\w*, but the \w remnant\w* of them the \w fire\w* \w consumeth\w*.\f + \fr 22.20 \ft substance: or, estate\f*\f + \fr 22.20 \ft the remnant…: or, their excellency\f*   
+\p
+\v 21 \w Acquaint\w* now thyself with him, and be at \w peace\w*: thereby \w good\w* shall \w come\w* unto thee.\f + \fr 22.21 \ft him: that is, God\f*  
+\v 22 \w Receive\w*, I pray thee, the \w law\w* from his \w mouth\w*, and lay \w up\w* his \w words\w* in thine \w heart\w*.  
+\v 23 If thou \w return\w* to the \w Almighty\w*, thou shalt be built \w up\w*, thou shalt put \w away\w* \w iniquity\w* \w far\w* from thy \w tabernacles\w*.  
+\v 24 Then shalt thou lay \w up\w* \w gold\w* \w as\w* \w dust\w*, and the \add gold\add* of \w Ophir\w* as the \w stones\w* of the \w brooks\w*.\f + \fr 22.24 \ft as dust: or, on the dust\f*  
+\v 25 Yea, the \w Almighty\w* shall be thy \w defence\w*, and thou shalt have \w plenty\w* of \w silver\w*.\f + \fr 22.25 \ft defence: or, gold\f*\f + \fr 22.25 \ft plenty…: Heb. silver of strength\f*  
+\v 26 For then shalt thou have thy \w delight\w* in the \w Almighty\w*, and shalt lift \w up\w* thy \w face\w* unto \w God\w*.  
+\v 27 Thou shalt make thy \w prayer\w* unto him, and he shall \w hear\w* thee, and thou shalt \w pay\w* thy \w vows\w*.  
+\v 28 Thou shalt also \w decree\w* a \w thing\w*, and it shall be \w established\w* unto thee: and the \w light\w* shall \w shine\w* upon thy \w ways\w*.  
+\v 29 When \add men\add* are cast \w down\w*, then thou shalt \w say\w*, \add There is\add* lifting \w up\w*; and he shall \w save\w* the \w humble\w* \w person\w*.\f + \fr 22.29 \ft the humble…: Heb. him that hath low eyes\f*  
+\v 30 He shall \w deliver\w* the \w island\w* of the \w innocent\w*: and it is \w delivered\w* by the \w pureness\w* of thine \w hands\w*.\f + \fr 22.30 \ft He shall…: or, The innocent shall deliver the island\f*   
+\c 23  
+\p
+\v 1 Then \w Job\w* \w answered\w* and \w said\w*,  
+\v 2 Even to \w day\w* \add is\add* my \w complaint\w* \w bitter\w*: my \w stroke\w* is \w heavier\w* than my \w groaning\w*.\f + \fr 23.2 \ft stroke: Heb. hand\f*  
+\v 3 Oh \w that\w* I \w knew\w* where I might \w find\w* him! \add that\add* I might \w come\w* \add even\add* to his \w seat\w*!  
+\v 4 I would \w order\w* \add my\add* \w cause\w* \w before\w* him, and \w fill\w* my \w mouth\w* with \w arguments\w*.  
+\v 5 I would \w know\w* the \w words\w* \add which\add* he would \w answer\w* me, and \w understand\w* what he would \w say\w* unto me.  
+\v 6 Will he \w plead\w* \w against\w* me with \add his\add* \w great\w* \w power\w*? No; but he would \w put\w* \add strength\add* in me.  
+\v 7 There the \w righteous\w* might \w dispute\w* with him; so should I be \w delivered\w* for \w ever\w* from my \w judge\w*.   
+\p
+\v 8 Behold, I \w go\w* \w forward\w*, but he \add is\add* not \add there;\add* and \w backward\w*, but I cannot \w perceive\w* him:  
+\v 9 On the left \w hand\w*, where he doth \w work\w*, but I cannot \w behold\w* \add him:\add* he \w hideth\w* himself on the right \w hand\w*, that I cannot \w see\w* \add him:\add*  
+\v 10 But he \w knoweth\w* the \w way\w* that I \w take\w*: \add when\add* he hath \w tried\w* me, I shall come \w forth\w* as \w gold\w*.\f + \fr 23.10 \ft that…: Heb. that is with me\f*  
+\v 11 My \w foot\w* hath \w held\w* his \w steps\w*, his \w way\w* have I \w kept\w*, and not \w declined\w*.  
+\v 12 Neither have I gone \w back\w* from the \w commandment\w* of his \w lips\w*; I have \w esteemed\w* the \w words\w* of his \w mouth\w* more than my \w necessary\w* \add food\add*.\f + \fr 23.12 \ft esteemed: Heb. hid, or, laid up\f*\f + \fr 23.12 \ft my…: or, my appointed portion\f*   
+\p
+\v 13 But he \add is\add* in \w one\w* \add mind\add*, and who can \w turn\w* him? and \add what\add* his \w soul\w* \w desireth\w*, even \add that\add* he \w doeth\w*.  
+\v 14 For he \w performeth\w* \add the thing that is\add* \w appointed\w* for me: and \w many\w* \w such\w* \add things are\add* with him.  
+\v 15 Therefore am I \w troubled\w* at his \w presence\w*: when I \w consider\w*, I am \w afraid\w* of him.  
+\v 16 For \w God\w* maketh my \w heart\w* \w soft\w*, and the \w Almighty\w* \w troubleth\w* me:  
+\v 17 Because I was not cut \w off\w* \w before\w* the \w darkness\w*, \add neither\add* hath he \w covered\w* the \w darkness\w* from my \w face\w*.   
+\c 24  
+\p
+\v 1 Why, seeing \w times\w* are not \w hidden\w* from the \w Almighty\w*, do they that \w know\w* him not \w see\w* his \w days\w*?  
+\v 2 \add Some\add* \w remove\w* the \w landmarks\w*; they violently take \w away\w* \w flocks\w*, and \w feed\w* \add thereof\add*.\f + \fr 24.2 \ft feed…: or, feed them\f*  
+\v 3 They drive \w away\w* the \w ass\w* of the \w fatherless\w*, they \w take\w* the \w widow’s\w* \w ox\w* for a \w pledge\w*.  
+\v 4 They \w turn\w* the \w needy\w* out of the \w way\w*: the \w poor\w* of the \w earth\w* \w hide\w* themselves \w together\w*.  
+\v 5 Behold, \add as\add* wild \w asses\w* in the \w desert\w*, go they \w forth\w* to their \w work\w*; rising \w betimes\w* for a \w prey\w*: the \w wilderness\w* \add yieldeth\add* \w food\w* for them \add and\add* for \add their\add* \w children\w*.  
+\v 6 They \w reap\w* \add every one\add* his \w corn\w* in the \w field\w*: and they \w gather\w* the \w vintage\w* of the \w wicked\w*.\f + \fr 24.6 \ft corn: Heb. mingled corn, or, dredge\f*\f + \fr 24.6 \ft they gather…: Heb. the wicked gather the vintage\f*  
+\v 7 They cause the \w naked\w* to \w lodge\w* without \w clothing\w*, that \add they have\add* no \w covering\w* in the \w cold\w*.  
+\v 8 They are \w wet\w* with the \w showers\w* of the \w mountains\w*, and \w embrace\w* the \w rock\w* for want of a \w shelter\w*.  
+\v 9 They \w pluck\w* the \w fatherless\w* from the \w breast\w*, and take a \w pledge\w* of the \w poor\w*.  
+\v 10 They cause \add him\add* to \w go\w* \w naked\w* without \w clothing\w*, and they take \w away\w* the \w sheaf\w* \add from\add* the \w hungry\w*;  
+\v 11 \add Which\add* make \w oil\w* \w within\w* their \w walls\w*, \add and\add* \w tread\w* \add their\add* \w winepresses\w*, and suffer \w thirst\w*.  
+\v 12 \w Men\w* \w groan\w* from out of the \w city\w*, and the \w soul\w* of the \w wounded\w* crieth \w out\w*: yet \w God\w* \w layeth\w* not \w folly\w* \add to them\add*.   
+\p
+\v 13 They are of those that \w rebel\w* against the \w light\w*; they \w know\w* not the \w ways\w* thereof, nor \w abide\w* in the \w paths\w* thereof.  
+\v 14 The \w murderer\w* \w rising\w* with the \w light\w* \w killeth\w* the \w poor\w* and \w needy\w*, and in the \w night\w* is as a \w thief\w*.  
+\v 15 The \w eye\w* also of the \w adulterer\w* \w waiteth\w* for the \w twilight\w*, \w saying\w*, No \w eye\w* shall \w see\w* me: and \w disguiseth\w* \add his\add* \w face\w*.\f + \fr 24.15 \ft disguiseth…: Heb. setteth his face in secret\f*  
+\v 16 In the \w dark\w* they dig \w through\w* \w houses\w*, \add which\add* they had \w marked\w* for themselves in the \w daytime\w*: they \w know\w* not the \w light\w*.  
+\v 17 For the \w morning\w* \add is\add* to them even \w as\w* the shadow of \w death\w*: if \add one\add* \w know\w* \add them, they are in\add* the \w terrors\w* of the shadow of \w death\w*.   
+\p
+\v 18 He \add is\add* \w swift\w* as the \w waters\w*; their \w portion\w* is \w cursed\w* in the \w earth\w*: he \w beholdeth\w* not the \w way\w* of the \w vineyards\w*.  
+\v 19 \w Drought\w* and \w heat\w* \w consume\w* the \w snow\w* \w waters\w*: \add so doth\add* the \w grave\w* \add those which\add* have \w sinned\w*.\f + \fr 24.19 \ft consume: Heb. violently take\f*  
+\v 20 The \w womb\w* shall \w forget\w* him; the \w worm\w* shall feed \w sweetly\w* on him; he shall be no more \w remembered\w*; and \w wickedness\w* shall be \w broken\w* as a \w tree\w*.  
+\v 21 He evil \w entreateth\w* the \w barren\w* \add that\add* \w beareth\w* not: and doeth not \w good\w* to the \w widow\w*.  
+\v 22 He \w draweth\w* also the \w mighty\w* with his \w power\w*: he riseth \w up\w*, and no \add man\add* is \w sure\w* of \w life\w*.\f + \fr 24.22 \ft no…: or, he trusteth not his own life\f*  
+\v 23 \add Though\add* it be \w given\w* him \add to be\add* in \w safety\w*, whereon he \w resteth\w*; yet his \w eyes\w* \add are\add* upon their \w ways\w*.  
+\v 24 They are \w exalted\w* for a little \w while\w*, but are gone and brought \w low\w*; they are taken \w out\w* of the \w way\w* as all \add other\add*, and cut \w off\w* as the \w tops\w* of the ears of \w corn\w*.\f + \fr 24.24 \ft are gone: Heb. are not\f*\f + \fr 24.24 \ft taken…: Heb. closed up\f*  
+\v 25 And if \add it be\add* not \add so\add* \w now\w*, who will \w make\w* me a \w liar\w*, and \w make\w* my \w speech\w* nothing \w worth\w*?   
+\c 25  
+\p
+\v 1 Then \w answered\w* \w Bildad\w* the \w Shuhite\w*, and \w said\w*,  
+\v 2 \w Dominion\w* and \w fear\w* \add are\add* with him, he \w maketh\w* \w peace\w* in his high \w places\w*.  
+\v 3 Is \w there\w* any \w number\w* of his \w armies\w*? and upon whom doth not his \w light\w* \w arise\w*?  
+\v 4 How then can \w man\w* be \w justified\w* with \w God\w*? or how can he be \w clean\w* \add that is\add* \w born\w* of a \w woman\w*?  
+\v 5 Behold even to the \w moon\w*, and it \w shineth\w* not; yea, the \w stars\w* are not \w pure\w* in his \w sight\w*.  
+\v 6 How much less \w man\w*, \add that is\add* a \w worm\w*? and the \w son\w* of \w man\w*, \add which is\add* a \w worm\w*?   
+\c 26  
+\p
+\v 1 But \w Job\w* \w answered\w* and \w said\w*,  
+\v 2 How hast thou \w helped\w* \add him that is\add* without \w power\w*? \add how\add* \w savest\w* thou the \w arm\w* \add that hath\add* \w no\w* \w strength\w*?  
+\v 3 How hast thou \w counselled\w* \add him that hath\add* \w no\w* \w wisdom\w*? and \add how\add* hast thou \w plentifully\w* \w declared\w* the thing as it \w is\w*?  
+\v 4 To whom hast thou \w uttered\w* \w words\w*? and whose \w spirit\w* \w came\w* from thee?   
+\p
+\v 5 \w Dead\w* \add things\add* are \w formed\w* from under the \w waters\w*, and the \w inhabitants\w* thereof.\f + \fr 26.5 \ft and the…: or, with the inhabitants\f*  
+\v 6 \w Hell\w* \add is\add* \w naked\w* before him, and \w destruction\w* hath no \w covering\w*.  
+\v 7 He stretcheth \w out\w* the \w north\w* over the empty \w place\w*, \add and\add* \w hangeth\w* the \w earth\w* upon \w nothing\w*.  
+\v 8 He bindeth \w up\w* the \w waters\w* in his thick \w clouds\w*; and the \w cloud\w* is not \w rent\w* under them.  
+\v 9 He holdeth \w back\w* the \w face\w* of his \w throne\w*, \add and\add* \w spreadeth\w* his \w cloud\w* upon it.  
+\v 10 He hath \w compassed\w* the \w waters\w* with \w bounds\w*, until the \w day\w* and \w night\w* come to an \w end\w*.\f + \fr 26.10 \ft until…: Heb. until the end of light with darkness\f*  
+\v 11 The \w pillars\w* of \w heaven\w* \w tremble\w* and are \w astonished\w* at his \w reproof\w*.  
+\v 12 He \w divideth\w* the \w sea\w* with his \w power\w*, and by his \w understanding\w* he \w smiteth\w* through the \w proud\w*.\f + \fr 26.12 \ft the proud: Heb. pride\f*  
+\v 13 By his \w spirit\w* he hath \w garnished\w* the \w heavens\w*; his \w hand\w* hath \w formed\w* the \w crooked\w* \w serpent\w*.  
+\v 14 Lo, these \add are\add* \w parts\w* of his \w ways\w*: but how \w little\w* a \w portion\w* is \w heard\w* of him? but the \w thunder\w* of his \w power\w* who can \w understand\w*?   
+\c 27  
+\p
+\v 1 Moreover \w Job\w* \w continued\w* his \w parable\w*, and \w said\w*,\f + \fr 27.1 \ft continued: Heb. added to take up\f*  
+\v 2 \add As\add* \w God\w* \w liveth\w*, \add who\add* hath taken \w away\w* my \w judgment\w*; and the \w Almighty\w*, \add who\add* hath \w vexed\w* my \w soul\w*;\f + \fr 27.2 \ft vexed…: Heb. made my soul bitter\f*  
+\v 3 All the \w while\w* my \w breath\w* \add is\add* in me, and the \w spirit\w* of \w God\w* \add is\add* in my \w nostrils\w*;\f + \fr 27.3 \ft the spirit…: that is, the breath which God gave him\f*  
+\v 4 My \w lips\w* shall not \w speak\w* \w wickedness\w*, nor my \w tongue\w* \w utter\w* \w deceit\w*.  
+\v 5 God \w forbid\w* that I should \w justify\w* you: till I \w die\w* I will not \w remove\w* mine \w integrity\w* from me.  
+\v 6 My \w righteousness\w* I \w hold\w* fast, and will not let it \w go\w*: my \w heart\w* shall not \w reproach\w* \add me\add* so long as I \w live\w*.\f + \fr 27.6 \ft so long…: Heb. from my days\f*   
+\p
+\v 7 Let mine \w enemy\w* be as the \w wicked\w*, and he that riseth \w up\w* against me as the \w unrighteous\w*.  
+\v 8 For what \add is\add* the \w hope\w* of the \w hypocrite\w*, though he hath \w gained\w*, when \w God\w* taketh \w away\w* his \w soul\w*?  
+\v 9 Will \w God\w* \w hear\w* his \w cry\w* when \w trouble\w* \w cometh\w* upon him?  
+\v 10 Will he \w delight\w* himself in the \w Almighty\w*? will he \w always\w* \w call\w* upon \w God\w*?   
+\p
+\v 11 I will \w teach\w* you by the \w hand\w* of \w God\w*: \add that\add* which \add is\add* with the \w Almighty\w* will I not \w conceal\w*.\f + \fr 27.11 \ft by…: or, being in the hand, etc\f*  
+\v 12 Behold, all ye yourselves have \w seen\w* \add it;\add* why then are ye thus \w altogether\w* \w vain\w*?  
+\v 13 This \add is\add* the \w portion\w* of a \w wicked\w* \w man\w* with \w God\w*, and the \w heritage\w* of \w oppressors\w*, \add which\add* they shall \w receive\w* of the \w Almighty\w*.  
+\v 14 If his \w children\w* be \w multiplied\w*, \add it is\add* \w for\w* the \w sword\w*: and his \w offspring\w* shall not be \w satisfied\w* with \w bread\w*.  
+\v 15 Those that \w remain\w* of him shall be \w buried\w* in \w death\w*: and his \w widows\w* shall not \w weep\w*.  
+\v 16 Though he heap \w up\w* \w silver\w* as the \w dust\w*, and \w prepare\w* \w raiment\w* as the \w clay\w*;  
+\v 17 He may \w prepare\w* \add it\add*, but the \w just\w* shall put \add it\add* \w on\w*, and the \w innocent\w* shall \w divide\w* the \w silver\w*.  
+\v 18 He \w buildeth\w* his \w house\w* as a \w moth\w*, and as a \w booth\w* \add that\add* the \w keeper\w* \w maketh\w*.  
+\v 19 The \w rich\w* man shall lie \w down\w*, but he shall not be \w gathered\w*: he \w openeth\w* his \w eyes\w*, and he \add is\add* not.  
+\v 20 \w Terrors\w* take \w hold\w* on him as \w waters\w*, a \w tempest\w* stealeth him \w away\w* in the \w night\w*.  
+\v 21 The \w east\w* wind carrieth him \w away\w*, and he \w departeth\w*: and as a storm \w hurleth\w* him out of his \w place\w*.  
+\v 22 For \add God\add* shall \w cast\w* upon him, and not \w spare\w*: he would \w fain\w* \w flee\w* out of his \w hand\w*.\f + \fr 27.22 \ft he…: Heb. in fleeing he would flee\f*  
+\v 23 \add Men\add* shall \w clap\w* their \w hands\w* at him, and shall \w hiss\w* him out of his \w place\w*.   
+\c 28  
+\p
+\v 1 \w Surely\w* there is a \w vein\w* for the \w silver\w*, and a \w place\w* for \w gold\w* \add where\add* they \w fine\w* \add it\add*.\f + \fr 28.1 \ft vein: or, mine\f*  
+\v 2 \w Iron\w* is \w taken\w* out of the \w earth\w*, and \w brass\w* \add is\add* \w molten\w* \add out of\add* the \w stone\w*.\f + \fr 28.2 \ft earth: or, dust\f*  
+\v 3 He \w setteth\w* an \w end\w* to \w darkness\w*, and searcheth \w out\w* all \w perfection\w*: the \w stones\w* of \w darkness\w*, and the shadow of \w death\w*.  
+\v 4 The \w flood\w* breaketh \w out\w* from the \w inhabitant\w*; \add even the waters\add* \w forgotten\w* of the \w foot\w*: they are dried \w up\w*, they are gone \w away\w* from \w men\w*.  
+\v 5 \add As for\add* the \w earth\w*, out of it \w cometh\w* \w bread\w*: and under it is turned \w up\w* as it were \w fire\w*.  
+\v 6 The \w stones\w* of it \add are\add* the \w place\w* of \w sapphires\w*: and it hath \w dust\w* of \w gold\w*.\f + \fr 28.6 \ft dust…: or, gold ore\f*  
+\v 7 \add There is\add* a \w path\w* which no \w fowl\w* \w knoweth\w*, and which the \w vulture’s\w* \w eye\w* hath not \w seen\w*:  
+\v 8 The \w lion’s\w* \w whelps\w* have not \w trodden\w* it, nor the fierce \w lion\w* \w passed\w* by it.  
+\v 9 He putteth \w forth\w* his \w hand\w* upon the \w rock\w*; he \w overturneth\w* the \w mountains\w* by the \w roots\w*.\f + \fr 28.9 \ft rock: or, flint\f*  
+\v 10 He cutteth \w out\w* \w rivers\w* among the \w rocks\w*; and his \w eye\w* \w seeth\w* every precious \w thing\w*.  
+\v 11 He \w bindeth\w* the \w floods\w* from \w overflowing\w*; and \add the thing that is\add* \w hid\w* bringeth he \w forth\w* to \w light\w*.\f + \fr 28.11 \ft overflowing: Heb. weeping\f*  
+\v 12 But \w where\w* shall \w wisdom\w* be \w found\w*? and where \add is\add* the \w place\w* of \w understanding\w*?  
+\v 13 \w Man\w* \w knoweth\w* not the \w price\w* thereof; neither is it \w found\w* in the \w land\w* of the \w living\w*.   
+\p
+\v 14 The \w depth\w* \w saith\w*, It \add is\add* not in me: and the \w sea\w* \w saith\w*, \add It is\add* not with me.  
+\v 15 It cannot be \w gotten\w* for \w gold\w*, neither shall \w silver\w* be \w weighed\w* \add for\add* the \w price\w* thereof.\f + \fr 28.15 \ft It…: Heb. Fine gold shall not be given for it\f*  
+\v 16 It cannot be \w valued\w* with the \w gold\w* of \w Ophir\w*, with the \w precious\w* \w onyx\w*, or the \w sapphire\w*.  
+\v 17 The \w gold\w* and the \w crystal\w* cannot \w equal\w* it: and the \w exchange\w* of it \add shall not be for\add* \w jewels\w* of fine \w gold\w*.\f + \fr 28.17 \ft jewels…: or, vessels of\f*  
+\v 18 No \w mention\w* shall be made of \w coral\w*, or of \w pearls\w*: for the \w price\w* of \w wisdom\w* \add is\add* above \w rubies\w*.\f + \fr 28.18 \ft coral: or, Ramoth\f*  
+\v 19 The \w topaz\w* of \w Ethiopia\w* shall not \w equal\w* it, neither shall it be \w valued\w* with \w pure\w* \w gold\w*.   
+\p
+\v 20 \w Whence\w* then \w cometh\w* \w wisdom\w*? and where \add is\add* the \w place\w* of \w understanding\w*?  
+\v 21 Seeing it is \w hid\w* from the \w eyes\w* of all \w living\w*, and kept \w close\w* from the \w fowls\w* of the \w air\w*.\f + \fr 28.21 \ft air: or, heaven\f*  
+\v 22 \w Destruction\w* and \w death\w* \w say\w*, We have \w heard\w* the \w fame\w* thereof with our \w ears\w*.  
+\v 23 \w God\w* \w understandeth\w* the \w way\w* thereof, and he \w knoweth\w* the \w place\w* thereof.  
+\v 24 For he \w looketh\w* to the \w ends\w* of the \w earth\w*, \add and\add* \w seeth\w* under the whole \w heaven\w*;  
+\v 25 To \w make\w* the \w weight\w* for the \w winds\w*; and he \w weigheth\w* the \w waters\w* by \w measure\w*.  
+\v 26 When he \w made\w* a \w decree\w* for the \w rain\w*, and a \w way\w* for the \w lightning\w* of the \w thunder\w*:  
+\v 27 Then did he \w see\w* it, and \w declare\w* it; he \w prepared\w* it, yea, and searched it \w out\w*.\f + \fr 28.27 \ft declare…: or, number it\f*  
+\v 28 And unto \w man\w* he \w said\w*, Behold, the \w fear\w* of the \w Lord\w*, that \add is\add* \w wisdom\w*; and to \w depart\w* from \w evil\w* \add is\add* \w understanding\w*.   
+\c 29  
+\p
+\v 1 Moreover \w Job\w* \w continued\w* his \w parable\w*, and \w said\w*,\f + \fr 29.1 \ft continued: Heb. added to take up\f*  
+\v 2 Oh \w that\w* I were as \add in\add* \w months\w* \w past\w*, as \add in\add* the \w days\w* \add when\add* \w God\w* \w preserved\w* me;  
+\v 3 When his \w candle\w* \w shined\w* upon my \w head\w*, \add and when\add* by his \w light\w* I \w walked\w* \add through\add* \w darkness\w*;\f + \fr 29.3 \ft candle: or, lamp\f*  
+\v 4 As I was in the \w days\w* of my \w youth\w*, when the \w secret\w* of \w God\w* \add was\add* upon my \w tabernacle\w*;  
+\v 5 When the \w Almighty\w* \add was\add* yet with me, \add when\add* my \w children\w* \add were\add* \w about\w* me;  
+\v 6 When I \w washed\w* my \w steps\w* with \w butter\w*, and the \w rock\w* poured me \w out\w* \w rivers\w* of \w oil\w*;\f + \fr 29.6 \ft me: Heb. with me\f*   
+\p
+\v 7 When I went \w out\w* to the \w gate\w* through the \w city\w*, \add when\add* I \w prepared\w* my \w seat\w* in the \w street\w*!  
+\v 8 The young \w men\w* \w saw\w* me, and \w hid\w* themselves: and the \w aged\w* \w arose\w*, \add and\add* stood \w up\w*.  
+\v 9 The \w princes\w* \w refrained\w* \w talking\w*, and \w laid\w* \add their\add* \w hand\w* on their \w mouth\w*.  
+\v 10 The \w nobles\w* \w held\w* their \w peace\w*, and their \w tongue\w* \w cleaved\w* to the roof of their \w mouth\w*.\f + \fr 29.10 \ft The nobles…: Heb. The voice of the nobles was hid\f*  
+\v 11 When the \w ear\w* \w heard\w* \add me\add*, then it \w blessed\w* me; and when the \w eye\w* \w saw\w* \add me\add*, it gave \w witness\w* to me:  
+\v 12 Because I \w delivered\w* the \w poor\w* that \w cried\w*, and the \w fatherless\w*, and \add him that had\add* none to \w help\w* him.  
+\v 13 The \w blessing\w* of him that was ready to \w perish\w* \w came\w* upon me: and I caused the \w widow’s\w* \w heart\w* to sing for \w joy\w*.  
+\v 14 I \w put\w* on \w righteousness\w*, and it \w clothed\w* me: my \w judgment\w* \add was\add* as a \w robe\w* and a \w diadem\w*.  
+\v 15 I was \w eyes\w* to the \w blind\w*, and \w feet\w* \add was\add* I to the \w lame\w*.  
+\v 16 I \add was\add* a \w father\w* to the \w poor\w*: and the \w cause\w* \add which\add* I \w knew\w* not I searched \w out\w*.  
+\v 17 And I \w brake\w* the \w jaws\w* of the \w wicked\w*, and \w plucked\w* the \w spoil\w* out of his \w teeth\w*.\f + \fr 29.17 \ft the jaws: Heb. the jawteeth, or, the grinders\f*\f + \fr 29.17 \ft plucked: Heb. cast\f*   
+\p
+\v 18 Then I \w said\w*, I shall \w die\w* in my \w nest\w*, and I shall \w multiply\w* \add my\add* \w days\w* as the \w sand\w*.  
+\v 19 My \w root\w* \add was\add* spread \w out\w* by the \w waters\w*, and the \w dew\w* lay all \w night\w* upon my \w branch\w*.\f + \fr 29.19 \ft spread…: Heb. opened\f*  
+\v 20 My \w glory\w* \add was\add* \w fresh\w* in \w me\w*, and my \w bow\w* was \w renewed\w* in my \w hand\w*.\f + \fr 29.20 \ft fresh: Heb. new\f*\f + \fr 29.20 \ft renewed: Heb. changed\f*  
+\v 21 Unto me \add men\add* gave \w ear\w*, and \w waited\w*, and kept \w silence\w* \w at\w* my \w counsel\w*.  
+\v 22 \w After\w* my \w words\w* they spake not \w again\w*; and my \w speech\w* \w dropped\w* upon them.  
+\v 23 And they \w waited\w* for me as for the \w rain\w*; and they \w opened\w* their \w mouth\w* wide \add as\add* for the latter \w rain\w*.  
+\v 24 \add If\add* I \w laughed\w* on them, they \w believed\w* \add it\add* not; and the \w light\w* of my \w countenance\w* they cast not \w down\w*.  
+\v 25 I \w chose\w* out their \w way\w*, and \w sat\w* \w chief\w*, and \w dwelt\w* as a \w king\w* in the \w army\w*, as one \add that\add* \w comforteth\w* the \w mourners\w*.   
+\c 30  
+\p
+\v 1 But now \add they that are\add* \w younger\w* than I have me in \w derision\w*, whose \w fathers\w* I would have \w disdained\w* to have \w set\w* with the \w dogs\w* of my \w flock\w*.\f + \fr 30.1 \ft younger…: Heb. of fewer days than I\f*  
+\v 2 Yea, \w whereto\w* \add might\add* the \w strength\w* of their \w hands\w* \add profit\add* me, in whom old \w age\w* was \w perished\w*?  
+\v 3 For \w want\w* and \w famine\w* \add they were\add* \w solitary\w*; \w fleeing\w* into the \w wilderness\w* in former \w time\w* \w desolate\w* and \w waste\w*.\f + \fr 30.3 \ft solitary: or, dark as the night\f*\f + \fr 30.3 \ft in…: Heb. yesternight\f*  
+\v 4 Who cut \w up\w* \w mallows\w* by the \w bushes\w*, and \w juniper\w* \w roots\w* \add for\add* their \w meat\w*.  
+\v 5 They were driven \w forth\w* from \w among\w* \add men\add*, (they \w cried\w* after them as \add after\add* a \w thief\w*;)  
+\v 6 To \w dwell\w* in the \w clifts\w* of the \w valleys\w*, \add in\add* \w caves\w* of the \w earth\w*, and \add in\add* the \w rocks\w*.\f + \fr 30.6 \ft caves: Heb. holes\f*  
+\v 7 Among the \w bushes\w* they \w brayed\w*; under the \w nettles\w* they were gathered \w together\w*.  
+\v 8 \add They were\add* \w children\w* of \w fools\w*, yea, \w children\w* of base \w men\w*: they were \w viler\w* than the \w earth\w*.\f + \fr 30.8 \ft base…: Heb. men of no name\f*  
+\v 9 And now am I their \w song\w*, yea, I am their \w byword\w*.  
+\v 10 They \w abhor\w* me, they flee \w far\w* from me, and \w spare\w* not to \w spit\w* in my \w face\w*.\f + \fr 30.10 \ft and…: Heb. and withhold not spittle from\f*  
+\v 11 Because he hath \w loosed\w* my \w cord\w*, and \w afflicted\w* me, they have also let \w loose\w* the \w bridle\w* \w before\w* me.  
+\v 12 Upon \add my\add* \w right\w* \add hand\add* \w rise\w* the \w youth\w*; they push \w away\w* my \w feet\w*, and they raise \w up\w* against me the \w ways\w* of their \w destruction\w*.  
+\v 13 They \w mar\w* my \w path\w*, they set \w forward\w* my \w calamity\w*, they have no \w helper\w*.  
+\v 14 They \w came\w* \add upon me\add* as a \w wide\w* \w breaking\w* in \add of waters:\add* \w in\w* the \w desolation\w* they \w rolled\w* themselves \add upon me\add*.   
+\p
+\v 15 \w Terrors\w* are \w turned\w* upon me: they \w pursue\w* my \w soul\w* as the \w wind\w*: and my \w welfare\w* passeth \w away\w* as a \w cloud\w*.\f + \fr 30.15 \ft my soul: Heb. my principal one\f*  
+\v 16 And now my \w soul\w* is poured \w out\w* upon me; the \w days\w* of \w affliction\w* have taken \w hold\w* upon me.  
+\v 17 My \w bones\w* are \w pierced\w* in me in the night \w season\w*: and my \w sinews\w* take no \w rest\w*.  
+\v 18 By the \w great\w* \w force\w* \add of my disease\add* is my \w garment\w* \w changed\w*: it bindeth me \w about\w* as the \w collar\w* of my \w coat\w*.  
+\v 19 He hath \w cast\w* me into the \w mire\w*, and I am become \w like\w* \w dust\w* and \w ashes\w*.  
+\v 20 I \w cry\w* unto thee, and thou dost not \w hear\w* me: I stand \w up\w*, and thou \w regardest\w* me \add not\add*.  
+\v 21 Thou art \w become\w* \w cruel\w* to me: with thy \w strong\w* \w hand\w* thou \w opposest\w* thyself against me.\f + \fr 30.21 \ft become…: Heb. turned to be cruel\f*\f + \fr 30.21 \ft thy…: Heb. the strength of thy hand\f*  
+\v 22 Thou liftest me \w up\w* to the \w wind\w*; thou causest me to \w ride\w* \add upon it\add*, and \w dissolvest\w* my \w substance\w*.\f + \fr 30.22 \ft substance: or, wisdom\f*  
+\v 23 For I \w know\w* \add that\add* thou wilt \w bring\w* me \add to\add* \w death\w*, and \add to\add* the \w house\w* \w appointed\w* for all \w living\w*.  
+\v 24 Howbeit he will not stretch \w out\w* \add his\add* \w hand\w* to the \w grave\w*, though they \w cry\w* in his \w destruction\w*.\f + \fr 30.24 \ft grave: Heb. heap\f*  
+\v 25 Did not I \w weep\w* for him that was in \w trouble\w*? was \add not\add* my \w soul\w* \w grieved\w* for the \w poor\w*?\f + \fr 30.25 \ft in trouble: Heb. hard of day?\f*  
+\v 26 When I \w looked\w* for \w good\w*, then \w evil\w* \w came\w* \add unto me:\add* and when I \w waited\w* for \w light\w*, there \w came\w* \w darkness\w*.  
+\v 27 My \w bowels\w* \w boiled\w*, and \w rested\w* not: the \w days\w* of \w affliction\w* \w prevented\w* me.  
+\v 28 I \w went\w* \w mourning\w* without the \w sun\w*: I stood \w up\w*, \add and\add* I \w cried\w* in the \w congregation\w*.  
+\v 29 I am a \w brother\w* to \w dragons\w*, and a \w companion\w* to \w owls\w*.\f + \fr 30.29 \ft owls: or, ostriches\f*  
+\v 30 My \w skin\w* is \w black\w* upon me, and my \w bones\w* are \w burned\w* with \w heat\w*.  
+\v 31 My \w harp\w* also is \add turned\add* to \w mourning\w*, and my \w organ\w* into the \w voice\w* of them that \w weep\w*.   
+\c 31  
+\p
+\v 1 I \w made\w* a \w covenant\w* with mine \w eyes\w*; why then should I \w think\w* upon a \w maid\w*?  
+\v 2 For what \w portion\w* of \w God\w* \add is there\add* from \w above\w*? and \add what\add* \w inheritance\w* of the \w Almighty\w* from on \w high\w*?  
+\v 3 \add Is\add* not \w destruction\w* to the \w wicked\w*? and a \w strange\w* \add punishment\add* to the \w workers\w* of \w iniquity\w*?  
+\v 4 Doth not he \w see\w* my \w ways\w*, and \w count\w* all my \w steps\w*?  
+\v 5 If I have \w walked\w* with \w vanity\w*, or if my \w foot\w* hath \w hasted\w* to \w deceit\w*;  
+\v 6 Let me be \w weighed\w* in an \w even\w* \w balance\w*, that \w God\w* may \w know\w* mine \w integrity\w*.\f + \fr 31.6 \ft Let…: Heb. Let him weigh me in balances of justice\f*  
+\v 7 If my \w step\w* hath turned \w out\w* of the \w way\w*, and mine \w heart\w* \w walked\w* \w after\w* mine \w eyes\w*, and if any \w blot\w* hath \w cleaved\w* to mine \w hands\w*;  
+\v 8 \add Then\add* let me \w sow\w*, and let \w another\w* \w eat\w*; yea, let my \w offspring\w* be rooted \w out\w*.   
+\p
+\v 9 If mine \w heart\w* have been \w deceived\w* by a \w woman\w*, or \add if\add* I have laid \w wait\w* at my \w neighbour’s\w* \w door\w*;  
+\v 10 \add Then\add* let my \w wife\w* \w grind\w* unto \w another\w*, and let \w others\w* bow \w down\w* upon her.  
+\v 11 For this \add is\add* an heinous \w crime\w*; yea, it \add is\add* an \w iniquity\w* \add to be punished by\add* the \w judges\w*.  
+\v 12 For it \add is\add* a \w fire\w* \add that\add* \w consumeth\w* to \w destruction\w*, and would root \w out\w* all mine \w increase\w*.  
+\v 13 If I did \w despise\w* the \w cause\w* of my \w manservant\w* or of my \w maidservant\w*, when they \w contended\w* with me;  
+\v 14 What then shall I \w do\w* when \w God\w* riseth \w up\w*? and when he \w visiteth\w*, what shall I \w answer\w* him?  
+\v 15 Did not he that \w made\w* me in the \w womb\w* \w make\w* him? and did not \w one\w* \w fashion\w* us in the \w womb\w*?\f + \fr 31.15 \ft did not one…: or, did he not fashion us in one womb?\f*   
+\p
+\v 16 If I have \w withheld\w* the \w poor\w* from \add their\add* \w desire\w*, or have caused the \w eyes\w* of the \w widow\w* to \w fail\w*;  
+\v 17 Or have \w eaten\w* my \w morsel\w* myself alone, and the \w fatherless\w* hath not \w eaten\w* thereof;  
+\v 18 (For from my \w youth\w* he was brought \w up\w* with me, as \add with\add* a \w father\w*, and I have \w guided\w* her from my \w mother’s\w* \w womb\w*;)\f + \fr 31.18 \ft her: that is, the widow\f*  
+\v 19 If I have \w seen\w* any \w perish\w* for want of \w clothing\w*, or any \w poor\w* without \w covering\w*;  
+\v 20 If his \w loins\w* have not \w blessed\w* me, and \add if\add* he were \add not\add* \w warmed\w* with the \w fleece\w* of my \w sheep\w*;  
+\v 21 If I have lifted \w up\w* my \w hand\w* against the \w fatherless\w*, when I \w saw\w* my \w help\w* in the \w gate\w*:  
+\v 22 \add Then\add* let mine \w arm\w* \w fall\w* from my shoulder \w blade\w*, and mine \w arm\w* be \w broken\w* from the \w bone\w*.\f + \fr 31.22 \ft bone: or, chanelbone\f*  
+\v 23 For \w destruction\w* \add from\add* \w God\w* \add was\add* a \w terror\w* to me, and by reason of his \w highness\w* I \w could\w* not endure.   
+\p
+\v 24 If I have \w made\w* \w gold\w* my \w hope\w*, or have \w said\w* to the fine \w gold\w*, \add Thou art\add* my \w confidence\w*;  
+\v 25 If I \w rejoiced\w* because my \w wealth\w* \add was\add* \w great\w*, and because mine \w hand\w* had \w gotten\w* \w much\w*;\f + \fr 31.25 \ft gotten…: Heb. found much\f*  
+\v 26 If I \w beheld\w* the \w sun\w* when it \w shined\w*, or the \w moon\w* \w walking\w* \add in\add* \w brightness\w*;\f + \fr 31.26 \ft sun: Heb. light\f*\f + \fr 31.26 \ft in…: Heb. bright\f*  
+\v 27 And my \w heart\w* hath been \w secretly\w* \w enticed\w*, or my \w mouth\w* hath \w kissed\w* my \w hand\w*:\f + \fr 31.27 \ft my mouth…: Heb. my hand hath kissed my mouth\f*  
+\v 28 This also \add were\add* an \w iniquity\w* \add to be punished by\add* the \w judge\w*: for I should have \w denied\w* the \w God\w* \add that is\add* \w above\w*.  
+\v 29 If I \w rejoiced\w* at the \w destruction\w* of him that \w hated\w* me, or lifted \w up\w* myself when \w evil\w* \w found\w* him:  
+\v 30 Neither have I \w suffered\w* my \w mouth\w* to \w sin\w* by \w wishing\w* a \w curse\w* to his \w soul\w*.\f + \fr 31.30 \ft mouth: Heb. palate\f*  
+\v 31 If the \w men\w* of my \w tabernacle\w* \w said\w* not, Oh that we \w had\w* of his \w flesh\w*! we cannot be \w satisfied\w*.  
+\v 32 The \w stranger\w* did not \w lodge\w* in the \w street\w*: \add but\add* I \w opened\w* my \w doors\w* to the \w traveller\w*.\f + \fr 31.32 \ft traveller: or, way\f*   
+\p
+\v 33 If I \w covered\w* my \w transgressions\w* as \w Adam\w*, by \w hiding\w* mine \w iniquity\w* in my \w bosom\w*:\f + \fr 31.33 \ft as Adam: or, after the manner of men\f*  
+\v 34 Did I \w fear\w* a \w great\w* \w multitude\w*, or did the \w contempt\w* of \w families\w* \w terrify\w* me, that I kept \w silence\w*, \add and\add* went not \w out\w* of the \w door\w*?  
+\v 35 Oh \w that\w* one would \w hear\w* me! behold, my \w desire\w* \add is, that\add* the \w Almighty\w* would \w answer\w* me, and \add that\add* mine \w adversary\w* had \w written\w* a \w book\w*.\f + \fr 31.35 \ft my…: or, my sign is that the Almighty will\f*  
+\v 36 Surely I would \w take\w* it upon my \w shoulder\w*, \add and\add* \w bind\w* it \add as\add* a \w crown\w* to me.  
+\v 37 I would \w declare\w* unto him the \w number\w* of my \w steps\w*; as a \w prince\w* would I go \w near\w* unto him.  
+\v 38 If my \w land\w* \w cry\w* against me, or that the \w furrows\w* \w likewise\w* thereof \w complain\w*;\f + \fr 31.38 \ft complain: Heb. weep\f*  
+\v 39 If I have \w eaten\w* the \w fruits\w* thereof without \w money\w*, or have caused the \w owners\w* thereof to \w lose\w* their \w life\w*:\f + \fr 31.39 \ft fruits: Heb. strength\f*\f + \fr 31.39 \ft the owners…: Heb. the soul of the owners thereof to expire, or, breathe out\f*  
+\v 40 Let \w thistles\w* \w grow\w* instead of \w wheat\w*, and \w cockle\w* instead of \w barley\w*. The \w words\w* of \w Job\w* are \w ended\w*.\f + \fr 31.40 \ft cockle: or, noisome weeds\f*   
+\c 32  
+\p
+\v 1 So these \w three\w* \w men\w* \w ceased\w* to \w answer\w* \w Job\w*, because he \add was\add* \w righteous\w* in his own \w eyes\w*.\f + \fr 32.1 \ft to…: Heb. from answering\f*  
+\v 2 Then was \w kindled\w* the \w wrath\w* of \w Elihu\w* the \w son\w* of \w Barachel\w* the \w Buzite\w*, of the \w kindred\w* of \w Ram\w*: against \w Job\w* was his \w wrath\w* \w kindled\w*, because he \w justified\w* \w himself\w* rather than \w God\w*.\f + \fr 32.2 \ft himself: Heb. his soul\f*  
+\v 3 Also against his \w three\w* \w friends\w* was his \w wrath\w* \w kindled\w*, because they had \w found\w* no \w answer\w*, and \add yet\add* had \w condemned\w* \w Job\w*.  
+\v 4 Now \w Elihu\w* had \w waited\w* till \w Job\w* had \w spoken\w*, because they \add were\add* \w elder\w* than he.\f + \fr 32.4 \ft waited…: Heb. expected Job in words\f*\f + \fr 32.4 \ft elder: Heb. elder for days\f*  
+\v 5 When \w Elihu\w* \w saw\w* that \add there was\add* no \w answer\w* in the \w mouth\w* of \add these\add* \w three\w* \w men\w*, then his \w wrath\w* was \w kindled\w*.   
+\p
+\v 6 And \w Elihu\w* the \w son\w* of \w Barachel\w* the \w Buzite\w* \w answered\w* and \w said\w*, I \add am\add* \w young\w*, and ye \add are\add* very \w old\w*; wherefore I was \w afraid\w*, and \w durst\w* not \w shew\w* you mine \w opinion\w*.\f + \fr 32.6 \ft young: Heb. few of days\f*\f + \fr 32.6 \ft durst…: Heb. feared\f*  
+\v 7 I \w said\w*, \w Days\w* should \w speak\w*, and \w multitude\w* of \w years\w* should \w teach\w* \w wisdom\w*.  
+\v 8 \w But\w* \add there is\add* a \w spirit\w* in \w man\w*: and the \w inspiration\w* of the \w Almighty\w* giveth them \w understanding\w*.  
+\v 9 Great \w men\w* are not \add always\add* \w wise\w*: neither do the \w aged\w* \w understand\w* \w judgment\w*.  
+\v 10 Therefore I \w said\w*, \w Hearken\w* to me; I also will \w shew\w* mine \w opinion\w*.  
+\v 11 Behold, I \w waited\w* for your \w words\w*; I gave \w ear\w* to your \w reasons\w*, whilst ye searched \w out\w* what to \w say\w*.\f + \fr 32.11 \ft reasons: Heb. understandings\f*\f + \fr 32.11 \ft what…: Heb. words\f*  
+\v 12 Yea, I \w attended\w* unto you, and, behold, \add there was\add* none of you that \w convinced\w* \w Job\w*, \add or\add* that \w answered\w* his \w words\w*:  
+\v 13 Lest ye should \w say\w*, We have found \w out\w* \w wisdom\w*: \w God\w* thrusteth him \w down\w*, not \w man\w*.  
+\v 14 Now he hath not \w directed\w* \add his\add* \w words\w* against me: neither will I \w answer\w* him with your \w speeches\w*.\f + \fr 32.14 \ft directed: or, ordered\f*   
+\p
+\v 15 They were \w amazed\w*, they \w answered\w* no more: they left \w off\w* \w speaking\w*.\f + \fr 32.15 \ft left…: Heb. removed speeches from themselves\f*  
+\v 16 When I had \w waited\w*, (for they \w spake\w* not, but stood \w still\w*, \add and\add* \w answered\w* no more;)  
+\v 17 \add I said\add*, I will \w answer\w* also my \w part\w*, I also will \w shew\w* mine \w opinion\w*.  
+\v 18 For I am \w full\w* of \w matter\w*, the \w spirit\w* \w within\w* me \w constraineth\w* me.\f + \fr 32.18 \ft matter: Heb. words\f*\f + \fr 32.18 \ft spirit…: Heb. spirit of my belly\f*  
+\v 19 Behold, my \w belly\w* \add is\add* as \w wine\w* \add which\add* hath no \w vent\w*; it is ready to \w burst\w* like \w new\w* \w bottles\w*.\f + \fr 32.19 \ft hath…: Heb. is not opened\f*  
+\v 20 I will \w speak\w*, that I may be \w refreshed\w*: I will \w open\w* my \w lips\w* and \w answer\w*.\f + \fr 32.20 \ft be…: Heb. breathe\f*  
+\v 21 Let me not, I pray you, \w accept\w* any \w man’s\w* \w person\w*, neither let me give flattering \w titles\w* unto \w man\w*.  
+\v 22 For I \w know\w* not to give flattering \w titles\w*; \add in so doing\add* my \w maker\w* would \w soon\w* take me \w away\w*.   
+\c 33  
+\p
+\v 1 \w Wherefore\w*, \w Job\w*, I pray thee, \w hear\w* my \w speeches\w*, and \w hearken\w* to all my \w words\w*.  
+\v 2 Behold, now I have \w opened\w* my \w mouth\w*, my \w tongue\w* hath \w spoken\w* in my \w mouth\w*.\f + \fr 33.2 \ft in my mouth: Heb. in my palate\f*  
+\v 3 My \w words\w* \add shall be of\add* the \w uprightness\w* of my \w heart\w*: and my \w lips\w* shall \w utter\w* \w knowledge\w* \w clearly\w*.  
+\v 4 The \w Spirit\w* of \w God\w* hath \w made\w* me, and the \w breath\w* of the \w Almighty\w* hath given me \w life\w*.  
+\v 5 If thou \w canst\w* \w answer\w* me, set \add thy words\add* in \w order\w* \w before\w* me, stand \w up\w*.  
+\v 6 Behold, I \add am\add* according to thy \w wish\w* in \w God’s\w* stead: I also am \w formed\w* out of the \w clay\w*.\f + \fr 33.6 \ft wish: Heb. mouth\f*\f + \fr 33.6 \ft formed: Heb. cut\f*  
+\v 7 Behold, my \w terror\w* shall not make thee \w afraid\w*, neither shall my \w hand\w* be \w heavy\w* upon thee.   
+\p
+\v 8 Surely thou hast \w spoken\w* in mine \w hearing\w*, and I have \w heard\w* the \w voice\w* of \add thy\add* \w words\w*, \add saying\add*,\f + \fr 33.8 \ft hearing: Heb. ears\f*  
+\v 9 I am \w clean\w* without \w transgression\w*, I \add am\add* \w innocent\w*; neither \add is there\add* \w iniquity\w* in me.  
+\v 10 Behold, he \w findeth\w* \w occasions\w* against me, he \w counteth\w* me for his \w enemy\w*,  
+\v 11 He \w putteth\w* my \w feet\w* in the \w stocks\w*, he \w marketh\w* all my \w paths\w*.  
+\v 12 Behold, \add in\add* this thou art not \w just\w*: I will \w answer\w* thee, that \w God\w* is \w greater\w* than \w man\w*.  
+\v 13 Why dost thou \w strive\w* against him? for he giveth not \w account\w* of any of his \w matters\w*.\f + \fr 33.13 \ft he giveth…: Heb. he answereth not\f*   
+\p
+\v 14 For \w God\w* \w speaketh\w* \w once\w*, yea \w twice\w*, \add yet man\add* \w perceiveth\w* it not.  
+\v 15 In a \w dream\w*, in a \w vision\w* of the \w night\w*, when \w deep\w* sleep \w falleth\w* upon \w men\w*, in \w slumberings\w* upon the \w bed\w*;  
+\v 16 Then he \w openeth\w* the \w ears\w* of \w men\w*, and \w sealeth\w* their \w instruction\w*,\f + \fr 33.16 \ft he…: Heb. he revealeth, or, uncovereth\f*  
+\v 17 That he may \w withdraw\w* \w man\w* \add from his\add* \w purpose\w*, and \w hide\w* \w pride\w* from \w man\w*.\f + \fr 33.17 \ft purpose: Heb. work\f*  
+\v 18 He keepeth \w back\w* his \w soul\w* from the \w pit\w*, and his \w life\w* from \w perishing\w* by the \w sword\w*.\f + \fr 33.18 \ft from perishing: Heb. from passing\f*   
+\p
+\v 19 He is \w chastened\w* also with \w pain\w* upon his \w bed\w*, and the \w multitude\w* of his \w bones\w* with \w strong\w* \add pain:\add*  
+\v 20 So that his \w life\w* \w abhorreth\w* \w bread\w*, and his \w soul\w* \w dainty\w* \w meat\w*.\f + \fr 33.20 \ft dainty…: Heb. meat of desire\f*  
+\v 21 His \w flesh\w* is consumed \w away\w*, that it cannot be \w seen\w*; and his \w bones\w* \add that\add* were not \w seen\w* stick \w out\w*.  
+\v 22 Yea, his \w soul\w* draweth \w near\w* unto the \w grave\w*, and his \w life\w* to the \w destroyers\w*.  
+\v 23 If \w there\w* be a \w messenger\w* with him, an \w interpreter\w*, \w one\w* among a \w thousand\w*, to \w shew\w* unto \w man\w* his \w uprightness\w*:  
+\v 24 Then he is \w gracious\w* unto him, and \w saith\w*, \w Deliver\w* him from going \w down\w* to the \w pit\w*: I have \w found\w* a \w ransom\w*.\f + \fr 33.24 \ft a ransom: or, an atonement\f*  
+\v 25 His \w flesh\w* shall be \w fresher\w* than a \w child’s\w*: he shall \w return\w* to the \w days\w* of his \w youth\w*:\f + \fr 33.25 \ft a child’s: Heb. childhood\f*  
+\v 26 He shall \w pray\w* unto \w God\w*, and he will be \w favourable\w* unto him: and he shall \w see\w* his \w face\w* with \w joy\w*: for he will \w render\w* unto \w man\w* his \w righteousness\w*.  
+\v 27 He \w looketh\w* upon \w men\w*, and \add if any\add* \w say\w*, I have \w sinned\w*, and \w perverted\w* \add that which was\add* \w right\w*, and it \w profited\w* me not;\f + \fr 33.27 \ft He…: or, He shall look upon men, and say\f*  
+\v 28 He will \w deliver\w* his \w soul\w* from \w going\w* into the \w pit\w*, and his \w life\w* shall \w see\w* the \w light\w*.\f + \fr 33.28 \ft He…: or, He hath delivered my soul, etc, and my life\f*   
+\p
+\v 29 Lo, all these \add things\add* \w worketh\w* \w God\w* \w oftentimes\w* with \w man\w*,\f + \fr 33.29 \ft oftentimes: Heb. twice and thrice\f*  
+\v 30 To bring \w back\w* his \w soul\w* from the \w pit\w*, to be \w enlightened\w* with the \w light\w* of the \w living\w*.  
+\v 31 Mark \w well\w*, O \w Job\w*, \w hearken\w* unto me: hold thy \w peace\w*, and I will \w speak\w*.  
+\v 32 If thou \w hast\w* any thing to \w say\w*, \w answer\w* me: \w speak\w*, for I \w desire\w* to \w justify\w* thee.  
+\v 33 If not, \w hearken\w* unto me: hold thy \w peace\w*, and I shall \w teach\w* thee \w wisdom\w*.   
+\c 34  
+\p
+\v 1 Furthermore \w Elihu\w* \w answered\w* and \w said\w*,  
+\v 2 \w Hear\w* my \w words\w*, O ye \w wise\w* \add men;\add* and give \w ear\w* unto me, ye that have \w knowledge\w*.  
+\v 3 For the \w ear\w* \w trieth\w* \w words\w*, as the \w mouth\w* \w tasteth\w* \w meat\w*.\f + \fr 34.3 \ft mouth: Heb. palate\f*  
+\v 4 Let us \w choose\w* to us \w judgment\w*: let us \w know\w* among ourselves what \add is\add* \w good\w*.  
+\v 5 For \w Job\w* hath \w said\w*, I am \w righteous\w*: and \w God\w* hath taken \w away\w* my \w judgment\w*.  
+\v 6 Should I \w lie\w* against my \w right\w*? my \w wound\w* \add is\add* \w incurable\w* without \w transgression\w*.\f + \fr 34.6 \ft my wound: Heb. mine arrow\f*  
+\v 7 What \w man\w* \add is\add* like \w Job\w*, \add who\add* drinketh \w up\w* \w scorning\w* like \w water\w*?  
+\v 8 Which \w goeth\w* in \w company\w* with the \w workers\w* of \w iniquity\w*, and \w walketh\w* with \w wicked\w* \w men\w*.  
+\v 9 For he hath \w said\w*, It \w profiteth\w* a \w man\w* nothing that he should \w delight\w* himself with \w God\w*.   
+\p
+\v 10 Therefore \w hearken\w* unto me, ye \w men\w* of \w understanding\w*: far be \w it\w* from \w God\w*, \add that he should do\add* \w wickedness\w*; and \add from\add* the \w Almighty\w*, \add that he should commit\add* \w iniquity\w*.\f + \fr 34.10 \ft men…: Heb. men of heart\f*  
+\v 11 For the \w work\w* of a \w man\w* shall he \w render\w* unto him, and cause every \w man\w* to \w find\w* according to \add his\add* \w ways\w*.  
+\v 12 Yea, \w surely\w* \w God\w* will not do \w wickedly\w*, neither will the \w Almighty\w* \w pervert\w* \w judgment\w*.  
+\v 13 Who hath given him a \w charge\w* over the \w earth\w*? or who hath \w disposed\w* the whole \w world\w*?\f + \fr 34.13 \ft the whole: Heb. all of it?\f*  
+\v 14 If he \w set\w* his \w heart\w* upon man, \add if\add* he \w gather\w* unto himself his \w spirit\w* and his \w breath\w*;\f + \fr 34.14 \ft man: Heb. him\f*  
+\v 15 All \w flesh\w* shall \w perish\w* \w together\w*, and \w man\w* shall turn \w again\w* unto \w dust\w*.   
+\p
+\v 16 If now \add thou hast\add* \w understanding\w*, \w hear\w* this: \w hearken\w* to the \w voice\w* of my \w words\w*.  
+\v 17 Shall even he that \w hateth\w* \w right\w* \w govern\w*? and wilt thou \w condemn\w* him that is \w most\w* \w just\w*?\f + \fr 34.17 \ft govern: Heb. bind?\f*  
+\v 18 \add Is it fit\add* to \w say\w* to a \w king\w*, \add Thou art\add* \w wicked\w*? \add and\add* to \w princes\w*, \add Ye are\add* \w ungodly\w*?  
+\v 19 \add How much less to him\add* that \w accepteth\w* not the \w persons\w* of \w princes\w*, nor \w regardeth\w* the \w rich\w* more \w than\w* the \w poor\w*? for they all \add are\add* the \w work\w* of his \w hands\w*.  
+\v 20 In a \w moment\w* shall they \w die\w*, and the \w people\w* shall be \w troubled\w* at \w midnight\w*, and pass \w away\w*: and the \w mighty\w* shall be taken \w away\w* without \w hand\w*.\f + \fr 34.20 \ft the mighty…: Heb. they shall take away the mighty\f*  
+\v 21 For his \w eyes\w* \add are\add* upon the \w ways\w* of \w man\w*, and he \w seeth\w* all his \w goings\w*.  
+\v 22 \add There is\add* no \w darkness\w*, nor shadow of \w death\w*, where the \w workers\w* of \w iniquity\w* may \w hide\w* themselves.  
+\v 23 For he will not \w lay\w* upon \w man\w* more \add than right;\add* that he should \w enter\w* into \w judgment\w* with \w God\w*.\f + \fr 34.23 \ft enter: Heb. go\f*  
+\v 24 He shall break in \w pieces\w* mighty \w men\w* without \w number\w*, and \w set\w* \w others\w* in their stead.\f + \fr 34.24 \ft number: Heb. searching out\f*  
+\v 25 Therefore he \w knoweth\w* their \w works\w*, and he \w overturneth\w* \add them\add* in the \w night\w*, so that they are \w destroyed\w*.\f + \fr 34.25 \ft destroyed: Heb. crushed\f*  
+\v 26 He \w striketh\w* them \w as\w* wicked \w men\w* in the \w open\w* \w sight\w* of others;\f + \fr 34.26 \ft open…: Heb. place of beholders\f*  
+\v 27 Because they turned \w back\w* from \w him\w*, and would not \w consider\w* any of his \w ways\w*:\f + \fr 34.27 \ft him: Heb. after him\f*  
+\v 28 So that they cause the \w cry\w* of the \w poor\w* to \w come\w* unto him, and he \w heareth\w* the \w cry\w* of the \w afflicted\w*.  
+\v 29 When he giveth \w quietness\w*, who then can make \w trouble\w*? and when he \w hideth\w* \add his\add* \w face\w*, who then can \w behold\w* him? whether \add it be done\add* against a \w nation\w*, or against a \w man\w* \w only\w*:  
+\v 30 That the \w hypocrite\w* \w reign\w* not, lest the \w people\w* be \w ensnared\w*.   
+\p
+\v 31 Surely it is meet to be \w said\w* unto \w God\w*, I have \w borne\w* \add chastisement\add*, I will not \w offend\w* \add any more:\add*  
+\v 32 \add That which\add* I \w see\w* \w not\w* \w teach\w* thou me: if I have \w done\w* \w iniquity\w*, I will \w do\w* no more.  
+\v 33 \add Should it be\add* according to thy mind? he will \w recompense\w* it, whether thou \w refuse\w*, or whether thou \w choose\w*; and not I: therefore \w speak\w* what thou \w knowest\w*.\f + \fr 34.33 \ft according…: Heb. from with thee?\f*  
+\v 34 Let \w men\w* of \w understanding\w* \w tell\w* me, and let a \w wise\w* \w man\w* \w hearken\w* unto me.\f + \fr 34.34 \ft of…: Heb. of heart\f*  
+\v 35 \w Job\w* hath \w spoken\w* without \w knowledge\w*, and his \w words\w* \add were\add* without \w wisdom\w*.  
+\v 36 My \w desire\w* \add is that\add* \w Job\w* may be \w tried\w* unto the \w end\w* because of \add his\add* \w answers\w* for \w wicked\w* \w men\w*.\f + \fr 34.36 \ft My…: or, My father, let Job be tried\f*  
+\v 37 For he \w addeth\w* \w rebellion\w* unto his \w sin\w*, he \w clappeth\w* \add his hands\add* among us, and \w multiplieth\w* his \w words\w* against \w God\w*.   
+\c 35  
+\p
+\v 1 \w Elihu\w* \w spake\w* moreover, and \w said\w*,  
+\v 2 \w Thinkest\w* thou this to be \w right\w*, \add that\add* thou \w saidst\w*, My \w righteousness\w* \add is\add* more than \w God’s\w*?  
+\v 3 For thou \w saidst\w*, What \w advantage\w* will it be unto thee? \add and\add*, What \w profit\w* shall I have, \add if I be cleansed\add* from my \w sin\w*?\f + \fr 35.3 \ft if…: or, by it more than by my sin\f*  
+\v 4 I will \w answer\w* thee, and thy \w companions\w* with thee.\f + \fr 35.4 \ft answer…: Heb. return to thee words\f*  
+\v 5 \w Look\w* unto the \w heavens\w*, and \w see\w*; and \w behold\w* the \w clouds\w* \add which\add* are \w higher\w* than thou.  
+\v 6 If thou \w sinnest\w*, what \w doest\w* thou against him? or \add if\add* thy \w transgressions\w* be \w multiplied\w*, what \w doest\w* thou unto him?  
+\v 7 If thou be \w righteous\w*, what \w givest\w* thou him? or what \w receiveth\w* he of thine \w hand\w*?  
+\v 8 Thy \w wickedness\w* \add may hurt\add* a \w man\w* as thou \add art;\add* and thy \w righteousness\w* \add may profit\add* the \w son\w* of \w man\w*.   
+\p
+\v 9 By reason of the \w multitude\w* of \w oppressions\w* they make \add the oppressed\add* to \w cry\w*: they cry \w out\w* by reason of the \w arm\w* of the \w mighty\w*.  
+\v 10 But none \w saith\w*, Where \add is\add* \w God\w* my \w maker\w*, who \w giveth\w* \w songs\w* in the \w night\w*;  
+\v 11 Who \w teacheth\w* us more than the \w beasts\w* of the \w earth\w*, and maketh us \w wiser\w* than the \w fowls\w* of \w heaven\w*?  
+\v 12 There they \w cry\w*, but none giveth \w answer\w*, \w because\w* of the \w pride\w* of evil \w men\w*.  
+\v 13 Surely \w God\w* will not \w hear\w* \w vanity\w*, neither will the \w Almighty\w* \w regard\w* it.   
+\p
+\v 14 \w Although\w* thou \w sayest\w* thou shalt not \w see\w* him, \add yet\add* \w judgment\w* \add is\add* \w before\w* him; therefore \w trust\w* thou in him.  
+\v 15 But now, because \add it is\add* not \add so\add*, he hath \w visited\w* in his \w anger\w*; yet he \w knoweth\w* \add it\add* not in \w great\w* \w extremity\w*:\f + \fr 35.15 \ft he hath: that is, God hath\f*\f + \fr 35.15 \ft he knoweth: that is, Job knoweth\f*  
+\v 16 Therefore doth \w Job\w* \w open\w* his \w mouth\w* in \w vain\w*; he \w multiplieth\w* \w words\w* \w without\w* \w knowledge\w*.   
+\c 36  
+\p
+\v 1 \w Elihu\w* also \w proceeded\w*, and \w said\w*,  
+\v 2 \w Suffer\w* me a \w little\w*, and I will \w shew\w* thee that \add I have\add* yet to \w speak\w* on \w God’s\w* behalf.\f + \fr 36.2 \ft I have…: Heb. there are yet words for God\f*  
+\v 3 I will \w fetch\w* my \w knowledge\w* from \w afar\w*, and will \w ascribe\w* \w righteousness\w* to my \w Maker\w*.  
+\v 4 For \w truly\w* my \w words\w* \add shall\add* not \add be\add* \w false\w*: he that is \w perfect\w* in \w knowledge\w* \add is\add* with thee.   
+\p
+\v 5 Behold, \w God\w* \add is\add* \w mighty\w*, and \w despiseth\w* not \add any: he is\add* \w mighty\w* in \w strength\w* \add and\add* \w wisdom\w*.\f + \fr 36.5 \ft wisdom: Heb. heart\f*  
+\v 6 He preserveth not the \w life\w* of the \w wicked\w*: but \w giveth\w* \w right\w* to the \w poor\w*.\f + \fr 36.6 \ft poor: or, afflicted\f*  
+\v 7 He \w withdraweth\w* not his \w eyes\w* from the \w righteous\w*: but with \w kings\w* \add are they\add* on the \w throne\w*; yea, he doth \w establish\w* them for \w ever\w*, and they are \w exalted\w*.  
+\v 8 And if \add they be\add* \w bound\w* in \w fetters\w*, \add and\add* be \w holden\w* in \w cords\w* of \w affliction\w*;  
+\v 9 Then he \w sheweth\w* them their \w work\w*, and their \w transgressions\w* that they have \w exceeded\w*.  
+\v 10 He \w openeth\w* also their \w ear\w* to \w discipline\w*, and \w commandeth\w* that they \w return\w* from \w iniquity\w*.  
+\v 11 If they \w obey\w* and \w serve\w* \add him\add*, they shall \w spend\w* their \w days\w* in \w prosperity\w*, and their \w years\w* in \w pleasures\w*.  
+\v 12 But if they \w obey\w* not, they shall \w perish\w* by the \w sword\w*, and they shall \w die\w* without \w knowledge\w*.\f + \fr 36.12 \ft perish: Heb. pass away\f*  
+\v 13 But the \w hypocrites\w* in \w heart\w* heap \w up\w* \w wrath\w*: they \w cry\w* not when he \w bindeth\w* them.  
+\v 14 \w They\w* \w die\w* in \w youth\w*, and their \w life\w* \add is\add* among the \w unclean\w*.\f + \fr 36.14 \ft They…: Heb. Their soul dieth\f*\f + \fr 36.14 \ft unclean: or, sodomites\f*   
+\p
+\v 15 He \w delivereth\w* the \w poor\w* in his \w affliction\w*, and \w openeth\w* their \w ears\w* in \w oppression\w*.\f + \fr 36.15 \ft poor: or, afflicted\f*  
+\v 16 Even so would he have \w removed\w* thee out of the \w strait\w* \add into\add* a broad \w place\w*, \w where\w* \add there is\add* no \w straitness\w*; and that which should be \w set\w* on thy \w table\w* \add should be\add* \w full\w* of \w fatness\w*.\f + \fr 36.16 \ft that…: Heb. the rest of thy table\f*  
+\v 17 But thou hast \w fulfilled\w* the \w judgment\w* of the \w wicked\w*: \w judgment\w* and \w justice\w* take \w hold\w* \add on thee\add*.\f + \fr 36.17 \ft take…: or, should uphold thee\f*  
+\v 18 Because \add there is\add* \w wrath\w*, \add beware\add* lest he take thee \w away\w* with \add his\add* \w stroke\w*: then a \w great\w* \w ransom\w* cannot \w deliver\w* thee.\f + \fr 36.18 \ft deliver…: Heb. turn thee aside\f*  
+\v 19 Will he \w esteem\w* thy \w riches\w*? \add no\add*, not \w gold\w*, nor all the \w forces\w* of \w strength\w*.  
+\v 20 \w Desire\w* not the \w night\w*, when \w people\w* are cut \w off\w* in their place.  
+\v 21 Take \w heed\w*, \w regard\w* not \w iniquity\w*: for this hast thou \w chosen\w* rather than \w affliction\w*.  
+\v 22 Behold, \w God\w* \w exalteth\w* by his \w power\w*: who \w teacheth\w* like him?  
+\v 23 Who hath \w enjoined\w* him his \w way\w*? or who can \w say\w*, Thou hast \w wrought\w* \w iniquity\w*?   
+\p
+\v 24 \w Remember\w* that thou \w magnify\w* his \w work\w*, which \w men\w* \w behold\w*.  
+\v 25 Every \w man\w* may \w see\w* it; \w man\w* may \w behold\w* \add it\add* afar \w off\w*.  
+\v 26 Behold, \w God\w* \add is\add* \w great\w*, and we \w know\w* \add him\add* not, neither can the \w number\w* of his \w years\w* be searched \w out\w*.  
+\v 27 For he maketh \w small\w* the \w drops\w* of \w water\w*: they pour \w down\w* \w rain\w* according to the \w vapour\w* thereof:  
+\v 28 Which the \w clouds\w* do \w drop\w* \add and\add* \w distil\w* upon \w man\w* \w abundantly\w*.  
+\v 29 Also can \add any\add* \w understand\w* the \w spreadings\w* of the \w clouds\w*, \add or\add* the \w noise\w* of his \w tabernacle\w*?  
+\v 30 Behold, he \w spreadeth\w* his \w light\w* upon it, and \w covereth\w* the \w bottom\w* of the \w sea\w*.\f + \fr 36.30 \ft bottom: Heb. roots\f*  
+\v 31 For by them \w judgeth\w* he the \w people\w*; he \w giveth\w* \w meat\w* in \w abundance\w*.  
+\v 32 With \w clouds\w* he \w covereth\w* the \w light\w*; and \w commandeth\w* it \add not to shine\add* by \add the cloud\add* that cometh \w betwixt\w*.  
+\v 33 The \w noise\w* thereof \w sheweth\w* concerning it, the \w cattle\w* also concerning the \w vapour\w*.\f + \fr 36.33 \ft the vapour: Heb. that which goeth up\f*   
+\c 37  
+\p
+\v 1 At \w this\w* also my \w heart\w* \w trembleth\w*, and is moved \w out\w* of his \w place\w*.  
+\v 2 \w Hear\w* \w attentively\w* the \w noise\w* of his \w voice\w*, and the \w sound\w* \add that\add* goeth \w out\w* of his \w mouth\w*.\f + \fr 37.2 \ft Hear…: Heb. Hear in hearing\f*  
+\v 3 He \w directeth\w* \w it\w* under the whole \w heaven\w*, and his \w lightning\w* unto the \w ends\w* of the \w earth\w*.\f + \fr 37.3 \ft lightning: Heb. light\f*\f + \fr 37.3 \ft ends: Heb. wings\f*  
+\v 4 \w After\w* it a \w voice\w* \w roareth\w*: he \w thundereth\w* with the \w voice\w* of his \w excellency\w*; and he will not \w stay\w* them when his \w voice\w* is \w heard\w*.  
+\v 5 \w God\w* \w thundereth\w* \w marvellously\w* with his \w voice\w*; great \w things\w* \w doeth\w* he, which we cannot \w comprehend\w*.   
+\p
+\v 6 For he \w saith\w* to the \w snow\w*, Be \w thou\w* \add on\add* the \w earth\w*; likewise to the \w small\w* \w rain\w*, and to the \w great\w* \w rain\w* of his \w strength\w*.\f + \fr 37.6 \ft likewise…: Heb. and to the shower of rain, and to the showers of rain of his strength\f*  
+\v 7 He sealeth \w up\w* the \w hand\w* of every \w man\w*; that all \w men\w* may \w know\w* his \w work\w*.  
+\v 8 Then the \w beasts\w* \w go\w* \w into\w* \w dens\w*, and \w remain\w* in their \w places\w*.  
+\v 9 Out of the \w south\w* \w cometh\w* the \w whirlwind\w*: and \w cold\w* out of the \w north\w*.\f + \fr 37.9 \ft south: Heb. chamber\f*\f + \fr 37.9 \ft north: Heb. scattering winds\f*  
+\v 10 By the \w breath\w* of \w God\w* \w frost\w* is \w given\w*: and the \w breadth\w* of the \w waters\w* is \w straitened\w*.  
+\v 11 Also by \w watering\w* he \w wearieth\w* the thick \w cloud\w*: he \w scattereth\w* his \w bright\w* \w cloud\w*:\f + \fr 37.11 \ft his…: Heb. the cloud of his light\f*  
+\v 12 And it is \w turned\w* round \w about\w* by his \w counsels\w*: that they may \w do\w* whatsoever he \w commandeth\w* them upon the \w face\w* of the \w world\w* in the \w earth\w*.  
+\v 13 He causeth it to \w come\w*, whether for \w correction\w*, or for his \w land\w*, or for \w mercy\w*.\f + \fr 37.13 \ft correction: Heb. a rod\f*   
+\p
+\v 14 \w Hearken\w* unto this, O \w Job\w*: stand \w still\w*, and \w consider\w* the \w wondrous\w* works of \w God\w*.  
+\v 15 Dost thou \w know\w* when \w God\w* \w disposed\w* them, and caused the \w light\w* of his \w cloud\w* to \w shine\w*?  
+\v 16 Dost thou \w know\w* the \w balancings\w* of the \w clouds\w*, the wondrous \w works\w* of him which is \w perfect\w* in \w knowledge\w*?  
+\v 17 How thy \w garments\w* \add are\add* \w warm\w*, when he \w quieteth\w* the \w earth\w* by the \w south\w* \add wind\add*?  
+\v 18 Hast thou with him spread \w out\w* the \w sky\w*, \add which is\add* \w strong\w*, \add and\add* as a \w molten\w* looking \w glass\w*?  
+\v 19 \w Teach\w* us what we shall \w say\w* unto him; \add for\add* we cannot \w order\w* \add our speech\add* by \w reason\w* of \w darkness\w*.  
+\v 20 Shall it be \w told\w* him that I \w speak\w*? if a \w man\w* \w speak\w*, surely he shall be swallowed \w up\w*.   
+\p
+\v 21 And now \add men\add* \w see\w* not the \w bright\w* \w light\w* which \add is\add* in the \w clouds\w*: but the \w wind\w* \w passeth\w*, and \w cleanseth\w* them.  
+\v 22 Fair \w weather\w* \w cometh\w* out of the \w north\w*: with \w God\w* \add is\add* \w terrible\w* \w majesty\w*.\f + \fr 37.22 \ft Fair…: Heb. Gold\f*  
+\v 23 \add Touching\add* the \w Almighty\w*, we cannot find him \w out\w*: \add he is\add* \w excellent\w* in \w power\w*, and in \w judgment\w*, and in \w plenty\w* of \w justice\w*: he will not \w afflict\w*.  
+\v 24 \w Men\w* do therefore \w fear\w* him: he \w respecteth\w* not any \add that are\add* \w wise\w* of \w heart\w*.   
+\c 38  
+\p
+\v 1 Then the \nd \+w LORD\+w*\nd* \w answered\w* \w Job\w* out of the \w whirlwind\w*, and \w said\w*,  
+\v 2 Who \add is\add* this that \w darkeneth\w* \w counsel\w* by \w words\w* without \w knowledge\w*?  
+\v 3 Gird \w up\w* now thy \w loins\w* like a \w man\w*; for I will \w demand\w* of thee, and \w answer\w* thou me.\f + \fr 38.3 \ft answer…: Heb. make me know\f*   
+\p
+\v 4 \w Where\w* wast thou when I laid the \w foundations\w* of the \w earth\w*? \w declare\w*, if thou \w hast\w* \w understanding\w*.\f + \fr 38.4 \ft hast…: Heb. knowest understanding\f*  
+\v 5 Who hath \w laid\w* the \w measures\w* thereof, if thou \w knowest\w*? or who hath \w stretched\w* the \w line\w* upon it?  
+\v 6 Whereupon are the \w foundations\w* thereof \w fastened\w*? or who \w laid\w* the \w corner\w* \w stone\w* thereof;\f + \fr 38.6 \ft foundations: Heb. sockets\f*\f + \fr 38.6 \ft fastened: Heb. made to sink?\f*  
+\v 7 When the \w morning\w* \w stars\w* \w sang\w* \w together\w*, and all the \w sons\w* of \w God\w* \w shouted\w* for joy?  
+\v 8 Or \add who\add* shut \w up\w* the \w sea\w* with \w doors\w*, when it brake \w forth\w*, \add as if\add* it had issued \w out\w* of the \w womb\w*?  
+\v 9 When I \w made\w* the \w cloud\w* the \w garment\w* thereof, and thick \w darkness\w* a \w swaddlingband\w* for it,  
+\v 10 And brake \w up\w* for it my \w decreed\w* \add place\add*, and \w set\w* \w bars\w* and \w doors\w*,\f + \fr 38.10 \ft brake…: or, established my decree upon it\f*  
+\v 11 And \w said\w*, \w Hitherto\w* shalt thou \w come\w*, but no \w further\w*: and here shall thy \w proud\w* \w waves\w* be \w stayed\w*?\f + \fr 38.11 \ft thy…: Heb. the pride of thy waves\f*   
+\p
+\v 12 Hast thou \w commanded\w* the \w morning\w* since thy \w days\w*; \add and\add* caused the \w dayspring\w* to \w know\w* his \w place\w*;  
+\v 13 That it might take \w hold\w* of the \w ends\w* of the \w earth\w*, that the \w wicked\w* might be shaken \w out\w* of it?\f + \fr 38.13 \ft ends: Heb. wings\f*  
+\v 14 It is \w turned\w* as \w clay\w* \add to\add* the \w seal\w*; and they \w stand\w* as a \w garment\w*.  
+\v 15 And from the \w wicked\w* their \w light\w* is \w withholden\w*, and the \w high\w* \w arm\w* shall be \w broken\w*.  
+\v 16 Hast thou \w entered\w* into the \w springs\w* of the \w sea\w*? or hast thou \w walked\w* in the \w search\w* of the \w depth\w*?  
+\v 17 Have the \w gates\w* of \w death\w* been \w opened\w* unto thee? or hast thou \w seen\w* the \w doors\w* of the shadow of \w death\w*?  
+\v 18 Hast thou \w perceived\w* the \w breadth\w* of the \w earth\w*? \w declare\w* if thou \w knowest\w* it all.  
+\v 19 Where \add is\add* the \w way\w* \add where\add* \w light\w* \w dwelleth\w*? and \add as for\add* \w darkness\w*, where \add is\add* the \w place\w* thereof,  
+\v 20 That thou shouldest \w take\w* it to the \w bound\w* thereof, and that thou shouldest \w know\w* the \w paths\w* \add to\add* the \w house\w* thereof?\f + \fr 38.20 \ft to the bound: or, at, etc\f*  
+\v 21 \w Knowest\w* thou \add it\add*, because thou wast then \w born\w*? or \add because\add* the \w number\w* of thy \w days\w* \add is\add* \w great\w*?  
+\v 22 Hast thou \w entered\w* into the \w treasures\w* of the \w snow\w*? or hast thou \w seen\w* the \w treasures\w* of the \w hail\w*,  
+\v 23 Which I have \w reserved\w* against the \w time\w* of \w trouble\w*, against the \w day\w* of \w battle\w* and \w war\w*?  
+\v 24 By \w what\w* \w way\w* is the \w light\w* \w parted\w*, \add which\add* \w scattereth\w* the east \w wind\w* upon the \w earth\w*?   
+\p
+\v 25 Who hath \w divided\w* a \w watercourse\w* for the overflowing of \w waters\w*, or a \w way\w* for the \w lightning\w* of \w thunder\w*;  
+\v 26 To cause it to \w rain\w* on the \w earth\w*, \add where\add* no \w man\w* \add is; on\add* the \w wilderness\w*, wherein \add there is\add* no \w man\w*;  
+\v 27 To \w satisfy\w* the \w desolate\w* and \w waste\w* \add ground;\add* and to cause the \w bud\w* of the tender \w herb\w* to spring \w forth\w*?  
+\v 28 \w Hath\w* the \w rain\w* a \w father\w*? or who hath \w begotten\w* the \w drops\w* of \w dew\w*?  
+\v 29 Out of whose \w womb\w* \w came\w* the \w ice\w*? and the hoary \w frost\w* of \w heaven\w*, who hath \w gendered\w* it?  
+\v 30 The \w waters\w* are \w hid\w* as \add with\add* a \w stone\w*, and the \w face\w* of the \w deep\w* is \w frozen\w*.\f + \fr 38.30 \ft is…: Heb. is taken\f*  
+\v 31 Canst thou \w bind\w* the sweet \w influences\w* of \w Pleiades\w*, or \w loose\w* the \w bands\w* of \w Orion\w*?\f + \fr 38.31 \ft Pleiades: or, the seven stars: Heb. Cimah\f*\f + \fr 38.31 \ft Orion: Heb. Cesil?\f*  
+\v 32 Canst thou bring \w forth\w* \w Mazzaroth\w* in his \w season\w*? or canst thou \w guide\w* \w Arcturus\w* with his \w sons\w*?\f + \fr 38.32 \ft Mazzaroth: or, the twelve signs\f*\f + \fr 38.32 \ft guide: Heb. guide them\f*  
+\v 33 \w Knowest\w* thou the \w ordinances\w* of \w heaven\w*? canst thou \w set\w* the \w dominion\w* thereof in the \w earth\w*?  
+\v 34 Canst thou lift \w up\w* thy \w voice\w* to the \w clouds\w*, that \w abundance\w* of \w waters\w* may \w cover\w* thee?  
+\v 35 Canst thou \w send\w* \w lightnings\w*, that they may \w go\w*, and \w say\w* unto thee, Here we \add are\add*?\f + \fr 38.35 \ft Here…: Heb. Behold us?\f*  
+\v 36 Who hath \w put\w* \w wisdom\w* in the inward \w parts\w*? or who hath \w given\w* \w understanding\w* to the \w heart\w*?  
+\v 37 Who can \w number\w* the \w clouds\w* in \w wisdom\w*? or who can \w stay\w* the \w bottles\w* of \w heaven\w*,\f + \fr 38.37 \ft stay: Heb. cause to lie down\f*  
+\v 38 When the \w dust\w* \w groweth\w* into \w hardness\w*, and the \w clods\w* cleave fast \w together\w*?\f + \fr 38.38 \ft groweth…: or, is turned into mire: Heb. is poured\f*  
+\v 39 Wilt thou \w hunt\w* the \w prey\w* for the \w lion\w*? or \w fill\w* the \w appetite\w* of the young \w lions\w*,\f + \fr 38.39 \ft the appetite: Heb. the life\f*  
+\v 40 When they \w couch\w* in \add their\add* \w dens\w*, \add and\add* \w abide\w* in the \w covert\w* \w to\w* lie in \w wait\w*?  
+\v 41 Who \w provideth\w* for the \w raven\w* his \w food\w*? when his young \w ones\w* \w cry\w* unto \w God\w*, they \w wander\w* for \w lack\w* of \w meat\w*.   
+\c 39  
+\p
+\v 1 \w Knowest\w* thou the \w time\w* when the wild \w goats\w* of the \w rock\w* bring \w forth\w*? \add or\add* canst thou \w mark\w* when the \w hinds\w* do \w calve\w*?  
+\v 2 Canst thou \w number\w* the \w months\w* \add that\add* they \w fulfil\w*? or \w knowest\w* thou the \w time\w* when they bring \w forth\w*?  
+\v 3 They \w bow\w* themselves, they bring \w forth\w* their young \w ones\w*, they cast \w out\w* their \w sorrows\w*.  
+\v 4 Their young \w ones\w* are in good \w liking\w*, they grow \w up\w* with \w corn\w*; they go \w forth\w*, and \w return\w* not unto them.  
+\v 5 Who hath sent \w out\w* the wild \w ass\w* \w free\w*? or who hath \w loosed\w* the \w bands\w* of the wild \w ass\w*?  
+\v 6 Whose \w house\w* I have \w made\w* the \w wilderness\w*, and the \w barren\w* land his \w dwellings\w*.\f + \fr 39.6 \ft barren…: Heb. salt places\f*  
+\v 7 He \w scorneth\w* the \w multitude\w* of the \w city\w*, neither \w regardeth\w* he the \w crying\w* of the \w driver\w*.\f + \fr 39.7 \ft of the driver: Heb. of the exactor\f*  
+\v 8 The \w range\w* of the \w mountains\w* \add is\add* his \w pasture\w*, and he \w searcheth\w* \w after\w* every green \w thing\w*.  
+\v 9 Will the \w unicorn\w* be \w willing\w* to \w serve\w* thee, or \w abide\w* by thy \w crib\w*?  
+\v 10 Canst thou \w bind\w* the \w unicorn\w* with his \w band\w* in the \w furrow\w*? or will he \w harrow\w* the \w valleys\w* \w after\w* thee?  
+\v 11 Wilt thou \w trust\w* him, because his \w strength\w* \add is\add* \w great\w*? or wilt thou \w leave\w* thy \w labour\w* to him?  
+\v 12 Wilt thou \w believe\w* him, that he will bring \w home\w* thy \w seed\w*, and \w gather\w* \add it into\add* thy \w barn\w*?   
+\p
+\v 13 \add Gavest thou\add* the \w goodly\w* \w wings\w* unto the \w peacocks\w*? or \w wings\w* and \w feathers\w* unto the \w ostrich\w*?\f + \fr 39.13 \ft wings and…: or, the feathers of the stork and ostrich\f*  
+\v 14 Which \w leaveth\w* her \w eggs\w* in the \w earth\w*, and \w warmeth\w* them in \w dust\w*,  
+\v 15 And \w forgetteth\w* that the \w foot\w* may \w crush\w* them, or that the \w wild\w* \w beast\w* may \w break\w* them.  
+\v 16 She is \w hardened\w* against her young \w ones\w*, as though \add they were\add* \w not\w* hers: her \w labour\w* is in \w vain\w* without \w fear\w*;  
+\v 17 Because \w God\w* hath \w deprived\w* her of \w wisdom\w*, neither hath he \w imparted\w* to her \w understanding\w*.  
+\v 18 What \w time\w* she lifteth \w up\w* herself on \w high\w*, she \w scorneth\w* the \w horse\w* and his \w rider\w*.   
+\p
+\v 19 Hast thou \w given\w* the \w horse\w* \w strength\w*? hast thou \w clothed\w* his \w neck\w* with \w thunder\w*?  
+\v 20 Canst thou make him \w afraid\w* as a \w grasshopper\w*? the \w glory\w* of his \w nostrils\w* \add is\add* \w terrible\w*.\f + \fr 39.20 \ft terrible: Heb. terror\f*  
+\v 21 He \w paweth\w* in the \w valley\w*, and \w rejoiceth\w* in \add his\add* \w strength\w*: he goeth \w on\w* to \w meet\w* the armed \w men\w*.\f + \fr 39.21 \ft He paweth: or, His feet dig\f*\f + \fr 39.21 \ft the armed…: Heb. the armour\f*  
+\v 22 He \w mocketh\w* at \w fear\w*, and is not \w affrighted\w*; neither turneth he \w back\w* \w from\w* the \w sword\w*.  
+\v 23 The \w quiver\w* \w rattleth\w* against him, the \w glittering\w* \w spear\w* and the \w shield\w*.  
+\v 24 He \w swalloweth\w* the \w ground\w* with \w fierceness\w* and \w rage\w*: neither \w believeth\w* he that \add it is\add* the \w sound\w* of the \w trumpet\w*.  
+\v 25 He \w saith\w* \w among\w* the \w trumpets\w*, \w Ha\w*, \w ha\w*; and he \w smelleth\w* the \w battle\w* afar \w off\w*, the \w thunder\w* of the \w captains\w*, and the \w shouting\w*.   
+\p
+\v 26 Doth the \w hawk\w* \w fly\w* by thy \w wisdom\w*, \add and\add* \w stretch\w* her \w wings\w* toward the \w south\w*?  
+\v 27 Doth the \w eagle\w* mount \w up\w* at thy \w command\w*, and \w make\w* her \w nest\w* on \w high\w*?\f + \fr 39.27 \ft at…: Heb. by thy mouth\f*  
+\v 28 She \w dwelleth\w* and \w abideth\w* on the \w rock\w*, upon the \w crag\w* of the \w rock\w*, and the strong \w place\w*.  
+\v 29 From thence she \w seeketh\w* the \w prey\w*, \add and\add* her \w eyes\w* \w behold\w* afar \w off\w*.  
+\v 30 Her young \w ones\w* also suck \w up\w* \w blood\w*: and where the \w slain\w* \add are\add*, there \add is\add* \w she\w*.   
+\c 40  
+\p
+\v 1 Moreover the \nd \+w LORD\+w*\nd* \w answered\w* \w Job\w*, and \w said\w*,  
+\v 2 Shall he that \w contendeth\w* with the \w Almighty\w* \w instruct\w* \add him\add*? he that \w reproveth\w* \w God\w*, let him \w answer\w* it.   
+\p
+\v 3 ¶ Then \w Job\w* \w answered\w* the \nd \+w LORD\+w*\nd*, and \w said\w*,  
+\v 4 Behold, I am \w vile\w*; what shall I \w answer\w* thee? I will \w lay\w* mine \w hand\w* \w upon\w* my \w mouth\w*.  
+\v 5 \w Once\w* have I \w spoken\w*; but I will not \w answer\w*: yea, \w twice\w*; but I will proceed no \w further\w*.   
+\p
+\v 6 ¶ Then \w answered\w* the \nd \+w LORD\+w*\nd* unto \w Job\w* out of the \w whirlwind\w*, and \w said\w*,  
+\v 7 Gird \w up\w* thy \w loins\w* now like a \w man\w*: I will \w demand\w* of thee, and \w declare\w* thou unto me.  
+\v 8 Wilt thou also \w disannul\w* my \w judgment\w*? wilt thou \w condemn\w* me, that thou mayest be \w righteous\w*?  
+\v 9 Hast thou an \w arm\w* like \w God\w*? or canst thou \w thunder\w* with a \w voice\w* like him?  
+\v 10 \w Deck\w* thyself now \add with\add* \w majesty\w* and \w excellency\w*; and \w array\w* thyself with \w glory\w* and \w beauty\w*.  
+\v 11 Cast \w abroad\w* the \w rage\w* of thy \w wrath\w*: and \w behold\w* every one \add that is\add* \w proud\w*, and \w abase\w* him.  
+\v 12 \w Look\w* on every one \add that is\add* \w proud\w*, \add and\add* bring him \w low\w*; and tread \w down\w* the \w wicked\w* in their place.  
+\v 13 \w Hide\w* them in the \w dust\w* \w together\w*; \add and\add* \w bind\w* their \w faces\w* in \w secret\w*.  
+\v 14 Then will I also \w confess\w* unto thee that thine own right \w hand\w* can \w save\w* thee.   
+\p
+\v 15 ¶ Behold now \w behemoth\w*, which I \w made\w* with thee; he \w eateth\w* \w grass\w* as an \w ox\w*.\f + \fr 40.15 \ft behemoth: probably an extinct animal of some kind\f*  
+\v 16 Lo now, his \w strength\w* \add is\add* in his \w loins\w*, and his \w force\w* \add is\add* in the \w navel\w* of his \w belly\w*.  
+\v 17 He \w moveth\w* his \w tail\w* like a \w cedar\w*: the \w sinews\w* of his \w stones\w* are wrapped \w together\w*.\f + \fr 40.17 \ft He…: or, He setteth up\f*  
+\v 18 His \w bones\w* \add are as\add* \w strong\w* pieces of \w brass\w*; his \w bones\w* \add are\add* like \w bars\w* of \w iron\w*.  
+\v 19 He \add is\add* the \w chief\w* of the \w ways\w* of \w God\w*: he that \w made\w* him can \w make\w* his \w sword\w* to \w approach\w* \add unto him\add*.  
+\v 20 Surely the \w mountains\w* bring him \w forth\w* \w food\w*, where all the \w beasts\w* of the \w field\w* \w play\w*.  
+\v 21 He \w lieth\w* under the shady \w trees\w*, in the \w covert\w* of the \w reed\w*, and \w fens\w*.  
+\v 22 The shady \w trees\w* \w cover\w* him \add with\add* their \w shadow\w*; the \w willows\w* of the \w brook\w* compass him \w about\w*.  
+\v 23 Behold, he drinketh \w up\w* a \w river\w*, \add and\add* \w hasteth\w* not: he \w trusteth\w* that he can draw \w up\w* \w Jordan\w* into his \w mouth\w*.\f + \fr 40.23 \ft he drinketh up: Heb. he oppresseth\f*  
+\v 24 He \w taketh\w* it with his \w eyes\w*: \add his\add* \w nose\w* pierceth \w through\w* \w snares\w*.\f + \fr 40.24 \ft He…: or, Will any take him in his sight, or, bore his nose with a gin?\f*   
+\c 41  
+\p
+\v 1 Canst thou draw \w out\w* \w leviathan\w* with an \w hook\w*? or his \w tongue\w* with a \w cord\w* \add which\add* thou lettest \w down\w*?\f + \fr 41.1 \ft leviathan: probably an extinct animal of some kind\f*\f + \fr 41.1 \ft which…: Heb. which thou drownest?\f*  
+\v 2 Canst thou \w put\w* an \w hook\w* into his \w nose\w*? or \w bore\w* his \w jaw\w* through with a \w thorn\w*?  
+\v 3 Will he make \w many\w* \w supplications\w* unto thee? will he \w speak\w* \w soft\w* \add words\add* unto thee?  
+\v 4 Will he \w make\w* a \w covenant\w* with thee? wilt thou \w take\w* him for a \w servant\w* for \w ever\w*?  
+\v 5 Wilt thou \w play\w* with him as \add with\add* a \w bird\w*? or wilt thou \w bind\w* him for thy \w maidens\w*?  
+\v 6 Shall the \w companions\w* make a \w banquet\w* of him? shall they \w part\w* him among the \w merchants\w*?  
+\v 7 Canst thou \w fill\w* his \w skin\w* with barbed \w irons\w*? or his \w head\w* with \w fish\w* \w spears\w*?  
+\v 8 \w Lay\w* thine \w hand\w* upon him, \w remember\w* the \w battle\w*, do no \w more\w*.  
+\v 9 Behold, the \w hope\w* of him is in \w vain\w*: shall not \add one\add* be cast \w down\w* even at the \w sight\w* of him?  
+\v 10 None \add is so\add* \w fierce\w* that dare stir him \w up\w*: who then is able to \w stand\w* \w before\w* me?   
+\p
+\v 11 Who hath \w prevented\w* me, that I should \w repay\w* \add him? whatsoever is\add* under the whole \w heaven\w* is mine.  
+\v 12 I will not \w conceal\w* his \w parts\w*, nor his \w power\w*, nor his \w comely\w* \w proportion\w*.  
+\v 13 Who can \w discover\w* the \w face\w* of his \w garment\w*? \add or\add* who can \w come\w* \add to him\add* with his \w double\w* \w bridle\w*?\f + \fr 41.13 \ft with: or, within\f*  
+\v 14 Who can \w open\w* the \w doors\w* of his \w face\w*? his \w teeth\w* \add are\add* \w terrible\w* round \w about\w*.  
+\v 15 \add His\add* \w scales\w* \add are his\add* \w pride\w*, shut up \w together\w* \add as with\add* a \w close\w* \w seal\w*.\f + \fr 41.15 \ft scales: Heb. strong pieces of shields\f*  
+\v 16 \w One\w* is so \w near\w* to \w another\w*, that no \w air\w* can \w come\w* between them.  
+\v 17 They are \w joined\w* \w one\w* to \w another\w*, they stick \w together\w*, that they cannot be \w sundered\w*.  
+\v 18 By his \w neesings\w* a \w light\w* doth \w shine\w*, and his \w eyes\w* \add are\add* like the \w eyelids\w* of the \w morning\w*.  
+\v 19 Out of his \w mouth\w* \w go\w* burning \w lamps\w*, \add and\add* \w sparks\w* of \w fire\w* leap \w out\w*.  
+\v 20 Out of his \w nostrils\w* \w goeth\w* \w smoke\w*, as \add out\add* of a \w seething\w* \w pot\w* or \w caldron\w*.  
+\v 21 His \w breath\w* \w kindleth\w* \w coals\w*, and a \w flame\w* goeth \w out\w* of his \w mouth\w*.  
+\v 22 In his \w neck\w* \w remaineth\w* \w strength\w*, and \w sorrow\w* is turned into \w joy\w* \w before\w* him.\f + \fr 41.22 \ft is turned into joy: Heb. rejoiceth\f*  
+\v 23 The \w flakes\w* of his \w flesh\w* are joined \w together\w*: they are \w firm\w* in themselves; they cannot be \w moved\w*.\f + \fr 41.23 \ft flakes: Heb. fallings\f*  
+\v 24 His \w heart\w* is as \w firm\w* as a \w stone\w*; yea, as \w hard\w* as a \w piece\w* of the \w nether\w* \add millstone\add*.  
+\v 25 When he raiseth \w up\w* himself, the \w mighty\w* are \w afraid\w*: by reason of \w breakings\w* they \w purify\w* themselves.  
+\v 26 The \w sword\w* of him that \w layeth\w* at him cannot \w hold\w*: the \w spear\w*, the \w dart\w*, nor the \w habergeon\w*.\f + \fr 41.26 \ft habergeon: or, breastplate\f*  
+\v 27 He \w esteemeth\w* \w iron\w* as \w straw\w*, \add and\add* \w brass\w* as \w rotten\w* \w wood\w*.  
+\v 28 The \w arrow\w* cannot make him \w flee\w*: \w slingstones\w* are \w turned\w* with him into \w stubble\w*.  
+\v 29 \w Darts\w* are \w counted\w* as \w stubble\w*: he \w laugheth\w* at the \w shaking\w* of a \w spear\w*.  
+\v 30 \w Sharp\w* \w stones\w* \add are\add* under him: he \w spreadeth\w* sharp pointed \w things\w* upon the \w mire\w*.\f + \fr 41.30 \ft Sharp stones: Heb. Sharp pieces of potsherd\f*  
+\v 31 He maketh the \w deep\w* to \w boil\w* like a \w pot\w*: he \w maketh\w* the \w sea\w* like a pot of \w ointment\w*.  
+\v 32 He maketh a \w path\w* to \w shine\w* \w after\w* him; \add one\add* would \w think\w* the \w deep\w* \add to be\add* \w hoary\w*.  
+\v 33 Upon \w earth\w* there is not his \w like\w*, who is \w made\w* \w without\w* \w fear\w*.\f + \fr 41.33 \ft is made without fear: or, behave themselves without fear\f*  
+\v 34 He \w beholdeth\w* all \w high\w* \add things:\add* he \add is\add* a \w king\w* over all the \w children\w* of \w pride\w*.   
+\c 42  
+\p
+\v 1 Then \w Job\w* \w answered\w* the \nd \+w LORD\+w*\nd*, and \w said\w*,  
+\v 2 I \w know\w* that thou canst \w do\w* every \add thing\add*, and \add that\add* no \w thought\w* can be \w withholden\w* from thee.\f + \fr 42.2 \ft no thought can be…: or, no thought of thine can be hindered\f*  
+\v 3 Who \add is\add* he that \w hideth\w* \w counsel\w* without \w knowledge\w*? therefore have I \w uttered\w* that I \w understood\w* not; things too \w wonderful\w* for me, which I \w knew\w* not.  
+\v 4 \w Hear\w*, I beseech thee, and I will \w speak\w*: I will \w demand\w* of thee, and \w declare\w* thou unto me.  
+\v 5 I have \w heard\w* of thee by the \w hearing\w* of the \w ear\w*: but now mine \w eye\w* \w seeth\w* thee.  
+\v 6 Wherefore I \w abhor\w* \add myself\add*, and \w repent\w* in \w dust\w* and \w ashes\w*.   
+\p
+\v 7 ¶ And it was \add so\add*, that \w after\w* the \nd \+w LORD\+w*\nd* had \w spoken\w* these \w words\w* unto \w Job\w*, the \nd \+w LORD\+w*\nd* \w said\w* to \w Eliphaz\w* the \w Temanite\w*, My \w wrath\w* is \w kindled\w* against thee, and against thy \w two\w* \w friends\w*: for ye have not \w spoken\w* of me \add the thing that is\add* \w right\w*, as my \w servant\w* \w Job\w* \add hath\add*.  
+\v 8 Therefore \w take\w* unto you now \w seven\w* \w bullocks\w* and \w seven\w* \w rams\w*, and \w go\w* to my \w servant\w* \w Job\w*, and offer \w up\w* for yourselves a burnt \w offering\w*; and my \w servant\w* \w Job\w* shall \w pray\w* for you: for \w him\w* will I \w accept\w*: lest I \w deal\w* with you \add after your\add* \w folly\w*, in that ye have not \w spoken\w* of me \add the thing which is\add* \w right\w*, like my \w servant\w* \w Job\w*.\f + \fr 42.8 \ft him: Heb. his face, or, person\f*  
+\v 9 So \w Eliphaz\w* the \w Temanite\w* and \w Bildad\w* the \w Shuhite\w* \add and\add* \w Zophar\w* the \w Naamathite\w* \w went\w*, and \w did\w* according as the \nd \+w LORD\+w*\nd* \w commanded\w* them: the \nd \+w LORD\+w*\nd* also \w accepted\w* \w Job\w*.\f + \fr 42.9 \ft Job: Heb. the face of Job\f*   
+\p
+\v 10 And the \nd \+w LORD\+w*\nd* \w turned\w* the \w captivity\w* of \w Job\w*, when he \w prayed\w* for his \w friends\w*: also the \nd \+w LORD\+w*\nd* \w gave\w* \w Job\w* twice as \w much\w* as he had before.\f + \fr 42.10 \ft gave…: Heb. added all that had been to Job unto the double\f*  
+\v 11 Then \w came\w* there unto him all his \w brethren\w*, and all his \w sisters\w*, and all they that had been of his \w acquaintance\w* \w before\w*, and did \w eat\w* \w bread\w* with him in his \w house\w*: and they \w bemoaned\w* him, and \w comforted\w* him over all the \w evil\w* that the \nd \+w LORD\+w*\nd* had \w brought\w* upon him: every \w man\w* also \w gave\w* him \w a\w* piece of \w money\w*, and every \w one\w* an \w earring\w* of \w gold\w*.  
+\v 12 So the \nd \+w LORD\+w*\nd* \w blessed\w* the latter \w end\w* of \w Job\w* more than his \w beginning\w*: for he had \w fourteen\w* \w thousand\w* \w sheep\w*, and \w six\w* \w thousand\w* \w camels\w*, and a \w thousand\w* \w yoke\w* of \w oxen\w*, and a \w thousand\w* she \w asses\w*.  
+\v 13 He had also \w seven\w* \w sons\w* and \w three\w* \w daughters\w*.  
+\v 14 And he \w called\w* the \w name\w* of the \w first\w*, \w Jemima\w*; and the \w name\w* of the \w second\w*, \w Kezia\w*; and the \w name\w* of the \w third\w*, \w Keren-happuch\w*.  
+\v 15 And in all the \w land\w* were no \w women\w* \w found\w* \add so\add* \w fair\w* as the \w daughters\w* of \w Job\w*: and their \w father\w* \w gave\w* them \w inheritance\w* \w among\w* their \w brethren\w*.  
+\v 16 \w After\w* this \w lived\w* \w Job\w* an \w hundred\w* and \w forty\w* \w years\w*, and \w saw\w* his \w sons\w*, and his \w sons’\w* \w sons\w*, \add even\add* \w four\w* \w generations\w*.  
+\v 17 So \w Job\w* \w died\w*, \add being\add* \w old\w* and \w full\w* of \w days\w*.   

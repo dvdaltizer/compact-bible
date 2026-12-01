@@ -1,0 +1,68 @@
+\id 2TH 53-2TH-web.sfm World English Bible (WEB) 
+\ide UTF-8
+\h 2 Thessalonians 
+\toc1 Paul’s Second Letter to the Thessalonians 
+\toc2 2 Thessalonians 
+\toc3 2Th 
+\mt1 Paul’s Second Letter to the Thessalonians  
+\c 1  
+\p
+\v 1 \w Paul\w*, \w Silvanus\w*, \w and\w* \w Timothy\w*, \w to\w* \w the\w* \w assembly\w* \w of\w* \w the\w* \w Thessalonians\w* \w in\w* \w God\w* \w our\w* \w Father\w* \w and\w* \w the\w* \w Lord\w* \w Jesus\w* \w Christ\w*:  
+\v 2 \w Grace\w* \w to\w* \w you\w* \w and\w* \w peace\w* \w from\w* \w God\w* \w our\w* \w Father\w* \w and\w* \w the\w* \w Lord\w* \w Jesus\w* \w Christ\w*.   
+\p
+\v 3 \w We\w* \w are\w* \w bound\w* \w to\w* \w always\w* \w give\w* \w thanks\w* \w to\w* \w God\w* \w for\w* \w you\w*, brothers,\f + \fr 1:3 \ft The word for “brothers” here and where context allows may also be correctly translated “brothers and sisters” or “siblings.”\f* \w even\w* \w as\w* \w it\w* \w is\w* appropriate, \w because\w* \w your\w* \w faith\w* \w grows\w* \w exceedingly\w*, \w and\w* \w the\w* love \w of\w* \w each\w* \w and\w* \w every\w* \w one\w* \w of\w* \w you\w* \w toward\w* \w one\w* \w another\w* abounds,  
+\v 4 \w so\w* \w that\w* \w we\w* \w ourselves\w* \w boast\w* \w about\w* \w you\w* \w in\w* \w the\w* \w assemblies\w* \w of\w* \w God\w* \w for\w* \w your\w* \w perseverance\w* \w and\w* \w faith\w* \w in\w* \w all\w* \w your\w* \w persecutions\w* \w and\w* \w in\w* \w the\w* \w afflictions\w* \w which\w* \w you\w* endure.  
+\v 5 \w This\w* \w is\w* \w an\w* obvious sign \w of\w* \w the\w* \w righteous\w* \w judgment\w* \w of\w* \w God\w*, \w to\w* \w the\w* \w end\w* \w that\w* \w you\w* \w may\w* \w be\w* counted \w worthy\w* \w of\w* \w God\w*’s Kingdom, \w for\w* \w which\w* \w you\w* \w also\w* \w suffer\w*.  
+\v 6 \w For\w* \w it\w* \w is\w* \w a\w* \w righteous\w* \w thing\w* \w with\w* \w God\w* \w to\w* repay \w affliction\w* \w to\w* \w those\w* \w who\w* \w afflict\w* \w you\w*,  
+\v 7 \w and\w* \w to\w* \w give\w* relief \w to\w* \w you\w* \w who\w* \w are\w* \w afflicted\w* \w with\w* \w us\w* \w when\w* \w the\w* \w Lord\w* \w Jesus\w* \w is\w* revealed \w from\w* \w heaven\w* \w with\w* \w his\w* \w mighty\w* angels \w in\w* flaming fire,  
+\v 8 punishing \w those\w* \w who\w* don’\w t\w* \w know\w* \w God\w*, \w and\w* \w to\w* \w those\w* \w who\w* don’\w t\w* \w obey\w* \w the\w* \w Good\w* \w News\w* \w of\w* \w our\w* \w Lord\w* \w Jesus\w*,  
+\v 9 \w who\w* \w will\w* \w pay\w* \w the\w* \w penalty\w*: eternal \w destruction\w* \w from\w* \w the\w* \w face\w* \w of\w* \w the\w* \w Lord\w* \w and\w* \w from\w* \w the\w* \w glory\w* \w of\w* \w his\w* \w might\w*,  
+\v 10 \w when\w* \w he\w* \w comes\w* \w in\w* \w that\w* \w day\w* \w to\w* \w be\w* \w glorified\w* \w in\w* \w his\w* saints \w and\w* \w to\w* \w be\w* \w admired\w* \w among\w* \w all\w* \w those\w* \w who\w* \w have\w* \w believed\w*, \w because\w* \w our\w* \w testimony\w* \w to\w* \w you\w* \w was\w* \w believed\w*.   
+\p
+\v 11 \w To\w* \w this\w* \w end\w* \w we\w* \w also\w* \w pray\w* \w always\w* \w for\w* \w you\w* \w that\w* \w our\w* \w God\w* \w may\w* count \w you\w* worthy \w of\w* \w your\w* \w calling\w*, \w and\w* \w fulfill\w* \w every\w* \w desire\w* \w of\w* goodness \w and\w* \w work\w* \w of\w* \w faith\w* \w with\w* \w power\w*,  
+\v 12 \w that\w* \w the\w* \w name\w* \w of\w* \w our\w* \w Lord\w* \w Jesus\w*\f + \fr 1:12 \ft TR adds “Christ”\f* \w may\w* \w be\w* \w glorified\w* \w in\w* \w you\w*, \w and\w* \w you\w* \w in\w* \w him\w*, \w according\w* \w to\w* \w the\w* \w grace\w* \w of\w* \w our\w* \w God\w* \w and\w* \w the\w* \w Lord\w* \w Jesus\w* \w Christ\w*.   
+\c 2  
+\p
+\v 1 \w Now\w*, brothers, \w concerning\w* \w the\w* \w coming\w* \w of\w* \w our\w* \w Lord\w* \w Jesus\w* \w Christ\w* \w and\w* \w our\w* \w gathering\w* \w together\w* \w to\w* \w him\w*, \w we\w* \w ask\w* \w you\w*  
+\v 2 \w not\w* \w to\w* \w be\w* \w quickly\w* \w shaken\w* \w in\w* \w your\w* \w mind\w* \w or\w* \w troubled\w*, \w either\w* \w by\w* \w spirit\w* \w or\w* \w by\w* \w word\w* \w or\w* \w by\w* \w letter\w* \w as\w* \w if\w* \w from\w* \w us\w*, \w saying\w* \w that\w* \w the\w* \w day\w* \w of\w* \w Christ\w* \w has\w* already \w come\w*.  
+\v 3 \w Let\w* \w no\w* \w one\w* \w deceive\w* \w you\w* \w in\w* \w any\w* \w way\w*. \w For\w* \w it\w* \w will\w* \w not\w* \w be\w* \w unless\w* \w the\w* rebellion\f + \fr 2:3 \ft or, \fqa falling away\ft , or, \fqa defection\f* \w comes\w* \w first\w*, \w and\w* \w the\w* \w man\w* \w of\w* sin \w is\w* revealed, \w the\w* \w son\w* \w of\w* destruction.  
+\v 4 \w He\w* opposes \w and\w* \w exalts\w* \w himself\w* \w against\w* \w all\w* \w that\w* \w is\w* \w called\w* \w God\w* \w or\w* \w that\w* \w is\w* worshiped, \w so\w* \w that\w* \w he\w* \w sits\w* \w as\w* \w God\w* \w in\w* \w the\w* \w temple\w* \w of\w* \w God\w*, setting \w himself\w* \w up\w* \w as\w* \w God\w*.  
+\v 5 Don’t \w you\w* \w remember\w* \w that\w* \w when\w* \w I\w* \w was\w* \w still\w* \w with\w* \w you\w*, \w I\w* \w told\w* \w you\w* \w these\w* \w things\w*?  
+\v 6 \w Now\w* \w you\w* \w know\w* \w what\w* \w is\w* restraining \w him\w*, \w to\w* \w the\w* \w end\w* \w that\w* \w he\w* \w may\w* \w be\w* revealed \w in\w* \w his\w* \w own\w* \w season\w*.  
+\v 7 \w For\w* \w the\w* \w mystery\w* \w of\w* lawlessness \w already\w* \w works\w*. \w Only\w* \w there\w* \w is\w* \w one\w* \w who\w* \w restrains\w* \w now\w*, \w until\w* \w he\w* \w is\w* \w taken\w* \w out\w* \w of\w* \w the\w* \w way\w*.  
+\v 8 \w Then\w* \w the\w* lawless \w one\w* \w will\w* \w be\w* revealed, \w whom\w* \w the\w* \w Lord\w* \w will\w* kill \w with\w* \w the\w* \w breath\w* \w of\w* \w his\w* \w mouth\w* \w and\w* \w destroy\w* \w by\w* \w the\w* manifestation \w of\w* \w his\w* \w coming\w*;  
+\v 9 \w even\w* \w he\w* \w whose\w* \w coming\w* \w is\w* \w according\w* \w to\w* \w the\w* \w working\w* \w of\w* \w Satan\w* \w with\w* \w all\w* \w power\w* \w and\w* \w signs\w* \w and\w* \w lying\w* \w wonders\w*,  
+\v 10 \w and\w* \w with\w* \w all\w* deception \w of\w* \w wickedness\w* \w for\w* \w those\w* \w who\w* \w are\w* \w being\w* lost, \w because\w* \w they\w* didn’\w t\w* \w receive\w* \w the\w* love \w of\w* \w the\w* truth, \w that\w* \w they\w* \w might\w* \w be\w* \w saved\w*.  
+\v 11 \w Because\w* \w of\w* \w this\w*, \w God\w* \w sends\w* \w them\w* \w a\w* powerful \w delusion\w*, \w that\w* \w they\w* \w should\w* \w believe\w* \w a\w* \w lie\w*,  
+\v 12 \w that\w* \w they\w* \w all\w* \w might\w* \w be\w* \w judged\w* \w who\w* didn’\w t\w* \w believe\w* \w the\w* truth, \w but\w* \w had\w* \w pleasure\w* \w in\w* unrighteousness.   
+\p
+\v 13 \w But\w* \w we\w* \w are\w* \w bound\w* \w to\w* \w always\w* \w give\w* \w thanks\w* \w to\w* \w God\w* \w for\w* \w you\w*, brothers loved \w by\w* \w the\w* \w Lord\w*, \w because\w* \w God\w* chose \w you\w* \w from\w* \w the\w* beginning \w for\w* \w salvation\w* \w through\w* sanctification \w of\w* \w the\w* \w Spirit\w* \w and\w* \w belief\w* \w in\w* \w the\w* truth,  
+\v 14 \w to\w* \w which\w* \w he\w* \w called\w* \w you\w* \w through\w* \w our\w* \w Good\w* \w News\w*, \w for\w* \w the\w* \w obtaining\w* \w of\w* \w the\w* \w glory\w* \w of\w* \w our\w* \w Lord\w* \w Jesus\w* \w Christ\w*.  
+\v 15 \w So\w* \w then\w*, brothers, \w stand\w* \w firm\w* \w and\w* \w hold\w* \w the\w* \w traditions\w* \w which\w* \w you\w* \w were\w* \w taught\w* \w by\w* \w us\w*, \w whether\w* \w by\w* \w word\w* \w or\w* \w by\w* \w letter\w*.   
+\p
+\v 16 \w Now\w* \w our\w* \w Lord\w* \w Jesus\w* \w Christ\w* himself, \w and\w* \w God\w* \w our\w* \w Father\w*, \w who\w* loved \w us\w* \w and\w* \w gave\w* \w us\w* eternal \w comfort\w* \w and\w* \w good\w* \w hope\w* \w through\w* \w grace\w*,  
+\v 17 \w comfort\w* \w your\w* \w hearts\w* \w and\w* \w establish\w* \w you\w* \w in\w* \w every\w* \w good\w* \w work\w* \w and\w* \w word\w*.   
+\c 3  
+\p
+\v 1 \w Finally\w*, brothers, \w pray\w* \w for\w* \w us\w*, \w that\w* \w the\w* \w word\w* \w of\w* \w the\w* \w Lord\w* \w may\w* \w spread\w* \w rapidly\w* \w and\w* \w be\w* \w glorified\w*, \w even\w* \w as\w* \w also\w* \w with\w* \w you\w*,  
+\v 2 \w and\w* \w that\w* \w we\w* \w may\w* \w be\w* \w delivered\w* \w from\w* unreasonable \w and\w* \w evil\w* \w men\w*; \w for\w* \w not\w* \w all\w* \w have\w* \w faith\w*.  
+\v 3 \w But\w* \w the\w* \w Lord\w* \w is\w* \w faithful\w*, \w who\w* \w will\w* \w establish\w* \w you\w* \w and\w* \w guard\w* \w you\w* \w from\w* \w the\w* \w evil\w* \w one\w*.  
+\v 4 \w We\w* \w have\w* \w confidence\w* \w in\w* \w the\w* \w Lord\w* \w concerning\w* \w you\w*, \w that\w* \w you\w* \w both\w* \w do\w* \w and\w* \w will\w* \w do\w* \w the\w* \w things\w* \w we\w* \w command\w*.  
+\v 5 \w May\w* \w the\w* \w Lord\w* \w direct\w* \w your\w* \w hearts\w* \w into\w* \w God\w*’\w s\w* love \w and\w* \w into\w* \w the\w* \w perseverance\w* \w of\w* \w Christ\w*.   
+\p
+\v 6 \w Now\w* \w we\w* \w command\w* \w you\w*, brothers, \w in\w* \w the\w* \w name\w* \w of\w* \w our\w* \w Lord\w* \w Jesus\w* \w Christ\w*, \w that\w* \w you\w* withdraw \w yourselves\w* \w from\w* \w every\w* brother \w who\w* \w walks\w* \w in\w* rebellion \w and\w* \w not\w* \w after\w* \w the\w* \w tradition\w* \w which\w* \w they\w* \w received\w* \w from\w* \w us\w*.  
+\v 7 \w For\w* \w you\w* \w know\w* \w how\w* \w you\w* \w ought\w* \w to\w* \w imitate\w* \w us\w*. \w For\w* \w we\w* didn’t \w behave\w* \w ourselves\w* rebelliously \w among\w* \w you\w*,  
+\v 8 \w neither\w* \w did\w* \w we\w* \w eat\w* bread \w from\w* \w anyone\w*’s hand \w without\w* paying \w for\w* \w it\w*, \w but\w* \w in\w* \w labor\w* \w and\w* \w travail\w* \w worked\w* \w night\w* \w and\w* \w day\w*, \w that\w* \w we\w* \w might\w* \w not\w* \w burden\w* \w any\w* \w of\w* \w you\w*.  
+\v 9 \w This\w* \w was\w* \w not\w* \w because\w* \w we\w* don’\w t\w* \w have\w* \w the\w* \w right\w*, \w but\w* \w to\w* \w make\w* \w ourselves\w* \w an\w* \w example\w* \w to\w* \w you\w*, \w that\w* \w you\w* \w should\w* \w imitate\w* \w us\w*.  
+\v 10 \w For\w* \w even\w* \w when\w* \w we\w* \w were\w* \w with\w* \w you\w*, \w we\w* \w commanded\w* \w you\w* \w this\w*: “\w If\w* \w anyone\w* \w is\w* \w not\w* \w willing\w* \w to\w* \w work\w*, don’t \w let\w* \w him\w* \w eat\w*.”  
+\v 11 \w For\w* \w we\w* hear \w of\w* \w some\w* \w who\w* \w walk\w* \w among\w* \w you\w* \w in\w* rebellion, \w who\w* don’t \w work\w* \w at\w* \w all\w*, \w but\w* \w are\w* \w busybodies\w*.  
+\v 12 \w Now\w* \w those\w* \w who\w* \w are\w* \w that\w* \w way\w*, \w we\w* \w command\w* \w and\w* \w exhort\w* \w in\w* \w the\w* \w Lord\w* \w Jesus\w* \w Christ\w*, \w that\w* \w they\w* \w work\w* \w with\w* \w quietness\w* \w and\w* \w eat\w* \w their\w* \w own\w* bread.   
+\p
+\v 13 \w But\w* \w you\w*, brothers, don’t \w be\w* \w weary\w* \w in\w* \w doing\w* \w what\w* \w is\w* right.  
+\v 14 \w If\w* \w any\w* \w man\w* doesn’\w t\w* \w obey\w* \w our\w* \w word\w* \w in\w* \w this\w* \w letter\w*, \w note\w* \w that\w* \w man\w* \w and\w* \w have\w* \w no\w* \w company\w* \w with\w* \w him\w*, \w to\w* \w the\w* \w end\w* \w that\w* \w he\w* \w may\w* \w be\w* \w ashamed\w*.  
+\v 15 Don’t \w count\w* \w him\w* \w as\w* \w an\w* \w enemy\w*, \w but\w* \w admonish\w* \w him\w* \w as\w* \w a\w* brother.   
+\p
+\v 16 \w Now\w* \w may\w* \w the\w* \w Lord\w* \w of\w* \w peace\w* himself \w give\w* \w you\w* \w peace\w* \w at\w* \w all\w* times \w in\w* \w all\w* ways. \w The\w* \w Lord\w* \w be\w* \w with\w* \w you\w* \w all\w*.   
+\p
+\v 17 \w I\w*, \w Paul\w*, \w write\w* \w this\w* greeting \w with\w* \w my\w* \w own\w* \w hand\w*, \w which\w* \w is\w* \w the\w* \w sign\w* \w in\w* \w every\w* \w letter\w*. \w This\w* \w is\w* \w how\w* \w I\w* \w write\w*.  
+\v 18 \w The\w* \w grace\w* \w of\w* \w our\w* \w Lord\w* \w Jesus\w* \w Christ\w* \w be\w* \w with\w* \w you\w* \w all\w*. Amen.   

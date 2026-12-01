@@ -1,0 +1,781 @@
+\id AMO - Berean Study Bible 
+\h Amos 
+\toc2 Amos 
+\toc1 Amos 
+\mt1 Amos  
+\c 1  
+\s1 Judgment on Israel’s Neighbors  
+\r (Jeremiah 12:14–17)  
+\m
+\v 1 \w These\w* \w are\w* \w the\w* \w words\w* \w of\w* \w Amos\w*, \w who\w* \w was\w* \w among\w* \w the\w* \w sheepherders\w* \f + \fr 1:1 \ft Or sheep breeders\f* \w of\w* \w Tekoa\w*—\w what\w* \w he\w* \w saw\w* \w concerning\w* \w Israel\w* two \w years\w* \f + \fr 1:1 \ft Or during the two years\f* \w before\w* \w the\w* \w earthquake\w*, \w in\w* \w the\w* \w days\w* \w when\w* \w Uzziah\w* \w was\w* \w king\w* \w of\w* \w Judah\w* \w and\w* \w Jeroboam\w* \w son\w* \w of\w* Jehoash \f + \fr 1:1 \ft Hebrew Joash, a variant of Jehoash\f* \w was\w* \w king\w* \w of\w* \w Israel\w*.  
+\v 2 \w He\w* said:  
+\b  
+\q1 “\w The\w* \w LORD\w* \w roars\w* \w from\w* \w Zion\w*  
+\q2 \w and\w* raises \w His\w* \w voice\w* \w from\w* \w Jerusalem\w*;  
+\q1 \w the\w* \w pastures\w* \w of\w* \w the\w* \w shepherds\w* mourn,  
+\q2 \w and\w* \w the\w* \w summit\w* \w of\w* \w Carmel\w* \w withers\w*.”   
+\b  
+\m
+\v 3 \w This\w* \w is\w* \w what\w* \w the\w* \w LORD\w* \w says\w*:  
+\b  
+\q1 “\w For\w* \w three\w* \w transgressions\w* \w of\w* \w Damascus\w*, \w even\w* \w four\w*,  
+\q2 \w I\w* \w will\w* \w not\w* \w revoke\w* \w My\w* judgment,\f + \fr 1:3 \ft Or I will not revoke the punishment; Hebrew I will not revoke it; also in verses 6, 9, 11, and 13\f*  
+\q1 \w because\w* \w they\w* \w threshed\w* \w Gilead\w*  
+\q2 \w with\w* sledges \w of\w* \w iron\w*.   
+\q1
+\v 4 \w So\w* \w I\w* \w will\w* \w send\w* fire upon \w the\w* \w house\w* \w of\w* \w Hazael\w*  
+\q2 \w to\w* consume \w the\w* citadels \w of\w* \w Ben-hadad\w*.   
+\q1
+\v 5 \w I\w* \w will\w* \w break\w* \w down\w* \w the\w* gates \w of\w* \w Damascus\w*;  
+\q2 \w I\w* \w will\w* \w cut\w* \w off\w* \w the\w* \w ruler\w* \f + \fr 1:5 \ft Or the inhabitants\f* \w of\w* \w the\w* \w Valley\w* \w of\w* Aven \f + \fr 1:5 \ft Aven means wickedness.\f*  
+\q1 \w and\w* \w the\w* \w one\w* \w who\w* wields \w the\w* \w scepter\w* \w in\w* Beth-eden.  
+\q2 \w The\w* \w people\w* \w of\w* Aram \w will\w* \w be\w* \w exiled\w* \w to\w* \w Kir\w*,”  
+\qr says \w the\w* \w LORD\w*.   
+\b  
+\m
+\v 6 \w This\w* \w is\w* \w what\w* \w the\w* \w LORD\w* \w says\w*:  
+\b  
+\q1 “\w For\w* \w three\w* \w transgressions\w* \w of\w* \w Gaza\w*, \w even\w* \w four\w*,  
+\q2 \w I\w* \w will\w* \w not\w* \w revoke\w* \w My\w* judgment,  
+\q1 \w because\w* \w they\w* \w exiled\w* \w a\w* \w whole\w* \w population\w*,  
+\q2 delivering \w them\w* \w up\w* \w to\w* Edom.   
+\q1
+\v 7 \w So\w* \w I\w* \w will\w* \w send\w* fire upon \w the\w* \w walls\w* \w of\w* \w Gaza\w*,  
+\q2 \w to\w* consume \w its\w* citadels.   
+\q1
+\v 8 \w I\w* \w will\w* \w cut\w* \w off\w* \w the\w* \w ruler\w* \w of\w* Ashdod  
+\q2 \w and\w* \w the\w* \w one\w* \w who\w* wields \w the\w* \w scepter\w* \w in\w* Ashkelon.  
+\q1 \w I\w* \w will\w* \w turn\w* \w My\w* \w hand\w* \w against\w* \w Ekron\w*,  
+\q2 \w and\w* \w the\w* \w remnant\w* \w of\w* \w the\w* \w Philistines\w* \w will\w* \w perish\w*,”  
+\qr says \w the\w* \w Lord\w* \w GOD\w*.   
+\b  
+\m
+\v 9 \w This\w* \w is\w* \w what\w* \w the\w* \w LORD\w* \w says\w*:  
+\b  
+\q1 “\w For\w* \w three\w* \w transgressions\w* \w of\w* \w Tyre\w*, \w even\w* \w four\w*,  
+\q2 \w I\w* \w will\w* \w not\w* \w revoke\w* \w My\w* judgment,  
+\q1 \w because\w* \w they\w* \w delivered\w* \w up\w* \w a\w* \w whole\w* congregation \w of\w* \w exiles\w* \w to\w* Edom  
+\q2 \w and\w* broke \w a\w* \w covenant\w* \w of\w* brotherhood.   
+\q1
+\v 10 \w So\w* \w I\w* \w will\w* \w send\w* fire upon \w the\w* \w walls\w* \w of\w* \w Tyre\w*  
+\q2 \w to\w* consume \w its\w* citadels.”   
+\b  
+\m
+\v 11 \w This\w* \w is\w* \w what\w* \w the\w* \w LORD\w* \w says\w*:  
+\b  
+\q1 “\w For\w* \w three\w* \w transgressions\w* \w of\w* Edom, \w even\w* \w four\w*,  
+\q2 \w I\w* \w will\w* \w not\w* \w revoke\w* \w My\w* judgment,  
+\q1 \w because\w* \w he\w* \w pursued\w* \w his\w* brother \w with\w* \w the\w* \w sword\w*  
+\q2 \w and\w* \w stifled\w* \w all\w* \w compassion\w*;  
+\q1 \w his\w* \w anger\w* raged \w continually\w*,  
+\q2 \w and\w* \w his\w* \w fury\w* flamed incessantly.   
+\q1
+\v 12 \w So\w* \w I\w* \w will\w* \w send\w* fire upon \w Teman\w*  
+\q2 \w to\w* consume \w the\w* citadels of \w Bozrah\w*.”   
+\b  
+\m
+\v 13 \w This\w* \w is\w* \w what\w* \w the\w* \w LORD\w* \w says\w*:  
+\b  
+\q1 “\w For\w* \w three\w* \w transgressions\w* \w of\w* \w the\w* \w Ammonites\w*, \w even\w* \w four\w*,  
+\q2 \w I\w* \w will\w* \w not\w* \w revoke\w* \w My\w* judgment,  
+\q1 \w because\w* \w they\w* \w ripped\w* \w open\w* \w the\w* \w pregnant\w* \w women\w* \w of\w* \w Gilead\w*  
+\q2 \w in\w* \w order\w* \w to\w* \w enlarge\w* \w their\w* \w territory\w*.   
+\q1
+\v 14 So \w I\w* \w will\w* \w kindle\w* \w a\w* \w fire\w* \w in\w* \w the\w* \w walls\w* \w of\w* \w Rabbah\w*  
+\q2 \w to\w* consume its citadels  
+\q1 \w amid\w* \w war\w* \w cries\w* \w on\w* \w the\w* \w day\w* \w of\w* \w battle\w*  
+\q2 \w and\w* \w a\w* \w violent\w* wind \w on\w* \w the\w* \w day\w* \w of\w* \w tempest\w*.   
+\q1
+\v 15 \w Their\w* \w king\w* \w will\w* \w go\w* \w into\w* \w exile\w* \f + \fr 1:15 \ft Possibly Milcom will go into exile; Milcom, also called Molech, was god of the Ammonites; see Leviticus 18:21 and 1 Kings 11:7.\f*—  
+\q2 \w he\w* \w and\w* \w his\w* \w princes\w* \w together\w*,”  
+\qr says \w the\w* \w LORD\w*.   
+\c 2  
+\s1 Judgment on Moab, Judah, and Israel  
+\m
+\v 1 \w This\w* \w is\w* \w what\w* \w the\w* \w LORD\w* \w says\w*:  
+\q1 “\w For\w* \w three\w* \w transgressions\w* \w of\w* \w Moab\w*, \w even\w* \w four\w*,  
+\q2 \w I\w* \w will\w* \w not\w* \w revoke\w* \w My\w* judgment,\f + \fr 2:1 \ft Or I will not revoke the punishment; Hebrew I will not revoke it; also in verses 4 and 6\f*  
+\q1 \w because\w* \w he\w* \w burned\w* \w to\w* \w lime\w*  
+\q2 \w the\w* \w bones\w* \w of\w* Edom’s \w king\w*.   
+\q1
+\v 2 \w So\w* \w I\w* \w will\w* \w send\w* fire \w against\w* \w Moab\w*  
+\q2 \w to\w* consume \w the\w* citadels \w of\w* \w Kerioth\w*.  
+\q1 \w Moab\w* \w will\w* \w die\w* \w in\w* \w tumult\w*,  
+\q2 \w amid\w* \w war\w* \w cries\w* \w and\w* \w the\w* \w sound\w* \w of\w* \w the\w* ram’s \w horn\w*.   
+\q1
+\v 3 \w I\w* \w will\w* \w cut\w* \w off\w* \w the\w* \w ruler\w* \w of\w* Moab  
+\q2 \w and\w* \w kill\w* \w all\w* \w the\w* \w officials\w* \w with\w* \w him\w*,”  
+\qr says \w the\w* \w LORD\w*.   
+\b  
+\m
+\v 4 \w This\w* \w is\w* \w what\w* \w the\w* \w LORD\w* \w says\w*:  
+\b  
+\q1 “\w For\w* \w three\w* \w transgressions\w* \w of\w* \w Judah\w*, \w even\w* \w four\w*,  
+\q2 \w I\w* \w will\w* \w not\w* \w revoke\w* \w My\w* judgment,  
+\q1 \w because\w* \w they\w* \w reject\w* \w the\w* \w Law\w* \w of\w* \w the\w* \w LORD\w*  
+\q2 \w and\w* \w fail\w* \w to\w* \w keep\w* \w His\w* \w statutes\w*;  
+\q1 \w they\w* \w are\w* \w led\w* \w astray\w* \w by\w* \w the\w* \w lies\w*  
+\q2 \w in\w* \w which\w* \w their\w* fathers \w walked\w*.   
+\q1
+\v 5 \w So\w* \w I\w* \w will\w* \w send\w* fire \w upon\w* \w Judah\w*  
+\q2 \w to\w* consume \w the\w* citadels \w of\w* \w Jerusalem\w*.”   
+\b  
+\m
+\v 6 \w This\w* \w is\w* \w what\w* \w the\w* \w LORD\w* \w says\w*:  
+\b  
+\q1 “\w For\w* \w three\w* \w transgressions\w* \w of\w* \w Israel\w*, \w even\w* \w four\w*,  
+\q2 \w I\w* \w will\w* \w not\w* \w revoke\w* \w My\w* judgment,  
+\q1 \w because\w* \w they\w* \w sell\w* \w the\w* \w righteous\w* \w for\w* \w silver\w*  
+\q2 \w and\w* \w the\w* needy \w for\w* \w a\w* pair \w of\w* \w sandals\w*.   
+\q1
+\v 7 \w They\w* \w trample\w* \w on\w* \w the\w* \w heads\w* \w of\w* \w the\w* \w poor\w*  
+\q2 \w as\w* \w on\w* \w the\w* \w dust\w* \w of\w* \w the\w* \w earth\w*;  
+\q2 \w they\w* \w push\w* \w the\w* \w needy\w* \w out\w* \w of\w* \w their\w* \w way\w*.  
+\q1 \w A\w* \w man\w* \w and\w* \w his\w* father  
+\q2 \w have\w* relations \w with\w* \w the\w* \w same\w* \w girl\w*  
+\q2 \w and\w* \w so\w* \w profane\w* \w My\w* \w holy\w* \w name\w*.   
+\q1
+\v 8 \w They\w* lie \w down\w* \w beside\w* \w every\w* \w altar\w*  
+\q2 \w on\w* garments \w taken\w* \w in\w* \w pledge\w*.  
+\q1 \w And\w* \w in\w* \w the\w* \w house\w* \w of\w* \w their\w* God,\f + \fr 2:8 \ft Or of their gods\f*  
+\q2 \w they\w* \w drink\w* \w wine\w* obtained \w through\w* fines.\f + \fr 2:8 \ft Or they drink the wine of those who have been fined\f*   
+\b  
+\q1
+\v 9 Yet \w it\w* \w was\w* \w I\w* \w who\w* \w destroyed\w*  
+\q2 \w the\w* Amorite \w before\w* \w them\w*,  
+\q1 \w though\w* \w his\w* \w height\w* \w was\w* \w like\w* \w that\w* \w of\w* \w the\w* cedars,  
+\q2 \w and\w* \w he\w* \w was\w* \w as\w* \w strong\w* \w as\w* \w the\w* oaks.  
+\q1 Yet \w I\w* \w destroyed\w* \w his\w* \w fruit\w* \w above\w*  
+\q2 \w and\w* \w his\w* \w roots\w* \w below\w*.   
+\q1
+\v 10 \w And\w* \w I\w* \w brought\w* \w you\w* \w up\w* \w from\w* \w the\w* land \w of\w* \w Egypt\w*  
+\q2 \w and\w* \w led\w* \w you\w* forty \w years\w* \w in\w* \w the\w* \w wilderness\w*,  
+\q1 \w that\w* \w you\w* might \w take\w* \w possession\w*  
+\q2 \w of\w* \w the\w* land \w of\w* \w the\w* Amorite.   
+\q1
+\v 11 \w I\w* \w raised\w* \w up\w* \w prophets\w* \w from\w* \w your\w* \w sons\w*  
+\q2 \w and\w* \w Nazirites\w* \w from\w* \w your\w* \w young\w* \w men\w*.  
+\q1 \w Is\w* \w this\w* \w not\w* \w true\w*,  
+\q2 \w O\w* \w children\w* \w of\w* \w Israel\w*?”  
+\qr \w declares\w* \w the\w* \w LORD\w*.   
+\q1
+\v 12 “\w But\w* \w you\w* \w made\w* \w the\w* \w Nazirites\w* \w drink\w* \w wine\w*  
+\q2 \w and\w* \w commanded\w* \w the\w* \w prophets\w* \w not\w* \w to\w* \w prophesy\w*.   
+\q1
+\v 13 \w Behold\w*, \w I\w* am \w about\w* \w to\w* crush \w you\w* \w in\w* \w your\w* \w place\w*  
+\q2 \w as\w* \w with\w* \w a\w* \w cart\w* \w full\w* \w of\w* grain.   
+\q1
+\v 14 \w Escape\w* \w will\w* \w fail\w* \w the\w* \w swift\w*,  
+\q2 \w the\w* \w strong\w* \w will\w* \w not\w* prevail \w by\w* \w his\w* \w strength\w*,  
+\q2 \w and\w* \w the\w* \w mighty\w* \w will\w* \w not\w* \w save\w* \w his\w* \w life\w*.   
+\q1
+\v 15 \w The\w* archer \w will\w* \w not\w* \w stand\w* \w his\w* ground,  
+\q2 \w the\w* fleet \w of\w* \w foot\w* \w will\w* \w not\w* \w escape\w*,  
+\q2 \w and\w* \w the\w* \w horseman\w* \w will\w* \w not\w* \w save\w* \w his\w* \w life\w*.   
+\q1
+\v 16 \w Even\w* \w the\w* bravest \w of\w* \w mighty\w* \w men\w*  
+\q2 \w will\w* \w flee\w* \w naked\w* \w on\w* \w that\w* \w day\w*,”  
+\qr \w declares\w* \w the\w* \w LORD\w*.   
+\c 3  
+\s1 Witnesses against Israel  
+\m
+\v 1 \w Hear\w* \w this\w* \w word\w* \w that\w* \w the\w* \w LORD\w* \w has\w* \w spoken\w* \w against\w* \w you\w*, \w O\w* \w children\w* \w of\w* \w Israel\w*, \w against\w* \w the\w* \w whole\w* \w family\w* \w that\w* \w I\w* \w brought\w* \w up\w* \w out\w* \w of\w* \w the\w* \w land\w* \w of\w* \w Egypt\w*:   
+\b  
+\q1
+\v 2 “\w Only\w* \w you\w* \w have\w* \w I\w* \w known\w* \f + \fr 3:2 \ft Or chosen\f*  
+\q2 \w from\w* \w all\w* \w the\w* \w families\w* \w of\w* \w the\w* earth;  
+\q1 \w therefore\w* \w I\w* \w will\w* \w punish\w* \w you\w*  
+\q2 \w for\w* \w all\w* \w your\w* \w iniquities\w*.”   
+\b  
+\q1
+\v 3 \w Can\w* \w two\w* \w walk\w* \w together\w*  
+\q2 \w without\w* agreeing where \w to\w* \w go\w*?\f + \fr 3:3 \ft Or without an appointment to meet\f*   
+\q1
+\v 4 Does \w a\w* \w lion\w* \w roar\w* \w in\w* \w the\w* \w forest\w*  
+\q2 \w when\w* \w he\w* \w has\w* \w no\w* \w prey\w*?  
+\q1 Does \w a\w* \w young\w* \w lion\w* \w growl\w* \w in\w* \w his\w* \w den\w*  
+\q2 if \w he\w* \w has\w* \w caught\w* \w nothing\w*?   
+\q1
+\v 5 \w Does\w* \w a\w* \w bird\w* land \w in\w* \w a\w* \w snare\w*  
+\q2 \w where\w* \w no\w* \w bait\w* has \w been\w* \w set\w*?  
+\q1 \w Does\w* \w a\w* \w trap\w* \w spring\w* \w from\w* \w the\w* ground  
+\q2 \w when\w* \w it\w* has \w nothing\w* \w to\w* \w catch\w*?   
+\q1
+\v 6 \w If\w* \w a\w* ram’s \w horn\w* \w sounds\w* \w in\w* \w a\w* \w city\w*,  
+\q2 \w do\w* \w the\w* \w people\w* \w not\w* \w tremble\w*?  
+\q1 \w If\w* \w calamity\w* \w comes\w* \w to\w* \w a\w* \w city\w*,  
+\q2 \w has\w* \w not\w* \w the\w* \w LORD\w* \w caused\w* \w it\w*?   
+\b  
+\q1
+\v 7 \w Surely\w* \w the\w* \w Lord\w* \w GOD\w* \w does\w* \w nothing\w*  
+\q2 \w without\w* \w revealing\w* \w His\w* \w plan\w*  
+\q2 \w to\w* \w His\w* \w servants\w* \w the\w* \w prophets\w*.   
+\q1
+\v 8 \w The\w* lion \w has\w* \w roared\w*—  
+\q2 \w who\w* \w will\w* \w not\w* \w fear\w*?  
+\q1 \w The\w* \w Lord\w* \w GOD\w* \w has\w* \w spoken\w*—  
+\q2 \w who\w* \w will\w* \w not\w* \w prophesy\w*?   
+\b  
+\q1
+\v 9 \w Proclaim\w* \w to\w* \w the\w* citadels \w of\w* Ashdod  
+\q2 \w and\w* \w to\w* \w the\w* citadels \w of\w* \w Egypt\w*:  
+\q1 “Assemble \w on\w* \w the\w* \w mountains\w* \w of\w* \w Samaria\w*;  
+\q2 \w see\w* \w the\w* \w great\w* unrest \w in\w* \w the\w* city  
+\q2 \w and\w* \w the\w* \w acts\w* \w of\w* \w oppression\w* \w in\w* \w her\w* \w midst\w*.”   
+\b  
+\q1
+\v 10 “\w For\w* \w they\w* \w know\w* \w not\w* \w how\w* \w to\w* \w do\w* \w right\w*,”  
+\q2 \w declares\w* \w the\w* \w LORD\w*.  
+\q1 “\w They\w* store \w up\w* \w violence\w* \w and\w* \w destruction\w*  
+\q2 \w in\w* \w their\w* citadels.”   
+\b  
+\m
+\v 11 \w Therefore\w* \w this\w* \w is\w* \w what\w* \w the\w* \w Lord\w* \w GOD\w* \w says\w*:  
+\b  
+\q1 “\w An\w* \w enemy\w* \f + \fr 3:11 \ft Or An adversary\f* \w will\w* \w surround\w* \w the\w* land;  
+\q2 \w he\w* \w will\w* \w pull\w* \w down\w* \w your\w* strongholds  
+\q2 \w and\w* plunder \w your\w* citadels.”   
+\b  
+\m
+\v 12 \w This\w* \w is\w* \w what\w* \w the\w* \w LORD\w* \w says\w*:  
+\b  
+\q1 “\w As\w* \w the\w* \w shepherd\w* \w snatches\w* \w from\w* \w the\w* \w mouth\w* \w of\w* \w the\w* lion  
+\q2 \w two\w* \w legs\w* \w or\w* \w a\w* piece \w of\w* \w an\w* ear,  
+\q1 \w so\w* \w the\w* \w Israelites\w* \w dwelling\w* \w in\w* \w Samaria\w* \w will\w* \w be\w* \w rescued\w*  
+\q2 having \w just\w* \w the\w* \w corner\w* \w of\w* \w a\w* \w bed\w*  
+\q2 \w or\w* \w the\w* cushion \w of\w* \w a\w* \w couch\w*.\f + \fr 3:12 \ft Or so will the Israelites be snatched away, those who sit in Samaria on the edge of their beds and in Damascus on their couches\f*   
+\b  
+\q1
+\v 13 \w Hear\w* \w and\w* \w testify\w* \w against\w* \w the\w* \w house\w* \w of\w* \w Jacob\w*,  
+\q2 \w declares\w* \w the\w* \w Lord\w* \w GOD\w*, \w the\w* \w God\w* \w of\w* \w Hosts\w*.   
+\q1
+\v 14 \w On\w* \w the\w* \w day\w* \w I\w* \w punish\w* \w Israel\w* \w for\w* \w their\w* \w transgressions\w*,  
+\q2 \w I\w* \w will\w* \w visit\w* destruction \w on\w* \w the\w* \w altars\w* \w of\w* \w Bethel\w*;  
+\q1 \w the\w* \w horns\w* \w of\w* \w the\w* \w altar\w* \w will\w* \w be\w* \w cut\w* \w off\w*,  
+\q2 \w and\w* \w they\w* \w will\w* \w fall\w* \w to\w* \w the\w* ground.   
+\q1
+\v 15 \w I\w* \w will\w* tear \w down\w* \w the\w* \w winter\w* \w house\w*  
+\q2 \w along\w* \w with\w* \w the\w* \w summer\w* \w house\w*;  
+\q1 \w the\w* \w houses\w* \w of\w* \w ivory\w* \w will\w* \w also\w* \w perish\w*,  
+\q2 \w and\w* \w the\w* \w great\w* \w houses\w* \w will\w* \w come\w* \w to\w* \w an\w* \w end\w*,”  
+\qr \w declares\w* \w the\w* \w LORD\w*.   
+\c 4  
+\s1 Punishment Brings No Repentance  
+\q1
+\v 1 \w Hear\w* \w this\w* \w word\w*,  
+\q2 \w you\w* \w cows\w* \w of\w* \w Bashan\w* \w on\w* \w Mount\w* \w Samaria\w*,  
+\q1 \w you\w* women \w who\w* \w oppress\w* \w the\w* \w poor\w*  
+\q2 \w and\w* \w crush\w* \w the\w* \w needy\w*,  
+\q1 \w who\w* \w say\w* \w to\w* \w your\w* husbands,  
+\q2 “Bring \w us\w* more \w to\w* \w drink\w*.”   
+\m
+\v 2 \w The\w* \w Lord\w* \w GOD\w* \w has\w* \w sworn\w* \w by\w* \w His\w* \w holiness\w*:  
+\b  
+\q1 “\w Behold\w*, \w the\w* \w days\w* \w are\w* \w coming\w*  
+\q2 \w when\w* \w you\w* \w will\w* \w be\w* \w taken\w* \w away\w* \w with\w* \w hooks\w*,  
+\q2 \w and\w* \w your\w* posterity \w with\w* \w fishhooks\w*.   
+\q1
+\v 3 \w You\w* \w will\w* \w go\w* \w out\w* \w through\w* broken walls,  
+\q2 each \w one\w* \w straight\w* \w ahead\w* \w of\w* \w her\w*,  
+\q2 \w and\w* \w you\w* \w will\w* \w be\w* \w cast\w* \w out\w* \w toward\w* \w Harmon\w*,\f + \fr 4:3 \ft That is, possibly Mount Hermon\f*”  
+\qr \w declares\w* \w the\w* \w LORD\w*.   
+\q1
+\v 4 “Go \w to\w* \w Bethel\w* \w and\w* \w transgress\w*;  
+\q2 \w rebel\w* even \w more\w* \w at\w* \w Gilgal\w*!  
+\q1 Bring \w your\w* \w sacrifices\w* \w every\w* \w morning\w*,  
+\q2 \w your\w* \w tithes\w* \w every\w* \w three\w* \w days\w*.\f + \fr 4:4 \ft Or years\f*   
+\q1
+\v 5 \w Offer\w* \w leavened\w* \w bread\w* \w as\w* \w a\w* \w thank\w* \w offering\w*,  
+\q2 \w and\w* loudly \w proclaim\w* \w your\w* \w freewill\w* \w offerings\w*.  
+\q2 \w For\w* \w that\w* \w is\w* \w what\w* \w you\w* \w children\w* \w of\w* \w Israel\w* love \w to\w* \w do\w*,”  
+\qr \w declares\w* \w the\w* \w Lord\w* \w GOD\w*.   
+\q1
+\v 6 “\w I\w* beset \w all\w* \w your\w* \w cities\w* \w with\w* \w cleanness\w* \w of\w* \w teeth\w* \f + \fr 4:6 \ft That is, with empty stomachs\f*  
+\q2 \w and\w* \w all\w* \w your\w* \w towns\w* \w with\w* \w lack\w* \w of\w* \w bread\w*,  
+\q2 \w yet\w* \w you\w* \w did\w* \w not\w* \w return\w* \w to\w* \w Me\w*,”  
+\qr \w declares\w* \w the\w* \w LORD\w*.   
+\q1
+\v 7 “\w I\w* \w also\w* \w withheld\w* \w the\w* \w rain\w* \w from\w* \w you\w*  
+\q2 \w when\w* \w the\w* \w harvest\w* \w was\w* \w three\w* \w months\w* \w away\w*.  
+\q1 \w I\w* \w sent\w* \w rain\w* \w on\w* \w one\w* \w city\w*  
+\q2 \w but\w* \w withheld\w* \w it\w* \w from\w* \w another\w*.  
+\q1 \w One\w* \w field\w* \w received\w* \w rain\w*;  
+\q2 \w another\w* \w without\w* \w rain\w* \w withered\w*.   
+\q1
+\v 8 \w People\w* \w staggered\w* \w from\w* \w city\w* \w to\w* \w city\w*  
+\q2 \w for\w* \w water\w* \w to\w* \w drink\w*,  
+\q1 \w but\w* \w they\w* \w were\w* \w not\w* \w satisfied\w*;  
+\q2 \w yet\w* \w you\w* \w did\w* \w not\w* \w return\w* \w to\w* \w Me\w*,”  
+\qr \w declares\w* \w the\w* \w LORD\w*.   
+\q1
+\v 9 “\w I\w* \w struck\w* \w you\w* \w with\w* \w blight\w* \w and\w* \w mildew\w*  
+\q2 \w in\w* \w your\w* growing \w gardens\w* \w and\w* \w vineyards\w*;  
+\q1 \w the\w* \w locust\w* devoured \w your\w* \w fig\w* \w and\w* \w olive\w* \w trees\w*,  
+\q2 \w yet\w* \w you\w* \w did\w* \w not\w* \w return\w* \w to\w* \w Me\w*,”  
+\qr \w declares\w* \w the\w* \w LORD\w*.   
+\q1
+\v 10 “\w I\w* \w sent\w* \w plagues\w* \w among\w* \w you\w*  
+\q2 \w like\w* \w those\w* \w of\w* \w Egypt\w*;  
+\q1 \w I\w* \w killed\w* \w your\w* \w young\w* \w men\w* \w with\w* \w the\w* \w sword\w*,  
+\q2 \w along\w* \w with\w* \w your\w* \w captured\w* \w horses\w*.  
+\q1 \w I\w* filled \w your\w* nostrils \w with\w* \w the\w* stench \w of\w* \w your\w* \w camp\w*,  
+\q2 \w yet\w* \w you\w* \w did\w* \w not\w* \w return\w* \w to\w* \w Me\w*,”  
+\qr \w declares\w* \w the\w* \w LORD\w*.   
+\q1
+\v 11 “Some \w of\w* \w you\w* \w I\w* \w overthrew\w*  
+\q2 \w as\w* \w I\w* \w overthrew\w* \w Sodom\w* \w and\w* \w Gomorrah\w*,  
+\q1 \w and\w* \w you\w* \w were\w* \w like\w* \w a\w* firebrand \f + \fr 4:11 \ft That is, a burning stick\f* \w snatched\w* \w from\w* \w a\w* \w blaze\w*,  
+\q2 \w yet\w* \w you\w* \w did\w* \w not\w* \w return\w* \w to\w* \w Me\w*,”  
+\qr \w declares\w* \w the\w* \w LORD\w*.   
+\q1
+\v 12 “\w Therefore\w*, \w that\w* \w is\w* \w what\w* \w I\w* \w will\w* \w do\w*  
+\q2 \w to\w* \w you\w*, \w O\w* \w Israel\w*,  
+\q1 \w and\w* \w since\w* \w I\w* \w will\w* \w do\w* \w this\w* \w to\w* \w you\w*,  
+\q2 \w prepare\w* \w to\w* \w meet\w* \w your\w* God, \w O\w* \w Israel\w*!   
+\q1
+\v 13 \w For\w* \w behold\w*, \w He\w* \w who\w* \w forms\w* \w the\w* \w mountains\w*,  
+\q2 \w who\w* \w creates\w* \w the\w* \w wind\w*  
+\q2 \w and\w* reveals \w His\w* \w thoughts\w* \w to\w* man,  
+\q1 \w who\w* \w turns\w* \w the\w* \w dawn\w* \w to\w* \w darkness\w*  
+\q2 \w and\w* strides \w on\w* \w the\w* \w heights\w* \w of\w* \w the\w* earth—  
+\q2 \w the\w* \w LORD\w*, \w the\w* \w God\w* \w of\w* \w Hosts\w*, \w is\w* \w His\w* \w name\w*.”   
+\c 5  
+\s1 A Lamentation against Israel  
+\m
+\v 1 \w Hear\w* \w this\w* \w word\w*, \w O\w* \w house\w* \w of\w* \w Israel\w*, \w this\w* \w lamentation\w* \w I\w* \w take\w* \w up\w* \w against\w* \w you\w*:   
+\b  
+\q1
+\v 2 “\w Fallen\w* \w is\w* \w Virgin\w* \w Israel\w*,  
+\q2 \w never\w* \w to\w* \w rise\w* \w again\w*.  
+\q1 \w She\w* lies \w abandoned\w* \w on\w* \w her\w* land,  
+\q2 \w with\w* \w no\w* \w one\w* \w to\w* \w raise\w* \w her\w* \w up\w*.”   
+\b  
+\m
+\v 3 \w This\w* \w is\w* \w what\w* \w the\w* \w Lord\w* \w GOD\w* \w says\w*:  
+\b  
+\q1 “\w The\w* \w city\w* \w that\w* marches \w out\w* \w a\w* thousand strong  
+\q2 \w will\w* \w only\w* see \w a\w* \w hundred\w* return,  
+\q1 \w and\w* \w the\w* \w one\w* \w that\w* marches \w out\w* \w a\w* \w hundred\w* strong  
+\q2 \w will\w* \w have\w* \w but\w* \w ten\w* \w left\w* \w in\w* \w the\w* \w house\w* \w of\w* \w Israel\w*.”   
+\s1 A Call to Repentance  
+\r (Joel 1:13–20; Zephaniah 2:1–3; Luke 13:1–5)  
+\b  
+\m
+\v 4 \w For\w* \w this\w* \w is\w* \w what\w* \w the\w* \w LORD\w* \w says\w* \w to\w* \w the\w* \w house\w* \w of\w* \w Israel\w*:  
+\b  
+\q1 “\w Seek\w* \w Me\w* \w and\w* \w live\w*!   
+\b  
+\q1
+\v 5 Do \w not\w* \w seek\w* \w Bethel\w* \w or\w* \w go\w* \w to\w* \w Gilgal\w*;  
+\q2 do \w not\w* journey \w to\w* Beersheba,  
+\q1 \w for\w* \w Gilgal\w* \w will\w* \w surely\w* \w go\w* \w into\w* \w exile\w*,  
+\q2 \w and\w* \w Bethel\w* \w will\w* \w come\w* \w to\w* \w nothing\w*.\f + \fr 5:5 \ft Hebrew to Aven, a reference to Beth-aven, a derogatory term for Bethel; see Hosea 4:15.\f*   
+\q1
+\v 6 \w Seek\w* \w the\w* \w LORD\w* \w and\w* \w live\w*,  
+\q2 \w or\w* \w He\w* \w will\w* sweep \w like\w* fire through \w the\w* \w house\w* \w of\w* \w Joseph\w*;  
+\q1 \w it\w* \w will\w* devour everything,  
+\q2 \w with\w* \w no\w* \w one\w* \w at\w* \w Bethel\w* \w to\w* \w extinguish\w* \w it\w*.   
+\b  
+\q1
+\v 7 There \w are\w* \w those\w* who \w turn\w* \w justice\w* \w into\w* \w wormwood\w*  
+\q2 \w and\w* cast \w righteousness\w* \w to\w* \w the\w* ground.   
+\b  
+\q1
+\v 8 \w He\w* \w who\w* \w made\w* \w the\w* \w Pleiades\w* \w and\w* \w Orion\w*,  
+\q2 \w who\w* \w turns\w* \w darkness\w* \w into\w* \w dawn\w*  
+\q2 \w and\w* \w darkens\w* \w day\w* \w into\w* \w night\w*,  
+\q1 \w who\w* \w summons\w* \w the\w* \w waters\w* \w of\w* \w the\w* \w sea\w*  
+\q2 \w and\w* \w pours\w* \w them\w* \w over\w* \w the\w* \w face\w* \w of\w* \w the\w* earth—  
+\q2 \w the\w* \w LORD\w* \w is\w* \w His\w* \w name\w*—   
+\q1
+\v 9 \w He\w* \w flashes\w* \w destruction\w* \w on\w* \w the\w* \w strong\w*,  
+\q2 \w so\w* \w that\w* fury comes \w upon\w* \w the\w* stronghold.   
+\b  
+\q1
+\v 10 There \w are\w* \w those\w* \w who\w* \w hate\w* \w the\w* one \w who\w* \w reproves\w* \w in\w* \w the\w* \w gate\w*  
+\q2 \w and\w* \w despise\w* \w him\w* \w who\w* \w speaks\w* \w with\w* \w integrity\w*.   
+\q1
+\v 11 \w Therefore\w*, \w because\w* \w you\w* trample \w on\w* \w the\w* \w poor\w*  
+\q2 \w and\w* \w exact\w* \w from\w* \w him\w* \w a\w* \w tax\w* \w of\w* \w grain\w*,  
+\q1 \w you\w* \w will\w* \w never\w* \w live\w*  
+\q2 \w in\w* \w the\w* \w stone\w* \w houses\w* \w you\w* \w have\w* \w built\w*;  
+\q1 \w you\w* \w will\w* \w never\w* \w drink\w* \w the\w* \w wine\w*  
+\q2 \w from\w* \w the\w* lush \w vineyards\w* \w you\w* \w have\w* \w planted\w*.   
+\b  
+\q1
+\v 12 \w For\w* \w I\w* \w know\w* \w that\w* \w your\w* \w transgressions\w* \w are\w* \w many\w*  
+\q2 \w and\w* \w your\w* \w sins\w* \w are\w* \w numerous\w*.  
+\q1 \w You\w* oppress \w the\w* \w righteous\w* \w by\w* \w taking\w* \w bribes\w*;  
+\q2 \w you\w* \w deprive\w* \w the\w* poor \w of\w* justice \w in\w* \w the\w* \w gate\w*.   
+\q1
+\v 13 \w Therefore\w*, \w the\w* \w prudent\w* keep \w silent\w* \w in\w* \w such\w* \w times\w*,  
+\q2 \w for\w* \w the\w* days are \w evil\w*.   
+\b  
+\q1
+\v 14 \w Seek\w* \w good\w*, \w not\w* \w evil\w*,  
+\q2 \w so\w* \w that\w* \w you\w* \w may\w* \w live\w*.  
+\q1 \w And\w* \w the\w* \w LORD\w*, \w the\w* \w God\w* \w of\w* \w Hosts\w*,  
+\q2 \w will\w* \w be\w* \w with\w* \w you\w*, \w as\w* \w you\w* \w have\w* claimed.   
+\q1
+\v 15 \w Hate\w* \w evil\w* \w and\w* love \w good\w*;  
+\q2 \w establish\w* \w justice\w* \w in\w* \w the\w* \w gate\w*.  
+\q1 Perhaps \w the\w* \w LORD\w*, \w the\w* \w God\w* \w of\w* \w Hosts\w*,  
+\q2 \w will\w* \w be\w* \w gracious\w* \w to\w* \w the\w* \w remnant\w* \w of\w* \w Joseph\w*.”   
+\s1 Woe to Rebellious Israel  
+\r (Acts 7:39–43)  
+\b  
+\m
+\v 16 \w Therefore\w* \w this\w* \w is\w* \w what\w* \w the\w* \w LORD\w*, \w the\w* \w God\w* \w of\w* \w Hosts\w*, \w the\w* \w Lord\w*, \w says\w*:  
+\b  
+\q1 “\w There\w* \w will\w* \w be\w* \w wailing\w* \w in\w* \w all\w* \w the\w* public \w squares\w*  
+\q2 \w and\w* \w cries\w* \w of\w* ‘\w Alas\w*! \w Alas\w*!’ \w in\w* \w all\w* \w the\w* \w streets\w*.  
+\q1 \w The\w* farmer \w will\w* \w be\w* \w summoned\w* \w to\w* \w mourn\w*,  
+\q2 \w and\w* \w the\w* \w mourners\w* \w to\w* wail.   
+\q1
+\v 17 \w There\w* \w will\w* \w be\w* \w wailing\w* \w in\w* \w all\w* \w the\w* \w vineyards\w*,  
+\q2 \w for\w* \w I\w* \w will\w* \w pass\w* \w through\w* \w your\w* \w midst\w*,”  
+\qr says \w the\w* \w LORD\w*.   
+\q1
+\v 18 \w Woe\w* \w to\w* \w you\w* \w who\w* \w long\w* \w for\w* \w the\w* \w Day\w* \w of\w* \w the\w* \w LORD\w*!  
+\q2 \w What\w* \w will\w* \w the\w* \w Day\w* \w of\w* \w the\w* \w LORD\w* \w be\w* \w for\w* \w you\w*?  
+\q2 \w It\w* \w will\w* \w be\w* \w darkness\w* \w and\w* \w not\w* light.   
+\q1
+\v 19 \w It\w* \w will\w* \w be\w* \w like\w* \w a\w* \w man\w* who \w flees\w* \w from\w* \w a\w* lion,  
+\q2 only \w to\w* encounter \w a\w* \w bear\w*,  
+\q1 \w or\w* who enters \w his\w* \w house\w* \w and\w* rests \w his\w* \w hand\w* \w against\w* \w the\w* \w wall\w*,  
+\q2 only \w to\w* \w be\w* \w bitten\w* \w by\w* \w a\w* \w snake\w*.   
+\q1
+\v 20 \w Will\w* \w not\w* \w the\w* \w Day\w* \w of\w* \w the\w* \w LORD\w*  
+\q2 \w be\w* \w darkness\w* \w and\w* \w not\w* \w light\w*,  
+\q2 \w even\w* gloom \w with\w* \w no\w* \w brightness\w* \w in\w* \w it\w*?   
+\b  
+\q1
+\v 21 “\w I\w* \w hate\w*, \w I\w* \w despise\w* \w your\w* \w feasts\w*!  
+\q2 \w I\w* \w cannot\w* stand \w the\w* stench \w of\w* \w your\w* \w solemn\w* \w assemblies\w*.   
+\q1
+\v 22 \w Even\w* \w though\w* \w you\w* \w offer\w* \w Me\w* \w burnt\w* \w offerings\w* \w and\w* grain \w offerings\w*,  
+\q2 \w I\w* \w will\w* \w not\w* \w accept\w* \w them\w*;  
+\q1 \w for\w* \w your\w* \w peace\w* \w offerings\w* \w of\w* fattened \w cattle\w*  
+\q2 \w I\w* \w will\w* \w have\w* \w no\w* \w regard\w*.   
+\q1
+\v 23 \w Take\w* \w away\w* \w from\w* \w Me\w* \w the\w* \w noise\w* \w of\w* \w your\w* \w songs\w*!  
+\q2 \w I\w* \w will\w* \w not\w* \w listen\w* \w to\w* \w the\w* \w music\w* \w of\w* \w your\w* \w harps\w*.   
+\q1
+\v 24 \w But\w* let \w justice\w* \w roll\w* \w on\w* \w like\w* \w a\w* \w river\w*,  
+\q2 \w and\w* \w righteousness\w* \w like\w* an ever-flowing \w stream\w*.   
+\b  
+\q1
+\v 25 \w Did\w* \w you\w* \w bring\w* \w Me\w* \w sacrifices\w* \w and\w* \w offerings\w*  
+\q2 forty \w years\w* \w in\w* \w the\w* \w wilderness\w*, \w O\w* \w house\w* \w of\w* \w Israel\w*?   
+\q1
+\v 26 \w You\w* \w have\w* \w taken\w* \w along\w* Sakkuth \w your\w* king  
+\q2 \w and\w* Kaiwan \w your\w* \w star\w* god,\f + \fr 5:26 \ft LXX You have taken along the tabernacle of Molech and the star of your god Rephan\f*  
+\q2 \w the\w* idols \w you\w* \w made\w* \w for\w* \w yourselves\w*.   
+\q1
+\v 27 \w Therefore\w* \w I\w* \w will\w* send \w you\w* \w into\w* \w exile\w* \w beyond\w* \w Damascus\w*,”\f + \fr 5:27 \ft Cited in Acts 7:42–43\f*  
+\q2 says \w the\w* \w LORD\w*, \w whose\w* \w name\w* \w is\w* \w the\w* \w God\w* \w of\w* \w Hosts\w*.   
+\c 6  
+\s1 Woe to Those at Ease in Zion  
+\r (Luke 6:24–26)  
+\q1
+\v 1 \w Woe\w* \w to\w* \w those\w* \w at\w* \w ease\w* \w in\w* \w Zion\w*  
+\q2 \w and\w* \w those\w* secure \w on\w* \w Mount\w* \w Samaria\w*,  
+\q1 \w the\w* \w distinguished\w* \w ones\w* \w of\w* \w the\w* \w foremost\w* \w nation\w*,  
+\q2 \w to\w* \w whom\w* \w the\w* \w house\w* \w of\w* \w Israel\w* \w comes\w*.   
+\q1
+\v 2 \w Cross\w* \w over\w* \w to\w* \w Calneh\w* \w and\w* \w see\w*;  
+\q2 \w go\w* \w from\w* \w there\w* \w to\w* \w the\w* \w great\w* Hamath;  
+\q2 \w then\w* \w go\w* \w down\w* \w to\w* \w Gath\w* \w of\w* \w the\w* \w Philistines\w*.  
+\q1 \w Are\w* \w you\w* \w better\w* \w than\w* these \w kingdoms\w*?  
+\q2 \w Is\w* \w their\w* \w territory\w* \w larger\w* \w than\w* yours?   
+\b  
+\q1
+\v 3 \w You\w* dismiss \w the\w* \w day\w* \w of\w* \w calamity\w*  
+\q2 \w and\w* \w bring\w* \w near\w* \w a\w* \w reign\w* \w of\w* \w violence\w*.   
+\q1
+\v 4 \w You\w* \w lie\w* \w on\w* \w beds\w* inlaid \w with\w* \w ivory\w*,  
+\q2 \w and\w* lounge \w upon\w* \w your\w* \w couches\w*.  
+\q1 \w You\w* dine \w on\w* \w lambs\w* \w from\w* \w the\w* \w flock\w*  
+\q2 \w and\w* \w calves\w* \w from\w* \w the\w* \w stall\w*.   
+\q1
+\v 5 \w You\w* \w improvise\w* \w songs\w* \w on\w* \w the\w* \w harp\w* \w like\w* \w David\w*  
+\q2 \w and\w* \w invent\w* \w your\w* own \w musical\w* \w instruments\w*.   
+\q1
+\v 6 \w You\w* \w drink\w* \w wine\w* \w by\w* \w the\w* bowlful  
+\q2 \w and\w* \w anoint\w* \w yourselves\w* \w with\w* \w the\w* \w finest\w* \w oils\w*,  
+\q1 \w but\w* \w you\w* \w fail\w* \w to\w* grieve  
+\q2 \w over\w* \w the\w* \w ruin\w* \w of\w* \w Joseph\w*.   
+\b  
+\q1
+\v 7 \w Therefore\w*, \w you\w* will \w now\w* \w go\w* \w into\w* \w exile\w*  
+\q2 \w as\w* \w the\w* \w first\w* \w of\w* \w the\w* \w captives\w*,  
+\q1 \w and\w* \w your\w* feasting \w and\w* lounging  
+\q2 will come \w to\w* \w an\w* end.   
+\s1 The Pride of Israel  
+\b  
+\m
+\v 8 \w The\w* \w Lord\w* \w GOD\w* \w has\w* \w sworn\w* \w by\w* \w Himself\w*—\w the\w* \w LORD\w*, \w the\w* \w God\w* \w of\w* \w Hosts\w*, \w has\w* \w declared\w*:  
+\b  
+\q1 “\w I\w* \w abhor\w* \w Jacob\w*’s \w pride\w*  
+\q2 \w and\w* \w detest\w* \w his\w* citadels,  
+\q1 \w so\w* \w I\w* \w will\w* \w deliver\w* \w up\w* \w the\w* \w city\w*  
+\q2 \w and\w* everything \w in\w* \w it\w*.”   
+\b  
+\m
+\v 9 \w And\w* \w if\w* \w there\w* \w are\w* \w ten\w* men \w left\w* \w in\w* \w one\w* \w house\w*, they \w too\w* \w will\w* \w die\w*.  
+\v 10 \w And\w* \w when\w* \w the\w* relative \w who\w* \w is\w* \w to\w* burn \w the\w* bodies \f + \fr 6:10 \ft Or to make a funeral fire to honor the dead\f* \w picks\w* \w them\w* \w up\w* \w to\w* \w remove\w* \w them\w* \w from\w* \w the\w* \w house\w*, \w he\w* \w will\w* \w call\w* \w to\w* \w one\w* \w inside\w*, “\w Is\w* \w anyone\w* \w else\w* \w with\w* \w you\w*?”  
+\b  
+\m “\w None\w*,” \w that\w* person \w will\w* answer.  
+\b  
+\m “\w Silence\w*,” \w the\w* relative \w will\w* retort, “\w for\w* \w the\w* \w name\w* \w of\w* \w the\w* \w LORD\w* \w must\w* \w not\w* \w be\w* \w invoked\w*.”   
+\m
+\v 11 \w For\w* \w the\w* \w LORD\w* gives \w a\w* \w command\w*:  
+\b  
+\q1 “\w The\w* \w great\w* \w house\w* \w will\w* \w be\w* \w smashed\w* \w to\w* \w pieces\w*,  
+\q2 \w and\w* \w the\w* \w small\w* \w house\w* \w to\w* rubble.”   
+\b  
+\q1
+\v 12 “\w Do\w* \w horses\w* gallop \w on\w* \w the\w* \w cliffs\w*?  
+\q2 Does \w one\w* \w plow\w* \w the\w* sea \f + \fr 6:12 \ft Literally Does one plow (there)\f* \w with\w* \w oxen\w*?  
+\q1 \w But\w* \w you\w* \w have\w* \w turned\w* \w justice\w* \w into\w* \w poison\w*  
+\q2 \w and\w* \w the\w* \w fruit\w* \w of\w* \w righteousness\w* \w into\w* \w wormwood\w*—   
+\q1
+\v 13 \w you\w* \w who\w* \w rejoice\w* \w in\w* Lo-debar \f + \fr 6:13 \ft Lo-debar means nothing.\f* \w and\w* \w say\w*,  
+\q2 ‘\w Did\w* \w we\w* \w not\w* \w take\w* Karnaim \f + \fr 6:13 \ft Karnaim means horn, a symbol of strength.\f* \w by\w* \w our\w* own \w strength\w*?’   
+\q1
+\v 14 \w For\w* \w behold\w*, \w I\w* \w will\w* \w raise\w* \w up\w* \w a\w* \w nation\w*  
+\q2 \w against\w* \w you\w*, \w O\w* \w house\w* \w of\w* \w Israel\w*,”  
+\qr \w declares\w* \w the\w* \w LORD\w*, \w the\w* \w God\w* \w of\w* \w Hosts\w*,  
+\q1 “\w and\w* \w they\w* \w will\w* \w oppress\w* \w you\w*  
+\q2 \w from\w* \w Lebo-hamath\w* \w to\w* \w the\w* \w Brook\w* \w of\w* \w the\w* \w Arabah\w*.”   
+\c 7  
+\s1 The Locusts, Fire, and Plumb Line  
+\r (Joel 2:1–11)  
+\m
+\v 1 \w This\w* \w is\w* \w what\w* \w the\w* \w Lord\w* \w GOD\w* \w showed\w* \w me\w*: \w He\w* \w was\w* \w preparing\w* swarms \w of\w* \w locusts\w* just \w after\w* \w the\w* \w king\w*’s \w harvest\w*, \w as\w* \w the\w* late \w spring\w* \w crop\w* \w was\w* \w coming\w* \w up\w*.\f + \fr 7:1 \ft LXX A swarm of locusts coming from the east; and, behold, one grasshopper, king Gog.\f*  
+\v 2 \w And\w* \w when\w* \w the\w* locusts \w had\w* eaten \w every\w* green \w plant\w* \w in\w* \w the\w* land, \w I\w* said, “\w Lord\w* \w GOD\w*, \w please\w* \w forgive\w*! \w How\w* \w will\w* \w Jacob\w* \w survive\w*, \w since\w* \w he\w* \w is\w* \w so\w* \w small\w*?”   
+\b  
+\m
+\v 3 \w So\w* \w the\w* \w LORD\w* \w relented\w* \w from\w* \w this\w* plan. “\w It\w* \w will\w* \w not\w* \w happen\w*,” \w He\w* said.   
+\b  
+\m
+\v 4 \w This\w* \w is\w* \w what\w* \w the\w* \w Lord\w* \w GOD\w* \w showed\w* \w me\w*: \w The\w* \w Lord\w* \w GOD\w* \w was\w* \w calling\w* \w for\w* judgment \w by\w* fire. \w It\w* consumed \w the\w* \w great\w* \w deep\w* \w and\w* devoured \w the\w* \w land\w*.  
+\v 5 \w Then\w* \w I\w* said, “\w Lord\w* \w GOD\w*, \w please\w* \w stop\w*! \w How\w* \w will\w* \w Jacob\w* \w survive\w*, \w since\w* \w he\w* \w is\w* \w so\w* \w small\w*?”   
+\b  
+\m
+\v 6 \w So\w* \w the\w* \w LORD\w* \w relented\w* \w from\w* \w this\w* plan. “\w It\w* \w will\w* \w not\w* \w happen\w* \w either\w*,” said \w the\w* \w Lord\w* \w GOD\w*.   
+\b  
+\m
+\v 7 \w This\w* \w is\w* \w what\w* \w He\w* \w showed\w* \w me\w*: \w Behold\w*, \w the\w* Lord \w was\w* \w standing\w* \w by\w* \w a\w* \w wall\w* true \w to\w* plumb, \w with\w* \w a\w* plumb line \w in\w* \w His\w* \w hand\w*.  
+\v 8 “\w Amos\w*, \w what\w* \w do\w* \w you\w* \w see\w*?” \w asked\w* \w the\w* \w LORD\w*.  
+\b  
+\m “\w A\w* plumb line,” \w I\w* replied.  
+\b  
+\m “\w Behold\w*,” said \w the\w* \w Lord\w*, “\w I\w* \w am\w* setting \w a\w* plumb line \w among\w* \w My\w* \w people\w* \w Israel\w*; \w I\w* \w will\w* \w no\w* \w longer\w* \w spare\w* \w them\w*:   
+\b  
+\q1
+\v 9 \w The\w* \w high\w* \w places\w* \w of\w* \w Isaac\w* \w will\w* \w be\w* \w deserted\w*,  
+\q2 \w and\w* \w the\w* \w sanctuaries\w* \w of\w* \w Israel\w* \w will\w* \w be\w* \w laid\w* \w waste\w*;  
+\q1 \w and\w* \w I\w* \w will\w* \w rise\w* \w up\w* \w against\w* \w the\w* \w house\w* \w of\w* \w Jeroboam\w*  
+\q2 \w with\w* \w My\w* \w sword\w*.”   
+\s1 Amaziah Accuses Amos  
+\b  
+\m
+\v 10 \w Then\w* Amaziah \w the\w* \w priest\w* \w of\w* \w Bethel\w* \w sent\w* \w word\w* \w to\w* \w Jeroboam\w* \w king\w* \w of\w* \w Israel\w*, \w saying\w*, “\w Amos\w* \w has\w* \w conspired\w* \w against\w* \w you\w* \w in\w* \w the\w* \w midst\w* \w of\w* \w the\w* \w house\w* \w of\w* \w Israel\w*. \w The\w* \w land\w* \w cannot\w* \w bear\w* \w all\w* \w his\w* \w words\w*,  
+\v 11 \w for\w* \w this\w* \w is\w* \w what\w* \w Amos\w* \w has\w* said:  
+\b  
+\q1 ‘\w Jeroboam\w* \w will\w* \w die\w* \w by\w* \w the\w* \w sword\w*,  
+\q2 \w and\w* \w Israel\w* \w will\w* \w surely\w* \w go\w* \w into\w* \w exile\w*,  
+\q2 \w away\w* \w from\w* \w their\w* homeland.’”   
+\b  
+\m
+\v 12 \w And\w* Amaziah said \w to\w* \w Amos\w*, “\w Go\w* \w away\w*, \w you\w* \w seer\w*! \w Flee\w* \w to\w* \w the\w* land \w of\w* \w Judah\w*; earn \w your\w* \w bread\w* \w there\w* \w and\w* \w do\w* \w your\w* \w prophesying\w* \w there\w*.  
+\v 13 \w But\w* \w never\w* \w prophesy\w* \w at\w* \w Bethel\w* \w again\w*, \w because\w* \w it\w* \w is\w* \w the\w* \w sanctuary\w* \w of\w* \w the\w* \w king\w* \w and\w* \w the\w* \w temple\w* \w of\w* \w the\w* \w kingdom\w*.”   
+\b  
+\m
+\v 14 “\w I\w* \w was\w* \w not\w* \f + \fr 7:14 \ft Or I am not\f* \w a\w* \w prophet\w*,” \w Amos\w* \w replied\w*, “\w nor\w* \w was\w* \w I\w* \w the\w* \w son\w* \f + \fr 7:14 \ft Or nor am I the son\f* \w of\w* \w a\w* \w prophet\w*; \w rather\w*, \w I\w* \w was\w* \w a\w* herdsman \w and\w* \w a\w* tender \w of\w* sycamore-fig \w trees\w*.  
+\v 15 \w But\w* \w the\w* \w LORD\w* \w took\w* \w me\w* \w from\w* \w following\w* \w the\w* \w flock\w* \w and\w* said \w to\w* \w me\w*, ‘\w Go\w*, \w prophesy\w* \w to\w* \w My\w* \w people\w* \w Israel\w*.’   
+\b  
+\m
+\v 16 \w Now\w*, \w therefore\w*, \w hear\w* \w the\w* \w word\w* \w of\w* \w the\w* \w LORD\w*. \w You\w* \w say\w*:  
+\b  
+\q1 ‘\w Do\w* \w not\w* \w prophesy\w* \w against\w* \w Israel\w*;  
+\q2 \w do\w* \w not\w* \w preach\w* \w against\w* \w the\w* \w house\w* \w of\w* \w Isaac\w*.’   
+\b  
+\m
+\v 17 \w Therefore\w* \w this\w* \w is\w* \w what\w* \w the\w* \w LORD\w* \w says\w*:  
+\b  
+\q1 ‘\w Your\w* wife \w will\w* \w become\w* \w a\w* \w prostitute\w* \w in\w* \w the\w* \w city\w*,  
+\q2 \w and\w* \w your\w* \w sons\w* \w and\w* \w daughters\w* \w will\w* \w fall\w* \w by\w* \w the\w* \w sword\w*.  
+\q1 \w Your\w* land \w will\w* \w be\w* \w divided\w* \w by\w* \w a\w* \w measuring\w* \w line\w*,  
+\q2 \w and\w* \w you\w* \w yourself\w* \w will\w* \w die\w* \w on\w* pagan \f + \fr 7:17 \ft Hebrew unclean\f* soil.  
+\q1 \w And\w* \w Israel\w* \w will\w* \w surely\w* \w go\w* \w into\w* \w exile\w*,  
+\q2 \w away\w* \w from\w* \w their\w* homeland.’”   
+\c 8  
+\s1 The Basket of Summer Fruit  
+\m
+\v 1 \w This\w* \w is\w* \w what\w* \w the\w* \w Lord\w* \w GOD\w* \w showed\w* \w me\w*: \w I\w* \w saw\w* \w a\w* \w basket\w* \w of\w* \w summer\w* \w fruit\w*.\f + \fr 8:1 \ft Or ripe fruit; also in verse 2\f*   
+\b  
+\m
+\v 2 “\w Amos\w*, \w what\w* \w do\w* \w you\w* \w see\w*?” \w He\w* \w asked\w*.  
+\b  
+\m “\w A\w* \w basket\w* \w of\w* \w summer\w* \w fruit\w*,” \w I\w* replied.  
+\b  
+\m \w So\w* \w the\w* \w LORD\w* said \w to\w* \w me\w*, “\w The\w* \w end\w* \w has\w* \w come\w* \w for\w* \w My\w* \w people\w* \w Israel\w*; \w I\w* \w will\w* \w no\w* \w longer\w* \w spare\w* \w them\w*.”   
+\b  
+\m
+\v 3 “\w In\w* \w that\w* \w day\w*,” \w declares\w* \w the\w* \w Lord\w* \w GOD\w*, “\w the\w* \w songs\w* \f + \fr 8:3 \ft Or the singing women\f* \w of\w* \w the\w* \w temple\w* \f + \fr 8:3 \ft Or palace\f* \w will\w* \w turn\w* \w to\w* \w wailing\w*. \w Many\w* \w will\w* \w be\w* \w the\w* \w corpses\w*, strewn \w in\w* \w silence\w* \w everywhere\w*!”   
+\b  
+\q1
+\v 4 \w Hear\w* \w this\w*, \w you\w* who \w trample\w* \w the\w* needy,  
+\q2 who \w do\w* \w away\w* \w with\w* \w the\w* \w poor\w* \w of\w* \w the\w* land,   
+\q1
+\v 5 asking, “\w When\w* \w will\w* \w the\w* \w New\w* \w Moon\w* \w be\w* \w over\w*,  
+\q2 \w that\w* \w we\w* \w may\w* \w sell\w* \w grain\w*?  
+\q1 \w When\w* \w will\w* \w the\w* \w Sabbath\w* end,  
+\q2 \w that\w* \w we\w* \w may\w* market \w wheat\w*?  
+\q1 Let \w us\w* reduce \w the\w* ephah \w and\w* \w increase\w* \w the\w* \w shekel\w*;\f + \fr 8:5 \ft Or Let us reduce the measure and increase the price\f*  
+\q2 let \w us\w* \w cheat\w* \w with\w* \w dishonest\w* \w scales\w*.   
+\q1
+\v 6 Let us \w buy\w* \w the\w* \w poor\w* \w with\w* \w silver\w*  
+\q2 \w and\w* \w the\w* \w needy\w* \w for\w* \w a\w* pair \w of\w* \w sandals\w*,  
+\q2 selling even \w the\w* chaff \w with\w* \w the\w* \w wheat\w*!”   
+\m
+\v 7 \w The\w* \w LORD\w* \w has\w* \w sworn\w* \w by\w* \w the\w* \w Pride\w* \w of\w* \w Jacob\w*:  
+\b  
+\q1 “\w I\w* \w will\w* \w never\w* \w forget\w* \w any\w* \w of\w* \w their\w* \w deeds\w*.   
+\b  
+\q1
+\v 8 \w Will\w* \w not\w* \w the\w* land \w quake\w* \w for\w* \w this\w*,  
+\q2 \w and\w* \w all\w* \w its\w* dwellers \w mourn\w*?  
+\q1 \w All\w* \w of\w* \w it\w* \w will\w* swell \w like\w* \w the\w* \w Nile\w*;  
+\q2 \w it\w* \w will\w* surge \w and\w* \w then\w* subside  
+\q2 \w like\w* \w the\w* \w Nile\w* \w in\w* \w Egypt\w*.   
+\b  
+\q1
+\v 9 \w And\w* \w in\w* \w that\w* \w day\w*,  
+\q2 \w declares\w* \w the\w* \w Lord\w* \w GOD\w*,  
+\q1 \w I\w* \w will\w* \w make\w* \w the\w* \w sun\w* \w go\w* down \w at\w* \w noon\w*,  
+\q2 \w and\w* \w I\w* \w will\w* \w darken\w* \w the\w* \w earth\w* \w in\w* \w the\w* daytime.   
+\q1
+\v 10 \w I\w* \w will\w* \w turn\w* \w your\w* \w feasts\w* \w into\w* mourning  
+\q2 \w and\w* \w all\w* \w your\w* \w songs\w* \w into\w* \w lamentation\w*.  
+\q1 \w I\w* \w will\w* cause \w everyone\w* \w to\w* \w wear\w* \w sackcloth\w*  
+\q2 \w and\w* \w every\w* \w head\w* \w to\w* \w be\w* shaved.  
+\q1 \w I\w* \w will\w* \w make\w* \w it\w* \w like\w* \w a\w* \w time\w* \w of\w* mourning \w for\w* \w an\w* \w only\w* \w son\w*,  
+\q2 \w and\w* \w its\w* outcome \w like\w* \w a\w* \w bitter\w* \w day\w*.   
+\b  
+\q1
+\v 11 \w Behold\w*, \w the\w* \w days\w* \w are\w* \w coming\w*,  
+\q2 \w declares\w* \w the\w* \w Lord\w* \w GOD\w*,  
+\q2 \w when\w* \w I\w* \w will\w* \w send\w* \w a\w* \w famine\w* \w on\w* \w the\w* land—  
+\q1 \w not\w* \w a\w* \w famine\w* \w of\w* \w bread\w* \w or\w* \w a\w* \w thirst\w* \w for\w* \w water\w*,  
+\q2 \w but\w* \w a\w* \w famine\w* \w of\w* \w hearing\w* \w the\w* \w words\w* \w of\w* \w the\w* \w LORD\w*.   
+\q1
+\v 12 \w People\w* \w will\w* \w stagger\w* \w from\w* \w sea\w* \w to\w* \w sea\w*  
+\q2 \w and\w* \w roam\w* \w from\w* \w north\w* \w to\w* \w east\w*,  
+\q1 \w seeking\w* \w the\w* \w word\w* \w of\w* \w the\w* \w LORD\w*,  
+\q2 \w but\w* \w they\w* \w will\w* \w not\w* \w find\w* \w it\w*.   
+\q1
+\v 13 \w In\w* \w that\w* \w day\w* \w the\w* lovely \w young\w* \w women\w*—  
+\q2 \w the\w* \w young\w* men \w as\w* \w well\w*—  
+\q2 \w will\w* \w faint\w* \w from\w* \w thirst\w*.   
+\q1
+\v 14 Those \w who\w* \w swear\w* \w by\w* \w the\w* guilt \w of\w* \w Samaria\w*  
+\q2 \w and\w* say, ‘\w As\w* \w surely\w* \w as\w* \w your\w* \w god\w* \w lives\w*, \w O\w* \w Dan\w*,’  
+\q1 \w or\w*, ‘\w As\w* \w surely\w* \w as\w* \w the\w* \w way\w* \f + \fr 8:14 \ft Or the god\f* \w of\w* Beersheba \w lives\w*’—  
+\q2 \w they\w* \w will\w* \w fall\w*, \w never\w* \w to\w* \w rise\w* \w again\w*.”   
+\c 9  
+\s1 The Destruction of Israel  
+\m
+\v 1 \w I\w* \w saw\w* \w the\w* Lord \w standing\w* \w beside\w* \w the\w* \w altar\w*, \w and\w* \w He\w* said:  
+\b  
+\q1 “\w Strike\w* \w the\w* \w tops\w* \w of\w* \w the\w* \w pillars\w*  
+\q2 \w so\w* \w that\w* \w the\w* \w thresholds\w* \w shake\w*.  
+\q1 Topple \w them\w* \w on\w* \w the\w* \w heads\w* \w of\w* \w all\w* \w the\w* \w people\w*,  
+\q2 \w and\w* \w I\w* \w will\w* \w kill\w* \w the\w* rest \w with\w* \w the\w* \w sword\w*.  
+\q1 \w None\w* \w of\w* \w those\w* \w who\w* \w flee\w* \w will\w* \w get\w* \w away\w*;  
+\q2 \w none\w* \w of\w* \w the\w* \w fugitives\w* \w will\w* \w escape\w*.   
+\q1
+\v 2 Though \w they\w* \w dig\w* \w down\w* \w to\w* \w Sheol\w*,  
+\q2 \w from\w* \w there\w* \w My\w* \w hand\w* \w will\w* \w take\w* \w them\w*;  
+\q1 \w and\w* though \w they\w* \w climb\w* \w up\w* \w to\w* \w heaven\w*,  
+\q2 \w from\w* \w there\w* \w I\w* \w will\w* \w pull\w* \w them\w* \w down\w*.   
+\q1
+\v 3 Though \w they\w* \w hide\w* \w themselves\w* atop \w Carmel\w*,  
+\q2 \w there\w* \w I\w* \w will\w* track \w them\w* \w and\w* \w seize\w* \w them\w*;  
+\q1 \w and\w* though \w they\w* \w hide\w* \w from\w* \w Me\w* \w at\w* \w the\w* \w bottom\w* \w of\w* \w the\w* \w sea\w*,  
+\q2 \w there\w* \w I\w* \w will\w* \w command\w* \w the\w* \w serpent\w* \f + \fr 9:3 \ft Hebrew nachash; translated in most cases as snake\f* \w to\w* \w bite\w* \w them\w*.   
+\q1
+\v 4 Though \w they\w* \w are\w* driven \w by\w* \w their\w* enemies \w into\w* \w captivity\w*,  
+\q2 \w there\w* \w I\w* \w will\w* \w command\w* \w the\w* \w sword\w* \w to\w* \w slay\w* \w them\w*.  
+\q1 \w I\w* \w will\w* \w fix\w* \w My\w* \w eyes\w* \w upon\w* \w them\w*  
+\q2 \w for\w* \w harm\w* \w and\w* \w not\w* \w for\w* \w good\w*.”   
+\b  
+\q1
+\v 5 \w The\w* \w Lord\w* \w GOD\w* \w of\w* \w Hosts\w*,  
+\q2 \w He\w* \w who\w* \w touches\w* \w the\w* \w earth\w* \w and\w* \w it\w* \w melts\w*,  
+\q2 \w and\w* \w all\w* \w its\w* dwellers mourn—  
+\q1 \w all\w* \w the\w* land \w rises\w* \w like\w* \w the\w* \w Nile\w*,  
+\q2 \w then\w* sinks \w like\w* \w the\w* \w river\w* \w of\w* \w Egypt\w*—   
+\q1
+\v 6 \w He\w* \w builds\w* \w His\w* \w upper\w* rooms \w in\w* \w the\w* \w heavens\w*  
+\q2 \w and\w* founds \w His\w* vault \w upon\w* \w the\w* \w earth\w*.  
+\q1 \w He\w* \w summons\w* \w the\w* \w waters\w* \w of\w* \w the\w* \w sea\w*  
+\q2 \w and\w* \w pours\w* \w them\w* \w over\w* \w the\w* \w face\w* \w of\w* \w the\w* \w earth\w*.  
+\q2 \w The\w* \w LORD\w* \w is\w* \w His\w* \w name\w*.   
+\b  
+\q1
+\v 7 “\w Are\w* \w you\w* \w not\w* \w like\w* \w the\w* Cushites \f + \fr 9:7 \ft That is, people from the upper Nile region\f* \w to\w* \w Me\w*,  
+\q2 \w O\w* \w children\w* \w of\w* \w Israel\w*?”  
+\qr \w declares\w* \w the\w* \w LORD\w*.  
+\q1 “\w Did\w* \w I\w* \w not\w* \w bring\w* \w Israel\w*  
+\q2 \w up\w* \w from\w* \w the\w* land \w of\w* \w Egypt\w*,  
+\q1 \w the\w* \w Philistines\w* \w from\w* \w Caphtor\w*,\f + \fr 9:7 \ft That is, Crete\f*  
+\q2 \w and\w* \w the\w* Arameans \w from\w* \w Kir\w*?   
+\q1
+\v 8 \w Surely\w* \w the\w* \w eyes\w* \w of\w* \w the\w* \w Lord\w* \w GOD\w*  
+\q2 \w are\w* \w on\w* \w the\w* \w sinful\w* \w kingdom\w*,  
+\q1 \w and\w* \w I\w* \w will\w* \w destroy\w* \w it\w* \w from\w* \w the\w* \w face\w* \w of\w* \w the\w* earth.  
+\q2 \w Yet\w* \w I\w* \w will\w* \w not\w* \w utterly\w* \w destroy\w* \w the\w* \w house\w* \w of\w* \w Jacob\w*,”  
+\qr \w declares\w* \w the\w* \w LORD\w*.   
+\q1
+\v 9 “\w For\w* \w surely\w* \w I\w* \w will\w* \w give\w* \w the\w* \w command\w*,  
+\q2 \w and\w* \w I\w* \w will\w* \w shake\w* \w the\w* \w house\w* \w of\w* \w Israel\w*  
+\q1 \w among\w* \w all\w* \w the\w* \w nations\w*  
+\q2 \w as\w* \w grain\w* \w is\w* \w sifted\w* \w in\w* \w a\w* \w sieve\w*;  
+\q2 \w but\w* \w not\w* \w a\w* pebble \w will\w* reach \w the\w* ground.   
+\q1
+\v 10 \w All\w* \w the\w* \w sinners\w* \w among\w* \w My\w* \w people\w*  
+\q2 \w will\w* \w die\w* \w by\w* \w the\w* \w sword\w*—  
+\q1 \w all\w* \w those\w* \w who\w* say,  
+\q2 ‘\w Disaster\w* \w will\w* \w never\w* \w draw\w* \w near\w* \w or\w* \w confront\w* \w us\w*.’”   
+\s1 A Promise of Restoration  
+\r (Acts 15:5–21)  
+\b  
+\q1
+\v 11 “\w In\w* \w that\w* \w day\w* \w I\w* \w will\w* \w restore\w*  
+\q2 \w the\w* \w fallen\w* tent \w of\w* \w David\w*.  
+\q1 \w I\w* \w will\w* \w repair\w* \w its\w* \w gaps\w*, \w restore\w* \w its\w* \w ruins\w*,  
+\q2 \w and\w* \w rebuild\w* \w it\w* \w as\w* \w in\w* \w the\w* \w days\w* \w of\w* \w old\w*,   
+\q1
+\v 12 \w that\w* \w they\w* \w may\w* \w possess\w* \w the\w* \w remnant\w* \w of\w* Edom  
+\q2 \w and\w* \w all\w* \w the\w* \w nations\w* \w that\w* \w bear\w* \w My\w* \w name\w*,”\f + \fr 9:12 \ft Hebrew; LXX that the remnant of men, and all the nations that bear My name, may earnestly seek Me; cited in Acts 15:16–18\f*  
+\qr \w declares\w* \w the\w* \w LORD\w*, \w who\w* \w will\w* \w do\w* \w this\w*.   
+\q1
+\v 13 “\w Behold\w*, \w the\w* \w days\w* \w are\w* \w coming\w*,”  
+\q2 \w declares\w* \w the\w* \w LORD\w*,  
+\q1 “\w when\w* \w the\w* \w plowman\w* \w will\w* \w overtake\w* \w the\w* \w reaper\w*  
+\q2 \w and\w* \w the\w* \w treader\w* \w of\w* \w grapes\w*, \w the\w* sower \w of\w* \w seed\w*.  
+\q1 \w The\w* \w mountains\w* \w will\w* \w drip\w* \w with\w* \w sweet\w* \w wine\w*,  
+\q2 \w with\w* \w which\w* \w all\w* \w the\w* \w hills\w* \w will\w* flow.   
+\q1
+\v 14 \w I\w* \w will\w* \w restore\w* \w My\w* \w people\w* \w Israel\w* \w from\w* \w captivity\w*;\f + \fr 9:14 \ft Or restore the fortunes of My people Israel\f*  
+\q2 \w they\w* \w will\w* \w rebuild\w* \w and\w* \w inhabit\w* \w the\w* \w ruined\w* \w cities\w*.  
+\q1 \w They\w* \w will\w* \w plant\w* \w vineyards\w* \w and\w* \w drink\w* \w their\w* \w wine\w*;  
+\q2 \w they\w* \w will\w* \w make\w* \w gardens\w* \w and\w* eat \w their\w* \w fruit\w*.   
+\q1
+\v 15 \w I\w* \w will\w* firmly \w plant\w* \w them\w* \w in\w* \w their\w* own land,  
+\q2 \w never\w* \w again\w* \w to\w* \w be\w* \w uprooted\w*  
+\q2 \w from\w* \w the\w* land \w that\w* \w I\w* \w have\w* \w given\w* \w them\w*,”  
+\qr says \w the\w* \w LORD\w* \w your\w* \w God\w*.   

@@ -1,0 +1,134 @@
+\id COL 51-COL-web.sfm World English Bible (WEB) 
+\ide UTF-8
+\h Colossians 
+\toc1 Paul’s Letter to the Colossians 
+\toc2 Colossians 
+\toc3 Col 
+\mt1 Paul’s Letter to the Colossians  
+\c 1  
+\p
+\v 1 \w Paul\w*, \w an\w* apostle \w of\w* \w Christ\w*\f + \fr 1:1 \ft “Christ” means “Anointed One”.\f* \w Jesus\w* \w through\w* \w the\w* \w will\w* \w of\w* \w God\w*, \w and\w* \w Timothy\w* \w our\w* brother,  
+\v 2 \w to\w* \w the\w* saints \w and\w* \w faithful\w* brothers\f + \fr 1:2 \ft The word for “brothers” here and where context allows may also be correctly translated “brothers and sisters” or “siblings.”\f* \w in\w* \w Christ\w* \w at\w* \w Colossae\w*: \w Grace\w* \w to\w* \w you\w* \w and\w* \w peace\w* \w from\w* \w God\w* \w our\w* \w Father\w* \w and\w* \w the\w* \w Lord\w* \w Jesus\w* \w Christ\w*.   
+\p
+\v 3 \w We\w* \w give\w* \w thanks\w* \w to\w* \w God\w* \w the\w* \w Father\w* \w of\w* \w our\w* \w Lord\w* \w Jesus\w* \w Christ\w*, \w praying\w* \w always\w* \w for\w* \w you\w*,  
+\v 4 \w having\w* heard \w of\w* \w your\w* \w faith\w* \w in\w* \w Christ\w* \w Jesus\w* \w and\w* \w of\w* \w the\w* love \w which\w* \w you\w* \w have\w* \w toward\w* \w all\w* \w the\w* saints,  
+\v 5 \w because\w* \w of\w* \w the\w* \w hope\w* \w which\w* \w is\w* laid \w up\w* \w for\w* \w you\w* \w in\w* \w the\w* \w heavens\w*, \w of\w* \w which\w* \w you\w* \w heard\w* \w before\w* \w in\w* \w the\w* \w word\w* \w of\w* \w the\w* truth \w of\w* \w the\w* \w Good\w* \w News\w*  
+\v 6 \w which\w* \w has\w* \w come\w* \w to\w* \w you\w*, \w even\w* \w as\w* \w it\w* \w is\w* \w in\w* \w all\w* \w the\w* \w world\w* \w and\w* \w is\w* \w bearing\w* \w fruit\w* \w and\w* \w growing\w*, \w as\w* \w it\w* \w does\w* \w in\w* \w you\w* \w also\w*, since \w the\w* \w day\w* \w you\w* heard \w and\w* \w knew\w* \w the\w* \w grace\w* \w of\w* \w God\w* \w in\w* truth,  
+\v 7 \w even\w* \w as\w* \w you\w* \w learned\w* \w from\w* \w Epaphras\w* \w our\w* beloved \w fellow\w* \w servant\w*, \w who\w* \w is\w* \w a\w* \w faithful\w* \w servant\w* \w of\w* \w Christ\w* \w on\w* \w your\w*\f + \fr 1:7 \ft NU reads \fqa our\f* \w behalf\w*,  
+\v 8 \w who\w* \w also\w* \w declared\w* \w to\w* \w us\w* \w your\w* love \w in\w* \w the\w* \w Spirit\w*.   
+\p
+\v 9 \w For\w* \w this\w* \w cause\w*, \w we\w* \w also\w*, \w since\w* \w the\w* \w day\w* \w we\w* heard \w this\w*, don’\w t\w* \w cease\w* \w praying\w* \w and\w* \w making\w* requests \w for\w* \w you\w*, \w that\w* \w you\w* \w may\w* \w be\w* \w filled\w* \w with\w* \w the\w* \w knowledge\w* \w of\w* \w his\w* \w will\w* \w in\w* \w all\w* \w spiritual\w* \w wisdom\w* \w and\w* \w understanding\w*,  
+\v 10 \w that\w* \w you\w* \w may\w* \w walk\w* worthily \w of\w* \w the\w* \w Lord\w*, \w to\w* please \w him\w* \w in\w* \w all\w* \w respects\w*, \w bearing\w* \w fruit\w* \w in\w* \w every\w* \w good\w* \w work\w* \w and\w* increasing \w in\w* \w the\w* \w knowledge\w* \w of\w* \w God\w*,  
+\v 11 \w strengthened\w* \w with\w* \w all\w* \w power\w*, \w according\w* \w to\w* \w the\w* \w might\w* \w of\w* \w his\w* \w glory\w*, \w for\w* \w all\w* \w endurance\w* \w and\w* \w perseverance\w* \w with\w* \w joy\w*,  
+\v 12 \w giving\w* \w thanks\w* \w to\w* \w the\w* \w Father\w*, \w who\w* \w made\w* \w us\w* fit \w to\w* \w be\w* \w partakers\w* \w of\w* \w the\w* \w inheritance\w* \w of\w* \w the\w* saints \w in\w* \w light\w*,  
+\v 13 \w who\w* \w delivered\w* \w us\w* \w out\w* \w of\w* \w the\w* \w power\w* \w of\w* \w darkness\w*, \w and\w* \w translated\w* \w us\w* \w into\w* \w the\w* Kingdom \w of\w* \w the\w* \w Son\w* \w of\w* \w his\w* love,  
+\v 14 \w in\w* \w whom\w* \w we\w* \w have\w* \w our\w* redemption,\f + \fr 1:14 \ft TR adds “through his blood,” \f* \w the\w* forgiveness \w of\w* \w our\w* sins.   
+\p
+\v 15 \w He\w* \w is\w* \w the\w* \w image\w* \w of\w* \w the\w* invisible \w God\w*, \w the\w* \w firstborn\w* \w of\w* \w all\w* \w creation\w*.  
+\v 16 \w For\w* \w by\w* \w him\w* \w all\w* \w things\w* \w were\w* \w created\w* \w in\w* \w the\w* \w heavens\w* \w and\w* \w on\w* \w the\w* \w earth\w*, \w visible\w* \w things\w* \w and\w* invisible \w things\w*, \w whether\w* \w thrones\w* \w or\w* \w dominions\w* \w or\w* principalities \w or\w* \w powers\w*. \w All\w* \w things\w* \w have\w* \w been\w* \w created\w* \w through\w* \w him\w* \w and\w* \w for\w* \w him\w*.  
+\v 17 \w He\w* \w is\w* \w before\w* \w all\w* \w things\w*, \w and\w* \w in\w* \w him\w* \w all\w* \w things\w* \w are\w* held \w together\w*.  
+\v 18 \w He\w* \w is\w* \w the\w* \w head\w* \w of\w* \w the\w* \w body\w*, \w the\w* \w assembly\w*, \w who\w* \w is\w* \w the\w* beginning, \w the\w* \w firstborn\w* \w from\w* \w the\w* \w dead\w*, \w that\w* \w in\w* \w all\w* \w things\w* \w he\w* \w might\w* \w have\w* \w the\w* \w preeminence\w*.  
+\v 19 \w For\w* \w all\w* \w the\w* \w fullness\w* \w was\w* \w pleased\w* \w to\w* \w dwell\w* \w in\w* \w him\w*,  
+\v 20 \w and\w* \w through\w* \w him\w* \w to\w* reconcile \w all\w* \w things\w* \w to\w* \w himself\w* \w by\w* \w him\w*, \w whether\w* \w things\w* \w on\w* \w the\w* \w earth\w* \w or\w* \w things\w* \w in\w* \w the\w* \w heavens\w*, \w having\w* \w made\w* \w peace\w* \w through\w* \w the\w* blood \w of\w* \w his\w* \w cross\w*.   
+\p
+\v 21 \w You\w*, \w being\w* \w in\w* \w past\w* \w times\w* alienated \w and\w* \w enemies\w* \w in\w* \w your\w* \w mind\w* \w in\w* \w your\w* \w evil\w* \w deeds\w*,  
+\v 22 \w yet\w* \w now\w* \w he\w* \w has\w* reconciled \w in\w* \w the\w* \w body\w* \w of\w* \w his\w* \w flesh\w* \w through\w* \w death\w*, \w to\w* \w present\w* \w you\w* holy \w and\w* \w without\w* defect \w and\w* blameless \w before\w* \w him\w*,  
+\v 23 \w if\w* \w it\w* \w is\w* \w so\w* \w that\w* \w you\w* \w continue\w* \w in\w* \w the\w* \w faith\w*, \w grounded\w* \w and\w* \w steadfast\w*, \w and\w* \w not\w* \w moved\w* \w away\w* \w from\w* \w the\w* \w hope\w* \w of\w* \w the\w* \w Good\w* \w News\w* \w which\w* \w you\w* heard, \w which\w* \w was\w* \w proclaimed\w* \w in\w* \w all\w* \w creation\w* \w under\w* \w heaven\w*, \w of\w* \w which\w* \w I\w*, \w Paul\w*, \w was\w* \w made\w* \w a\w* \w servant\w*.   
+\p
+\v 24 \w Now\w* \w I\w* \w rejoice\w* \w in\w* \w my\w* \w sufferings\w* \w for\w* \w your\w* \w sake\w*, \w and\w* \w fill\w* \w up\w* \w on\w* \w my\w* \w part\w* \w that\w* \w which\w* \w is\w* \w lacking\w* \w of\w* \w the\w* \w afflictions\w* \w of\w* \w Christ\w* \w in\w* \w my\w* \w flesh\w* \w for\w* \w his\w* \w body\w*’s \w sake\w*, \w which\w* \w is\w* \w the\w* \w assembly\w*,  
+\v 25 \w of\w* \w which\w* \w I\w* \w was\w* \w made\w* \w a\w* \w servant\w* \w according\w* \w to\w* \w the\w* \w stewardship\w* \w of\w* \w God\w* \w which\w* \w was\w* \w given\w* \w me\w* \w toward\w* \w you\w* \w to\w* \w fulfill\w* \w the\w* \w word\w* \w of\w* \w God\w*,  
+\v 26 \w the\w* \w mystery\w* \w which\w* \w has\w* \w been\w* hidden \w for\w* \w ages\w* \w and\w* \w generations\w*. \w But\w* \w now\w* \w it\w* \w has\w* \w been\w* \w revealed\w* \w to\w* \w his\w* saints,  
+\v 27 \w to\w* \w whom\w* \w God\w* \w was\w* pleased \w to\w* \w make\w* \w known\w* \w what\w* \w are\w* \w the\w* \w riches\w* \w of\w* \w the\w* \w glory\w* \w of\w* \w this\w* \w mystery\w* \w among\w* \w the\w* \w Gentiles\w*, \w which\w* \w is\w* \w Christ\w* \w in\w* \w you\w*, \w the\w* \w hope\w* \w of\w* \w glory\w*.  
+\v 28 \w We\w* \w proclaim\w* \w him\w*, \w admonishing\w* \w every\w* \w man\w* \w and\w* \w teaching\w* \w every\w* \w man\w* \w in\w* \w all\w* \w wisdom\w*, \w that\w* \w we\w* \w may\w* \w present\w* \w every\w* \w man\w* \w perfect\w* \w in\w* \w Christ\w* \w Jesus\w*;  
+\v 29 \w for\w* \w which\w* \w I\w* \w also\w* \w labor\w*, striving \w according\w* \w to\w* \w his\w* \w working\w*, \w which\w* \w works\w* \w in\w* \w me\w* \w mightily\w*.   
+\c 2  
+\p
+\v 1 \w For\w* \w I\w* \w desire\w* \w to\w* \w have\w* \w you\w* \w know\w* \w how\w* \w greatly\w* \w I\w* struggle \w for\w* \w you\w* \w and\w* \w for\w* \w those\w* \w at\w* \w Laodicea\w*, \w and\w* \w for\w* \w as\w* \w many\w* \w as\w* \w have\w* \w not\w* \w seen\w* \w my\w* \w face\w* \w in\w* \w the\w* \w flesh\w*;  
+\v 2 \w that\w* \w their\w* \w hearts\w* \w may\w* \w be\w* \w comforted\w*, \w they\w* \w being\w* \w knit\w* \w together\w* \w in\w* love, \w and\w* gaining \w all\w* \w riches\w* \w of\w* \w the\w* \w full\w* \w assurance\w* \w of\w* \w understanding\w*, \w that\w* \w they\w* \w may\w* \w know\w* \w the\w* \w mystery\w* \w of\w* \w God\w*, \w both\w* \w of\w* \w the\w* Father \w and\w* \w of\w* \w Christ\w*,  
+\v 3 \w in\w* \w whom\w* \w all\w* \w the\w* \w treasures\w* \w of\w* \w wisdom\w* \w and\w* \w knowledge\w* \w are\w* hidden.  
+\v 4 \w Now\w* \w I\w* \w say\w* \w this\w* \w that\w* \w no\w* \w one\w* \w may\w* \w delude\w* \w you\w* \w with\w* persuasiveness \w of\w* speech.  
+\v 5 \w For\w* \w though\w* \w I\w* \w am\w* absent \w in\w* \w the\w* \w flesh\w*, \w yet\w* \w I\w* \w am\w* \w with\w* \w you\w* \w in\w* \w the\w* \w spirit\w*, \w rejoicing\w* \w and\w* seeing \w your\w* \w order\w*, \w and\w* \w the\w* steadfastness \w of\w* \w your\w* \w faith\w* \w in\w* \w Christ\w*.   
+\p
+\v 6 \w As\w* \w therefore\w* \w you\w* \w received\w* \w Christ\w* \w Jesus\w* \w the\w* \w Lord\w*, \w walk\w* \w in\w* \w him\w*,  
+\v 7 \w rooted\w* \w and\w* \w built\w* \w up\w* \w in\w* \w him\w* \w and\w* established \w in\w* \w the\w* \w faith\w*, \w even\w* \w as\w* \w you\w* \w were\w* \w taught\w*, \w abounding\w* \w in\w* \w it\w* \w in\w* \w thanksgiving\w*.   
+\p
+\v 8 \w Be\w* careful \w that\w* \w you\w* don’\w t\w* \w let\w* \w anyone\w* rob \w you\w* \w through\w* \w his\w* \w philosophy\w* \w and\w* \w vain\w* deceit, \w after\w* \w the\w* \w tradition\w* \w of\w* \w men\w*, \w after\w* \w the\w* \w elemental\w* \w spirits\w* \w of\w* \w the\w* \w world\w*, \w and\w* \w not\w* \w after\w* \w Christ\w*.  
+\v 9 \w For\w* \w in\w* \w him\w* \w all\w* \w the\w* \w fullness\w* \w of\w* \w the\w* \w Deity\w* \w dwells\w* \w bodily\w*,  
+\v 10 \w and\w* \w in\w* \w him\w* \w you\w* \w are\w* \w made\w* \w full\w*, \w who\w* \w is\w* \w the\w* \w head\w* \w of\w* \w all\w* principality \w and\w* \w power\w*.  
+\v 11 \w In\w* \w him\w* \w you\w* \w were\w* \w also\w* \w circumcised\w* \w with\w* \w a\w* \w circumcision\w* \w not\w* made \w with\w* hands, \w in\w* \w the\w* \w putting\w* off \w of\w* \w the\w* \w body\w* \w of\w* \w the\w* sins \w of\w* \w the\w* \w flesh\w*, \w in\w* \w the\w* \w circumcision\w* \w of\w* \w Christ\w*,  
+\v 12 \w having\w* \w been\w* \w buried\w* \w with\w* \w him\w* \w in\w* baptism, \w in\w* \w which\w* \w you\w* \w were\w* \w also\w* \w raised\w* \w with\w* \w him\w* \w through\w* \w faith\w* \w in\w* \w the\w* \w working\w* \w of\w* \w God\w*, \w who\w* \w raised\w* \w him\w* \w from\w* \w the\w* \w dead\w*.  
+\v 13 \w You\w* \w were\w* \w dead\w* \w through\w* \w your\w* \w trespasses\w* \w and\w* \w the\w* uncircumcision \w of\w* \w your\w* \w flesh\w*. \w He\w* \w made\w* \w you\w* \w alive\w* \w together\w* \w with\w* \w him\w*, \w having\w* \w forgiven\w* \w us\w* \w all\w* \w our\w* \w trespasses\w*,  
+\v 14 wiping \w out\w* \w the\w* \w handwriting\w* \w in\w* \w ordinances\w* \w which\w* \w was\w* \w against\w* \w us\w*. \w He\w* \w has\w* taken \w it\w* \w out\w* \w of\w* \w the\w* \w way\w*, \w nailing\w* \w it\w* \w to\w* \w the\w* \w cross\w*.  
+\v 15 \w Having\w* stripped \w the\w* principalities \w and\w* \w the\w* \w powers\w*, \w he\w* \w made\w* \w a\w* show \w of\w* \w them\w* \w openly\w*, triumphing \w over\w* \w them\w* \w in\w* \w it\w*.   
+\p
+\v 16 \w Let\w* \w no\w* \w one\w* \w therefore\w* \w judge\w* \w you\w* \w in\w* \w eating\w* \w or\w* \w drinking\w*, \w or\w* \w with\w* \w respect\w* \w to\w* \w a\w* \w feast\w* \w day\w* \w or\w* \w a\w* \w new\w* \w moon\w* \w or\w* \w a\w* \w Sabbath\w* \w day\w*,  
+\v 17 \w which\w* \w are\w* \w a\w* \w shadow\w* \w of\w* \w the\w* \w things\w* \w to\w* \w come\w*; \w but\w* \w the\w* \w body\w* \w is\w* \w Christ\w*’s.  
+\v 18 \w Let\w* \w no\w* \w one\w* rob \w you\w* \w of\w* \w your\w* \w prize\w* \w by\w* \w self-abasement\w* \w and\w* worshiping \w of\w* \w the\w* angels, dwelling \w in\w* \w the\w* \w things\w* \w which\w* \w he\w* \w has\w* \w not\w* \w seen\w*, \w vainly\w* \w puffed\w* \w up\w* \w by\w* \w his\w* \w fleshly\w* \w mind\w*,  
+\v 19 \w and\w* \w not\w* \w holding\w* firmly \w to\w* \w the\w* \w Head\w*, \w from\w* \w whom\w* \w all\w* \w the\w* \w body\w*, \w being\w* \w supplied\w* \w and\w* \w knit\w* \w together\w* \w through\w* \w the\w* joints \w and\w* \w ligaments\w*, grows \w with\w* \w God\w*’s growth.   
+\p
+\v 20 \w If\w* \w you\w* \w died\w* \w with\w* \w Christ\w* \w from\w* \w the\w* \w elemental\w* \w spirits\w* \w of\w* \w the\w* \w world\w*, \w why\w*, \w as\w* \w though\w* \w living\w* \w in\w* \w the\w* \w world\w*, \w do\w* \w you\w* subject \w yourselves\w* \w to\w* \w ordinances\w*,  
+\v 21 “Don’t \w handle\w*, \w nor\w* \w taste\w*, \w nor\w* \w touch\w*”  
+\v 22 (\w all\w* \w of\w* \w which\w* \w perish\w* \w with\w* \w use\w*), \w according\w* \w to\w* \w the\w* \w precepts\w* \w and\w* \w doctrines\w* \w of\w* \w men\w*?  
+\v 23 \w These\w* \w things\w* \w indeed\w* \w appear\w* \w like\w* \w wisdom\w* \w in\w* self-imposed \w worship\w*, \w humility\w*, \w and\w* severity \w to\w* \w the\w* \w body\w*, \w but\w* aren’\w t\w* \w of\w* \w any\w* \w value\w* \w against\w* \w the\w* \w indulgence\w* \w of\w* \w the\w* \w flesh\w*.   
+\c 3  
+\p
+\v 1 \w If\w* \w then\w* \w you\w* \w were\w* \w raised\w* \w together\w* \w with\w* \w Christ\w*, \w seek\w* \w the\w* \w things\w* \w that\w* \w are\w* above, \w where\w* \w Christ\w* \w is\w*, \w seated\w* \w on\w* \w the\w* \w right\w* \w hand\w* \w of\w* \w God\w*.  
+\v 2 \w Set\w* \w your\w* \w mind\w* \w on\w* \w the\w* \w things\w* \w that\w* \w are\w* \w above\w*, \w not\w* \w on\w* \w the\w* \w things\w* \w that\w* \w are\w* \w on\w* \w the\w* \w earth\w*.  
+\v 3 \w For\w* \w you\w* \w died\w*, \w and\w* \w your\w* \w life\w* \w is\w* \w hidden\w* \w with\w* \w Christ\w* \w in\w* \w God\w*.  
+\v 4 \w When\w* \w Christ\w*, \w our\w* \w life\w*, \w is\w* \w revealed\w*, \w then\w* \w you\w* \w will\w* \w also\w* \w be\w* \w revealed\w* \w with\w* \w him\w* \w in\w* \w glory\w*.   
+\p
+\v 5 \w Put\w* \w to\w* death \w therefore\w* \w your\w* \w members\w* \w which\w* \w are\w* \w on\w* \w the\w* \w earth\w*: \w sexual\w* \w immorality\w*, uncleanness, depraved \w passion\w*, \w evil\w* \w desire\w*, \w and\w* \w covetousness\w*, \w which\w* \w is\w* \w idolatry\w*.  
+\v 6 \w For\w* \w these\w* \w things\w*’ \w sake\w* \w the\w* \w wrath\w* \w of\w* \w God\w* \w comes\w* \w on\w* \w the\w* \w children\w* \w of\w* disobedience.  
+\v 7 \w You\w* \w also\w* \w once\w* \w walked\w* \w in\w* \w those\w*, \w when\w* \w you\w* \w lived\w* \w in\w* \w them\w*,  
+\v 8 \w but\w* \w now\w* \w you\w* \w must\w* \w put\w* \w them\w* \w all\w* away: \w anger\w*, \w wrath\w*, \w malice\w*, slander, \w and\w* shameful speaking \w out\w* \w of\w* \w your\w* \w mouth\w*.  
+\v 9 Don’\w t\w* \w lie\w* \w to\w* \w one\w* \w another\w*, seeing \w that\w* \w you\w* \w have\w* \w put\w* off \w the\w* \w old\w* \w man\w* \w with\w* \w his\w* doings,  
+\v 10 \w and\w* \w have\w* \w put\w* \w on\w* \w the\w* \w new\w* \w man\w*, \w who\w* \w is\w* \w being\w* renewed \w in\w* \w knowledge\w* \w after\w* \w the\w* \w image\w* \w of\w* \w his\w* \w Creator\w*,  
+\v 11 \w where\w* \w there\w* can’\w t\w* \w be\w* \w Greek\w* \w and\w* \w Jew\w*, \w circumcision\w* \w and\w* uncircumcision, barbarian, \w Scythian\w*, bondservant, \w or\w* \w free\w* person; \w but\w* \w Christ\w* \w is\w* \w all\w*, \w and\w* \w in\w* \w all\w*.   
+\p
+\v 12 \w Put\w* \w on\w* \w therefore\w*, \w as\w* \w God\w*’s \w chosen\w* ones, holy \w and\w* beloved, \w a\w* \w heart\w* \w of\w* \w compassion\w*, \w kindness\w*, \w lowliness\w*, \w humility\w*, \w and\w* \w perseverance\w*;  
+\v 13 \w bearing\w* \w with\w* \w one\w* \w another\w*, \w and\w* \w forgiving\w* \w each\w* \w other\w*, \w if\w* \w any\w* \w man\w* \w has\w* \w a\w* \w complaint\w* \w against\w* \w any\w*; \w even\w* \w as\w* \w Christ\w* \w forgave\w* \w you\w*, \w so\w* \w you\w* \w also\w* \w do\w*.   
+\p
+\v 14 \w Above\w* \w all\w* \w these\w* \w things\w*, walk \w in\w* love, \w which\w* \w is\w* \w the\w* \w bond\w* \w of\w* \w perfection\w*.  
+\v 15 \w And\w* \w let\w* \w the\w* \w peace\w* \w of\w* \w God\w* \w rule\w* \w in\w* \w your\w* \w hearts\w*, \w to\w* \w which\w* \w also\w* \w you\w* \w were\w* \w called\w* \w in\w* \w one\w* \w body\w*, \w and\w* \w be\w* \w thankful\w*.  
+\v 16 \w Let\w* \w the\w* \w word\w* \w of\w* \w Christ\w* \w dwell\w* \w in\w* \w you\w* \w richly\w*; \w in\w* \w all\w* \w wisdom\w* \w teaching\w* \w and\w* \w admonishing\w* \w one\w* \w another\w* \w with\w* \w psalms\w*, \w hymns\w*, \w and\w* \w spiritual\w* \w songs\w*, singing \w with\w* \w grace\w* \w in\w* \w your\w* \w heart\w* \w to\w* \w the\w* \w Lord\w*.   
+\p
+\v 17 \w Whatever\w* \w you\w* \w do\w*, \w in\w* \w word\w* \w or\w* \w in\w* \w deed\w*, \w do\w* \w all\w* \w in\w* \w the\w* \w name\w* \w of\w* \w the\w* \w Lord\w* \w Jesus\w*, \w giving\w* \w thanks\w* \w to\w* \w God\w* \w the\w* \w Father\w* \w through\w* \w him\w*.   
+\p
+\v 18 \w Wives\w*, \w be\w* \w in\w* \w subjection\w* \w to\w* \w your\w* husbands, \w as\w* \w is\w* fitting \w in\w* \w the\w* \w Lord\w*.   
+\p
+\v 19 Husbands, love \w your\w* \w wives\w*, \w and\w* don’\w t\w* \w be\w* \w bitter\w* \w against\w* \w them\w*.   
+\p
+\v 20 \w Children\w*, \w obey\w* \w your\w* \w parents\w* \w in\w* \w all\w* \w things\w*, \w for\w* \w this\w* pleases \w the\w* \w Lord\w*.   
+\p
+\v 21 \w Fathers\w*, don’\w t\w* \w provoke\w* \w your\w* \w children\w*, \w so\w* \w that\w* \w they\w* won’\w t\w* \w be\w* discouraged.   
+\p
+\v 22 \w Servants\w*, \w obey\w* \w in\w* \w all\w* \w things\w* \w those\w* \w who\w* \w are\w* \w your\w* \w masters\w* \w according\w* \w to\w* \w the\w* \w flesh\w*, \w not\w* \w just\w* \w when\w* \w they\w* \w are\w* looking, \w as\w* \w men\w* pleasers, \w but\w* \w in\w* singleness \w of\w* \w heart\w*, \w fearing\w* \w God\w*.  
+\v 23 \w And\w* \w whatever\w* \w you\w* \w do\w*, \w work\w* \w heartily\w*, \w as\w* \w for\w* \w the\w* \w Lord\w* \w and\w* \w not\w* \w for\w* \w men\w*,  
+\v 24 \w knowing\w* \w that\w* \w from\w* \w the\w* \w Lord\w* \w you\w* \w will\w* receive \w the\w* reward \w of\w* \w the\w* \w inheritance\w*; \w for\w* \w you\w* \w serve\w* \w the\w* \w Lord\w* \w Christ\w*.  
+\v 25 \w But\w* \w he\w* \w who\w* \w does\w* \w wrong\w* \w will\w* \w receive\w* \w again\w* \w for\w* \w the\w* \w wrong\w* \w that\w* \w he\w* \w has\w* done, \w and\w* \w there\w* \w is\w* \w no\w* \w partiality\w*.   
+\c 4  
+\p
+\v 1 \w Masters\w*, \w give\w* \w to\w* \w your\w* \w servants\w* \w that\w* \w which\w* \w is\w* \w just\w* \w and\w* \w equal\w*, \w knowing\w* \w that\w* \w you\w* \w also\w* \w have\w* \w a\w* \w Master\w* \w in\w* \w heaven\w*.   
+\p
+\v 2 \w Continue\w* steadfastly \w in\w* \w prayer\w*, \w watching\w* \w in\w* \w it\w* \w with\w* \w thanksgiving\w*,  
+\v 3 \w praying\w* \w together\w* \w for\w* \w us\w* \w also\w*, \w that\w* \w God\w* \w may\w* open \w to\w* \w us\w* \w a\w* \w door\w* \w for\w* \w the\w* \w word\w*, \w to\w* \w speak\w* \w the\w* \w mystery\w* \w of\w* \w Christ\w*, \w for\w* \w which\w* \w I\w* \w am\w* \w also\w* \w in\w* \w bonds\w*,  
+\v 4 \w that\w* \w I\w* \w may\w* \w reveal\w* \w it\w* \w as\w* \w I\w* \w ought\w* \w to\w* \w speak\w*.   
+\p
+\v 5 \w Walk\w* \w in\w* \w wisdom\w* \w toward\w* \w those\w* \w who\w* \w are\w* \w outside\w*, \w redeeming\w* \w the\w* \w time\w*.  
+\v 6 Let \w your\w* \w speech\w* \w always\w* \w be\w* \w with\w* \w grace\w*, seasoned \w with\w* salt, \w that\w* \w you\w* \w may\w* \w know\w* \w how\w* \w you\w* \w ought\w* \w to\w* \w answer\w* \w each\w* \w one\w*.   
+\p
+\v 7 \w All\w* \w my\w* \w affairs\w* \w will\w* \w be\w* \w made\w* \w known\w* \w to\w* \w you\w* \w by\w* \w Tychicus\w*, \w the\w* beloved brother, \w faithful\w* \w servant\w*, \w and\w* \w fellow\w* bondservant \w in\w* \w the\w* \w Lord\w*.  
+\v 8 \w I\w* \w am\w* \w sending\w* \w him\w* \w to\w* \w you\w* \w for\w* \w this\w* \w very\w* \w purpose\w*, \w that\w* \w he\w* \w may\w* \w know\w* \w your\w* \w circumstances\w* \w and\w* \w comfort\w* \w your\w* \w hearts\w*,  
+\v 9 \w together\w* \w with\w* \w Onesimus\w*, \w the\w* \w faithful\w* \w and\w* beloved brother, \w who\w* \w is\w* \w one\w* \w of\w* \w you\w*. \w They\w* \w will\w* \w make\w* \w known\w* \w to\w* \w you\w* \w everything\w* \w that\w* \w is\w* \w going\w* \w on\w* \w here\w*.   
+\p
+\v 10 Aristarchus, \w my\w* \w fellow\w* \w prisoner\w*, greets \w you\w*, \w and\w* \w Mark\w* \w the\w* cousin \w of\w* Barnabas (\w concerning\w* \w whom\w* \w you\w* \w received\w* \w instructions\w*, “\w if\w* \w he\w* \w comes\w* \w to\w* \w you\w*, \w receive\w* \w him\w*”),  
+\v 11 \w and\w* \w Jesus\w* \w who\w* \w is\w* \w called\w* \w Justus\w*. \w These\w* \w are\w* \w my\w* \w only\w* \w fellow\w* \w workers\w* \w for\w* \w God\w*’s Kingdom \w who\w* \w are\w* \w of\w* \w the\w* \w circumcision\w*, \w men\w* \w who\w* \w have\w* \w been\w* \w a\w* \w comfort\w* \w to\w* \w me\w*.   
+\p
+\v 12 \w Epaphras\w*, \w who\w* \w is\w* \w one\w* \w of\w* \w you\w*, \w a\w* \w servant\w* \w of\w* \w Christ\w*, salutes \w you\w*, \w always\w* striving \w for\w* \w you\w* \w in\w* \w his\w* \w prayers\w*, \w that\w* \w you\w* \w may\w* \w stand\w* \w perfect\w* \w and\w* \w complete\w* \w in\w* \w all\w* \w the\w* \w will\w* \w of\w* \w God\w*.  
+\v 13 \w For\w* \w I\w* \w testify\w* \w about\w* \w him\w* \w that\w* \w he\w* \w has\w* \w great\w* zeal \w for\w* \w you\w*, \w and\w* \w for\w* \w those\w* \w in\w* \w Laodicea\w*, \w and\w* \w for\w* \w those\w* \w in\w* \w Hierapolis\w*.  
+\v 14 \w Luke\w* \w the\w* beloved \w physician\w* \w and\w* \w Demas\w* greet \w you\w*.  
+\v 15 Greet \w the\w* brothers \w who\w* \w are\w* \w in\w* \w Laodicea\w*, \w with\w* \w Nymphas\w* \w and\w* \w the\w* \w assembly\w* \w that\w* \w is\w* \w in\w* \w his\w* \w house\w*.  
+\v 16 \w When\w* \w this\w* \w letter\w* \w has\w* \w been\w* read \w among\w* \w you\w*, \w cause\w* \w it\w* \w to\w* \w be\w* read \w also\w* \w in\w* \w the\w* \w assembly\w* \w of\w* \w the\w* \w Laodiceans\w*, \w and\w* \w that\w* \w you\w* \w also\w* read \w the\w* \w letter\w* \w from\w* \w Laodicea\w*.  
+\v 17 \w Tell\w* Archippus, “\w Take\w* heed \w to\w* \w the\w* \w ministry\w* \w which\w* \w you\w* \w have\w* \w received\w* \w in\w* \w the\w* \w Lord\w*, \w that\w* \w you\w* \w fulfill\w* \w it\w*.”   
+\p
+\v 18 \w I\w*, \w Paul\w*, write \w this\w* greeting \w with\w* \w my\w* \w own\w* \w hand\w*. \w Remember\w* \w my\w* \w chains\w*. \w Grace\w* \w be\w* \w with\w* \w you\w*. Amen.   

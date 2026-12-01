@@ -1,0 +1,576 @@
+\id NEH World English Bible (WEB) 
+\ide UTF-8
+\h Nehemiah 
+\toc1 The Book of Nehemiah 
+\toc2 Nehemiah 
+\toc3 Neh 
+\mt2 The Book of  
+\mt1 Nehemiah  
+\c 1  
+\p
+\v 1 \w The\w* \w words\w* \w of\w* \w Nehemiah\w* \w the\w* \w son\w* \w of\w* \w Hacaliah\w*.  
+\p \w Now\w* \w in\w* \w the\w* \w month\w* \w Chislev\w*, \w in\w* \w the\w* \w twentieth\w* \w year\w*, \w as\w* \w I\w* \w was\w* \w in\w* \w Susa\w* \w the\w* \w palace\w*,  
+\v 2 \w Hanani\w*, \w one\w* \w of\w* \w my\w* brothers, \w came\w*, \w he\w* \w and\w* certain men \w out\w* \w of\w* \w Judah\w*; \w and\w* \w I\w* \w asked\w* \w them\w* \w about\w* \w the\w* \w Jews\w* \w who\w* \w had\w* \w escaped\w*, \w who\w* \w were\w* \w left\w* \w of\w* \w the\w* \w captivity\w*, \w and\w* \w concerning\w* \w Jerusalem\w*.  
+\v 3 \w They\w* said \w to\w* \w me\w*, “\w The\w* \w remnant\w* \w who\w* \w are\w* \w left\w* \w of\w* \w the\w* \w captivity\w* \w there\w* \w in\w* \w the\w* \w province\w* \w are\w* \w in\w* \w great\w* \w affliction\w* \w and\w* \w reproach\w*. \w The\w* \w wall\w* \w of\w* \w Jerusalem\w* \w is\w* \w also\w* \w broken\w* \w down\w*, \w and\w* \w its\w* \w gates\w* \w are\w* \w burned\w* \w with\w* \w fire\w*.”   
+\p
+\v 4 \w When\w* \w I\w* \w heard\w* \w these\w* \w words\w*, \w I\w* \w sat\w* \w down\w* \w and\w* \w wept\w*, \w and\w* \w mourned\w* several \w days\w*; \w and\w* \w I\w* \w fasted\w* \w and\w* \w prayed\w* \w before\w* \w the\w* \w God\w*\f + \fr 1:4 \ft The Hebrew word rendered “God” is “\+wh אֱלֹהִ֑ים\+wh*” (Elohim).\f* \w of\w* \w heaven\w*,  
+\v 5 \w and\w* said, “\w I\w* beg \w you\w*, \w LORD\w*,\f + \fr 1:5 \ft When rendered in ALL CAPITAL LETTERS, “LORD” or “GOD” is the translation of God’s Proper Name (Hebrew “\+wh יהוה\+wh*”, usually pronounced Yahweh).\f* \w the\w* \w God\w* \w of\w* \w heaven\w*, \w the\w* \w great\w* \w and\w* \w awesome\w* \w God\w* \w who\w* \w keeps\w* \w covenant\w* \w and\w* loving \w kindness\w* \w with\w* those \w who\w* \w love\w* \w him\w* \w and\w* \w keep\w* \w his\w* \w commandments\w*,  
+\v 6 \w let\w* \w your\w* \w ear\w* \w now\w* \w be\w* \w attentive\w* \w and\w* \w your\w* \w eyes\w* \w open\w*, \w that\w* \w you\w* \w may\w* \w listen\w* \w to\w* \w the\w* \w prayer\w* \w of\w* \w your\w* \w servant\w* \w which\w* \w I\w* \w pray\w* \w before\w* \w you\w* \w at\w* \w this\w* \w time\w*, \w day\w* \w and\w* \w night\w*, \w for\w* \w the\w* \w children\w* \w of\w* \w Israel\w* \w your\w* \w servants\w*, \w while\w* \w I\w* \w confess\w* \w the\w* \w sins\w* \w of\w* \w the\w* \w children\w* \w of\w* \w Israel\w* \w which\w* \w we\w* \w have\w* \w sinned\w* \w against\w* \w you\w*. Yes, \w I\w* \w and\w* \w my\w* \w father\w*’s \w house\w* \w have\w* \w sinned\w*.  
+\v 7 We \w have\w* dealt \w very\w* \w corruptly\w* \w against\w* \w you\w*, \w and\w* \w have\w* \w not\w* \w kept\w* \w the\w* \w commandments\w*, \w nor\w* \w the\w* \w statutes\w*, \w nor\w* \w the\w* \w ordinances\w*, \w which\w* \w you\w* \w commanded\w* \w your\w* \w servant\w* \w Moses\w*.   
+\p
+\v 8 “\w Remember\w*, \w I\w* \w beg\w* \w you\w*, \w the\w* \w word\w* \w that\w* \w you\w* \w commanded\w* \w your\w* \w servant\w* \w Moses\w*, \w saying\w*, ‘If \w you\w* \w trespass\w*, \w I\w* \w will\w* \w scatter\w* \w you\w* \w among\w* \w the\w* \w peoples\w*;  
+\v 9 \w but\w* \w if\w* \w you\w* \w return\w* \w to\w* \w me\w*, \w and\w* \w keep\w* \w my\w* \w commandments\w* \w and\w* \w do\w* \w them\w*, though \w your\w* \w outcasts\w* \w were\w* \w in\w* \w the\w* \w uttermost\w* \w part\w* \w of\w* \w the\w* \w heavens\w*, yet \w I\w* \w will\w* \w gather\w* \w them\w* \w from\w* \w there\w*, \w and\w* \w will\w* \w bring\w* \w them\w* \w to\w* \w the\w* \w place\w* \w that\w* \w I\w* \w have\w* chosen, \w to\w* \w cause\w* \w my\w* \w name\w* \w to\w* \w dwell\w* \w there\w*.’   
+\p
+\v 10 “\w Now\w* \w these\w* \w are\w* \w your\w* \w servants\w* \w and\w* \w your\w* \w people\w*, \w whom\w* \w you\w* \w have\w* \w redeemed\w* \w by\w* \w your\w* \w great\w* \w power\w* \w and\w* \w by\w* \w your\w* \w strong\w* \w hand\w*.  
+\v 11 Lord,\f + \fr 1:11 \ft The word translated “Lord” is “Adonai.”\f* \w I\w* \w beg\w* \w you\w*, \w let\w* \w your\w* ear \w be\w* \w attentive\w* \w now\w* \w to\w* \w the\w* \w prayer\w* \w of\w* \w your\w* \w servant\w*, \w and\w* \w to\w* \w the\w* \w prayer\w* \w of\w* \w your\w* \w servants\w* \w who\w* \w delight\w* \w to\w* \w fear\w* \w your\w* \w name\w*; \w and\w* \w please\w* \w prosper\w* \w your\w* \w servant\w* \w today\w*, \w and\w* \w grant\w* \w him\w* \w mercy\w* \w in\w* \w the\w* \w sight\w* \w of\w* \w this\w* \w man\w*.”  
+\p \w Now\w* \w I\w* \w was\w* cup bearer \w to\w* \w the\w* \w king\w*.   
+\c 2  
+\p
+\v 1 \w In\w* \w the\w* \w month\w* \w Nisan\w*, \w in\w* \w the\w* \w twentieth\w* \w year\w* \w of\w* Artaxerxes \w the\w* \w king\w*, \w when\w* \w wine\w* \w was\w* \w before\w* \w him\w*, \w I\w* \w picked\w* \w up\w* \w the\w* \w wine\w*, \w and\w* \w gave\w* \w it\w* \w to\w* \w the\w* \w king\w*. \w Now\w* \w I\w* \w had\w* \w not\w* \w been\w* \w sad\w* \w before\w* \w in\w* \w his\w* \w presence\w*.  
+\v 2 \w The\w* \w king\w* said \w to\w* \w me\w*, “\w Why\w* \w is\w* \w your\w* \w face\w* \w sad\w*, \w since\w* \w you\w* \w are\w* \w not\w* \w sick\w*? \w This\w* \w is\w* nothing \w else\w* \w but\w* \w sorrow\w* \w of\w* \w heart\w*.”  
+\p \w Then\w* \w I\w* \w was\w* \w very\w* \w much\w* \w afraid\w*.  
+\v 3 \w I\w* said \w to\w* \w the\w* \w king\w*, “\w Let\w* \w the\w* \w king\w* \w live\w* \w forever\w*! \w Why\w* shouldn’t \w my\w* \w face\w* \w be\w* \w sad\w*, \w when\w* \w the\w* \w city\w*, \w the\w* \w place\w* \w of\w* \w my\w* fathers’ \w tombs\w*, lies \w waste\w*, \w and\w* \w its\w* \w gates\w* \w have\w* \w been\w* consumed \w with\w* fire?”   
+\p
+\v 4 \w Then\w* \w the\w* \w king\w* said \w to\w* \w me\w*, “\w What\w* \w is\w* \w your\w* \w request\w*?”  
+\p \w So\w* \w I\w* \w prayed\w* \w to\w* \w the\w* \w God\w* \w of\w* \w heaven\w*.  
+\v 5 \w I\w* said \w to\w* \w the\w* \w king\w*, “If \w it\w* \w pleases\w* \w the\w* \w king\w*, \w and\w* if \w your\w* \w servant\w* \w has\w* \w found\w* \w favor\w* \w in\w* \w your\w* \w sight\w*, \w I\w* \w ask\w* \w that\w* \w you\w* \w would\w* \w send\w* \w me\w* \w to\w* \w Judah\w*, \w to\w* \w the\w* \w city\w* \w of\w* \w my\w* fathers’ \w tombs\w*, \w that\w* \w I\w* \w may\w* \w build\w* \w it\w*.”   
+\p
+\v 6 \w The\w* \w king\w* said \w to\w* \w me\w* (\w the\w* \w queen\w* \w was\w* \w also\w* \w sitting\w* \w by\w* \w him\w*), “\w How\w* \w long\w* \w will\w* \w your\w* \w journey\w* \w be\w*? \w When\w* \w will\w* \w you\w* \w return\w*?”  
+\p \w So\w* \w it\w* \w pleased\w* \w the\w* \w king\w* \w to\w* \w send\w* \w me\w*, \w and\w* \w I\w* \w set\w* \w a\w* \w time\w* \w for\w* \w him\w*.  
+\v 7 Moreover \w I\w* said \w to\w* \w the\w* \w king\w*, “If \w it\w* \w pleases\w* \w the\w* \w king\w*, \w let\w* letters \w be\w* \w given\w* \w me\w* \w to\w* \w the\w* \w governors\w* \w beyond\w* \w the\w* \w River\w*, \w that\w* \w they\w* \w may\w* \w let\w* \w me\w* \w pass\w* \w through\w* \w until\w* \w I\w* \w come\w* \w to\w* \w Judah\w*;  
+\v 8 \w and\w* \w a\w* letter \w to\w* Asaph \w the\w* \w keeper\w* \w of\w* \w the\w* \w king\w*’s \w forest\w*, \w that\w* \w he\w* \w may\w* \w give\w* \w me\w* \w timber\w* \w to\w* \w make\w* \w beams\w* \w for\w* \w the\w* \w gates\w* \w of\w* \w the\w* \w citadel\w* \w by\w* \w the\w* \w temple\w*, \w for\w* \w the\w* \w wall\w* \w of\w* \w the\w* \w city\w*, \w and\w* \w for\w* \w the\w* \w house\w* \w that\w* \w I\w* \w will\w* occupy.”  
+\p \w The\w* \w king\w* \w granted\w* \w my\w* requests, \w because\w* \w of\w* \w the\w* \w good\w* \w hand\w* \w of\w* \w my\w* \w God\w* \w on\w* \w me\w*.  
+\v 9 \w Then\w* \w I\w* \w came\w* \w to\w* \w the\w* \w governors\w* \w beyond\w* \w the\w* \w River\w*, \w and\w* \w gave\w* \w them\w* \w the\w* \w king\w*’s letters. \w Now\w* \w the\w* \w king\w* \w had\w* \w sent\w* \w captains\w* \w of\w* \w the\w* \w army\w* \w and\w* \w horsemen\w* \w with\w* \w me\w*.  
+\v 10 \w When\w* \w Sanballat\w* \w the\w* \w Horonite\w* \w and\w* \w Tobiah\w* \w the\w* \w Ammonite\w* \w servant\w* \w heard\w* \w of\w* \w it\w*, \w it\w* \w grieved\w* \w them\w* \w exceedingly\w*, because \w a\w* \w man\w* \w had\w* \w come\w* \w to\w* \w seek\w* \w the\w* \w welfare\w* \w of\w* \w the\w* \w children\w* \w of\w* \w Israel\w*.   
+\p
+\v 11 \w So\w* \w I\w* \w came\w* \w to\w* \w Jerusalem\w*, \w and\w* \w was\w* \w there\w* \w three\w* \w days\w*.  
+\v 12 \w I\w* \w arose\w* \w in\w* \w the\w* \w night\w*, \w I\w* \w and\w* \w a\w* \w few\w* \w men\w* \w with\w* \w me\w*. \w I\w* didn’t \w tell\w* \w anyone\w* \w what\w* \w my\w* \w God\w* \w put\w* \w into\w* \w my\w* \w heart\w* \w to\w* \w do\w* \w for\w* \w Jerusalem\w*. \w There\w* wasn’t \w any\w* animal \w with\w* \w me\w* \w except\w* \w the\w* animal \w that\w* \w I\w* \w rode\w* \w on\w*.  
+\v 13 \w I\w* \w went\w* \w out\w* \w by\w* \w night\w* \w by\w* \w the\w* \w valley\w* \w gate\w* \w toward\w* \w the\w* jackal’s \w well\w*, \w then\w* \w to\w* \w the\w* dung \w gate\w*; \w and\w* \w I\w* \w inspected\w* \w the\w* \w walls\w* \w of\w* \w Jerusalem\w*, \w which\w* \w were\w* \w broken\w* \w down\w*, \w and\w* \w its\w* \w gates\w* \w were\w* consumed \w with\w* fire.  
+\v 14 \w Then\w* \w I\w* \w went\w* \w on\w* \w to\w* \w the\w* \w spring\w* \w gate\w* \w and\w* \w to\w* \w the\w* \w king\w*’s \w pool\w*, \w but\w* \w there\w* \w was\w* no \w place\w* \w for\w* \w the\w* animal \w that\w* \w was\w* \w under\w* \w me\w* \w to\w* \w pass\w*.  
+\v 15 \w Then\w* \w I\w* \w went\w* \w up\w* \w in\w* \w the\w* \w night\w* \w by\w* \w the\w* \w brook\w* \w and\w* \w inspected\w* \w the\w* \w wall\w*; \w and\w* \w I\w* \w turned\w* \w back\w*, \w and\w* \w entered\w* \w by\w* \w the\w* \w valley\w* \w gate\w*, \w and\w* \w so\w* \w returned\w*.  
+\v 16 \w The\w* \w rulers\w* didn’t \w know\w* \w where\w* \w I\w* \w went\w*, \w or\w* \w what\w* \w I\w* \w did\w*. \w I\w* \w had\w* \w not\w* \w as\w* \w yet\w* \w told\w* \w it\w* \w to\w* \w the\w* \w Jews\w*, \w nor\w* \w to\w* \w the\w* \w priests\w*, \w nor\w* \w to\w* \w the\w* \w nobles\w*, \w nor\w* \w to\w* \w the\w* \w rulers\w*, \w nor\w* \w to\w* \w the\w* \w rest\w* \w who\w* \w did\w* \w the\w* \w work\w*.   
+\p
+\v 17 \w Then\w* \w I\w* said \w to\w* \w them\w*, “\w You\w* \w see\w* \w the\w* \w bad\w* situation \w that\w* \w we\w* \w are\w* \w in\w*, how \w Jerusalem\w* \w lies\w* \w waste\w*, \w and\w* \w its\w* \w gates\w* \w are\w* \w burned\w* \w with\w* \w fire\w*. \w Come\w*, \w let\w*’s \w build\w* \w up\w* \w the\w* \w wall\w* \w of\w* \w Jerusalem\w*, \w that\w* \w we\w* won’t \w be\w* disgraced.”  
+\v 18 \w I\w* \w told\w* \w them\w* \w about\w* \w the\w* \w hand\w* \w of\w* \w my\w* \w God\w* \w which\w* \w was\w* \w good\w* \w on\w* \w me\w*, \w and\w* \w also\w* \w about\w* \w the\w* \w king\w*’s \w words\w* \w that\w* \w he\w* \w had\w* \w spoken\w* \w to\w* \w me\w*.  
+\p \w They\w* \w said\w*, “\w Let\w*’s \w rise\w* \w up\w* \w and\w* \w build\w*.” \w So\w* \w they\w* \w strengthened\w* \w their\w* \w hands\w* \w for\w* \w the\w* \w good\w* \w work\w*.   
+\p
+\v 19 \w But\w* \w when\w* \w Sanballat\w* \w the\w* \w Horonite\w*, \w Tobiah\w* \w the\w* \w Ammonite\w* \w servant\w*, \w and\w* \w Geshem\w* \w the\w* \w Arabian\w*, \w heard\w* \w it\w*, \w they\w* ridiculed \w us\w* \w and\w* despised \w us\w*, \w and\w* \w said\w*, “\w What\w* \w is\w* \w this\w* \w thing\w* \w that\w* \w you\w* \w are\w* \w doing\w*? \w Will\w* \w you\w* \w rebel\w* \w against\w* \w the\w* \w king\w*?”   
+\p
+\v 20 \w Then\w* \w I\w* \w answered\w* \w them\w*, \w and\w* \w said\w* \w to\w* \w them\w*, “\w The\w* \w God\w* \w of\w* \w heaven\w* \w will\w* \w prosper\w* \w us\w*. \w Therefore\w* \w we\w*, \w his\w* \w servants\w*, \w will\w* \w arise\w* \w and\w* \w build\w*; \w but\w* \w you\w* \w have\w* \w no\w* \w portion\w*, \w nor\w* \w right\w*, \w nor\w* \w memorial\w* \w in\w* \w Jerusalem\w*.”   
+\c 3  
+\p
+\v 1 \w Then\w* Eliashib \w the\w* \w high\w* \w priest\w* \w rose\w* \w up\w* \w with\w* \w his\w* brothers \w the\w* \w priests\w*, \w and\w* \w they\w* \w built\w* \w the\w* \w sheep\w* \w gate\w*. \w They\w* \w sanctified\w* \w it\w*, \w and\w* \w set\w* \w up\w* \w its\w* \w doors\w*. \w They\w* \w sanctified\w* \w it\w* \w even\w* \w to\w* \w the\w* \w tower\w* \w of\w* Hammeah, \w to\w* \w the\w* \w tower\w* \w of\w* \w Hananel\w*.  
+\v 2 \w Next\w* \w to\w* \w him\w* \w the\w* \w men\w* \w of\w* \w Jericho\w* \w built\w*. \w Next\w* \w to\w* \w them\w* \w Zaccur\w* \w the\w* \w son\w* \w of\w* Imri \w built\w*.   
+\p
+\v 3 \w The\w* \w sons\w* \w of\w* \w Hassenaah\w* \w built\w* \w the\w* \w fish\w* \w gate\w*. \w They\w* \w laid\w* \w its\w* \w beams\w*, \w and\w* \w set\w* \w up\w* \w its\w* \w doors\w*, \w its\w* \w bolts\w*, \w and\w* \w its\w* \w bars\w*.  
+\v 4 \w Next\w* \w to\w* \w them\w*, \w Meremoth\w* \w the\w* \w son\w* \w of\w* Uriah, \w the\w* \w son\w* \w of\w* \w Hakkoz\w* \w made\w* \w repairs\w*. \w Next\w* \w to\w* \w them\w*, \w Meshullam\w* \w the\w* \w son\w* \w of\w* \w Berechiah\w*, \w the\w* \w son\w* \w of\w* \w Meshezabel\w* \w made\w* \w repairs\w*. \w Next\w* \w to\w* \w them\w*, \w Zadok\w* \w the\w* \w son\w* \w of\w* \w Baana\w* \w made\w* \w repairs\w*.  
+\v 5 \w Next\w* \w to\w* \w them\w*, \w the\w* \w Tekoites\w* \w made\w* \w repairs\w*; \w but\w* \w their\w* nobles didn’t \w put\w* \w their\w* \w necks\w* \w to\w* \w the\w* Lord’s \w work\w*.   
+\p
+\v 6 \w Joiada\w* \w the\w* \w son\w* \w of\w* \w Paseah\w* \w and\w* \w Meshullam\w* \w the\w* \w son\w* \w of\w* \w Besodeiah\w* \w repaired\w* \w the\w* \w old\w* \w gate\w*. \w They\w* \w laid\w* \w its\w* \w beams\w* \w and\w* \w set\w* \w up\w* \w its\w* \w doors\w*, \w its\w* \w bolts\w*, \w and\w* \w its\w* \w bars\w*.  
+\v 7 \w Next\w* \w to\w* \w them\w*, \w Melatiah\w* \w the\w* \w Gibeonite\w* \w and\w* \w Jadon\w* \w the\w* \w Meronothite\w*, \w the\w* \w men\w* \w of\w* \w Gibeon\w* \w and\w* \w of\w* \w Mizpah\w*, \w repaired\w* \w the\w* residence \w of\w* \w the\w* \w governor\w* \w beyond\w* \w the\w* \w River\w*.  
+\v 8 \w Next\w* \w to\w* \w him\w*, \w Uzziel\w* \w the\w* \w son\w* \w of\w* \w Harhaiah\w*, \w goldsmiths\w*, \w made\w* \w repairs\w*. \w Next\w* \w to\w* \w him\w*, \w Hananiah\w*, \w one\w* \w of\w* \w the\w* \w perfumers\w*, \w made\w* \w repairs\w*, \w and\w* \w they\w* \w fortified\w* \w Jerusalem\w* \w even\w* \w to\w* \w the\w* \w wide\w* \w wall\w*.  
+\v 9 \w Next\w* \w to\w* \w them\w*, \w Rephaiah\w* \w the\w* \w son\w* \w of\w* \w Hur\w*, \w the\w* \w ruler\w* \w of\w* \w half\w* \w the\w* \w district\w* \w of\w* \w Jerusalem\w*, \w made\w* \w repairs\w*.  
+\v 10 \w Next\w* \w to\w* \w them\w*, \w Jedaiah\w* \w the\w* \w son\w* \w of\w* \w Harumaph\w* \w made\w* \w repairs\w* \w across\w* \w from\w* \w his\w* \w house\w*. \w Next\w* \w to\w* \w him\w*, \w Hattush\w* \w the\w* \w son\w* \w of\w* \w Hashabneiah\w* \w made\w* \w repairs\w*.  
+\v 11 \w Malchijah\w* \w the\w* \w son\w* \w of\w* \w Harim\w* \w and\w* \w Hasshub\w* \w the\w* \w son\w* \w of\w* Pahathmoab \w repaired\w* \w another\w* portion \w and\w* \w the\w* \w tower\w* \w of\w* \w the\w* \w furnaces\w*.  
+\v 12 \w Next\w* \w to\w* \w him\w*, \w Shallum\w* \w the\w* \w son\w* \w of\w* \w Hallohesh\w*, \w the\w* \w ruler\w* \w of\w* \w half\w* \w the\w* \w district\w* \w of\w* \w Jerusalem\w*, \w he\w* \w and\w* \w his\w* \w daughters\w* \w made\w* \w repairs\w*.   
+\p
+\v 13 \w Hanun\w* \w and\w* \w the\w* \w inhabitants\w* \w of\w* \w Zanoah\w* \w repaired\w* \w the\w* \w valley\w* \w gate\w*. \w They\w* \w built\w* \w it\w*, \w and\w* \w set\w* \w up\w* \w its\w* \w doors\w*, \w its\w* \w bolts\w*, \w and\w* \w its\w* \w bars\w*, \w and\w* one thousand cubits\f + \fr 3:13 \ft A cubit is the length from the tip of the middle finger to the elbow on a man’s arm, or about 18 inches or 46 centimeters.\f* \w of\w* \w the\w* \w wall\w* \w to\w* \w the\w* dung \w gate\w*.   
+\p
+\v 14 \w Malchijah\w* \w the\w* \w son\w* \w of\w* \w Rechab\w*, \w the\w* \w ruler\w* \w of\w* \w the\w* \w district\w* \w of\w* Beth Haccherem, \w repaired\w* \w the\w* dung \w gate\w*. \w He\w* \w built\w* \w it\w*, \w and\w* \w set\w* \w up\w* \w its\w* \w doors\w*, \w its\w* \w bolts\w*, \w and\w* \w its\w* \w bars\w*.   
+\p
+\v 15 \w Shallun\w* \w the\w* \w son\w* \w of\w* Colhozeh, \w the\w* \w ruler\w* \w of\w* \w the\w* \w district\w* \w of\w* \w Mizpah\w*, \w repaired\w* \w the\w* \w spring\w* \w gate\w*. \w He\w* \w built\w* \w it\w*, \w covered\w* \w it\w*, \w and\w* \w set\w* \w up\w* \w its\w* \w doors\w*, \w its\w* \w bolts\w*, \w and\w* \w its\w* \w bars\w*; \w and\w* \w he\w* \w repaired\w* \w the\w* \w wall\w* \w of\w* \w the\w* \w pool\w* \w of\w* \w Shelah\w* \w by\w* \w the\w* \w king\w*’s \w garden\w*, \w even\w* \w to\w* \w the\w* \w stairs\w* \w that\w* \w go\w* \w down\w* \w from\w* \w David\w*’s \w city\w*.  
+\v 16 \w After\w* \w him\w*, \w Nehemiah\w* \w the\w* \w son\w* \w of\w* \w Azbuk\w*, \w the\w* \w ruler\w* \w of\w* \w half\w* \w the\w* \w district\w* \w of\w* \w Beth\w* Zur, \w made\w* \w repairs\w* \w to\w* \w the\w* \w place\w* \w opposite\w* \w the\w* \w tombs\w* \w of\w* \w David\w*, \w and\w* \w to\w* \w the\w* \w pool\w* \w that\w* \w was\w* \w made\w*, \w and\w* \w to\w* \w the\w* \w house\w* \w of\w* \w the\w* \w mighty\w* \w men\w*.  
+\v 17 \w After\w* \w him\w*, \w the\w* \w Levites\w*—\w Rehum\w* \w the\w* \w son\w* \w of\w* \w Bani\w* \w made\w* \w repairs\w*. \w Next\w* \w to\w* \w him\w*, \w Hashabiah\w*, \w the\w* \w ruler\w* \w of\w* \w half\w* \w the\w* \w district\w* \w of\w* \w Keilah\w*, \w made\w* \w repairs\w* \w for\w* \w his\w* \w district\w*.  
+\v 18 After \w him\w*, \w their\w* \w brothers\w*, Bavvai \w the\w* \w son\w* \w of\w* \w Henadad\w*, \w the\w* \w ruler\w* \w of\w* \w half\w* \w the\w* \w district\w* \w of\w* \w Keilah\w* \w made\w* \w repairs\w*.  
+\v 19 \w Next\w* \w to\w* \w him\w*, \w Ezer\w* \w the\w* \w son\w* \w of\w* \w Jeshua\w*, \w the\w* \w ruler\w* \w of\w* \w Mizpah\w*, \w repaired\w* \w another\w* portion \w across\w* \w from\w* \w the\w* \w ascent\w* \w to\w* \w the\w* \w armory\w* \w at\w* \w the\w* \w turning\w* \w of\w* \w the\w* wall.  
+\v 20 \w After\w* \w him\w*, \w Baruch\w* \w the\w* \w son\w* \w of\w* \w Zabbai\w* \w earnestly\w* \w repaired\w* \w another\w* \w portion\w*, \w from\w* \w the\w* \w turning\w* \w of\w* \w the\w* wall \w to\w* \w the\w* \w door\w* \w of\w* \w the\w* \w house\w* \w of\w* Eliashib \w the\w* \w high\w* \w priest\w*.  
+\v 21 \w After\w* \w him\w*, \w Meremoth\w* \w the\w* \w son\w* \w of\w* Uriah \w the\w* \w son\w* \w of\w* \w Hakkoz\w* \w repaired\w* \w another\w* portion, \w from\w* \w the\w* \w door\w* \w of\w* \w the\w* \w house\w* \w of\w* Eliashib \w even\w* \w to\w* \w the\w* \w end\w* \w of\w* \w the\w* \w house\w* \w of\w* Eliashib.  
+\v 22 After \w him\w*, \w the\w* \w priests\w*, \w the\w* \w men\w* \w of\w* \w the\w* surrounding area \w made\w* \w repairs\w*.  
+\v 23 \w After\w* \w them\w*, \w Benjamin\w* \w and\w* \w Hasshub\w* \w made\w* \w repairs\w* across \w from\w* \w their\w* \w house\w*. \w After\w* \w them\w*, \w Azariah\w* \w the\w* \w son\w* \w of\w* \w Maaseiah\w* \w the\w* \w son\w* \w of\w* \w Ananiah\w* \w made\w* \w repairs\w* beside \w his\w* \w own\w* \w house\w*.  
+\v 24 \w After\w* \w him\w*, \w Binnui\w* \w the\w* \w son\w* \w of\w* \w Henadad\w* \w repaired\w* \w another\w* portion, \w from\w* \w the\w* \w house\w* \w of\w* \w Azariah\w* \w to\w* \w the\w* \w turning\w* \w of\w* \w the\w* wall, \w and\w* \w to\w* \w the\w* \w corner\w*.  
+\v 25 \w Palal\w* \w the\w* \w son\w* \w of\w* Uzai made repairs \w opposite\w* \w the\w* \w turning\w* \w of\w* \w the\w* wall, \w and\w* \w the\w* \w tower\w* \w that\w* stands \w out\w* \w from\w* \w the\w* \w upper\w* \w house\w* \w of\w* \w the\w* \w king\w*, \w which\w* \w is\w* \w by\w* \w the\w* \w court\w* \w of\w* \w the\w* \w guard\w*. \w After\w* \w him\w* \w Pedaiah\w* \w the\w* \w son\w* \w of\w* \w Parosh\w* made repairs.  
+\v 26 (\w Now\w* \w the\w* \w temple\w* \w servants\w* \w lived\w* \w in\w* \w Ophel\w*, \w to\w* \w the\w* \w place\w* \w opposite\w* \w the\w* \w water\w* \w gate\w* \w toward\w* \w the\w* \w east\w*, \w and\w* \w the\w* \w tower\w* \w that\w* stands \w out\w*.)  
+\v 27 \w After\w* \w him\w* \w the\w* \w Tekoites\w* \w repaired\w* \w another\w* portion, \w opposite\w* \w the\w* \w great\w* \w tower\w* \w that\w* \w stands\w* \w out\w*, \w and\w* \w to\w* \w the\w* \w wall\w* \w of\w* \w Ophel\w*.   
+\p
+\v 28 \w Above\w* \w the\w* \w horse\w* \w gate\w*, \w the\w* \w priests\w* \w made\w* \w repairs\w*, everyone \w across\w* \w from\w* \w his\w* \w own\w* \w house\w*.  
+\v 29 \w After\w* \w them\w*, \w Zadok\w* \w the\w* \w son\w* \w of\w* Immer \w made\w* \w repairs\w* across \w from\w* \w his\w* \w own\w* \w house\w*. \w After\w* \w him\w*, \w Shemaiah\w* \w the\w* \w son\w* \w of\w* \w Shecaniah\w*, \w the\w* \w keeper\w* \w of\w* \w the\w* \w east\w* \w gate\w*, \w made\w* \w repairs\w*.  
+\v 30 \w After\w* \w him\w*, \w Hananiah\w* \w the\w* \w son\w* \w of\w* \w Shelemiah\w*, \w and\w* \w Hanun\w*, \w the\w* \w sixth\w* \w son\w* \w of\w* \w Zalaph\w*, \w repaired\w* \w another\w* portion. \w After\w* \w him\w*, \w Meshullam\w* \w the\w* \w son\w* \w of\w* \w Berechiah\w* \w made\w* \w repairs\w* across \w from\w* \w his\w* \w room\w*.  
+\v 31 \w After\w* \w him\w*, \w Malchijah\w*, \w one\w* \w of\w* \w the\w* \w goldsmiths\w* \w to\w* \w the\w* \w house\w* \w of\w* \w the\w* \w temple\w* \w servants\w*, \w and\w* \w of\w* \w the\w* \w merchants\w*, \w made\w* \w repairs\w* \w opposite\w* \w the\w* \w gate\w* \w of\w* Hammiphkad \w and\w* \w to\w* \w the\w* \w ascent\w* \w of\w* \w the\w* \w corner\w*.  
+\v 32 Between \w the\w* \w ascent\w* \w of\w* \w the\w* \w corner\w* \w and\w* \w the\w* \w sheep\w* \w gate\w*, \w the\w* \w goldsmiths\w* \w and\w* \w the\w* \w merchants\w* \w made\w* \w repairs\w*.   
+\c 4  
+\p
+\v 1 \w But\w* \w when\w* \w Sanballat\w* \w heard\w* \w that\w* \w we\w* \w were\w* building \w the\w* \w wall\w*, \w he\w* \w was\w* \w angry\w*, \w and\w* \w was\w* \w very\w* indignant, \w and\w* mocked \w the\w* Jews.  
+\v 2 \w He\w* spoke before \w his\w* brothers \w and\w* \w the\w* \w army\w* \w of\w* Samaria, \w and\w* said, “\w What\w* \w are\w* \w these\w* feeble Jews \w doing\w*? \w Will\w* \w they\w* fortify \w themselves\w*? \w Will\w* \w they\w* \w sacrifice\w*? \w Will\w* \w they\w* finish \w in\w* \w a\w* day? \w Will\w* \w they\w* revive \w the\w* stones \w out\w* \w of\w* \w the\w* heaps \w of\w* rubbish, since \w they\w* \w are\w* burned?”   
+\p
+\v 3 \w Now\w* Tobiah \w the\w* Ammonite \w was\w* \w by\w* \w him\w*, \w and\w* \w he\w* said, “\w What\w* \w they\w* \w are\w* building, if \w a\w* fox climbed \w up\w* \w it\w*, \w he\w* would break \w down\w* \w their\w* stone wall.”   
+\p
+\v 4 “Hear, our \w God\w*, \w for\w* \w we\w* \w are\w* despised. Turn back \w their\w* reproach \w on\w* \w their\w* own head. \w Give\w* \w them\w* \w up\w* \w for\w* \w a\w* plunder \w in\w* \w a\w* land \w of\w* captivity.  
+\v 5 Don’t cover \w their\w* iniquity. Don’t \w let\w* \w their\w* sin \w be\w* blotted \w out\w* \w from\w* \w before\w* \w you\w*; \w for\w* \w they\w* \w have\w* insulted \w the\w* builders.”   
+\p
+\v 6 \w So\w* \w we\w* built \w the\w* wall; \w and\w* \w all\w* \w the\w* wall \w was\w* joined \w together\w* \w to\w* half \w its\w* height, \w for\w* \w the\w* \w people\w* \w had\w* \w a\w* mind \w to\w* work.   
+\p
+\v 7 \w But\w* \w when\w* Sanballat, Tobiah, \w the\w* Arabians, \w the\w* Ammonites, \w and\w* \w the\w* Ashdodites heard \w that\w* \w the\w* repairing \w of\w* \w the\w* \w walls\w* \w of\w* Jerusalem \w went\w* forward, \w and\w* \w that\w* \w the\w* breaches began \w to\w* \w be\w* filled, \w they\w* \w were\w* very angry;  
+\v 8 \w and\w* \w they\w* \w all\w* conspired \w together\w* \w to\w* \w come\w* \w and\w* \w fight\w* \w against\w* Jerusalem, \w and\w* \w to\w* \w cause\w* confusion \w among\w* \w us\w*.  
+\v 9 \w But\w* \w we\w* \w made\w* \w our\w* prayer \w to\w* \w our\w* God, \w and\w* \w set\w* \w a\w* \w watch\w* \w against\w* \w them\w* day \w and\w* night \w because\w* \w of\w* \w them\w*.   
+\p
+\v 10 \w Judah\w* said, “\w The\w* \w strength\w* \w of\w* \w the\w* bearers \w of\w* burdens \w is\w* fading \w and\w* \w there\w* \w is\w* \w much\w* rubble, \w so\w* \w that\w* \w we\w* \w are\w* \w not\w* able \w to\w* \w build\w* \w the\w* wall.”  
+\v 11 \w Our\w* adversaries said, “\w They\w* \w will\w* \w not\w* know \w or\w* see, until \w we\w* \w come\w* \w in\w* among \w them\w* \w and\w* kill \w them\w*, \w and\w* \w cause\w* \w the\w* \w work\w* \w to\w* cease.”   
+\p
+\v 12 \w When\w* \w the\w* Jews \w who\w* lived \w by\w* \w them\w* came, \w they\w* said \w to\w* \w us\w* ten times \w from\w* \w all\w* places, “\w Wherever\w* \w you\w* turn, \w they\w* \w will\w* attack \w us\w*.”   
+\p
+\v 13 \w Therefore\w* \w I\w* set guards \w in\w* \w the\w* lowest \w parts\w* \w of\w* \w the\w* \w space\w* \w behind\w* \w the\w* \w wall\w*, \w in\w* \w the\w* open places. \w I\w* set \w the\w* \w people\w* \w by\w* family groups \w with\w* \w their\w* swords, \w their\w* spears, \w and\w* \w their\w* bows.  
+\v 14 \w I\w* looked, \w and\w* rose \w up\w*, \w and\w* \w said\w* \w to\w* \w the\w* nobles, \w to\w* \w the\w* rulers, \w and\w* \w to\w* \w the\w* rest \w of\w* \w the\w* \w people\w*, “Don’t \w be\w* afraid \w of\w* \w them\w*! Remember \w the\w* Lord, who \w is\w* great \w and\w* awesome, \w and\w* \w fight\w* \w for\w* \w your\w* brothers, \w your\w* sons, \w your\w* daughters, \w your\w* wives, \w and\w* \w your\w* houses.”   
+\p
+\v 15 \w When\w* \w our\w* enemies heard \w that\w* \w it\w* \w was\w* \w known\w* \w to\w* \w us\w*, \w and\w* God \w had\w* \w brought\w* \w their\w* counsel \w to\w* nothing, \w all\w* \w of\w* \w us\w* \w returned\w* \w to\w* \w the\w* wall, everyone \w to\w* \w his\w* \w work\w*.  
+\v 16 \w From\w* \w that\w* \w time\w* \w forth\w*, \w half\w* \w of\w* \w my\w* \w servants\w* \w did\w* \w the\w* \w work\w*, \w and\w* \w half\w* \w of\w* \w them\w* \w held\w* \w the\w* spears, \w the\w* shields, \w the\w* bows, \w and\w* \w the\w* coats \w of\w* mail; \w and\w* \w the\w* rulers \w were\w* behind \w all\w* \w the\w* house \w of\w* Judah.  
+\v 17 Those \w who\w* built \w the\w* wall, \w and\w* those \w who\w* bore burdens loaded themselves; everyone \w with\w* one \w of\w* \w his\w* hands \w did\w* \w the\w* work, \w and\w* \w with\w* \w the\w* other held \w his\w* \w weapon\w*.  
+\v 18 Among the builders, everyone wore his sword at his side, and so built. He who sounded the trumpet was by me.  
+\v 19 I said to the nobles, and to the rulers and to the rest of the people, “The work is great and widely spread out, and \w we\w* are separated on the wall, far from one another.  
+\v 20 Wherever you hear the sound of the trumpet, rally there to us. Our God will fight for us.”   
+\p
+\v 21 So \w we\w* did the work. Half of the people held the spears from the rising of the morning until the stars appeared.  
+\v 22 Likewise at the same time I said to the people, “Let everyone with his servant lodge within Jerusalem, that in the night they may be \w a\w* guard to us, and may labor in the day.”  
+\v 23 So neither I, nor my brothers, nor my servants, nor the men of the guard who followed me took off our clothes. Everyone took his weapon to the water.   
+\c 5  
+\p
+\v 1 \w Then\w* \w there\w* \w arose\w* \w a\w* \w great\w* \w cry\w* \w of\w* \w the\w* \w people\w* \w and\w* \w of\w* \w their\w* wives against \w their\w* brothers \w the\w* \w Jews\w*.  
+\v 2 \w For\w* \w there\w* \w were\w* \w some\w* \w who\w* said, “We, \w our\w* \w sons\w* \w and\w* \w our\w* \w daughters\w*, \w are\w* \w many\w*. Let \w us\w* \w get\w* \w grain\w*, \w that\w* \w we\w* \w may\w* eat \w and\w* \w live\w*.”  
+\v 3 \w There\w* \w were\w* also some \w who\w* said, “We \w are\w* \w mortgaging\w* \w our\w* \w fields\w*, \w our\w* \w vineyards\w*, \w and\w* \w our\w* \w houses\w*. Let \w us\w* \w get\w* \w grain\w*, because \w of\w* \w the\w* \w famine\w*.”  
+\v 4 \w There\w* \w were\w* \w also\w* some \w who\w* said, “We \w have\w* \w borrowed\w* \w money\w* \w for\w* \w the\w* \w king\w*’s \w tribute\w* using \w our\w* \w fields\w* \w and\w* \w our\w* \w vineyards\w* \w as\w* collateral.  
+\v 5 \w Yet\w* \w now\w* \w our\w* \w flesh\w* \w is\w* \w as\w* \w the\w* \w flesh\w* \w of\w* \w our\w* \w brothers\w*, \w our\w* \w children\w* \w as\w* \w their\w* \w children\w*. \w Behold\w*,\f + \fr 5:5 \ft “Behold”, from “\+wh הִנֵּה\+wh*”, means look at, take notice, observe, see, or gaze at. It is often used as an interjection.\f* \w we\w* \w bring\w* \w our\w* \w sons\w* \w and\w* \w our\w* \w daughters\w* \w into\w* \w bondage\w* \w to\w* \w be\w* \w servants\w*, \w and\w* \w some\w* \w of\w* \w our\w* \w daughters\w* \w have\w* \w been\w* \w brought\w* \w into\w* \w bondage\w*. \w It\w* \w is\w* \w also\w* \w not\w* \w in\w* \w our\w* \w power\w* \w to\w* \w help\w* \w it\w*, \w because\w* other \w men\w* \w have\w* \w our\w* \w fields\w* \w and\w* \w our\w* \w vineyards\w*.”   
+\p
+\v 6 \w I\w* \w was\w* \w very\w* \w angry\w* \w when\w* \w I\w* \w heard\w* \w their\w* \w cry\w* \w and\w* \w these\w* \w words\w*.  
+\v 7 \w Then\w* \w I\w* \w consulted\w* \w with\w* \w myself\w*, \w and\w* \w contended\w* \w with\w* \w the\w* \w nobles\w* \w and\w* \w the\w* \w rulers\w*, \w and\w* said \w to\w* \w them\w*, “\w You\w* \w exact\w* \w usury\w*, everyone \w of\w* \w his\w* brother.” \w I\w* \w held\w* \w a\w* \w great\w* \w assembly\w* \w against\w* \w them\w*.  
+\v 8 \w I\w* \w said\w* \w to\w* \w them\w*, “\w We\w*, \w after\w* \w our\w* \w ability\w*, \w have\w* \w redeemed\w* \w our\w* brothers \w the\w* \w Jews\w* \w that\w* \w were\w* \w sold\w* \w to\w* \w the\w* \w nations\w*; \w and\w* \w would\w* \w you\w* \w even\w* \w sell\w* \w your\w* brothers, \w and\w* should \w they\w* \w be\w* \w sold\w* \w to\w* \w us\w*?” \w Then\w* \w they\w* held \w their\w* \w peace\w*, \w and\w* \w found\w* \w not\w* \w a\w* \w word\w* \w to\w* \w say\w*.  
+\v 9 \w Also\w* \w I\w* \w said\w*, “\w The\w* \w thing\w* \w that\w* \w you\w* \w do\w* \w is\w* \w not\w* \w good\w*. Shouldn’t \w you\w* \w walk\w* \w in\w* \w the\w* \w fear\w* \w of\w* \w our\w* \w God\w* \w because\w* \w of\w* \w the\w* \w reproach\w* \w of\w* \w the\w* \w nations\w*, \w our\w* enemies?  
+\v 10 \w I\w* \w likewise\w*, \w my\w* brothers \w and\w* \w my\w* \w servants\w*, \w lend\w* \w them\w* \w money\w* \w and\w* \w grain\w*. \w Please\w* \w let\w* \w us\w* stop \w this\w* \w usury\w*.  
+\v 11 \w Please\w* \w restore\w* \w to\w* \w them\w*, even \w today\w*, \w their\w* \w fields\w*, \w their\w* \w vineyards\w*, \w their\w* \w olive\w* \w groves\w*, \w and\w* \w their\w* \w houses\w*, \w also\w* \w the\w* \w hundredth\w* part \w of\w* \w the\w* \w money\w*, \w and\w* \w of\w* \w the\w* \w grain\w*, \w the\w* \w new\w* \w wine\w*, \w and\w* \w the\w* \w oil\w*, \w that\w* \w you\w* \w are\w* charging \w them\w*.”   
+\p
+\v 12 \w Then\w* \w they\w* \w said\w*, “\w We\w* \w will\w* \w restore\w* \w them\w*, \w and\w* \w will\w* \w require\w* \w nothing\w* \w of\w* \w them\w*. \w We\w* \w will\w* \w do\w* \w so\w*, \w even\w* \w as\w* \w you\w* \w say\w*.”  
+\p \w Then\w* \w I\w* \w called\w* \w the\w* \w priests\w*, \w and\w* \w took\w* \w an\w* \w oath\w* \w of\w* \w them\w*, \w that\w* \w they\w* \w would\w* \w do\w* according \w to\w* \w this\w* \w promise\w*.  
+\v 13 \w Also\w* \w I\w* \w shook\w* \w out\w* \w my\w* \w lap\w*, \w and\w* \w said\w*, “\w So\w* \w may\w* \w God\w* \w shake\w* \w out\w* \w every\w* \w man\w* \w from\w* \w his\w* \w house\w*, \w and\w* \w from\w* \w his\w* \w labor\w*, \w that\w* doesn’t \w perform\w* \w this\w* \w promise\w*; \w even\w* \w may\w* \w he\w* \w be\w* \w shaken\w* \w out\w* \w and\w* \w emptied\w* \w like\w* \w this\w*.”  
+\p \w All\w* \w the\w* \w assembly\w* \w said\w*, “Amen,” \w and\w* \w praised\w* \w the\w* \w LORD\w*. \w The\w* \w people\w* \w did\w* \w according\w* \w to\w* \w this\w* \w promise\w*.   
+\p
+\v 14 \w Moreover\w* \w from\w* \w the\w* \w time\w* \w that\w* \w I\w* \w was\w* \w appointed\w* \w to\w* \w be\w* \w their\w* \w governor\w* \w in\w* \w the\w* land \w of\w* \w Judah\w*, \w from\w* \w the\w* \w twentieth\w* \w year\w* \w even\w* \w to\w* \w the\w* \w thirty-second\w* \w year\w* \w of\w* Artaxerxes \w the\w* \w king\w*, \w that\w* \w is\w*, \w twelve\w* \w years\w*, \w I\w* \w and\w* \w my\w* brothers \w have\w* \w not\w* eaten \w the\w* \w bread\w* \w of\w* \w the\w* \w governor\w*.  
+\v 15 \w But\w* \w the\w* \w former\w* \w governors\w* \w who\w* \w were\w* \w before\w* \w me\w* \w were\w* \w supported\w* \w by\w* \w the\w* \w people\w*, \w and\w* \w took\w* \w bread\w* \w and\w* \w wine\w* \w from\w* \w them\w*, plus forty \w shekels\w*\f + \fr 5:15 \ft A shekel is about 10 grams or about 0.35 ounces.\f* \w of\w* \w silver\w*; \w yes\w*, \w even\w* \w their\w* \w servants\w* ruled \w over\w* \w the\w* \w people\w*, \w but\w* \w I\w* didn’t \w do\w* \w so\w*, \w because\w* \w of\w* \w the\w* \w fear\w* \w of\w* \w God\w*.  
+\v 16 \w Yes\w*, \w I\w* \w also\w* \w continued\w* \w in\w* \w the\w* \w work\w* \w of\w* \w this\w* \w wall\w*. \w We\w* didn’t \w buy\w* \w any\w* \w land\w*. \w All\w* \w my\w* \w servants\w* \w were\w* \w gathered\w* \w there\w* \w to\w* \w the\w* \w work\w*.  
+\v 17 Moreover \w there\w* \w were\w* \w at\w* \w my\w* \w table\w*, \w of\w* \w the\w* \w Jews\w* \w and\w* \w the\w* \w rulers\w*, \w one\w* \w hundred\w* \w fifty\w* men, \w in\w* \w addition\w* \w to\w* \w those\w* \w who\w* came \w to\w* \w us\w* \w from\w* \w among\w* \w the\w* \w nations\w* \w that\w* \w were\w* \w around\w* \w us\w*.  
+\v 18 \w Now\w* \w that\w* \w which\w* \w was\w* \w prepared\w* \w for\w* \w one\w* \w day\w* \w was\w* \w one\w* \w ox\w* \w and\w* \w six\w* \w choice\w* \w sheep\w*. \w Also\w* \w fowls\w* \w were\w* \w prepared\w* \w for\w* \w me\w*, \w and\w* \w once\w* \w in\w* \w ten\w* \w days\w* \w a\w* \w store\w* \w of\w* \w all\w* sorts \w of\w* \w wine\w*. \w Yet\w* \w for\w* \w all\w* \w this\w*, \w I\w* didn’t \w demand\w* \w the\w* \w governor\w*’s \w pay\w*, \w because\w* \w the\w* \w bondage\w* \w was\w* \w heavy\w* \w on\w* \w this\w* \w people\w*.  
+\v 19 \w Remember\w* \w me\w*, \w my\w* God, \w for\w* \w all\w* \w the\w* \w good\w* \w that\w* \w I\w* \w have\w* \w done\w* \w for\w* \w this\w* \w people\w*.   
+\c 6  
+\p
+\v 1 \w Now\w* \w when\w* \w it\w* \w was\w* \w reported\w* \w to\w* \w Sanballat\w*, \w Tobiah\w*, \w Geshem\w* \w the\w* \w Arabian\w*, \w and\w* \w to\w* \w the\w* \w rest\w* \w of\w* \w our\w* enemies \w that\w* \w I\w* \w had\w* \w built\w* \w the\w* \w wall\w*, \w and\w* \w that\w* \w there\w* \w was\w* \w no\w* \w breach\w* \w left\w* \w in\w* \w it\w* (\w though\w* \w even\w* \w to\w* \w that\w* \w time\w* \w I\w* \w had\w* \w not\w* \w set\w* \w up\w* \w the\w* \w doors\w* \w in\w* \w the\w* \w gates\w*),  
+\v 2 \w Sanballat\w* \w and\w* \w Geshem\w* \w sent\w* \w to\w* \w me\w*, saying, “\w Come\w*! \w Let\w*’s \w meet\w* \w together\w* \w in\w* \w the\w* \w villages\w* \w in\w* \w the\w* \w plain\w* \w of\w* Ono.” \w But\w* \w they\w* \w intended\w* \w to\w* \w harm\w* \w me\w*.   
+\p
+\v 3 \w I\w* \w sent\w* \w messengers\w* \w to\w* \w them\w*, saying, “\w I\w* am \w doing\w* \w a\w* \w great\w* \w work\w*, \w so\w* \w that\w* \w I\w* \w can\w*’t \w come\w* \w down\w*. \w Why\w* \w should\w* \w the\w* \w work\w* \w cease\w* \w while\w* \w I\w* \w leave\w* \w it\w* \w and\w* \w come\w* \w down\w* \w to\w* \w you\w*?”   
+\p
+\v 4 \w They\w* \w sent\w* \w to\w* \w me\w* four \w times\w* \w like\w* \w this\w*; \w and\w* \w I\w* \w answered\w* \w them\w* \w the\w* \w same\w* \w way\w*.  
+\v 5 \w Then\w* \w Sanballat\w* \w sent\w* \w his\w* \w servant\w* \w to\w* \w me\w* \w the\w* \w same\w* \w way\w* \w the\w* \w fifth\w* \w time\w* \w with\w* \w an\w* \w open\w* letter \w in\w* \w his\w* \w hand\w*,  
+\v 6 \w in\w* \w which\w* \w was\w* \w written\w*, “\w It\w* \w is\w* \w reported\w* \w among\w* \w the\w* \w nations\w*, \w and\w* \w Gashmu\w* \w says\w* \w it\w*, \w that\w* \w you\w* \w and\w* \w the\w* \w Jews\w* \w intend\w* \w to\w* \w rebel\w*. \w Because\w* \w of\w* \w that\w*, \w you\w* \w are\w* \w building\w* \w the\w* \w wall\w*. \w You\w* \w would\w* \w be\w* \w their\w* \w king\w*, \w according\w* \w to\w* \w these\w* \w words\w*.  
+\v 7 \w You\w* \w have\w* \w also\w* \w appointed\w* \w prophets\w* \w to\w* \w proclaim\w* \w of\w* \w you\w* \w at\w* \w Jerusalem\w*, \w saying\w*, ‘\w There\w* \w is\w* \w a\w* \w king\w* \w in\w* \w Judah\w*!’ \w Now\w* \w it\w* \w will\w* \w be\w* \w reported\w* \w to\w* \w the\w* \w king\w* \w according\w* \w to\w* \w these\w* \w words\w*. \w Come\w* \w now\w* \w therefore\w*, \w and\w* \w let\w*’s \w take\w* \w counsel\w* \w together\w*.”   
+\p
+\v 8 \w Then\w* \w I\w* \w sent\w* \w to\w* \w him\w*, \w saying\w*, “\w There\w* \w are\w* \w no\w* \w such\w* \w things\w* \w done\w* \w as\w* \w you\w* \w say\w*, \w but\w* \w you\w* imagine \w them\w* \w out\w* \w of\w* \w your\w* \w own\w* \w heart\w*.”  
+\v 9 \w For\w* \w they\w* \w all\w* \w would\w* \w have\w* \w made\w* \w us\w* \w afraid\w*, saying, “\w Their\w* \w hands\w* \w will\w* \w be\w* \w weakened\w* \w from\w* \w the\w* \w work\w*, \w that\w* \w it\w* \w not\w* \w be\w* \w done\w*.” \w But\w* \w now\w*, \w strengthen\w* \w my\w* \w hands\w*.   
+\p
+\v 10 \w I\w* \w went\w* \w to\w* \w the\w* \w house\w* \w of\w* \w Shemaiah\w* \w the\w* \w son\w* \w of\w* \w Delaiah\w* \w the\w* \w son\w* \w of\w* \w Mehetabel\w*, \w who\w* \w was\w* \w shut\w* \w in\w* \w at\w* \w his\w* \w home\w*; \w and\w* \w he\w* said, “Let \w us\w* \w meet\w* \w together\w* \w in\w* God’s \w house\w*, \w within\w* \w the\w* \w temple\w*, \w and\w* let’s \w shut\w* \w the\w* \w doors\w* \w of\w* \w the\w* \w temple\w*; \w for\w* \w they\w* \w will\w* come \w to\w* \w kill\w* \w you\w*. \w Yes\w*, \w in\w* \w the\w* \w night\w* \w they\w* \w will\w* come \w to\w* \w kill\w* \w you\w*.”   
+\p
+\v 11 \w I\w* said, “\w Should\w* \w a\w* man \w like\w* \w me\w* \w flee\w*? \w Who\w* \w is\w* there \w that\w*, being \w such\w* \w as\w* \w I\w*, \w would\w* go \w into\w* \w the\w* \w temple\w* \w to\w* save \w his\w* \w life\w*? \w I\w* \w will\w* \w not\w* go \w in\w*.”  
+\v 12 \w I\w* \w discerned\w*, \w and\w* \w behold\w*, \w God\w* \w had\w* \w not\w* \w sent\w* \w him\w*, \w but\w* \w he\w* \w pronounced\w* \w this\w* \w prophecy\w* \w against\w* \w me\w*. \w Tobiah\w* \w and\w* \w Sanballat\w* \w had\w* \w hired\w* \w him\w*.  
+\v 13 \w He\w* \w was\w* \w hired\w* \w so\w* \w that\w* \w I\w* \w would\w* \w be\w* \w afraid\w*, \w do\w* \w so\w*, \w and\w* \w sin\w*, \w and\w* \w that\w* \w they\w* \w might\w* \w have\w* material \w for\w* \w an\w* \w evil\w* \w report\w*, \w that\w* \w they\w* \w might\w* \w reproach\w* \w me\w*.  
+\v 14 “\w Remember\w*, \w my\w* God, \w Tobiah\w* \w and\w* \w Sanballat\w* according \w to\w* \w these\w* \w their\w* \w works\w*, \w and\w* \w also\w* \w the\w* \w prophetess\w* \w Noadiah\w* \w and\w* \w the\w* \w rest\w* \w of\w* \w the\w* \w prophets\w* \w that\w* \w would\w* \w have\w* \w put\w* \w me\w* \w in\w* \w fear\w*.”   
+\p
+\v 15 So \w the\w* \w wall\w* \w was\w* \w finished\w* \w in\w* \w the\w* \w twenty-fifth\w* \w day\w* \w of\w* Elul, \w in\w* \w fifty-two\w* \w days\w*.  
+\v 16 \w When\w* \w all\w* \w our\w* enemies \w heard\w* \w of\w* \w it\w*, \w all\w* \w the\w* \w nations\w* \w that\w* \w were\w* \w around\w* \w us\w* \w were\w* afraid, \w and\w* \w they\w* \w lost\w* \w their\w* \w confidence\w*; \w for\w* \w they\w* \w perceived\w* \w that\w* \w this\w* \w work\w* \w was\w* \w done\w* \w by\w* \w our\w* God.  
+\v 17 \w Moreover\w* \w in\w* \w those\w* \w days\w* \w the\w* \w nobles\w* \w of\w* \w Judah\w* \w sent\w* \w many\w* letters \w to\w* \w Tobiah\w*, \w and\w* \w Tobiah\w*’s letters \w came\w* \w to\w* \w them\w*.  
+\v 18 \w For\w* there \w were\w* \w many\w* \w in\w* \w Judah\w* \w sworn\w* \w to\w* \w him\w* \w because\w* \w he\w* \w was\w* \w the\w* \w son-in-law\w* \w of\w* \w Shecaniah\w* \w the\w* \w son\w* \w of\w* Arah; \w and\w* \w his\w* \w son\w* \w Jehohanan\w* \w had\w* \w taken\w* \w the\w* \w daughter\w* \w of\w* \w Meshullam\w* \w the\w* \w son\w* \w of\w* \w Berechiah\w* \w as\w* wife.  
+\v 19 \w Also\w* \w they\w* \w spoke\w* \w of\w* \w his\w* \w good\w* \w deeds\w* \w before\w* \w me\w*, \w and\w* \w reported\w* \w my\w* \w words\w* \w to\w* \w him\w*. \w Tobiah\w* \w sent\w* letters \w to\w* \w put\w* \w me\w* \w in\w* \w fear\w*.   
+\c 7  
+\p
+\v 1 \w Now\w* \w when\w* \w the\w* \w wall\w* \w was\w* \w built\w* \w and\w* \w I\w* \w had\w* \w set\w* \w up\w* \w the\w* \w doors\w*, \w and\w* \w the\w* \w gatekeepers\w* \w and\w* \w the\w* \w singers\w* \w and\w* \w the\w* \w Levites\w* \w were\w* \w appointed\w*,  
+\v 2 \w I\w* \w put\w* \w my\w* brother \w Hanani\w*, \w and\w* \w Hananiah\w* \w the\w* \w governor\w* \w of\w* \w the\w* \w fortress\w*, \w in\w* \w charge\w* \w of\w* \w Jerusalem\w*; \w for\w* \w he\w* \w was\w* \w a\w* faithful man \w and\w* \w feared\w* God \w above\w* \w many\w*.  
+\v 3 \w I\w* said \w to\w* \w them\w*, “Don’t \w let\w* \w the\w* \w gates\w* \w of\w* \w Jerusalem\w* \w be\w* \w opened\w* \w until\w* \w the\w* \w sun\w* \w is\w* \w hot\w*; \w and\w* \w while\w* \w they\w* \w stand\w* \w guard\w*, \w let\w* \w them\w* \w shut\w* \w the\w* \w doors\w*, \w and\w* \w you\w* bar \w them\w*; \w and\w* \w appoint\w* \w watches\w* \w of\w* \w the\w* \w inhabitants\w* \w of\w* \w Jerusalem\w*, everyone \w in\w* \w his\w* \w watch\w*, \w with\w* everyone \w near\w* \w his\w* \w house\w*.”   
+\p
+\v 4 \w Now\w* \w the\w* \w city\w* \w was\w* \w wide\w* \w and\w* \w large\w*; \w but\w* \w the\w* \w people\w* \w were\w* \w few\w* \w therein\w*, \w and\w* \w the\w* \w houses\w* \w were\w* \w not\w* \w built\w*.   
+\p
+\v 5 \w My\w* \w God\w* \w put\w* \w into\w* \w my\w* \w heart\w* \w to\w* \w gather\w* \w together\w* \w the\w* \w nobles\w*, \w and\w* \w the\w* \w rulers\w*, \w and\w* \w the\w* \w people\w*, \w that\w* \w they\w* \w might\w* \w be\w* \w listed\w* \w by\w* \w genealogy\w*. \w I\w* \w found\w* \w the\w* \w book\w* \w of\w* \w the\w* \w genealogy\w* \w of\w* those \w who\w* \w came\w* \w up\w* \w at\w* \w the\w* \w first\w*, \w and\w* \w I\w* \w found\w* \w this\w* \w written\w* \w in\w* \w it\w*:   
+\p
+\v 6 \w These\w* \w are\w* \w the\w* \w children\w* \w of\w* \w the\w* \w province\w* \w who\w* \w went\w* \w up\w* \w out\w* \w of\w* \w the\w* \w captivity\w* \w of\w* \w those\w* \w who\w* \w had\w* \w been\w* \w carried\w* \w away\w*, whom \w Nebuchadnezzar\w* \w the\w* \w king\w* \w of\w* Babylon \w had\w* \w carried\w* \w away\w*, \w and\w* \w who\w* \w returned\w* \w to\w* \w Jerusalem\w* \w and\w* \w to\w* \w Judah\w*, everyone \w to\w* \w his\w* \w city\w*,  
+\v 7 \w who\w* \w came\w* \w with\w* \w Zerubbabel\w*, \w Jeshua\w*, \w Nehemiah\w*, \w Azariah\w*, \w Raamiah\w*, \w Nahamani\w*, \w Mordecai\w*, \w Bilshan\w*, \w Mispereth\w*, Bigvai, \w Nehum\w*, \w and\w* \w Baanah\w*.  
+\p \w The\w* \w number\w* \w of\w* \w the\w* \w men\w* \w of\w* \w the\w* \w people\w* \w of\w* \w Israel\w*:   
+\li1
+\v 8 The children of Parosh: two thousand one hundred seventy-two.   
+\li1
+\v 9 The children of Shephatiah: three hundred seventy-two.   
+\li1
+\v 10 The children of Arah: six hundred fifty-two.   
+\li1
+\v 11 The children of Pahathmoab, of the children of Jeshua and Joab: two thousand eight hundred eighteen.   
+\li1
+\v 12 The children of Elam: one thousand two hundred fifty-four.   
+\li1
+\v 13 The children of Zattu: eight hundred forty-five.   
+\li1
+\v 14 The children of Zaccai: seven hundred sixty.   
+\li1
+\v 15 The children of Binnui: six hundred forty-eight.   
+\li1
+\v 16 The children of Bebai: six hundred twenty-eight.   
+\li1
+\v 17 The children of Azgad: two thousand three hundred twenty-two.   
+\li1
+\v 18 The children of Adonikam: six hundred sixty-seven.   
+\li1
+\v 19 The children of Bigvai: two thousand sixty-seven.   
+\li1
+\v 20 The children of Adin: six hundred fifty-five.   
+\li1
+\v 21 The children of Ater: of Hezekiah, ninety-eight.   
+\li1
+\v 22 The children of Hashum: three hundred twenty-eight.   
+\li1
+\v 23 The children of Bezai: three hundred twenty-four.   
+\li1
+\v 24 The children of Hariph: one hundred twelve.   
+\li1
+\v 25 The children of Gibeon: ninety-five.   
+\li1
+\v 26 The men of Bethlehem and Netophah: one hundred eighty-eight.   
+\li1
+\v 27 The men of Anathoth: one hundred twenty-eight.   
+\li1
+\v 28 The men of Beth Azmaveth: forty-two.   
+\li1
+\v 29 The men of Kiriath Jearim, Chephirah, and Beeroth: seven hundred forty-three.   
+\li1
+\v 30 The men of Ramah and Geba: six hundred twenty-one.   
+\li1
+\v 31 The men of Michmas: one hundred twenty-two.   
+\li1
+\v 32 The men of Bethel and Ai: one hundred twenty-three.   
+\li1
+\v 33 The men of the other Nebo: fifty-two.   
+\li1
+\v 34 The children of the other Elam: one thousand two hundred fifty-four.   
+\li1
+\v 35 The children of Harim: three hundred twenty.   
+\li1
+\v 36 The children of Jericho: three hundred forty-five.   
+\li1
+\v 37 The children of Lod, Hadid, and Ono: seven hundred twenty-one.   
+\li1
+\v 38 The children of Senaah: three thousand nine hundred thirty.   
+\b  
+\li1
+\v 39 The priests: The children of Jedaiah, of the house of Jeshua: nine hundred seventy-three.   
+\li1
+\v 40 The children of Immer: one thousand fifty-two.   
+\li1
+\v 41 The children of Pashhur: one thousand two hundred forty-seven.   
+\li1
+\v 42 The children of Harim: one thousand seventeen.   
+\b  
+\li1
+\v 43 The Levites: the children of Jeshua, of Kadmiel, of the children of Hodevah: seventy-four.   
+\li1
+\v 44 The singers: the children of Asaph: one hundred forty-eight.   
+\li1
+\v 45 The gatekeepers: the children of Shallum, the children of Ater, the children of Talmon, the children of Akkub, the children of Hatita, the children of Shobai: one hundred thirty-eight.   
+\p
+\v 46 \w The\w* \w temple\w* \w servants\w*: \w the\w* \w children\w* \w of\w* \w Ziha\w*, \w the\w* \w children\w* \w of\w* \w Hasupha\w*, \w the\w* \w children\w* \w of\w* \w Tabbaoth\w*,  
+\v 47 \w the\w* \w children\w* \w of\w* \w Keros\w*, \w the\w* \w children\w* \w of\w* \w Sia\w*, \w the\w* \w children\w* \w of\w* \w Padon\w*,  
+\v 48 \w the\w* \w children\w* \w of\w* \w Lebana\w*, \w the\w* \w children\w* \w of\w* \w Hagaba\w*, \w the\w* \w children\w* \w of\w* Salmai,  
+\v 49 \w the\w* \w children\w* \w of\w* \w Hanan\w*, \w the\w* \w children\w* \w of\w* \w Giddel\w*, \w the\w* \w children\w* \w of\w* \w Gahar\w*,  
+\v 50 \w the\w* \w children\w* \w of\w* \w Reaiah\w*, \w the\w* \w children\w* \w of\w* \w Rezin\w*, \w the\w* \w children\w* \w of\w* \w Nekoda\w*,  
+\v 51 \w the\w* \w children\w* \w of\w* \w Gazzam\w*, \w the\w* \w children\w* \w of\w* \w Uzza\w*, \w the\w* \w children\w* \w of\w* \w Paseah\w*,  
+\v 52 \w the\w* \w children\w* \w of\w* \w Besai\w*, \w the\w* \w children\w* \w of\w* \w Meunim\w*, \w the\w* \w children\w* \w of\w* Nephushesim,  
+\v 53 \w the\w* \w children\w* \w of\w* \w Bakbuk\w*, \w the\w* \w children\w* \w of\w* \w Hakupha\w*, \w the\w* \w children\w* \w of\w* \w Harhur\w*,  
+\v 54 \w the\w* \w children\w* \w of\w* \w Bazlith\w*, \w the\w* \w children\w* \w of\w* \w Mehida\w*, \w the\w* \w children\w* \w of\w* \w Harsha\w*,  
+\v 55 \w the\w* \w children\w* \w of\w* \w Barkos\w*, \w the\w* \w children\w* \w of\w* \w Sisera\w*, \w the\w* \w children\w* \w of\w* \w Temah\w*,  
+\v 56 \w the\w* \w children\w* \w of\w* \w Neziah\w*, \w and\w* \w the\w* \w children\w* \w of\w* \w Hatipha\w*.   
+\p
+\v 57 \w The\w* \w children\w* \w of\w* \w Solomon\w*’s \w servants\w*: \w the\w* \w children\w* \w of\w* \w Sotai\w*, \w the\w* \w children\w* \w of\w* \w Sophereth\w*, \w the\w* \w children\w* \w of\w* \w Perida\w*,  
+\v 58 \w the\w* \w children\w* \w of\w* \w Jaala\w*, \w the\w* \w children\w* \w of\w* \w Darkon\w*, \w the\w* \w children\w* \w of\w* \w Giddel\w*,  
+\v 59 \w the\w* \w children\w* \w of\w* \w Shephatiah\w*, \w the\w* \w children\w* \w of\w* \w Hattil\w*, \w the\w* \w children\w* \w of\w* Pochereth Hazzebaim, \w and\w* \w the\w* \w children\w* \w of\w* Amon.  
+\v 60 \w All\w* \w the\w* \w temple\w* \w servants\w* \w and\w* \w the\w* \w children\w* \w of\w* \w Solomon\w*’s \w servants\w* \w were\w* \w three\w* \w hundred\w* ninety-two.   
+\p
+\v 61 \w These\w* \w were\w* \w those\w* \w who\w* \w went\w* \w up\w* \w from\w* Tel Melah, Tel Harsha, \w Cherub\w*, Addon, \w and\w* Immer; \w but\w* \w they\w* \w could\w* \w not\w* \w show\w* \w their\w* fathers’ \w houses\w*, \w nor\w* \w their\w* \w offspring\w*,\f + \fr 7:61 \ft or, seed\f* whether \w they\w* \w were\w* \w of\w* \w Israel\w*:   
+\li1
+\v 62 The children of Delaiah, the children of Tobiah, the children of Nekoda: six hundred forty-two.   
+\li1
+\v 63 Of the priests: the children of Hobaiah, the children of Hakkoz, the children of Barzillai, who took a wife of the daughters of Barzillai the Gileadite, and was called after their name.   
+\p
+\v 64 These \w searched\w* \w for\w* \w their\w* \w genealogical\w* records, \w but\w* couldn’t \w find\w* \w them\w*. Therefore \w they\w* \w were\w* deemed disqualified \w and\w* \w removed\w* \w from\w* \w the\w* \w priesthood\w*.  
+\v 65 \w The\w* \w governor\w* told \w them\w* \w not\w* \w to\w* eat \w of\w* \w the\w* \w most\w* \w holy\w* \w things\w* \w until\w* \w a\w* \w priest\w* \w stood\w* \w up\w* \w to\w* minister \w with\w* Urim \w and\w* \w Thummim\w*.   
+\p
+\v 66 \w The\w* \w whole\w* \w assembly\w* \w together\w* \w was\w* forty-two \w thousand\w* \w three\w* \w hundred\w* \w sixty\w*,  
+\v 67 \w in\w* addition \w to\w* their \w male\w* \w servants\w* \w and\w* their female \w servants\w*, \w of\w* whom there \w were\w* \w seven\w* thousand \w three\w* \w hundred\w* \w thirty-seven\w*. They \w had\w* \w two\w* \w hundred\w* forty-five \w singing\w* \w men\w* \w and\w* \w singing\w* \w women\w*.  
+\v 68 Their horses \w were\w* \w seven\w* \w hundred\w* \w thirty-six\w*; their mules, \w two\w* \w hundred\w* forty-five;  
+\v 69 \w their\w* camels, four \w hundred\w* \w thirty-five\w*; \w their\w* donkeys, six thousand seven \w hundred\w* twenty.   
+\p
+\v 70 Some \w from\w* \w among\w* \w the\w* \w heads\w* \w of\w* fathers’ households \w gave\w* \w to\w* \w the\w* \w work\w*. \w The\w* governor \w gave\w* \w to\w* \w the\w* treasury \w one\w* \w thousand\w* darics \w of\w* \w gold\w*,\f + \fr 7:70 \ft a daric was a gold coin issued by a Persian king, weighing about 8.4 grams or about 0.27 troy ounces each.\f* fifty basins, \w and\w* five \w hundred\w* thirty priests’ garments.  
+\v 71 \w Some\w* \w of\w* \w the\w* heads \w of\w* fathers’ households \w gave\w* \w into\w* \w the\w* treasury \w of\w* \w the\w* \w work\w* \w twenty\w* \w thousand\w* darics \w of\w* \w gold\w*, \w and\w* \w two\w* \w thousand\w* \w two\w* hundred \w minas\w*\f + \fr 7:71 \ft A mina is about 600 grams or 1.3 U. S. pounds, so 2,200 minas is about 1.3 metric tons.\f* \w of\w* \w silver\w*.  
+\v 72 \w That\w* \w which\w* \w the\w* rest \w of\w* \w the\w* \w people\w* gave \w was\w* twenty thousand darics \w of\w* gold, plus \w two\w* thousand minas \w of\w* silver, \w and\w* sixty-seven \w priests\w*’ garments.   
+\p
+\v 73 So the priests, the Levites, the gatekeepers, the singers, some of the people, the temple servants, and all Israel lived in their cities.  
+\p When the seventh month had come, the children of Israel were in their cities.   
+\c 8  
+\p
+\v 1 \w All\w* \w the\w* \w people\w* \w gathered\w* \w themselves\w* \w together\w* \w as\w* \w one\w* \w man\w* \w into\w* \w the\w* wide \w place\w* \w that\w* \w was\w* \w in\w* \w front\w* \w of\w* \w the\w* \w water\w* \w gate\w*; \w and\w* \w they\w* spoke \w to\w* \w Ezra\w* \w the\w* \w scribe\w* \w to\w* bring \w the\w* \w book\w* \w of\w* \w the\w* \w law\w* \w of\w* \w Moses\w*, \w which\w* \w the\w* \w LORD\w* \w had\w* \w commanded\w* \w to\w* \w Israel\w*.  
+\v 2 \w Ezra\w* \w the\w* \w priest\w* \w brought\w* \w the\w* \w law\w* \w before\w* \w the\w* \w assembly\w*, \w both\w* \w men\w* \w and\w* women, \w and\w* \w all\w* \w who\w* could \w hear\w* \w with\w* \w understanding\w*, \w on\w* \w the\w* \w first\w* \w day\w* \w of\w* \w the\w* \w seventh\w* \w month\w*.  
+\v 3 \w He\w* \w read\w* \w from\w* \w it\w* \w before\w* \w the\w* wide \w place\w* \w that\w* \w was\w* \w in\w* \w front\w* \w of\w* \w the\w* \w water\w* \w gate\w* \w from\w* early morning \w until\w* \w midday\w*, \w in\w* \w the\w* \w presence\w* \w of\w* \w the\w* \w men\w* \w and\w* \w the\w* women, \w and\w* \w of\w* \w those\w* \w who\w* \w could\w* understand. \w The\w* ears \w of\w* \w all\w* \w the\w* \w people\w* \w were\w* attentive \w to\w* \w the\w* \w book\w* \w of\w* \w the\w* \w law\w*.  
+\v 4 \w Ezra\w* \w the\w* \w scribe\w* \w stood\w* \w on\w* \w a\w* \w pulpit\w* \w of\w* \w wood\w*, \w which\w* \w they\w* \w had\w* \w made\w* \w for\w* \w the\w* \w purpose\w*; \w and\w* \w beside\w* \w him\w* \w stood\w* \w Mattithiah\w*, \w Shema\w*, \w Anaiah\w*, Uriah, \w Hilkiah\w*, \w and\w* \w Maaseiah\w*, \w on\w* \w his\w* \w right\w* \w hand\w*; \w and\w* \w on\w* \w his\w* \w left\w* \w hand\w*, \w Pedaiah\w*, \w Mishael\w*, \w Malchijah\w*, \w Hashum\w*, \w Hashbaddanah\w*, \w Zechariah\w*, \w and\w* \w Meshullam\w*.  
+\v 5 \w Ezra\w* \w opened\w* \w the\w* \w book\w* \w in\w* \w the\w* \w sight\w* \w of\w* \w all\w* \w the\w* \w people\w* (\w for\w* \w he\w* \w was\w* \w above\w* \w all\w* \w the\w* \w people\w*), \w and\w* \w when\w* \w he\w* \w opened\w* \w it\w*, \w all\w* \w the\w* \w people\w* \w stood\w* \w up\w*.  
+\v 6 \w Then\w* \w Ezra\w* \w blessed\w* \w the\w* \w LORD\w*, \w the\w* \w great\w* \w God\w*.  
+\p \w All\w* \w the\w* \w people\w* \w answered\w*, “Amen, Amen,” \w with\w* \w the\w* \w lifting\w* \w up\w* \w of\w* \w their\w* \w hands\w*. \w They\w* \w bowed\w* \w their\w* \w heads\w*, \w and\w* \w worshiped\w* \w the\w* \w LORD\w* \w with\w* \w their\w* faces \w to\w* \w the\w* ground.  
+\v 7 \w Also\w* \w Jeshua\w*, \w Bani\w*, \w Sherebiah\w*, \w Jamin\w*, \w Akkub\w*, \w Shabbethai\w*, \w Hodiah\w*, \w Maaseiah\w*, \w Kelita\w*, \w Azariah\w*, \w Jozabad\w*, \w Hanan\w*, \w Pelaiah\w*, \w and\w* \w the\w* \w Levites\w*, caused \w the\w* \w people\w* \w to\w* understand \w the\w* \w law\w*; \w and\w* \w the\w* \w people\w* stayed \w in\w* \w their\w* \w place\w*.  
+\v 8 \w They\w* \w read\w* \w in\w* \w the\w* \w book\w*, \w in\w* \w the\w* \w law\w* \w of\w* God, \w distinctly\w*; \w and\w* \w they\w* \w gave\w* \w the\w* \w sense\w*, \w so\w* \w that\w* \w they\w* understood \w the\w* \w reading\w*.   
+\p
+\v 9 \w Nehemiah\w*, \w who\w* \w was\w* \w the\w* \w governor\w*, \w Ezra\w* \w the\w* \w priest\w* \w and\w* \w scribe\w*, \w and\w* \w the\w* \w Levites\w* \w who\w* taught \w the\w* \w people\w* \w said\w* \w to\w* \w all\w* \w the\w* \w people\w*, “\w Today\w* \w is\w* \w holy\w* \w to\w* \w the\w* \w LORD\w* \w your\w* \w God\w*. Don’t \w mourn\w*, \w nor\w* \w weep\w*.” \w For\w* \w all\w* \w the\w* \w people\w* \w wept\w* \w when\w* \w they\w* \w heard\w* \w the\w* \w words\w* \w of\w* \w the\w* \w law\w*.  
+\v 10 \w Then\w* \w he\w* said \w to\w* \w them\w*, “\w Go\w* \w your\w* \w way\w*. Eat \w the\w* \w fat\w*, \w drink\w* \w the\w* \w sweet\w*, \w and\w* \w send\w* \w portions\w* \w to\w* \w him\w* \w for\w* \w whom\w* nothing \w is\w* \w prepared\w*, \w for\w* \w today\w* \w is\w* \w holy\w* \w to\w* \w our\w* \w Lord\w*. Don’t \w be\w* \w grieved\w*, \w for\w* \w the\w* \w joy\w* \w of\w* \w the\w* \w LORD\w* \w is\w* \w your\w* \w strength\w*.”   
+\p
+\v 11 \w So\w* \w the\w* \w Levites\w* \w calmed\w* \w all\w* \w the\w* \w people\w*, saying, “Hold \w your\w* \w peace\w*, \w for\w* \w the\w* \w day\w* \w is\w* \w holy\w*. Don’t \w be\w* \w grieved\w*.”   
+\p
+\v 12 \w All\w* \w the\w* \w people\w* \w went\w* \w their\w* \w way\w* \w to\w* eat, \w to\w* \w drink\w*, \w to\w* \w send\w* \w portions\w*, \w and\w* \w to\w* \w celebrate\w*, \w because\w* \w they\w* \w had\w* \w understood\w* \w the\w* \w words\w* \w that\w* \w were\w* \w declared\w* \w to\w* \w them\w*.   
+\p
+\v 13 \w On\w* \w the\w* \w second\w* \w day\w*, \w the\w* \w heads\w* \w of\w* fathers’ \w households\w* \w of\w* \w all\w* \w the\w* \w people\w*, \w the\w* \w priests\w*, \w and\w* \w the\w* \w Levites\w* \w were\w* gathered \w together\w* \w to\w* \w Ezra\w* \w the\w* \w scribe\w*, \w to\w* study \w the\w* \w words\w* \w of\w* \w the\w* \w law\w*.  
+\v 14 \w They\w* \w found\w* \w written\w* \w in\w* \w the\w* \w law\w* how \w the\w* \w LORD\w* \w had\w* \w commanded\w* \w by\w* \w Moses\w* \w that\w* \w the\w* \w children\w* \w of\w* \w Israel\w* \w should\w* \w dwell\w* \w in\w* \w booths\w* \w in\w* \w the\w* \w feast\w* \w of\w* \w the\w* \w seventh\w* \w month\w*;  
+\v 15 \w and\w* \w that\w* \w they\w* \w should\w* \w publish\w* \w and\w* \w proclaim\w* \w in\w* \w all\w* \w their\w* \w cities\w* \w and\w* \w in\w* \w Jerusalem\w*, \w saying\w*, “\w Go\w* \w out\w* \w to\w* \w the\w* \w mountain\w*, \w and\w* \w get\w* \w olive\w* \w branches\w*, \w branches\w* \w of\w* \w wild\w* \w olive\w*, \w myrtle\w* \w branches\w*, \w palm\w* \w branches\w*, \w and\w* \w branches\w* \w of\w* \w thick\w* \w trees\w*, \w to\w* \w make\w* \w temporary\w* \w shelters\w*,\f + \fr 8:15 \ft or, booths\f* \w as\w* \w it\w* \w is\w* \w written\w*.”   
+\p
+\v 16 \w So\w* \w the\w* \w people\w* \w went\w* \w out\w* \w and\w* \w brought\w* \w them\w*, \w and\w* \w made\w* \w themselves\w* \w temporary\w* \w shelters\w*,\f + \fr 8:16 \ft or, booths\f* everyone \w on\w* \w the\w* \w roof\w* \w of\w* \w his\w* \w house\w*, \w in\w* \w their\w* \w courts\w*, \w in\w* \w the\w* \w courts\w* \w of\w* God’s \w house\w*, \w in\w* \w the\w* wide \w place\w* \w of\w* \w the\w* \w water\w* \w gate\w*, \w and\w* \w in\w* \w the\w* wide \w place\w* \w of\w* Ephraim’s \w gate\w*.  
+\v 17 \w All\w* \w the\w* \w assembly\w* \w of\w* \w those\w* \w who\w* \w had\w* \w come\w* \w back\w* \w out\w* \w of\w* \w the\w* \w captivity\w* \w made\w* \w temporary\w* \w shelters\w*\f + \fr 8:17 \ft or, booths\f* \w and\w* \w lived\w* \w in\w* \w the\w* \w temporary\w* \w shelters\w*, \w for\w* \w since\w* \w the\w* \w days\w* \w of\w* Joshua \w the\w* \w son\w* \w of\w* \w Nun\w* \w to\w* \w that\w* \w day\w* \w the\w* \w children\w* \w of\w* \w Israel\w* \w had\w* \w not\w* \w done\w* \w so\w*. \w There\w* \w was\w* \w very\w* \w great\w* \w gladness\w*.  
+\v 18 \w Also\w* \w day\w* \w by\w* \w day\w*, \w from\w* \w the\w* \w first\w* \w day\w* \w to\w* \w the\w* last \w day\w*, \w he\w* \w read\w* \w in\w* \w the\w* \w book\w* \w of\w* \w the\w* \w law\w* \w of\w* God. \w They\w* \w kept\w* \w the\w* \w feast\w* \w seven\w* \w days\w*; \w and\w* \w on\w* \w the\w* \w eighth\w* \w day\w* \w was\w* \w a\w* \w solemn\w* \w assembly\w*, \w according\w* \w to\w* \w the\w* \w ordinance\w*.   
+\c 9  
+\p
+\v 1 \w Now\w* \w in\w* \w the\w* \w twenty-fourth\w* \w day\w* \w of\w* \w this\w* \w month\w* \w the\w* \w children\w* \w of\w* \w Israel\w* \w were\w* \w assembled\w* \w with\w* \w fasting\w*, \w with\w* \w sackcloth\w*, \w and\w* dirt \w on\w* \w them\w*.  
+\v 2 \w The\w* \w offspring\w* \w of\w* \w Israel\w* separated \w themselves\w* \w from\w* \w all\w* \w foreigners\w* \w and\w* \w stood\w* \w and\w* \w confessed\w* \w their\w* \w sins\w* \w and\w* \w the\w* \w iniquities\w* \w of\w* \w their\w* fathers.  
+\v 3 \w They\w* \w stood\w* \w up\w* \w in\w* \w their\w* \w place\w*, \w and\w* \w read\w* \w in\w* \w the\w* \w book\w* \w of\w* \w the\w* \w law\w* \w of\w* \w the\w* \w LORD\w* \w their\w* \w God\w* \w a\w* \w fourth\w* \w part\w* \w of\w* \w the\w* \w day\w*; \w and\w* \w a\w* \w fourth\w* \w part\w* \w they\w* \w confessed\w* \w and\w* \w worshiped\w* \w the\w* \w LORD\w* \w their\w* \w God\w*.  
+\v 4 \w Then\w* \w Jeshua\w*, \w Bani\w*, \w Kadmiel\w*, \w Shebaniah\w*, \w Bunni\w*, \w Sherebiah\w*, \w Bani\w*, \w and\w* \w Chenani\w* \w of\w* \w the\w* \w Levites\w* \w stood\w* \w up\w* \w on\w* \w the\w* \w stairs\w*, \w and\w* \w cried\w* \w with\w* \w a\w* \w loud\w* \w voice\w* \w to\w* \w the\w* \w LORD\w* \w their\w* \w God\w*.   
+\p
+\v 5 \w Then\w* \w the\w* \w Levites\w*, \w Jeshua\w*, \w and\w* \w Kadmiel\w*, \w Bani\w*, \w Hashabneiah\w*, \w Sherebiah\w*, \w Hodiah\w*, \w Shebaniah\w*, \w and\w* \w Pethahiah\w*, said, “\w Stand\w* \w up\w* \w and\w* \w bless\w* \w the\w* \w LORD\w* \w your\w* \w God\w* \w from\w* \w everlasting\w* \w to\w* \w everlasting\w*! \w Blessed\w* \w be\w* \w your\w* \w glorious\w* \w name\w*, \w which\w* \w is\w* \w exalted\w* \w above\w* \w all\w* \w blessing\w* \w and\w* \w praise\w*!  
+\v 6 \w You\w* \w are\w* \w the\w* \w LORD\w*, \w even\w* \w you\w* \w alone\w*. \w You\w* \w have\w* \w made\w* \w heaven\w*, \w the\w* \w heaven\w* \w of\w* \w heavens\w*, \w with\w* \w all\w* \w their\w* \w army\w*, \w the\w* \w earth\w* \w and\w* \w all\w* \w things\w* \w that\w* \w are\w* \w on\w* \w it\w*, \w the\w* \w seas\w* \w and\w* \w all\w* \w that\w* \w is\w* \w in\w* \w them\w*, \w and\w* \w you\w* \w preserve\w* \w them\w* \w all\w*. \w The\w* \w army\w* \w of\w* \w heaven\w* \w worships\w* \w you\w*.  
+\v 7 \w You\w* \w are\w* \w the\w* \w LORD\w*, \w the\w* \w God\w* \w who\w* chose Abram, \w brought\w* \w him\w* \w out\w* \w of\w* Ur \w of\w* \w the\w* \w Chaldees\w*, \w gave\w* \w him\w* \w the\w* \w name\w* \w of\w* Abraham,  
+\v 8 \w found\w* \w his\w* \w heart\w* faithful \w before\w* \w you\w*, \w and\w* \w made\w* \w a\w* \w covenant\w* \w with\w* \w him\w* \w to\w* \w give\w* \w the\w* \w land\w* \w of\w* \w the\w* \w Canaanite\w*, \w the\w* \w Hittite\w*, \w the\w* Amorite, \w the\w* \w Perizzite\w*, \w the\w* \w Jebusite\w*, \w and\w* \w the\w* \w Girgashite\w*, \w to\w* \w give\w* \w it\w* \w to\w* \w his\w* \w offspring\w*, \w and\w* \w have\w* \w performed\w* \w your\w* \w words\w*, \w for\w* \w you\w* \w are\w* \w righteous\w*.   
+\p
+\v 9 “\w You\w* \w saw\w* \w the\w* \w affliction\w* \w of\w* \w our\w* fathers \w in\w* \w Egypt\w*, \w and\w* \w heard\w* \w their\w* \w cry\w* \w by\w* \w the\w* \w Red\w* \w Sea\w*,  
+\v 10 \w and\w* \w showed\w* signs \w and\w* \w wonders\w* \w against\w* \w Pharaoh\w*, \w against\w* \w all\w* \w his\w* \w servants\w*, \w and\w* \w against\w* \w all\w* \w the\w* \w people\w* \w of\w* \w his\w* land, \w for\w* \w you\w* \w knew\w* \w that\w* \w they\w* \w dealt\w* \w proudly\w* \w against\w* \w them\w*, \w and\w* \w made\w* \w a\w* \w name\w* \w for\w* \w yourself\w*, \w as\w* \w it\w* \w is\w* \w today\w*.  
+\v 11 \w You\w* \w divided\w* \w the\w* \w sea\w* \w before\w* \w them\w*, \w so\w* \w that\w* \w they\w* \w went\w* \w through\w* \w the\w* \w middle\w* \w of\w* \w the\w* \w sea\w* \w on\w* \w the\w* \w dry\w* \w land\w*; \w and\w* \w you\w* \w cast\w* \w their\w* \w pursuers\w* \w into\w* \w the\w* \w depths\w*, \w as\w* \w a\w* stone \w into\w* \w the\w* \w mighty\w* \w waters\w*.  
+\v 12 Moreover, \w in\w* \w a\w* \w pillar\w* \w of\w* \w cloud\w* \w you\w* \w led\w* \w them\w* \w by\w* \w day\w*; \w and\w* \w in\w* \w a\w* \w pillar\w* \w of\w* fire \w by\w* \w night\w*, \w to\w* give \w them\w* light \w in\w* \w the\w* \w way\w* \w in\w* \w which\w* \w they\w* should \w go\w*.   
+\p
+\v 13 “\w You\w* \w also\w* \w came\w* \w down\w* \w on\w* \w Mount\w* \w Sinai\w*, \w and\w* \w spoke\w* \w with\w* \w them\w* \w from\w* \w heaven\w*, \w and\w* \w gave\w* \w them\w* \w right\w* \w ordinances\w* \w and\w* true \w laws\w*, \w good\w* \w statutes\w* \w and\w* \w commandments\w*,  
+\v 14 \w and\w* \w made\w* \w known\w* \w to\w* \w them\w* \w your\w* \w holy\w* \w Sabbath\w*, \w and\w* \w commanded\w* \w them\w* \w commandments\w*, \w statutes\w*, \w and\w* \w a\w* \w law\w*, \w by\w* \w Moses\w* \w your\w* \w servant\w*,  
+\v 15 \w and\w* \w gave\w* \w them\w* \w bread\w* \w from\w* \w the\w* \w sky\w* \w for\w* \w their\w* \w hunger\w*, \w and\w* \w brought\w* \w water\w* \w out\w* \w of\w* \w the\w* \w rock\w* \w for\w* \w them\w* \w for\w* \w their\w* \w thirst\w*, \w and\w* commanded \w them\w* \w that\w* \w they\w* \w should\w* \w go\w* \w in\w* \w to\w* \w possess\w* \w the\w* \w land\w* \w which\w* \w you\w* \w had\w* \w sworn\w* \w to\w* \w give\w* \w them\w*.   
+\p
+\v 16 “\w But\w* \w they\w* \w and\w* \w our\w* fathers behaved \w proudly\w*, \w hardened\w* \w their\w* \w neck\w*, didn’t \w listen\w* \w to\w* \w your\w* \w commandments\w*,  
+\v 17 \w and\w* \w refused\w* \w to\w* \w obey\w*. \w They\w* weren’t \w mindful\w* \w of\w* \w your\w* \w wonders\w* \w that\w* \w you\w* \w did\w* \w among\w* \w them\w*, \w but\w* \w hardened\w* \w their\w* \w neck\w*, \w and\w* \w in\w* \w their\w* \w rebellion\w* \w appointed\w* \w a\w* \w captain\w* \w to\w* \w return\w* \w to\w* \w their\w* \w bondage\w*. \w But\w* \w you\w* \w are\w* \w a\w* \w God\w* \w ready\w* \w to\w* \w pardon\w*, \w gracious\w* \w and\w* \w merciful\w*, slow \w to\w* anger, \w and\w* \w abundant\w* \w in\w* loving \w kindness\w*, \w and\w* didn’t \w forsake\w* \w them\w*.  
+\v 18 \w Yes\w*, \w when\w* \w they\w* \w had\w* \w made\w* \w themselves\w* \w a\w* molded \w calf\w*, \w and\w* said, ‘\w This\w* \w is\w* \w your\w* God \w who\w* \w brought\w* \w you\w* \w up\w* \w out\w* \w of\w* \w Egypt\w*,’ \w and\w* \w had\w* \w committed\w* awful \w blasphemies\w*,  
+\v 19 \w yet\w* \w you\w* \w in\w* \w your\w* \w manifold\w* \w mercies\w* didn’t \w forsake\w* \w them\w* \w in\w* \w the\w* \w wilderness\w*. \w The\w* \w pillar\w* \w of\w* \w cloud\w* didn’t \w depart\w* \w from\w* \w over\w* \w them\w* \w by\w* \w day\w*, \w to\w* \w lead\w* \w them\w* \w in\w* \w the\w* \w way\w*; \w neither\w* \w did\w* \w the\w* \w pillar\w* \w of\w* fire \w by\w* \w night\w*, \w to\w* \w show\w* \w them\w* light, \w and\w* \w the\w* \w way\w* \w in\w* \w which\w* \w they\w* should \w go\w*.  
+\v 20 \w You\w* \w gave\w* also \w your\w* \w good\w* \w Spirit\w* \w to\w* \w instruct\w* \w them\w*, \w and\w* didn’t \w withhold\w* \w your\w* \w manna\w* \w from\w* \w their\w* \w mouth\w*, \w and\w* \w gave\w* \w them\w* \w water\w* \w for\w* \w their\w* \w thirst\w*.   
+\p
+\v 21 “Yes, forty \w years\w* \w you\w* \w sustained\w* \w them\w* \w in\w* \w the\w* \w wilderness\w*. \w They\w* \w lacked\w* \w nothing\w*. \w Their\w* \w clothes\w* didn’t grow \w old\w*, \w and\w* \w their\w* \w feet\w* didn’t \w swell\w*.  
+\v 22 Moreover \w you\w* \w gave\w* \w them\w* \w kingdoms\w* \w and\w* \w peoples\w*, \w which\w* \w you\w* \w allotted\w* according \w to\w* \w their\w* portions. \w So\w* \w they\w* \w possessed\w* \w the\w* land \w of\w* \w Sihon\w*, even \w the\w* land \w of\w* \w the\w* \w king\w* \w of\w* \w Heshbon\w*, \w and\w* \w the\w* land \w of\w* \w Og\w* \w king\w* \w of\w* \w Bashan\w*.  
+\v 23 \w You\w* \w also\w* \w multiplied\w* \w their\w* \w children\w* \w as\w* \w the\w* \w stars\w* \w of\w* \w the\w* \w sky\w*, \w and\w* brought \w them\w* \w into\w* \w the\w* \w land\w* concerning which \w you\w* said \w to\w* \w their\w* fathers \w that\w* \w they\w* should go \w in\w* \w to\w* \w possess\w* \w it\w*.   
+\p
+\v 24 “\w So\w* \w the\w* \w children\w* \w went\w* \w in\w* \w and\w* \w possessed\w* \w the\w* \w land\w*; \w and\w* \w you\w* \w subdued\w* \w before\w* \w them\w* \w the\w* \w inhabitants\w* \w of\w* \w the\w* \w land\w*, \w the\w* \w Canaanites\w*, \w and\w* \w gave\w* \w them\w* \w into\w* \w their\w* \w hands\w*, \w with\w* \w their\w* \w kings\w* \w and\w* \w the\w* \w peoples\w* \w of\w* \w the\w* \w land\w*, \w that\w* \w they\w* \w might\w* \w do\w* \w with\w* \w them\w* \w as\w* \w they\w* \w pleased\w*.  
+\v 25 \w They\w* \w took\w* \w fortified\w* \w cities\w* \w and\w* \w a\w* \w rich\w* land, \w and\w* \w possessed\w* \w houses\w* \w full\w* \w of\w* \w all\w* \w good\w* \w things\w*, cisterns dug \w out\w*, \w vineyards\w*, \w olive\w* \w groves\w*, \w and\w* \w fruit\w* \w trees\w* \w in\w* \w abundance\w*. \w So\w* \w they\w* ate, \w were\w* \w filled\w*, \w became\w* \w fat\w*, \w and\w* \w delighted\w* themselves \w in\w* \w your\w* \w great\w* \w goodness\w*.   
+\p
+\v 26 “Nevertheless \w they\w* \w were\w* \w disobedient\w* \w and\w* \w rebelled\w* \w against\w* \w you\w*, \w cast\w* \w your\w* \w law\w* behind \w their\w* \w back\w*, \w killed\w* \w your\w* \w prophets\w* \w that\w* \w testified\w* \w against\w* \w them\w* \w to\w* \w turn\w* \w them\w* \w again\w* \w to\w* \w you\w*, \w and\w* \w they\w* \w committed\w* awful \w blasphemies\w*.  
+\v 27 Therefore \w you\w* \w delivered\w* \w them\w* \w into\w* \w the\w* \w hand\w* \w of\w* \w their\w* \w adversaries\w*, \w who\w* \w distressed\w* \w them\w*. \w In\w* \w the\w* \w time\w* \w of\w* \w their\w* \w trouble\w*, \w when\w* \w they\w* \w cried\w* \w to\w* \w you\w*, \w you\w* \w heard\w* \w from\w* \w heaven\w*; \w and\w* \w according\w* \w to\w* \w your\w* \w manifold\w* \w mercies\w* \w you\w* \w gave\w* \w them\w* saviors \w who\w* \w saved\w* \w them\w* \w out\w* \w of\w* \w the\w* \w hands\w* \w of\w* \w their\w* \w adversaries\w*.  
+\v 28 \w But\w* \w after\w* \w they\w* \w had\w* \w rest\w*, \w they\w* \w did\w* \w evil\w* \w again\w* \w before\w* \w you\w*; \w therefore\w* \w you\w* \w left\w* \w them\w* \w in\w* \w the\w* \w hands\w* \w of\w* \w their\w* \w enemies\w*, \w so\w* \w that\w* \w they\w* \w had\w* \w the\w* \w dominion\w* \w over\w* \w them\w*; \w yet\w* \w when\w* \w they\w* \w returned\w* \w and\w* \w cried\w* \w to\w* \w you\w*, \w you\w* \w heard\w* \w from\w* \w heaven\w*; \w and\w* \w many\w* \w times\w* \w you\w* \w delivered\w* \w them\w* \w according\w* \w to\w* \w your\w* \w mercies\w*,  
+\v 29 \w and\w* \w testified\w* \w against\w* \w them\w*, \w that\w* \w you\w* \w might\w* \w bring\w* \w them\w* \w again\w* \w to\w* \w your\w* \w law\w*. \w Yet\w* \w they\w* \w were\w* \w arrogant\w*, \w and\w* didn’t \w listen\w* \w to\w* \w your\w* \w commandments\w*, \w but\w* \w sinned\w* \w against\w* \w your\w* \w ordinances\w* (\w which\w* \w if\w* \w a\w* man \w does\w*, \w he\w* \w shall\w* \w live\w* \w in\w* \w them\w*), \w turned\w* \w their\w* \w backs\w*, \w stiffened\w* \w their\w* \w neck\w*, \w and\w* \w would\w* \w not\w* \w hear\w*.  
+\v 30 \w Yet\w* \w many\w* \w years\w* \w you\w* \w put\w* \w up\w* \w with\w* \w them\w*, \w and\w* \w testified\w* \w against\w* \w them\w* \w by\w* \w your\w* \w Spirit\w* \w through\w* \w your\w* \w prophets\w*. \w Yet\w* \w they\w* \w would\w* \w not\w* listen. \w Therefore\w* \w you\w* \w gave\w* \w them\w* \w into\w* \w the\w* \w hand\w* \w of\w* \w the\w* \w peoples\w* \w of\w* \w the\w* lands.   
+\p
+\v 31 “\w Nevertheless\w* \w in\w* \w your\w* \w manifold\w* \w mercies\w* \w you\w* didn’t \w make\w* \w a\w* \w full\w* \w end\w* \w of\w* \w them\w*, \w nor\w* \w forsake\w* \w them\w*; \w for\w* \w you\w* \w are\w* \w a\w* \w gracious\w* \w and\w* \w merciful\w* \w God\w*.   
+\p
+\v 32 \w Now\w* \w therefore\w*, \w our\w* God, \w the\w* \w great\w*, \w the\w* \w mighty\w*, \w and\w* \w the\w* \w awesome\w* God, \w who\w* \w keeps\w* \w covenant\w* \w and\w* loving \w kindness\w*, don’t \w let\w* \w all\w* \w the\w* \w travail\w* \w seem\w* \w little\w* \w before\w* \w you\w* \w that\w* \w has\w* \w come\w* \w on\w* \w us\w*, \w on\w* \w our\w* \w kings\w*, \w on\w* \w our\w* \w princes\w*, \w on\w* \w our\w* \w priests\w*, \w on\w* \w our\w* \w prophets\w*, \w on\w* \w our\w* fathers, \w and\w* \w on\w* \w all\w* \w your\w* \w people\w*, \w since\w* \w the\w* \w time\w* \w of\w* \w the\w* \w kings\w* \w of\w* Assyria \w to\w* \w this\w* \w day\w*.  
+\v 33 \w However\w* \w you\w* \w are\w* \w just\w* \w in\w* \w all\w* \w that\w* \w has\w* come \w on\w* \w us\w*; \w for\w* \w you\w* \w have\w* \w dealt\w* \w truly\w*, \w but\w* \w we\w* \w have\w* \w done\w* \w wickedly\w*.  
+\v 34 \w Also\w* \w our\w* \w kings\w*, \w our\w* \w princes\w*, \w our\w* \w priests\w*, \w and\w* \w our\w* fathers \w have\w* \w not\w* \w kept\w* \w your\w* \w law\w*, \w nor\w* \w listened\w* \w to\w* \w your\w* \w commandments\w* \w and\w* \w your\w* \w testimonies\w* \w with\w* \w which\w* \w you\w* \w testified\w* \w against\w* \w them\w*.  
+\v 35 \w For\w* \w they\w* \w have\w* \w not\w* \w served\w* \w you\w* \w in\w* \w their\w* \w kingdom\w*, \w and\w* \w in\w* \w your\w* \w great\w* \w goodness\w* \w that\w* \w you\w* \w gave\w* \w them\w*, \w and\w* \w in\w* \w the\w* \w large\w* \w and\w* \w rich\w* \w land\w* \w which\w* \w you\w* \w gave\w* \w before\w* \w them\w*. \w They\w* didn’t \w turn\w* \w from\w* \w their\w* \w wicked\w* \w works\w*.   
+\p
+\v 36 “\w Behold\w*, \w we\w* \w are\w* \w servants\w* \w today\w*, \w and\w* \w as\w* \w for\w* \w the\w* land \w that\w* \w you\w* \w gave\w* \w to\w* \w our\w* fathers \w to\w* eat \w its\w* \w fruit\w* \w and\w* \w its\w* \w good\w*, \w behold\w*, \w we\w* \w are\w* \w servants\w* \w in\w* \w it\w*.  
+\v 37 \w It\w* \w yields\w* \w much\w* \w increase\w* \w to\w* \w the\w* \w kings\w* whom \w you\w* \w have\w* \w set\w* \w over\w* \w us\w* \w because\w* \w of\w* \w our\w* \w sins\w*. \w Also\w* \w they\w* \w have\w* \w power\w* \w over\w* \w our\w* \w bodies\w* \w and\w* \w over\w* \w our\w* livestock, \w at\w* \w their\w* \w pleasure\w*, \w and\w* \w we\w* \w are\w* \w in\w* \w great\w* \w distress\w*.  
+\v 38 Yet for all this, \w we\w* make \w a\w* sure covenant, and write it; and our princes, our Levites, and our priests, seal it.”   
+\c 10  
+\p
+\v 1 \w Now\w* \w those\w* \w who\w* \w sealed\w* \w were\w*: Nehemiah \w the\w* \w governor\w*, \w the\w* son \w of\w* Hacaliah, \w and\w* Zedekiah,  
+\v 2 Seraiah, Azariah, Jeremiah,  
+\v 3 Pashhur, Amariah, Malchijah,  
+\v 4 Hattush, Shebaniah, Malluch,  
+\v 5 Harim, Meremoth, Obadiah,  
+\v 6 Daniel, Ginnethon, Baruch,  
+\v 7 Meshullam, Abijah, Mijamin,  
+\v 8 Maaziah, Bilgai, \w and\w* Shemaiah. These were \w the\w* priests.  
+\v 9 \w The\w* Levites: Jeshua \w the\w* son \w of\w* Azaniah, Binnui \w of\w* \w the\w* sons \w of\w* Henadad, Kadmiel;  
+\v 10 \w and\w* \w their\w* \w brothers\w*, Shebaniah, Hodiah, Kelita, Pelaiah, Hanan,  
+\v 11 Mica, Rehob, Hashabiah,  
+\v 12 Zaccur, Sherebiah, Shebaniah,  
+\v 13 Hodiah, Bani, \w and\w* Beninu.  
+\v 14 \w The\w* chiefs of \w the\w* people: Parosh, Pahathmoab, Elam, Zattu, \w Bani\w*,  
+\v 15 Bunni, Azgad, Bebai,  
+\v 16 Adonijah, Bigvai, Adin,  
+\v 17 Ater, Hezekiah, Azzur,  
+\v 18 Hodiah, Hashum, Bezai,  
+\v 19 Hariph, Anathoth, Nobai,  
+\v 20 Magpiash, Meshullam, Hezir,  
+\v 21 Meshezabel, Zadok, Jaddua,  
+\v 22 Pelatiah, Hanan, Anaiah,  
+\v 23 Hoshea, Hananiah, Hasshub,  
+\v 24 Hallohesh, Pilha, Shobek,  
+\v 25 Rehum, Hashabnah, Maaseiah,  
+\v 26 Ahiah, Hanan, Anan,  
+\v 27 Malluch, Harim, and Baanah.   
+\p
+\v 28 \w The\w* rest of \w the\w* people, \w the\w* priests, \w the\w* Levites, \w the\w* gatekeepers, \w the\w* singers, \w the\w* temple servants, \w and\w* all those who had separated themselves from \w the\w* peoples of \w the\w* lands to \w the\w* law of God, their wives, their sons, \w and\w* their daughters—everyone who had knowledge \w and\w* understanding—  
+\v 29 joined \w with\w* \w their\w* \w brothers\w*, \w their\w* nobles, \w and\w* entered \w into\w* \w a\w* curse \w and\w* \w into\w* \w an\w* oath, \w to\w* walk \w in\w* God’s \w law\w*, \w which\w* \w was\w* given \w by\w* Moses \w the\w* servant \w of\w* God, \w and\w* \w to\w* \w observe\w* \w and\w* \w do\w* \w all\w* \w the\w* commandments \w of\w* \w the\w* \w LORD\w* \w our\w* Lord, \w and\w* \w his\w* ordinances \w and\w* \w his\w* statutes;  
+\v 30 \w and\w* \w that\w* \w we\w* \w would\w* \w not\w* \w give\w* \w our\w* daughters \w to\w* \w the\w* peoples \w of\w* \w the\w* land, nor \w take\w* \w their\w* daughters \w for\w* \w our\w* sons;  
+\v 31 \w and\w* \w if\w* \w the\w* \w peoples\w* \w of\w* \w the\w* land \w bring\w* wares \w or\w* \w any\w* grain \w on\w* \w the\w* Sabbath day \w to\w* \w sell\w*, \w that\w* \w we\w* \w would\w* \w not\w* \w buy\w* \w from\w* \w them\w* \w on\w* \w the\w* Sabbath, \w or\w* \w on\w* \w a\w* holy day; \w and\w* \w that\w* \w we\w* \w would\w* forego \w the\w* seventh \w year\w* crops \w and\w* \w the\w* exaction \w of\w* \w every\w* debt.   
+\p
+\v 32 \w Also\w* \w we\w* \w made\w* ordinances \w for\w* ourselves, \w to\w* \w charge\w* ourselves \w yearly\w* \w with\w* \w the\w* third \w part\w* \w of\w* \w a\w* shekel\f + \fr 10:32 \ft A shekel is about 10 grams or about 0.35 ounces.\f* \w for\w* \w the\w* \w service\w* \w of\w* \w the\w* house \w of\w* \w our\w* \w God\w*:  
+\v 33 \w for\w* \w the\w* \w show\w* bread, \w for\w* \w the\w* continual meal offering, \w for\w* \w the\w* continual burnt offering, \w for\w* \w the\w* Sabbaths, \w for\w* \w the\w* new moons, \w for\w* \w the\w* \w set\w* feasts, \w for\w* \w the\w* holy \w things\w*, \w for\w* \w the\w* sin offerings \w to\w* \w make\w* atonement \w for\w* Israel, \w and\w* \w for\w* \w all\w* \w the\w* \w work\w* \w of\w* \w the\w* \w house\w* \w of\w* \w our\w* \w God\w*.  
+\v 34 \w We\w*, \w the\w* priests, \w the\w* Levites, \w and\w* \w the\w* people, cast lots \w for\w* \w the\w* wood \w offering\w*, \w to\w* bring \w it\w* \w into\w* \w the\w* \w house\w* \w of\w* \w our\w* God, \w according\w* \w to\w* \w our\w* fathers’ \w houses\w*, \w at\w* \w times\w* \w appointed\w* year \w by\w* year, \w to\w* burn \w on\w* \w the\w* \w LORD\w* \w our\w* God’s altar, \w as\w* \w it\w* \w is\w* written \w in\w* \w the\w* law;  
+\v 35 \w and\w* \w to\w* \w bring\w* \w the\w* first fruits \w of\w* \w our\w* ground \w and\w* \w the\w* first fruits \w of\w* \w all\w* \w fruit\w* \w of\w* \w all\w* kinds \w of\w* \w trees\w*, \w year\w* \w by\w* \w year\w*, \w to\w* \w the\w* \w LORD\w*’s \w house\w*;  
+\v 36 \w also\w* \w the\w* firstborn \w of\w* \w our\w* sons \w and\w* \w of\w* \w our\w* livestock, \w as\w* \w it\w* \w is\w* written \w in\w* \w the\w* law, \w and\w* \w the\w* firstborn \w of\w* \w our\w* herds \w and\w* \w of\w* \w our\w* flocks, \w to\w* bring \w to\w* \w the\w* \w house\w* \w of\w* \w our\w* \w God\w*, \w to\w* \w the\w* priests \w who\w* minister \w in\w* \w the\w* \w house\w* \w of\w* \w our\w* \w God\w*;  
+\v 37 \w and\w* \w that\w* \w we\w* \w should\w* bring \w the\w* \w first\w* fruits \w of\w* our dough, our wave offerings, \w the\w* fruit \w of\w* all kinds \w of\w* trees, \w and\w* \w the\w* new wine \w and\w* \w the\w* oil, \w to\w* \w the\w* \w priests\w*, \w to\w* \w the\w* \w rooms\w* \w of\w* \w the\w* \w house\w* \w of\w* our God; \w and\w* \w the\w* tithes \w of\w* our ground \w to\w* \w the\w* \w Levites\w*; \w for\w* \w they\w*, \w the\w* \w Levites\w*, \w take\w* \w the\w* tithes \w in\w* all our farming villages.  
+\v 38 \w The\w* \w priest\w*, \w the\w* descendent \w of\w* Aaron, \w shall\w* \w be\w* \w with\w* \w the\w* \w Levites\w* \w when\w* \w the\w* \w Levites\w* \w take\w* \w tithes\w*. \w The\w* \w Levites\w* \w shall\w* \w bring\w* \w up\w* \w the\w* \w tithe\w* \w of\w* \w the\w* \w tithes\w* \w to\w* \w the\w* \w house\w* \w of\w* \w our\w* God, \w to\w* \w the\w* \w rooms\w*, \w into\w* \w the\w* treasure \w house\w*.  
+\v 39 \w For\w* \w the\w* \w children\w* \w of\w* Israel \w and\w* \w the\w* \w children\w* \w of\w* \w Levi\w* \w shall\w* \w bring\w* \w the\w* wave \w offering\w* \w of\w* \w the\w* grain, \w of\w* \w the\w* new wine, \w and\w* \w of\w* \w the\w* oil, \w to\w* \w the\w* \w rooms\w* \w where\w* \w the\w* vessels \w of\w* \w the\w* \w sanctuary\w* \w are\w*, \w and\w* \w the\w* \w priests\w* \w who\w* minister, \w with\w* \w the\w* gatekeepers \w and\w* \w the\w* singers. We \w will\w* \w not\w* forsake \w the\w* \w house\w* \w of\w* \w our\w* God.   
+\c 11  
+\p
+\v 1 \w The\w* \w princes\w* \w of\w* \w the\w* \w people\w* \w lived\w* \w in\w* \w Jerusalem\w*. \w The\w* \w rest\w* \w of\w* \w the\w* \w people\w* \w also\w* \w cast\w* \w lots\w* \w to\w* \w bring\w* \w one\w* \w of\w* \w ten\w* \w to\w* \w dwell\w* \w in\w* \w Jerusalem\w*, \w the\w* \w holy\w* \w city\w*, \w and\w* \w nine\w* \w parts\w* \w in\w* \w the\w* \w other\w* \w cities\w*.  
+\v 2 \w The\w* \w people\w* \w blessed\w* \w all\w* \w the\w* \w men\w* \w who\w* \w willingly\w* \w offered\w* themselves \w to\w* \w dwell\w* \w in\w* \w Jerusalem\w*.   
+\p
+\v 3 \w Now\w* \w these\w* \w are\w* \w the\w* \w chiefs\w* \w of\w* \w the\w* \w province\w* \w who\w* \w lived\w* \w in\w* \w Jerusalem\w*; \w but\w* \w in\w* \w the\w* \w cities\w* \w of\w* \w Judah\w*, everyone \w lived\w* \w in\w* \w his\w* possession \w in\w* \w their\w* \w cities\w*—\w Israel\w*, \w the\w* \w priests\w*, \w the\w* \w Levites\w*, \w the\w* \w temple\w* \w servants\w*, \w and\w* \w the\w* \w children\w* \w of\w* \w Solomon\w*’s \w servants\w*.  
+\v 4 Some \w of\w* \w the\w* \w children\w* \w of\w* \w Judah\w* \w and\w* \w of\w* \w the\w* \w children\w* \w of\w* \w Benjamin\w* \w lived\w* \w in\w* \w Jerusalem\w*. \w Of\w* \w the\w* \w children\w* \w of\w* \w Judah\w*: \w Athaiah\w* \w the\w* \w son\w* \w of\w* \w Uzziah\w*, \w the\w* \w son\w* \w of\w* \w Zechariah\w*, \w the\w* \w son\w* \w of\w* Amariah, \w the\w* \w son\w* \w of\w* \w Shephatiah\w*, \w the\w* \w son\w* \w of\w* \w Mahalalel\w*, \w of\w* \w the\w* \w children\w* \w of\w* \w Perez\w*;  
+\v 5 \w and\w* \w Maaseiah\w* \w the\w* \w son\w* \w of\w* \w Baruch\w*, \w the\w* \w son\w* \w of\w* Colhozeh, \w the\w* \w son\w* \w of\w* \w Hazaiah\w*, \w the\w* \w son\w* \w of\w* \w Adaiah\w*, \w the\w* \w son\w* \w of\w* \w Joiarib\w*, \w the\w* \w son\w* \w of\w* \w Zechariah\w*, \w the\w* \w son\w* \w of\w* \w the\w* Shilonite.  
+\v 6 \w All\w* \w the\w* \w sons\w* \w of\w* \w Perez\w* \w who\w* \w lived\w* \w in\w* \w Jerusalem\w* \w were\w* four \w hundred\w* sixty-eight \w valiant\w* \w men\w*.   
+\p
+\v 7 These \w are\w* \w the\w* \w sons\w* \w of\w* \w Benjamin\w*: \w Sallu\w* \w the\w* \w son\w* \w of\w* \w Meshullam\w*, \w the\w* \w son\w* \w of\w* \w Joed\w*, \w the\w* \w son\w* \w of\w* \w Pedaiah\w*, \w the\w* \w son\w* \w of\w* \w Kolaiah\w*, \w the\w* \w son\w* \w of\w* \w Maaseiah\w*, \w the\w* \w son\w* \w of\w* Ithiel, \w the\w* \w son\w* \w of\w* \w Jeshaiah\w*.  
+\v 8 After him \w Gabbai\w* \w and\w* \w Sallai\w*, \w nine\w* \w hundred\w* \w twenty-eight\w*.  
+\v 9 \w Joel\w* \w the\w* \w son\w* \w of\w* \w Zichri\w* \w was\w* \w their\w* \w overseer\w*; \w and\w* \w Judah\w* \w the\w* \w son\w* \w of\w* \w Hassenuah\w* \w was\w* \w second\w* \w over\w* \w the\w* \w city\w*.   
+\p
+\v 10 \w Of\w* \w the\w* \w priests\w*: \w Jedaiah\w* \w the\w* \w son\w* \w of\w* \w Joiarib\w*, \w Jachin\w*,  
+\v 11 \w Seraiah\w* \w the\w* \w son\w* \w of\w* \w Hilkiah\w*, \w the\w* \w son\w* \w of\w* \w Meshullam\w*, \w the\w* \w son\w* \w of\w* \w Zadok\w*, \w the\w* \w son\w* \w of\w* \w Meraioth\w*, \w the\w* \w son\w* \w of\w* Ahitub, \w the\w* \w ruler\w* \w of\w* God’s \w house\w*,  
+\v 12 \w and\w* \w their\w* \w brothers\w* \w who\w* \w did\w* \w the\w* \w work\w* \w of\w* \w the\w* \w house\w*, \w eight\w* \w hundred\w* \w twenty-two\w*; \w and\w* \w Adaiah\w* \w the\w* \w son\w* \w of\w* \w Jeroham\w*, \w the\w* \w son\w* \w of\w* \w Pelaliah\w*, \w the\w* \w son\w* \w of\w* Amzi, \w the\w* \w son\w* \w of\w* \w Zechariah\w*, \w the\w* \w son\w* \w of\w* \w Pashhur\w*, \w the\w* \w son\w* \w of\w* \w Malchijah\w*,  
+\v 13 \w and\w* \w his\w* \w brothers\w*, \w chiefs\w* \w of\w* fathers’ households, \w two\w* \w hundred\w* \w forty-two\w*; \w and\w* \w Amashsai\w* \w the\w* \w son\w* \w of\w* \w Azarel\w*, \w the\w* \w son\w* \w of\w* Ahzai, \w the\w* \w son\w* \w of\w* \w Meshillemoth\w*, \w the\w* \w son\w* \w of\w* Immer,  
+\v 14 \w and\w* \w their\w* \w brothers\w*, \w mighty\w* \w men\w* \w of\w* \w valor\w*, \w one\w* \w hundred\w* \w twenty-eight\w*; \w and\w* \w their\w* \w overseer\w* \w was\w* \w Zabdiel\w*, \w the\w* \w son\w* \w of\w* Haggedolim.   
+\p
+\v 15 \w Of\w* \w the\w* \w Levites\w*: \w Shemaiah\w* \w the\w* \w son\w* \w of\w* \w Hasshub\w*, \w the\w* \w son\w* \w of\w* \w Azrikam\w*, \w the\w* \w son\w* \w of\w* \w Hashabiah\w*, \w the\w* \w son\w* \w of\w* \w Bunni\w*;  
+\v 16 \w and\w* \w Shabbethai\w* \w and\w* \w Jozabad\w*, \w of\w* \w the\w* \w chiefs\w* \w of\w* \w the\w* \w Levites\w*, \w who\w* \w had\w* \w the\w* oversight \w of\w* \w the\w* \w outward\w* \w business\w* \w of\w* God’s \w house\w*;  
+\v 17 \w and\w* \w Mattaniah\w* \w the\w* \w son\w* \w of\w* Mica, \w the\w* \w son\w* \w of\w* \w Zabdi\w*, \w the\w* \w son\w* \w of\w* Asaph, \w who\w* \w was\w* \w the\w* \w chief\w* \w to\w* \w begin\w* \w the\w* \w thanksgiving\w* \w in\w* \w prayer\w*, \w and\w* \w Bakbukiah\w*, \w the\w* \w second\w* \w among\w* \w his\w* \w brothers\w*; \w and\w* \w Abda\w* \w the\w* \w son\w* \w of\w* \w Shammua\w*, \w the\w* \w son\w* \w of\w* \w Galal\w*, \w the\w* \w son\w* \w of\w* \w Jeduthun\w*.  
+\v 18 \w All\w* \w the\w* \w Levites\w* \w in\w* \w the\w* \w holy\w* \w city\w* \w were\w* \w two\w* \w hundred\w* eighty-four.   
+\p
+\v 19 Moreover \w the\w* \w gatekeepers\w*, \w Akkub\w*, \w Talmon\w*, \w and\w* \w their\w* brothers, \w who\w* \w kept\w* \w watch\w* \w at\w* \w the\w* \w gates\w*, \w were\w* \w one\w* \w hundred\w* seventy-two.  
+\v 20 \w The\w* \w residue\w* \w of\w* \w Israel\w*, \w of\w* \w the\w* \w priests\w*, \w and\w* \w the\w* \w Levites\w* \w were\w* \w in\w* \w all\w* \w the\w* \w cities\w* \w of\w* \w Judah\w*, \w everyone\w* \w in\w* \w his\w* \w inheritance\w*.  
+\v 21 \w But\w* \w the\w* \w temple\w* \w servants\w* \w lived\w* \w in\w* \w Ophel\w*; \w and\w* \w Ziha\w* \w and\w* \w Gishpa\w* \w were\w* \w over\w* \w the\w* \w temple\w* \w servants\w*.   
+\p
+\v 22 \w The\w* \w overseer\w* \w also\w* \w of\w* \w the\w* \w Levites\w* \w at\w* \w Jerusalem\w* \w was\w* \w Uzzi\w* \w the\w* \w son\w* \w of\w* \w Bani\w*, \w the\w* \w son\w* \w of\w* \w Hashabiah\w*, \w the\w* \w son\w* \w of\w* \w Mattaniah\w*, \w the\w* \w son\w* \w of\w* \w Mica\w*, \w of\w* \w the\w* \w sons\w* \w of\w* Asaph, \w the\w* \w singers\w* \w responsible\w* \w for\w* \w the\w* \w service\w* \w of\w* God’s \w house\w*.  
+\v 23 \w For\w* \w there\w* \w was\w* \w a\w* \w commandment\w* \w from\w* \w the\w* \w king\w* \w concerning\w* \w them\w*, \w and\w* \w a\w* \w settled\w* \w provision\w* \w for\w* \w the\w* \w singers\w*, \w as\w* \w every\w* \w day\w* \w required\w*.  
+\v 24 \w Pethahiah\w* \w the\w* \w son\w* \w of\w* \w Meshezabel\w*, \w of\w* \w the\w* \w children\w* \w of\w* \w Zerah\w* \w the\w* \w son\w* \w of\w* \w Judah\w*, \w was\w* \w at\w* \w the\w* \w king\w*’s \w hand\w* \w in\w* \w all\w* \w matters\w* \w concerning\w* \w the\w* \w people\w*.   
+\p
+\v 25 \w As\w* \w for\w* \w the\w* \w villages\w* \w with\w* \w their\w* \w fields\w*, some \w of\w* \w the\w* \w children\w* \w of\w* \w Judah\w* \w lived\w* \w in\w* Kiriath Arba \w and\w* its \w towns\w*, \w in\w* \w Dibon\w* \w and\w* its \w towns\w*, \w in\w* \w Jekabzeel\w* \w and\w* its \w villages\w*,  
+\v 26 in \w Jeshua\w*, in \w Moladah\w*, Beth Pelet,  
+\v 27 \w in\w* Hazar Shual, \w in\w* Beersheba \w and\w* its \w towns\w*,  
+\v 28 \w in\w* \w Ziklag\w*, \w in\w* \w Meconah\w* \w and\w* \w in\w* its \w towns\w*,  
+\v 29 in En Rimmon, in \w Zorah\w*, in \w Jarmuth\w*,  
+\v 30 \w Zanoah\w*, \w Adullam\w*, \w and\w* \w their\w* \w villages\w*, \w Lachish\w* \w and\w* \w its\w* \w fields\w*, \w and\w* \w Azekah\w* \w and\w* \w its\w* \w towns\w*. \w So\w* \w they\w* \w encamped\w* \w from\w* Beersheba \w to\w* \w the\w* \w valley\w* \w of\w* \w Hinnom\w*.  
+\v 31 \w The\w* \w children\w* \w of\w* \w Benjamin\w* \w also\w* lived \w from\w* \w Geba\w* onward, \w at\w* \w Michmash\w* \w and\w* \w Aija\w*, \w and\w* \w at\w* \w Bethel\w* \w and\w* its \w towns\w*,  
+\v 32 at \w Anathoth\w*, \w Nob\w*, \w Ananiah\w*,  
+\v 33 \w Hazor\w*, \w Ramah\w*, \w Gittaim\w*,  
+\v 34 \w Hadid\w*, \w Zeboim\w*, \w Neballat\w*,  
+\v 35 \w Lod\w*, \w and\w* Ono, the \w valley\w* \w of\w* \w craftsmen\w*.  
+\v 36 \w Of\w* \w the\w* \w Levites\w*, certain \w divisions\w* \w in\w* \w Judah\w* settled \w in\w* \w Benjamin\w*’s territory.   
+\c 12  
+\p
+\v 1 Now \w these\w* \w are\w* \w the\w* \w priests\w* \w and\w* \w the\w* \w Levites\w* \w who\w* \w went\w* \w up\w* \w with\w* \w Zerubbabel\w* \w the\w* \w son\w* \w of\w* \w Shealtiel\w*, \w and\w* \w Jeshua\w*: \w Seraiah\w*, \w Jeremiah\w*, \w Ezra\w*,  
+\v 2 Amariah, \w Malluch\w*, \w Hattush\w*,  
+\v 3 \w Shecaniah\w*, \w Rehum\w*, \w Meremoth\w*,  
+\v 4 \w Iddo\w*, \w Ginnethoi\w*, Abijah,  
+\v 5 \w Mijamin\w*, \w Maadiah\w*, \w Bilgah\w*,  
+\v 6 \w Shemaiah\w*, \w Joiarib\w*, \w Jedaiah\w*,  
+\v 7 \w Sallu\w*, \w Amok\w*, \w Hilkiah\w*, \w and\w* \w Jedaiah\w*. \w These\w* \w were\w* \w the\w* \w chiefs\w* \w of\w* \w the\w* \w priests\w* \w and\w* \w of\w* \w their\w* brothers \w in\w* \w the\w* \w days\w* \w of\w* \w Jeshua\w*.   
+\p
+\v 8 Moreover \w the\w* \w Levites\w* \w were\w* \w Jeshua\w*, \w Binnui\w*, \w Kadmiel\w*, \w Sherebiah\w*, \w Judah\w*, \w and\w* \w Mattaniah\w*, \w who\w* \w was\w* \w over\w* \w the\w* \w thanksgiving\w* \w songs\w*, \w he\w* \w and\w* \w his\w* brothers.  
+\v 9 Also \w Bakbukiah\w* \w and\w* Unno, \w their\w* brothers, were close to \w them\w* according to \w their\w* \w offices\w*.  
+\v 10 \w Jeshua\w* \w became\w* \w the\w* \w father\w* \w of\w* \w Joiakim\w*, \w and\w* \w Joiakim\w* \w became\w* \w the\w* \w father\w* \w of\w* Eliashib, \w and\w* Eliashib \w became\w* \w the\w* \w father\w* \w of\w* \w Joiada\w*,  
+\v 11 \w and\w* \w Joiada\w* \w became\w* \w the\w* \w father\w* \w of\w* \w Jonathan\w*, \w and\w* \w Jonathan\w* \w became\w* \w the\w* \w father\w* \w of\w* \w Jaddua\w*.   
+\p
+\v 12 \w In\w* \w the\w* \w days\w* \w of\w* \w Joiakim\w* \w were\w* \w priests\w*, \w heads\w* \w of\w* fathers’ households: \w of\w* \w Seraiah\w*, \w Meraiah\w*; \w of\w* \w Jeremiah\w*, \w Hananiah\w*;  
+\v 13 of \w Ezra\w*, \w Meshullam\w*; of Amariah, \w Jehohanan\w*;  
+\v 14 \w of\w* Malluchi, \w Jonathan\w*; \w of\w* \w Shebaniah\w*, \w Joseph\w*;  
+\v 15 of \w Harim\w*, \w Adna\w*; of \w Meraioth\w*, \w Helkai\w*;  
+\v 16 \w of\w* \w Iddo\w*, \w Zechariah\w*; \w of\w* \w Ginnethon\w*, \w Meshullam\w*;  
+\v 17 of Abijah, \w Zichri\w*; of \w Miniamin\w*, of \w Moadiah\w*, \w Piltai\w*;  
+\v 18 \w of\w* \w Bilgah\w*, \w Shammua\w*; \w of\w* \w Shemaiah\w*, \w Jehonathan\w*;  
+\v 19 of \w Joiarib\w*, \w Mattenai\w*; of \w Jedaiah\w*, \w Uzzi\w*;  
+\v 20 of \w Sallai\w*, \w Kallai\w*; of \w Amok\w*, \w Eber\w*;  
+\v 21 of \w Hilkiah\w*, \w Hashabiah\w*; of \w Jedaiah\w*, \w Nethanel\w*.   
+\p
+\v 22 \w As\w* \w for\w* \w the\w* \w Levites\w*, \w in\w* \w the\w* \w days\w* \w of\w* Eliashib, \w Joiada\w*, \w Johanan\w*, \w and\w* \w Jaddua\w*, \w there\w* \w were\w* \w recorded\w* \w the\w* \w heads\w* \w of\w* fathers’ \w households\w*; \w also\w* \w the\w* \w priests\w*, \w in\w* \w the\w* \w reign\w* \w of\w* \w Darius\w* \w the\w* \w Persian\w*.  
+\v 23 \w The\w* \w sons\w* \w of\w* \w Levi\w*, \w heads\w* \w of\w* fathers’ households, \w were\w* \w written\w* \w in\w* \w the\w* \w book\w* \w of\w* \w the\w* \w chronicles\w*, \w even\w* \w until\w* \w the\w* \w days\w* \w of\w* \w Johanan\w* \w the\w* \w son\w* \w of\w* Eliashib.  
+\v 24 \w The\w* \w chiefs\w* \w of\w* \w the\w* \w Levites\w*: \w Hashabiah\w*, \w Sherebiah\w*, \w and\w* \w Jeshua\w* \w the\w* \w son\w* \w of\w* \w Kadmiel\w*, \w with\w* \w their\w* \w brothers\w* \w close\w* \w to\w* \w them\w*, \w to\w* \w praise\w* \w and\w* \w give\w* \w thanks\w* according \w to\w* \w the\w* \w commandment\w* \w of\w* \w David\w* \w the\w* \w man\w* \w of\w* God, section next \w to\w* section.  
+\v 25 \w Mattaniah\w*, \w Bakbukiah\w*, \w Obadiah\w*, \w Meshullam\w*, \w Talmon\w*, \w and\w* \w Akkub\w* \w were\w* \w gatekeepers\w* \w keeping\w* \w the\w* \w watch\w* \w at\w* \w the\w* storehouses \w of\w* \w the\w* \w gates\w*.  
+\v 26 \w These\w* \w were\w* \w in\w* \w the\w* \w days\w* \w of\w* \w Joiakim\w* \w the\w* \w son\w* \w of\w* \w Jeshua\w*, \w the\w* \w son\w* \w of\w* \w Jozadak\w*, \w and\w* \w in\w* \w the\w* \w days\w* \w of\w* \w Nehemiah\w* \w the\w* \w governor\w*, \w and\w* \w of\w* \w Ezra\w* \w the\w* \w priest\w* \w and\w* \w scribe\w*.   
+\p
+\v 27 \w At\w* \w the\w* \w dedication\w* \w of\w* \w the\w* \w wall\w* \w of\w* \w Jerusalem\w*, \w they\w* \w sought\w* \w the\w* \w Levites\w* \w out\w* \w of\w* \w all\w* \w their\w* \w places\w*, \w to\w* \w bring\w* \w them\w* \w to\w* \w Jerusalem\w* \w to\w* \w keep\w* \w the\w* \w dedication\w* \w with\w* \w gladness\w*, \w both\w* \w with\w* giving \w thanks\w* \w and\w* \w with\w* \w singing\w*, \w with\w* \w cymbals\w*, stringed \w instruments\w*, \w and\w* \w with\w* \w harps\w*.  
+\v 28 \w The\w* \w sons\w* \w of\w* \w the\w* \w singers\w* gathered themselves together, \w both\w* \w out\w* \w of\w* \w the\w* \w plain\w* \w around\w* \w Jerusalem\w* \w and\w* \w from\w* \w the\w* \w villages\w* \w of\w* \w the\w* \w Netophathites\w*;  
+\v 29 \w also\w* \w from\w* \w Beth\w* \w Gilgal\w* \w and\w* out \w of\w* \w the\w* \w fields\w* \w of\w* \w Geba\w* \w and\w* \w Azmaveth\w*, \w for\w* \w the\w* \w singers\w* \w had\w* \w built\w* \w themselves\w* \w villages\w* \w around\w* \w Jerusalem\w*.  
+\v 30 \w The\w* \w priests\w* \w and\w* \w the\w* \w Levites\w* \w purified\w* \w themselves\w*; \w and\w* \w they\w* \w purified\w* \w the\w* \w people\w*, \w the\w* \w gates\w*, \w and\w* \w the\w* \w wall\w*.   
+\p
+\v 31 \w Then\w* \w I\w* \w brought\w* \w the\w* \w princes\w* \w of\w* \w Judah\w* \w up\w* \w on\w* \w the\w* \w wall\w*, \w and\w* \w appointed\w* \w two\w* \w great\w* companies \w who\w* gave \w thanks\w* \w and\w* \w went\w* \w in\w* procession. \w One\w* \w went\w* \w on\w* \w the\w* \w right\w* \w hand\w* \w on\w* \w the\w* \w wall\w* \w toward\w* \w the\w* dung \w gate\w*;  
+\v 32 \w and\w* after them \w went\w* \w Hoshaiah\w*, \w with\w* \w half\w* \w of\w* \w the\w* \w princes\w* \w of\w* \w Judah\w*,  
+\v 33 \w and\w* \w Azariah\w*, \w Ezra\w*, \w and\w* \w Meshullam\w*,  
+\v 34 \w Judah\w*, \w Benjamin\w*, \w Shemaiah\w*, \w Jeremiah\w*,  
+\v 35 \w and\w* some \w of\w* \w the\w* \w priests\w*’ \w sons\w* \w with\w* \w trumpets\w*: \w Zechariah\w* \w the\w* \w son\w* \w of\w* \w Jonathan\w*, \w the\w* \w son\w* \w of\w* \w Shemaiah\w*, \w the\w* \w son\w* \w of\w* \w Mattaniah\w*, \w the\w* \w son\w* \w of\w* \w Micaiah\w*, \w the\w* \w son\w* \w of\w* \w Zaccur\w*, \w the\w* \w son\w* \w of\w* Asaph;  
+\v 36 \w and\w* \w his\w* brothers, \w Shemaiah\w*, \w Azarel\w*, \w Milalai\w*, \w Gilalai\w*, \w Maai\w*, \w Nethanel\w*, \w Judah\w*, \w and\w* \w Hanani\w*, \w with\w* \w the\w* \w musical\w* \w instruments\w* \w of\w* \w David\w* \w the\w* \w man\w* \w of\w* God; \w and\w* \w Ezra\w* \w the\w* \w scribe\w* \w was\w* \w before\w* \w them\w*.  
+\v 37 \w By\w* \w the\w* \w spring\w* \w gate\w*, \w and\w* \w straight\w* \w before\w* \w them\w*, \w they\w* \w went\w* \w up\w* \w by\w* \w the\w* \w stairs\w* \w of\w* \w David\w*’s \w city\w*, \w at\w* \w the\w* \w ascent\w* \w of\w* \w the\w* \w wall\w*, \w above\w* \w David\w*’s \w house\w*, \w even\w* \w to\w* \w the\w* \w water\w* \w gate\w* \w eastward\w*.   
+\p
+\v 38 \w The\w* \w other\w* company \w of\w* \w those\w* \w who\w* gave \w thanks\w* \w went\w* \w to\w* \w meet\w* \w them\w*, \w and\w* \w I\w* \w after\w* \w them\w*, \w with\w* \w the\w* \w half\w* \w of\w* \w the\w* \w people\w* \w on\w* \w the\w* \w wall\w* \w above\w* \w the\w* \w tower\w* \w of\w* \w the\w* \w furnaces\w*, \w even\w* \w to\w* \w the\w* \w wide\w* \w wall\w*,  
+\v 39 \w and\w* \w above\w* \w the\w* \w gate\w* \w of\w* Ephraim, \w and\w* \w by\w* \w the\w* \w old\w* \w gate\w*, \w and\w* \w by\w* \w the\w* \w fish\w* \w gate\w*, \w the\w* \w tower\w* \w of\w* \w Hananel\w*, \w and\w* \w the\w* \w tower\w* \w of\w* Hammeah, \w even\w* \w to\w* \w the\w* \w sheep\w* \w gate\w*; \w and\w* \w they\w* \w stood\w* \w still\w* \w in\w* \w the\w* \w gate\w* \w of\w* \w the\w* \w guard\w*.  
+\v 40 \w So\w* \w the\w* \w two\w* companies \w of\w* \w those\w* \w who\w* gave \w thanks\w* \w in\w* God’s \w house\w* \w stood\w*, \w and\w* \w I\w* \w and\w* \w the\w* \w half\w* \w of\w* \w the\w* \w rulers\w* \w with\w* \w me\w*;  
+\v 41 \w and\w* \w the\w* \w priests\w*, Eliakim, \w Maaseiah\w*, \w Miniamin\w*, \w Micaiah\w*, Elioenai, \w Zechariah\w*, \w and\w* \w Hananiah\w*, \w with\w* \w trumpets\w*;  
+\v 42 \w and\w* \w Maaseiah\w*, \w Shemaiah\w*, Eleazar, \w Uzzi\w*, \w Jehohanan\w*, \w Malchijah\w*, \w Elam\w*, \w and\w* \w Ezer\w*. \w The\w* \w singers\w* \w sang\w* \w loud\w*, \w with\w* \w Jezrahiah\w* \w their\w* \w overseer\w*.  
+\v 43 \w They\w* \w offered\w* \w great\w* \w sacrifices\w* \w that\w* \w day\w*, \w and\w* \w rejoiced\w*, \w for\w* God \w had\w* \w made\w* \w them\w* \w rejoice\w* \w with\w* \w great\w* \w joy\w*; \w and\w* \w the\w* women \w and\w* \w the\w* \w children\w* \w also\w* \w rejoiced\w*, \w so\w* \w that\w* \w the\w* \w joy\w* \w of\w* \w Jerusalem\w* \w was\w* \w heard\w* \w even\w* \w far\w* \w away\w*.   
+\p
+\v 44 \w On\w* \w that\w* \w day\w*, \w men\w* \w were\w* \w appointed\w* \w over\w* \w the\w* rooms \w for\w* \w the\w* treasures, \w for\w* \w the\w* wave \w offerings\w*, \w for\w* \w the\w* \w first\w* \w fruits\w*, \w and\w* \w for\w* \w the\w* \w tithes\w*, \w to\w* \w gather\w* \w into\w* \w them\w* \w according\w* \w to\w* \w the\w* \w fields\w* \w of\w* \w the\w* \w cities\w* \w the\w* \w portions\w* \w appointed\w* \w by\w* \w the\w* \w law\w* \w for\w* \w the\w* \w priests\w* \w and\w* \w Levites\w*; \w for\w* \w Judah\w* \w rejoiced\w* \w for\w* \w the\w* \w priests\w* \w and\w* \w for\w* \w the\w* \w Levites\w* \w who\w* \w served\w*.  
+\v 45 They \w performed\w* \w the\w* \w duty\w* \w of\w* \w their\w* God \w and\w* \w the\w* \w duty\w* \w of\w* \w the\w* \w purification\w*, \w and\w* so \w did\w* \w the\w* \w singers\w* \w and\w* \w the\w* \w gatekeepers\w*, according \w to\w* \w the\w* \w commandment\w* \w of\w* \w David\w* \w and\w* \w of\w* \w Solomon\w* \w his\w* \w son\w*.  
+\v 46 \w For\w* \w in\w* \w the\w* \w days\w* \w of\w* \w David\w* \w and\w* Asaph \w of\w* \w old\w* \w there\w* \w was\w* \w a\w* \w chief\w* \w of\w* \w the\w* \w singers\w*, \w and\w* \w songs\w* \w of\w* \w praise\w* \w and\w* \w thanksgiving\w* \w to\w* God.  
+\v 47 \w All\w* \w Israel\w* \w in\w* \w the\w* \w days\w* \w of\w* \w Zerubbabel\w* \w and\w* \w in\w* \w the\w* \w days\w* \w of\w* \w Nehemiah\w* \w gave\w* \w the\w* \w portions\w* \w of\w* \w the\w* \w singers\w* \w and\w* \w the\w* \w gatekeepers\w*, \w as\w* \w every\w* \w day\w* \w required\w*; \w and\w* \w they\w* \w set\w* \w apart\w* \w that\w* \w which\w* \w was\w* \w for\w* \w the\w* \w Levites\w*; \w and\w* \w the\w* \w Levites\w* \w set\w* \w apart\w* \w that\w* \w which\w* \w was\w* \w for\w* \w the\w* \w sons\w* \w of\w* Aaron.   
+\c 13  
+\p
+\v 1 \w On\w* \w that\w* \w day\w* \w they\w* \w read\w* \w in\w* \w the\w* \w book\w* \w of\w* \w Moses\w* \w in\w* \w the\w* hearing \w of\w* \w the\w* \w people\w*; \w and\w* \w it\w* \w was\w* \w found\w* \w written\w* \w in\w* \w it\w* \w that\w* \w an\w* \w Ammonite\w* \w and\w* \w a\w* \w Moabite\w* \w should\w* \w not\w* enter \w into\w* \w the\w* \w assembly\w* \w of\w* \w God\w* \w forever\w*,  
+\v 2 \w because\w* \w they\w* didn’t \w meet\w* \w the\w* \w children\w* \w of\w* \w Israel\w* \w with\w* \w bread\w* \w and\w* \w with\w* \w water\w*, \w but\w* \w hired\w* \w Balaam\w* \w against\w* \w them\w* \w to\w* \w curse\w* \w them\w*; \w however\w*, \w our\w* \w God\w* \w turned\w* \w the\w* \w curse\w* \w into\w* \w a\w* \w blessing\w*.  
+\v 3 \w It\w* \w came\w* \w to\w* \w pass\w*, \w when\w* \w they\w* \w had\w* \w heard\w* \w the\w* \w law\w*, \w that\w* \w they\w* separated \w all\w* \w the\w* \w mixed\w* \w multitude\w* \w from\w* \w Israel\w*.   
+\p
+\v 4 \w Now\w* \w before\w* \w this\w*, Eliashib \w the\w* \w priest\w*, \w who\w* \w was\w* \w appointed\w* \w over\w* \w the\w* \w rooms\w* \w of\w* \w the\w* \w house\w* \w of\w* \w our\w* \w God\w*, \w being\w* \w allied\w* \w to\w* \w Tobiah\w*,  
+\v 5 \w had\w* \w prepared\w* \w for\w* \w him\w* \w a\w* \w great\w* \w room\w*, \w where\w* \w previously\w* \w they\w* \w laid\w* \w the\w* \w meal\w* \w offerings\w*, \w the\w* \w frankincense\w*, \w the\w* \w vessels\w*, \w and\w* \w the\w* \w tithes\w* \w of\w* \w the\w* \w grain\w*, \w the\w* \w new\w* \w wine\w*, \w and\w* \w the\w* \w oil\w*, \w which\w* \w were\w* \w given\w* \w by\w* \w commandment\w* \w to\w* \w the\w* \w Levites\w*, \w the\w* \w singers\w*, \w and\w* \w the\w* \w gatekeepers\w*; \w and\w* \w the\w* wave \w offerings\w* \w for\w* \w the\w* \w priests\w*.  
+\v 6 \w But\w* \w in\w* \w all\w* \w this\w*, \w I\w* \w was\w* \w not\w* \w at\w* \w Jerusalem\w*; \w for\w* \w in\w* \w the\w* \w thirty-second\w* \w year\w* \w of\w* Artaxerxes \w king\w* \w of\w* Babylon \w I\w* \w went\w* \w to\w* \w the\w* \w king\w*; \w and\w* \w after\w* \w some\w* \w days\w* \w I\w* \w asked\w* \w leave\w* \w of\w* \w the\w* \w king\w*,  
+\v 7 \w and\w* \w I\w* \w came\w* \w to\w* \w Jerusalem\w*, \w and\w* understood \w the\w* \w evil\w* \w that\w* Eliashib \w had\w* \w done\w* \w for\w* \w Tobiah\w*, \w in\w* \w preparing\w* \w him\w* \w a\w* \w room\w* \w in\w* \w the\w* \w courts\w* \w of\w* God’s \w house\w*.  
+\v 8 \w It\w* \w grieved\w* \w me\w* \w severely\w*. Therefore \w I\w* \w threw\w* \w all\w* \w Tobiah\w*’s \w household\w* \w stuff\w* \w out\w* \w of\w* \w the\w* \w room\w*.  
+\v 9 \w Then\w* \w I\w* commanded, \w and\w* \w they\w* \w cleansed\w* \w the\w* \w rooms\w*. \w I\w* \w brought\w* \w into\w* \w them\w* \w the\w* \w vessels\w* \w of\w* God’s \w house\w*, \w with\w* \w the\w* \w meal\w* \w offerings\w* \w and\w* \w the\w* \w frankincense\w* \w again\w*.   
+\p
+\v 10 \w I\w* \w perceived\w* \w that\w* \w the\w* \w portions\w* \w of\w* \w the\w* \w Levites\w* \w had\w* \w not\w* \w been\w* \w given\w* \w them\w*, \w so\w* \w that\w* \w the\w* \w Levites\w* \w and\w* \w the\w* \w singers\w*, \w who\w* \w did\w* \w the\w* \w work\w*, \w had\w* \w each\w* \w fled\w* \w to\w* \w his\w* \w field\w*.  
+\v 11 \w Then\w* \w I\w* \w contended\w* \w with\w* \w the\w* \w rulers\w*, \w and\w* said, “\w Why\w* \w is\w* God’s \w house\w* \w forsaken\w*?” \w I\w* \w gathered\w* \w them\w* \w together\w*, \w and\w* \w set\w* \w them\w* \w in\w* \w their\w* \w place\w*.  
+\v 12 \w Then\w* \w all\w* \w Judah\w* brought \w the\w* \w tithe\w* \w of\w* \w the\w* \w grain\w*, \w the\w* \w new\w* \w wine\w*, \w and\w* \w the\w* \w oil\w* \w to\w* \w the\w* treasuries.  
+\v 13 \w I\w* \w made\w* treasurers \w over\w* \w the\w* treasuries, \w Shelemiah\w* \w the\w* \w priest\w*, \w and\w* \w Zadok\w* \w the\w* \w scribe\w*, \w and\w* \w of\w* \w the\w* \w Levites\w*, \w Pedaiah\w*: \w and\w* \w next\w* \w to\w* \w them\w* \w was\w* \w Hanan\w* \w the\w* \w son\w* \w of\w* \w Zaccur\w*, \w the\w* \w son\w* \w of\w* \w Mattaniah\w*; \w for\w* \w they\w* \w were\w* \w counted\w* faithful, \w and\w* \w their\w* business \w was\w* \w to\w* \w distribute\w* \w to\w* \w their\w* \w brothers\w*.   
+\p
+\v 14 \w Remember\w* \w me\w*, \w my\w* God, \w concerning\w* \w this\w*, \w and\w* don’t \w wipe\w* \w out\w* \w my\w* \w good\w* \w deeds\w* \w that\w* \w I\w* \w have\w* \w done\w* \w for\w* \w the\w* \w house\w* \w of\w* \w my\w* God, \w and\w* \w for\w* \w its\w* observances.   
+\p
+\v 15 \w In\w* \w those\w* \w days\w* \w I\w* \w saw\w* \w some\w* \w men\w* \w treading\w* \w wine\w* \w presses\w* \w on\w* \w the\w* \w Sabbath\w* \w in\w* \w Judah\w*, bringing \w in\w* \w sheaves\w*, \w and\w* \w loading\w* \w donkeys\w* \w with\w* \w wine\w*, \w grapes\w*, \w figs\w*, \w and\w* \w all\w* \w kinds\w* \w of\w* \w burdens\w* \w which\w* \w they\w* brought \w into\w* \w Jerusalem\w* \w on\w* \w the\w* \w Sabbath\w* \w day\w*; \w and\w* \w I\w* \w testified\w* \w against\w* \w them\w* \w in\w* \w the\w* \w day\w* \w in\w* \w which\w* \w they\w* \w sold\w* \w food\w*.  
+\v 16 \w Some\w* \w men\w* \w of\w* \w Tyre\w* \w also\w* \w lived\w* \w there\w*, \w who\w* brought \w in\w* \w fish\w* \w and\w* \w all\w* \w kinds\w* \w of\w* wares, \w and\w* \w sold\w* \w on\w* \w the\w* \w Sabbath\w* \w to\w* \w the\w* \w children\w* \w of\w* \w Judah\w*, \w and\w* \w in\w* \w Jerusalem\w*.  
+\v 17 \w Then\w* \w I\w* \w contended\w* \w with\w* \w the\w* \w nobles\w* \w of\w* \w Judah\w*, \w and\w* \w said\w* \w to\w* \w them\w*, “\w What\w* \w evil\w* \w thing\w* \w is\w* \w this\w* \w that\w* \w you\w* \w do\w*, \w and\w* \w profane\w* \w the\w* \w Sabbath\w* \w day\w*?  
+\v 18 Didn’t \w your\w* fathers \w do\w* \w this\w*, \w and\w* didn’t \w our\w* \w God\w* \w bring\w* \w all\w* \w this\w* \w evil\w* \w on\w* \w us\w* \w and\w* \w on\w* \w this\w* \w city\w*? \w Yet\w* \w you\w* \w bring\w* \w more\w* \w wrath\w* \w on\w* \w Israel\w* \w by\w* \w profaning\w* \w the\w* \w Sabbath\w*.”   
+\p
+\v 19 \w It\w* \w came\w* \w to\w* \w pass\w* \w that\w* \w when\w* \w the\w* \w gates\w* \w of\w* \w Jerusalem\w* \w began\w* \w to\w* \w be\w* \w dark\w* \w before\w* \w the\w* \w Sabbath\w*, \w I\w* commanded \w that\w* \w the\w* \w doors\w* \w should\w* \w be\w* \w shut\w*, \w and\w* commanded \w that\w* \w they\w* \w should\w* \w not\w* \w be\w* \w opened\w* \w until\w* \w after\w* \w the\w* \w Sabbath\w*. \w I\w* \w set\w* \w some\w* \w of\w* \w my\w* \w servants\w* \w over\w* \w the\w* \w gates\w*, \w so\w* \w that\w* \w no\w* \w burden\w* \w should\w* \w be\w* \w brought\w* \w in\w* \w on\w* \w the\w* \w Sabbath\w* \w day\w*.  
+\v 20 So \w the\w* \w merchants\w* \w and\w* \w sellers\w* \w of\w* \w all\w* \w kinds\w* \w of\w* wares camped \w outside\w* \w of\w* \w Jerusalem\w* \w once\w* \w or\w* \w twice\w*.  
+\v 21 \w Then\w* \w I\w* \w testified\w* \w against\w* \w them\w*, \w and\w* said \w to\w* \w them\w*, “\w Why\w* \w do\w* \w you\w* \w stay\w* \w around\w* \w the\w* \w wall\w*? \w If\w* \w you\w* \w do\w* \w so\w* \w again\w*, \w I\w* \w will\w* \w lay\w* \w hands\w* \w on\w* \w you\w*.” \w From\w* \w that\w* \w time\w* \w on\w*, \w they\w* didn’t \w come\w* \w on\w* \w the\w* \w Sabbath\w*.  
+\v 22 \w I\w* \w commanded\w* \w the\w* \w Levites\w* \w that\w* \w they\w* \w should\w* \w purify\w* \w themselves\w*, \w and\w* \w that\w* \w they\w* \w should\w* \w come\w* \w and\w* \w keep\w* \w the\w* \w gates\w*, \w to\w* \w sanctify\w* \w the\w* \w Sabbath\w* \w day\w*. \w Remember\w* \w me\w* \w for\w* \w this\w* \w also\w*, \w my\w* God, \w and\w* \w spare\w* \w me\w* \w according\w* \w to\w* \w the\w* \w greatness\w* \w of\w* \w your\w* loving \w kindness\w*.   
+\p
+\v 23 \w In\w* \w those\w* \w days\w* \w I\w* \w also\w* \w saw\w* \w the\w* \w Jews\w* \w who\w* \w had\w* \w married\w* \w women\w* \w of\w* Ashdod, \w of\w* \w Ammon\w*, \w and\w* \w of\w* \w Moab\w*;  
+\v 24 \w and\w* \w their\w* \w children\w* \w spoke\w* \w half\w* \w in\w* \w the\w* \w speech\w* \w of\w* Ashdod, \w and\w* \w could\w* \w not\w* \w speak\w* \w in\w* \w the\w* Jews’ \w language\w*, \w but\w* according \w to\w* \w the\w* \w language\w* \w of\w* \w each\w* \w people\w*.  
+\v 25 \w I\w* \w contended\w* \w with\w* \w them\w*, \w cursed\w* \w them\w*, \w struck\w* certain \w of\w* \w them\w*, plucked \w off\w* \w their\w* \w hair\w*, \w and\w* \w made\w* \w them\w* \w swear\w* \w by\w* \w God\w*, “\w You\w* \w shall\w* \w not\w* \w give\w* \w your\w* \w daughters\w* \w to\w* \w their\w* \w sons\w*, \w nor\w* \w take\w* \w their\w* \w daughters\w* \w for\w* \w your\w* \w sons\w*, \w or\w* \w for\w* \w yourselves\w*.  
+\v 26 Didn’t \w Solomon\w* \w king\w* \w of\w* \w Israel\w* \w sin\w* \w by\w* \w these\w* \w things\w*? \w Yet\w* \w among\w* \w many\w* \w nations\w* \w there\w* \w was\w* \w no\w* \w king\w* \w like\w* \w him\w*, \w and\w* \w he\w* \w was\w* loved \w by\w* \w his\w* \w God\w*, \w and\w* \w God\w* \w made\w* \w him\w* \w king\w* \w over\w* \w all\w* \w Israel\w*. \w Nevertheless\w* \w foreign\w* women \w caused\w* \w even\w* \w him\w* \w to\w* \w sin\w*.  
+\v 27 \w Shall\w* \w we\w* \w then\w* \w listen\w* \w to\w* \w you\w* \w to\w* \w do\w* \w all\w* \w this\w* \w great\w* \w evil\w*, \w to\w* \w trespass\w* \w against\w* \w our\w* God \w in\w* \w marrying\w* \w foreign\w* \w women\w*?”   
+\p
+\v 28 \w One\w* \w of\w* \w the\w* \w sons\w* \w of\w* \w Joiada\w*, \w the\w* \w son\w* \w of\w* Eliashib \w the\w* \w high\w* \w priest\w*, \w was\w* \w son-in-law\w* \w to\w* \w Sanballat\w* \w the\w* \w Horonite\w*; \w therefore\w* \w I\w* \w chased\w* \w him\w* \w from\w* \w me\w*.  
+\v 29 \w Remember\w* \w them\w*, \w my\w* God, \w because\w* \w they\w* \w have\w* \w defiled\w* \w the\w* \w priesthood\w* \w and\w* \w the\w* \w covenant\w* \w of\w* \w the\w* \w priesthood\w* \w and\w* \w of\w* \w the\w* \w Levites\w*.   
+\p
+\v 30 Thus \w I\w* \w cleansed\w* \w them\w* \w from\w* \w all\w* \w foreigners\w* \w and\w* \w appointed\w* \w duties\w* \w for\w* \w the\w* \w priests\w* \w and\w* \w for\w* \w the\w* \w Levites\w*, \w everyone\w* \w in\w* \w his\w* \w work\w*;  
+\v 31 \w and\w* \w for\w* \w the\w* \w wood\w* \w offering\w*, \w at\w* \w appointed\w* \w times\w*, \w and\w* \w for\w* \w the\w* \w first\w* \w fruits\w*. \w Remember\w* \w me\w*, \w my\w* God, \w for\w* \w good\w*.   

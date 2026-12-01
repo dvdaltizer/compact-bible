@@ -1,0 +1,796 @@
+\id LAM - Berean Study Bible 
+\h Lamentations 
+\toc2 Lamentations 
+\toc1 Lamentations 
+\mt1 Lamentations  
+\c 1  
+\s1 How Lonely Lies the City!  
+\r (2 Kings 24:10–17)  
+\q1
+\v 1 How \f + \fr 1:1 \ft This chapter is an acrostic poem, each verse beginning with the successive letters of the Hebrew alphabet.\f* lonely \w lies\w* \w the\w* \w city\w*,  
+\q2 \w once\w* \w so\w* \w full\w* \w of\w* \w people\w*!  
+\q1 \w She\w* \w who\w* \w was\w* \w great\w* \w among\w* \w the\w* \w nations\w*  
+\q2 \w has\w* \w become\w* \w a\w* widow.  
+\q1 \w The\w* \w princess\w* \w of\w* \w the\w* \w provinces\w*  
+\q2 \w has\w* \w become\w* \w a\w* slave.   
+\b  
+\q1
+\v 2 \w She\w* \w weeps\w* aloud \w in\w* \w the\w* \w night\w*,  
+\q2 \w with\w* \w tears\w* \w upon\w* \w her\w* \w cheeks\w*.  
+\q1 \w Among\w* \w all\w* \w her\w* \w lovers\w*  
+\q2 \w there\w* \w is\w* \w no\w* \w one\w* \w to\w* \w comfort\w* \w her\w*.  
+\q1 \w All\w* \w her\w* \w friends\w* \w have\w* betrayed \w her\w*;  
+\q2 \w they\w* \w have\w* \w become\w* \w her\w* enemies.   
+\b  
+\q1
+\v 3 \w Judah\w* \w has\w* \w gone\w* \w into\w* \w exile\w*  
+\q2 \w under\w* \w affliction\w* \w and\w* \w harsh\w* slavery;  
+\q1 \w she\w* \w dwells\w* \w among\w* \w the\w* \w nations\w*  
+\q2 \w but\w* \w finds\w* \w no\w* \w place\w* \w to\w* \w rest\w*.  
+\q1 \w All\w* \w her\w* \w pursuers\w* \w have\w* \w overtaken\w* \w her\w*  
+\q2 \w in\w* \w the\w* midst \w of\w* \w her\w* \w distress\w*.   
+\b  
+\q1
+\v 4 \w The\w* \w roads\w* \w to\w* \w Zion\w* mourn,  
+\q2 \w because\w* \w no\w* \w one\w* comes \w to\w* \w her\w* \w appointed\w* \w feasts\w*.  
+\q1 \w All\w* \w her\w* \w gates\w* \w are\w* \w deserted\w*;  
+\q2 \w her\w* \w priests\w* groan,  
+\q1 \w her\w* \w maidens\w* \w grieve\w*,  
+\q2 \w and\w* \w she\w* \w herself\w* \w is\w* \w bitter\w* \w with\w* anguish.   
+\b  
+\q1
+\v 5 \w Her\w* \w foes\w* \w have\w* \w become\w* \w her\w* \w masters\w*;  
+\q2 \w her\w* \w enemies\w* \w are\w* \w at\w* \w ease\w*.  
+\q1 \w For\w* \w the\w* \w LORD\w* \w has\w* \w brought\w* \w her\w* \w grief\w*  
+\q2 \w because\w* \w of\w* \w her\w* \w many\w* \w transgressions\w*.  
+\q1 \w Her\w* \w children\w* \w have\w* \w gone\w* \w away\w*  
+\q2 \w as\w* \w captives\w* \w before\w* \w the\w* \w enemy\w*.   
+\b  
+\q1
+\v 6 \w All\w* \w the\w* \w splendor\w* \w has\w* \w departed\w*  
+\q2 \w from\w* \w the\w* \w Daughter\w* \w of\w* Zion.  
+\q1 \w Her\w* \w princes\w* \w are\w* \w like\w* deer  
+\q2 \w that\w* \w find\w* \w no\w* \w pasture\w*;  
+\q1 \w they\w* lack \w the\w* \w strength\w* \w to\w* \w flee\w*  
+\q2 \w in\w* \w the\w* \w face\w* \w of\w* \w the\w* hunter.   
+\b  
+\q1
+\v 7 \w In\w* \w the\w* \w days\w* \w of\w* \w her\w* \w affliction\w* \w and\w* \w wandering\w*  
+\q2 \w Jerusalem\w* \w remembers\w* \w all\w* \w the\w* treasures  
+\q2 \w that\w* \w were\w* hers \w in\w* \w days\w* \w of\w* \w old\w*.  
+\q1 \w When\w* \w her\w* \w people\w* \w fell\w* \w into\w* \w enemy\w* \w hands\w*  
+\q2 \w she\w* \w received\w* \w no\w* \w help\w*.  
+\q1 \w Her\w* \w enemies\w* \w looked\w* \w upon\w* \w her\w*,  
+\q2 laughing \w at\w* \w her\w* \w downfall\w*.   
+\b  
+\q1
+\v 8 \w Jerusalem\w* \w has\w* \w sinned\w* \w greatly\w*;  
+\q2 \w therefore\w* \w she\w* \w has\w* \w become\w* \w an\w* object \w of\w* scorn.  
+\q1 \w All\w* \w who\w* \w honored\w* \w her\w* \w now\w* \w despise\w* \w her\w*,  
+\q2 \w for\w* \w they\w* \w have\w* \w seen\w* \w her\w* \w nakedness\w*;\f + \fr 1:8 \ft Or her shame\f*  
+\q2 \w she\w* \w herself\w* groans \w and\w* \w turns\w* \w away\w*.   
+\b  
+\q1
+\v 9 \w Her\w* \w uncleanness\w* stains \w her\w* \w skirts\w*;  
+\q2 \w she\w* \w did\w* \w not\w* \w consider\w* \w her\w* end.  
+\q1 \w Her\w* downfall \w was\w* astounding;  
+\q2 \w there\w* \w was\w* \w no\w* \w one\w* \w to\w* \w comfort\w* \w her\w*.  
+\q1 \w Look\w*, \w O\w* \w LORD\w*, \w on\w* \w my\w* \w affliction\w*,  
+\q2 \w for\w* \w the\w* enemy \w has\w* triumphed!   
+\b  
+\q1
+\v 10 \w The\w* \w adversary\w* \w has\w* seized  
+\q2 \w all\w* \w her\w* \w treasures\w*.  
+\q1 \w For\w* \w she\w* \w has\w* \w seen\w* \w the\w* \w nations\w*  
+\q2 enter \w her\w* \w sanctuary\w*—  
+\q1 \w those\w* \w You\w* \w had\w* \w forbidden\w*  
+\q2 \w to\w* enter \w Your\w* \w assembly\w*.   
+\b  
+\q1
+\v 11 \w All\w* \w her\w* \w people\w* groan  
+\q2 \w as\w* \w they\w* \w search\w* \w for\w* \w bread\w*.  
+\q1 \w They\w* \w have\w* \w traded\w* \w their\w* treasures \w for\w* \w food\w*  
+\q2 \w to\w* \w keep\w* \w themselves\w* \w alive\w*.  
+\q1 \w Look\w*, \w O\w* \w LORD\w*, \w and\w* \w consider\w*,  
+\q2 \w for\w* \w I\w* \w have\w* \w become\w* \w despised\w*.   
+\b  
+\q1
+\v 12 \w Is\w* \w this\w* \w nothing\w* \w to\w* \w you\w*, \w all\w* \w you\w* \w who\w* \w pass\w* \w by\w*?  
+\q2 \w Look\w* \w around\w* \w and\w* \w see\w*!  
+\q1 \w Is\w* \w there\w* \w any\w* \w sorrow\w* \w like\w* \w mine\w*,  
+\q2 \w which\w* \w was\w* \w inflicted\w* \w on\w* \w me\w*,  
+\q1 \w which\w* \w the\w* \w LORD\w* \w made\w* \w me\w* suffer  
+\q2 \w on\w* \w the\w* \w day\w* \w of\w* \w His\w* \w fierce\w* \w anger\w*?   
+\b  
+\q1
+\v 13 \w He\w* \w sent\w* fire \w from\w* \w on\w* \w high\w*,  
+\q2 \w and\w* \w it\w* overpowered \w my\w* \w bones\w*.  
+\q1 \w He\w* \w spread\w* \w a\w* \w net\w* \w for\w* \w my\w* \w feet\w*  
+\q2 \w and\w* \w turned\w* \w me\w* \w back\w*.  
+\q1 \w He\w* \w made\w* \w me\w* \w desolate\w*,  
+\q2 \w faint\w* \w all\w* \w the\w* \w day\w* \w long\w*.   
+\b  
+\q1
+\v 14 \w My\w* \w transgressions\w* \w are\w* \w bound\w* \w into\w* \w a\w* \w yoke\w*,\f + \fr 1:14 \ft Most Hebrew manuscripts; other Hebrew manuscripts and LXX He kept watch over my sins\f*  
+\q2 \w knit\w* \w together\w* \w by\w* \w His\w* \w hand\w*;  
+\q1 \w they\w* \w are\w* draped \w over\w* \w my\w* \w neck\w*,  
+\q2 \w and\w* \w the\w* Lord \w has\w* broken \w my\w* \w strength\w*.  
+\q1 \w He\w* \w has\w* \w delivered\w* \w me\w* \w into\w* \w the\w* \w hands\w*  
+\q2 \w of\w* \w those\w* \w I\w* \w cannot\w* \w withstand\w*.   
+\b  
+\q1
+\v 15 \w The\w* Lord \w has\w* \w rejected\w*  
+\q2 \w all\w* \w the\w* mighty \w men\w* \w in\w* \w my\w* \w midst\w*;  
+\q1 \w He\w* \w has\w* \w summoned\w* \w an\w* army \w against\w* \w me\w* \f + \fr 1:15 \ft Or has set a time for me\f*  
+\q2 \w to\w* \w crush\w* \w my\w* young warriors.  
+\q1 \w Like\w* grapes \w in\w* \w a\w* \w winepress\w*,  
+\q2 \w the\w* Lord \w has\w* \w trampled\w* \w the\w* \w Virgin\w* \w Daughter\w* \w of\w* \w Judah\w*.   
+\b  
+\q1
+\v 16 \w For\w* these \w things\w* \w I\w* \w weep\w*;  
+\q2 \w my\w* \w eyes\w* \w flow\w* \w with\w* \w tears\w*.  
+\q1 \w For\w* \w there\w* \w is\w* \w no\w* \w one\w* nearby \w to\w* \w comfort\w* \w me\w*,  
+\q2 \w no\w* \w one\w* \w to\w* revive \w my\w* \w soul\w*.  
+\q1 \w My\w* \w children\w* \w are\w* \w destitute\w*  
+\q2 \w because\w* \w the\w* enemy \w has\w* \w prevailed\w*.   
+\b  
+\q1
+\v 17 \w Zion\w* \w stretches\w* \w out\w* \w her\w* \w hands\w*,  
+\q2 \w but\w* \w there\w* \w is\w* \w no\w* \w one\w* \w to\w* \w comfort\w* \w her\w*.  
+\q1 \w The\w* \w LORD\w* \w has\w* \w decreed\w* \w against\w* \w Jacob\w*  
+\q2 \w that\w* \w his\w* \w neighbors\w* \w become\w* \w his\w* \w foes\w*.  
+\q1 \w Jerusalem\w* \w has\w* \w become\w*  
+\q2 \w an\w* \w unclean\w* \w thing\w* among \w them\w*.   
+\b  
+\q1
+\v 18 \w The\w* \w LORD\w* \w is\w* \w righteous\w*,  
+\q2 \w for\w* \w I\w* \w have\w* \w rebelled\w* \w against\w* \w His\w* \w command\w*.  
+\q1 \w Listen\w*, \w all\w* \w you\w* \w people\w*;  
+\q2 \w look\w* \w upon\w* \w my\w* suffering.  
+\q1 \w My\w* young \w men\w* \w and\w* \w maidens\w*  
+\q2 \w have\w* \w gone\w* \w into\w* \w captivity\w*.   
+\b  
+\q1
+\v 19 \w I\w* \w called\w* \w out\w* \w to\w* \w my\w* lovers,  
+\q2 \w but\w* \w they\w* \w have\w* betrayed \w me\w*.  
+\q1 \w My\w* \w priests\w* \w and\w* \w elders\w*  
+\q2 \w perished\w* \w in\w* \w the\w* \w city\w*  
+\q1 \w while\w* \w they\w* \w searched\w* \w for\w* food  
+\q2 \w to\w* keep \w themselves\w* \w alive\w*.   
+\b  
+\q1
+\v 20 \w See\w*, \w O\w* \w LORD\w*, \w how\w* distressed \w I\w* \w am\w*!  
+\q2 \w I\w* \w am\w* churning \w within\w*;  
+\q1 \w my\w* \w heart\w* \w is\w* pounding \w within\w* \w me\w*,  
+\q2 \w for\w* \w I\w* \w have\w* \w been\w* \w most\w* \w rebellious\w*.  
+\q1 \w Outside\w*, \w the\w* \w sword\w* bereaves;  
+\q2 \w inside\w*, \w there\w* \w is\w* \w death\w*.   
+\b  
+\q1
+\v 21 \w People\w* \w have\w* \w heard\w* \w my\w* groaning,  
+\q2 \w but\w* \w there\w* \w is\w* \w no\w* \w one\w* \w to\w* \w comfort\w* \w me\w*.  
+\q1 \w All\w* \w my\w* enemies \w have\w* \w heard\w* \w of\w* \w my\w* \w trouble\w*;  
+\q2 \w they\w* \w are\w* \w glad\w* \w that\w* \w You\w* \w have\w* \w caused\w* \w it\w*.  
+\q1 \w May\w* \w You\w* \w bring\w* \w the\w* \w day\w* \w You\w* \w have\w* \w announced\w*,  
+\q2 \w so\w* \w that\w* \w they\w* \w may\w* \w become\w* \w like\w* \w me\w*.   
+\b  
+\q1
+\v 22 Let \w all\w* \w their\w* \w wickedness\w* come \w before\w* \w You\w*,  
+\q2 \w and\w* \w deal\w* \w with\w* \w them\w*  
+\q1 \w as\w* \w You\w* \w have\w* \w dealt\w* \w with\w* \w me\w*  
+\q2 \w because\w* \w of\w* \w all\w* \w my\w* \w transgressions\w*.  
+\q1 \w For\w* \w my\w* groans \w are\w* \w many\w*,  
+\q2 \w and\w* \w my\w* \w heart\w* \w is\w* \w faint\w*.   
+\c 2  
+\s1 God’s Anger over Jerusalem  
+\q1
+\v 1 \w How\w* \f + \fr 2:1 \ft This chapter is an acrostic poem, each verse beginning with the successive letters of the Hebrew alphabet.\f* \w the\w* \w Lord\w* \w has\w* \w covered\w* \w the\w* \w Daughter\w* \w of\w* \w Zion\w*  
+\q2 \w with\w* \w the\w* \w cloud\w* \w of\w* \w His\w* anger!  
+\q1 \w He\w* \w has\w* \w cast\w* \w the\w* \w glory\w* \w of\w* \w Israel\w*  
+\q2 \w from\w* \w heaven\w* \w to\w* \w earth\w*.  
+\q1 \w He\w* \w has\w* abandoned \w His\w* \w footstool\w*  
+\q2 \w in\w* \w the\w* \w day\w* \w of\w* \w His\w* anger.   
+\b  
+\q1
+\v 2 \w Without\w* \w pity\w* \w the\w* Lord \w has\w* \w swallowed\w* \w up\w*  
+\q2 \w all\w* \w the\w* dwellings \w of\w* \w Jacob\w*.  
+\q1 \w In\w* \w His\w* \w wrath\w* \w He\w* \w has\w* demolished  
+\q2 \w the\w* \w fortified\w* \w cities\w* \w of\w* \w the\w* \w Daughter\w* \w of\w* \w Judah\w*.  
+\q1 \w He\w* \w brought\w* \w to\w* \w the\w* ground \w and\w* \w defiled\w*  
+\q2 \w her\w* \w kingdom\w* \w and\w* \w its\w* \w princes\w*.   
+\b  
+\q1
+\v 3 \w In\w* \w fierce\w* \w anger\w* \w He\w* \w has\w* \w cut\w* \w off\w*  
+\q2 \w every\w* \w horn\w* \f + \fr 2:3 \ft Or all the strength\f* \w of\w* \w Israel\w*  
+\q1 \w and\w* \w withdrawn\w* \w His\w* \w right\w* \w hand\w*  
+\q2 \w at\w* \w the\w* approach \w of\w* \w the\w* enemy.  
+\q1 \w He\w* \w has\w* \w burned\w* \w in\w* \w Jacob\w* \w like\w* \w a\w* \w flaming\w* fire  
+\q2 \w that\w* consumes \w everything\w* \w around\w* \w it\w*.   
+\b  
+\q1
+\v 4 \w He\w* \w has\w* \w bent\w* \w His\w* \w bow\w* \w like\w* \w an\w* \w enemy\w*;  
+\q2 \w His\w* \w right\w* \w hand\w* \w is\w* positioned.  
+\q1 \w Like\w* \w a\w* \w foe\w* \w He\w* \w has\w* \w killed\w*  
+\q2 \w all\w* \w who\w* \w were\w* pleasing \w to\w* \w the\w* \w eye\w*;  
+\q1 \w He\w* \w has\w* \w poured\w* \w out\w* \w His\w* \w wrath\w* \w like\w* fire  
+\q2 \w on\w* \w the\w* tent \w of\w* \w the\w* \w Daughter\w* \w of\w* \w Zion\w*.   
+\b  
+\q1
+\v 5 \w The\w* Lord \w is\w* \w like\w* \w an\w* enemy;  
+\q2 \w He\w* \w has\w* \w swallowed\w* \w up\w* \w Israel\w*.  
+\q1 \w He\w* \w has\w* \w swallowed\w* \w up\w* \w all\w* \w her\w* palaces  
+\q2 \w and\w* \w destroyed\w* \w her\w* \w strongholds\w*.  
+\q1 \w He\w* \w has\w* \w multiplied\w* \w mourning\w* \w and\w* lamentation  
+\q2 \w for\w* \w the\w* \w Daughter\w* \w of\w* \w Judah\w*.   
+\b  
+\q1
+\v 6 \w He\w* \w has\w* \w laid\w* \w waste\w* \w His\w* \w tabernacle\w* \w like\w* \w a\w* \w garden\w* booth;  
+\q2 \w He\w* \w has\w* \w destroyed\w* \w His\w* \w place\w* \w of\w* \w meeting\w*.  
+\q1 \w The\w* \w LORD\w* \w has\w* \w made\w* \w Zion\w* \w forget\w*  
+\q2 \w her\w* \w appointed\w* \w feasts\w* \w and\w* \w Sabbaths\w*.  
+\q1 \w In\w* \w His\w* fierce \w anger\w*  
+\q2 \w He\w* \w has\w* \w despised\w* both \w king\w* \w and\w* \w priest\w*.   
+\b  
+\q1
+\v 7 \w The\w* \w Lord\w* \w has\w* \w rejected\w* \w His\w* \w altar\w*;  
+\q2 \w He\w* \w has\w* \w abandoned\w* \w His\w* \w sanctuary\w*;  
+\q1 \w He\w* \w has\w* \w delivered\w* \w the\w* \w walls\w* \w of\w* \w her\w* palaces  
+\q2 \w into\w* \w the\w* \w hand\w* \w of\w* \w the\w* enemy.  
+\q1 \w They\w* \w have\w* \w raised\w* \w a\w* \w shout\w* \w in\w* \w the\w* \w house\w* \w of\w* \w the\w* \w LORD\w*  
+\q2 \w as\w* \w on\w* \w the\w* \w day\w* \w of\w* \w an\w* \w appointed\w* \w feast\w*.   
+\b  
+\q1
+\v 8 \w The\w* \w LORD\w* \w determined\w* \w to\w* \w destroy\w*  
+\q2 \w the\w* \w wall\w* \w of\w* \w the\w* \w Daughter\w* \w of\w* \w Zion\w*.  
+\q1 \w He\w* \w stretched\w* \w out\w* \w a\w* \w measuring\w* \w line\w*  
+\q2 \w and\w* \w did\w* \w not\w* \w withdraw\w* \w His\w* \w hand\w* \w from\w* \w destroying\w*.  
+\q1 \w He\w* \w made\w* \w the\w* \w ramparts\w* \w and\w* \w walls\w* lament;  
+\q2 \w together\w* \w they\w* \w waste\w* \w away\w*.   
+\b  
+\q1
+\v 9 \w Her\w* \w gates\w* \w have\w* \w sunk\w* into \w the\w* ground;  
+\q2 \w He\w* \w has\w* \w destroyed\w* \w and\w* \w shattered\w* \w their\w* \w bars\w*.  
+\q1 \w Her\w* \w king\w* \w and\w* \w her\w* \w princes\w* \w are\w* exiled \w among\w* \w the\w* \w nations\w*,  
+\q2 \w the\w* \w law\w* \w is\w* \w no\w* \w more\w*,  
+\q1 \w and\w* \w even\w* \w her\w* \w prophets\w*  
+\q2 \w find\w* \w no\w* \w vision\w* \w from\w* \w the\w* \w LORD\w*.   
+\b  
+\q1
+\v 10 \w The\w* \w elders\w* \w of\w* \w the\w* \w Daughter\w* \w of\w* \w Zion\w*  
+\q2 \w sit\w* \w on\w* \w the\w* \w ground\w* \w in\w* \w silence\w*.  
+\q1 \w They\w* \w have\w* \w thrown\w* \w dust\w* \w on\w* \w their\w* \w heads\w*  
+\q2 \w and\w* \w put\w* \w on\w* \w sackcloth\w*.  
+\q1 \w The\w* young \w women\w* \w of\w* \w Jerusalem\w*  
+\q2 \w have\w* \w bowed\w* \w their\w* \w heads\w* \w to\w* \w the\w* \w ground\w*.   
+\b  
+\q1
+\v 11 \w My\w* \w eyes\w* \w fail\w* \w from\w* weeping;  
+\q2 \w I\w* am churning \w within\w*.  
+\q1 \w My\w* \w heart\w* \w is\w* \w poured\w* \w out\w* \w in\w* grief  
+\q2 \w over\w* \w the\w* \w destruction\w* \w of\w* \w the\w* \w daughter\w* \w of\w* \w my\w* \w people\w*,  
+\q1 \w because\w* \w children\w* \w and\w* \w infants\w* \w faint\w*  
+\q2 \w in\w* \w the\w* \w streets\w* \w of\w* \w the\w* \w city\w*.   
+\b  
+\q1
+\v 12 \w They\w* cry \w out\w* \w to\w* \w their\w* mothers:  
+\q2 “Where \w is\w* \w the\w* \w grain\w* \w and\w* \w wine\w*?”  
+\q1 \w as\w* \w they\w* \w faint\w* \w like\w* \w the\w* \w wounded\w*  
+\q2 \w in\w* \w the\w* \w streets\w* \w of\w* \w the\w* \w city\w*,  
+\q1 \w as\w* \w their\w* \w lives\w* fade \w away\w*  
+\q2 \w in\w* \w the\w* \w arms\w* \w of\w* \w their\w* mothers.   
+\b  
+\q1
+\v 13 \w What\w* \w can\w* \w I\w* say \w for\w* \w you\w*?  
+\q2 \w To\w* \w what\w* \w can\w* \w I\w* \w compare\w* \w you\w*,  
+\q2 \w O\w* \w Daughter\w* \w of\w* \w Jerusalem\w*?  
+\q1 \w To\w* \w what\w* \w can\w* \w I\w* \w liken\w* \w you\w*,  
+\q2 \w that\w* \w I\w* \w may\w* \w console\w* \w you\w*,  
+\q2 \w O\w* \w Virgin\w* \w Daughter\w* \w of\w* \w Zion\w*?  
+\q1 \w For\w* \w your\w* wound \w is\w* \w as\w* \w deep\w* \w as\w* \w the\w* \w sea\w*.  
+\q2 \w Who\w* \w can\w* \w ever\w* \w heal\w* \w you\w*?   
+\b  
+\q1
+\v 14 \w The\w* \w visions\w* \w of\w* \w your\w* \w prophets\w*  
+\q2 \w were\w* \w empty\w* \w and\w* deceptive;  
+\q1 \w they\w* \w did\w* \w not\w* \w expose\w* \w your\w* \w guilt\w*  
+\q2 \w to\w* ward \w off\w* \w your\w* \w captivity\w*.  
+\q1 \w The\w* \w burdens\w* \w they\w* \w envisioned\w* \w for\w* \w you\w*  
+\q2 \w were\w* \w empty\w* \w and\w* \w misleading\w*.   
+\b  
+\q1
+\v 15 \w All\w* \w who\w* \w pass\w* \w by\w*  
+\q2 \w clap\w* \w their\w* \w hands\w* \w at\w* \w you\w* \w in\w* scorn.  
+\q1 \w They\w* \w hiss\w* \w and\w* \w shake\w* \w their\w* \w heads\w*  
+\q2 \w at\w* \w the\w* \w Daughter\w* \w of\w* \w Jerusalem\w*:  
+\q1 “\w Is\w* \w this\w* \w the\w* \w city\w* \w that\w* \w was\w* called  
+\q2 \w the\w* \w perfection\w* \w of\w* \w beauty\w*,  
+\q2 \w the\w* \w joy\w* \w of\w* \w all\w* \w the\w* earth?”   
+\b  
+\q1
+\v 16 \w All\w* \w your\w* enemies  
+\q2 \w open\w* \w their\w* \w mouths\w* \w against\w* \w you\w*.  
+\q1 \w They\w* \w hiss\w* \w and\w* \w gnash\w* \w their\w* \w teeth\w*,  
+\q2 \w saying\w*, “\w We\w* \w have\w* \w swallowed\w* \w her\w* \w up\w*.  
+\q1 \w This\w* \w is\w* \w the\w* \w day\w* \w for\w* \w which\w* \w we\w* \w have\w* \w waited\w*.  
+\q2 \w We\w* \w have\w* lived \w to\w* \w see\w* \w it\w*!”   
+\b  
+\q1
+\v 17 \w The\w* \w LORD\w* \w has\w* \w done\w* \w what\w* \w He\w* \w planned\w*;  
+\q2 \w He\w* \w has\w* \w accomplished\w* \w His\w* \w decree\w*,  
+\q1 \w which\w* \w He\w* \w ordained\w* \w in\w* \w days\w* \w of\w* \w old\w*;  
+\q2 \w He\w* \w has\w* \w overthrown\w* \w you\w* \w without\w* \w pity\w*.  
+\q1 \w He\w* \w has\w* \w let\w* \w the\w* \w enemy\w* \w gloat\w* \w over\w* \w you\w*  
+\q2 \w and\w* \w exalted\w* \w the\w* \w horn\w* \f + \fr 2:17 \ft Or the strength\f* \w of\w* \w your\w* \w foes\w*.   
+\b  
+\q1
+\v 18 \w The\w* \w hearts\w* \w of\w* \w the\w* \w people\w*  
+\q2 \w cry\w* \w out\w* \w to\w* \w the\w* Lord.\f + \fr 2:18 \ft Literally Their heart cries out to the Lord.\f*  
+\q1 \w O\w* \w wall\w* \w of\w* \w the\w* \w Daughter\w* \w of\w* \w Zion\w*,  
+\q2 \w let\w* \w your\w* \w tears\w* \w run\w* \w down\w* \w like\w* \w a\w* \w river\w*  
+\q2 \w day\w* \w and\w* \w night\w*.  
+\q1 \w Give\w* \w yourself\w* \w no\w* \w relief\w*,  
+\q2 \w and\w* \w your\w* \w eyes\w* \w no\w* \w rest\w*.   
+\b  
+\q1
+\v 19 \w Arise\w*, \w cry\w* \w out\w* \w in\w* \w the\w* \w night\w*  
+\q2 \w from\w* \w the\w* \w first\w* watch \w of\w* \w the\w* \w night\w*.\f + \fr 2:19 \ft That is, between six and nine at night\f*  
+\q1 \w Pour\w* \w out\w* \w your\w* \w heart\w* \w like\w* \w water\w*  
+\q2 \w in\w* \w the\w* \w presence\w* \w of\w* \w the\w* Lord.  
+\q1 \w Lift\w* \w up\w* \w your\w* \w hands\w* \w to\w* \w Him\w*  
+\q2 \w for\w* \w the\w* \w lives\w* \w of\w* \w your\w* \w children\w*  
+\q1 \w who\w* \w are\w* \w fainting\w* \w from\w* \w hunger\w*  
+\q2 \w on\w* \w the\w* \w corner\w* \w of\w* \w every\w* \w street\w*.   
+\b  
+\q1
+\v 20 \w Look\w*, \w O\w* \w LORD\w*, \w and\w* \w consider\w*:  
+\q2 \w Whom\w* \w have\w* \w You\w* \w ever\w* treated \w like\w* \w this\w*?  
+\q1 \w Should\w* women eat \w their\w* \w offspring\w*,  
+\q2 \w the\w* \w infants\w* \w they\w* \w have\w* nurtured?  
+\q1 \w Should\w* \w priests\w* \w and\w* \w prophets\w* \w be\w* \w killed\w*  
+\q2 \w in\w* \w the\w* \w sanctuary\w* \w of\w* \w the\w* \w Lord\w*?   
+\b  
+\q1
+\v 21 Both \w young\w* \w and\w* \w old\w* \w lie\w* \w together\w*  
+\q2 \w in\w* \w the\w* dust \w of\w* \w the\w* \w streets\w*.  
+\q1 \w My\w* \w young\w* \w men\w* \w and\w* \w maidens\w*  
+\q2 \w have\w* \w fallen\w* \w by\w* \w the\w* \w sword\w*.  
+\q1 \w You\w* \w have\w* \w slain\w* \w them\w* \w in\w* \w the\w* \w day\w* \w of\w* \w Your\w* anger;  
+\q2 \w You\w* \w have\w* \w slaughtered\w* \w them\w* \w without\w* \w compassion\w*.   
+\b  
+\q1
+\v 22 \w You\w* \w summoned\w* \w my\w* attackers \w on\w* \w every\w* \w side\w*,  
+\q2 \w as\w* \w for\w* \w the\w* \w day\w* \w of\w* \w an\w* \w appointed\w* \w feast\w*.  
+\q1 \w In\w* \w the\w* \w day\w* \w of\w* \w the\w* \w LORD\w*’s anger  
+\q2 \w no\w* \w one\w* \w escaped\w* \w or\w* \w survived\w*;  
+\q1 \w my\w* enemy \w has\w* \w destroyed\w*  
+\q2 \w those\w* \w I\w* nurtured \w and\w* \w reared\w*.   
+\c 3  
+\s1 The Prophet’s Afflictions  
+\q1
+\v 1 \w I\w* \f + \fr 3:1 \ft This chapter is an acrostic poem, each 3–verse stanza beginning with the successive letters of the Hebrew alphabet.\f* am \w the\w* \w man\w* \w who\w* has \w seen\w* \w affliction\w*  
+\q2 under \w the\w* \w rod\w* \w of\w* God’s \w wrath\w*.   
+\q1
+\v 2 \w He\w* has \w driven\w* \w me\w* \w away\w* \w and\w* made \w me\w* \w walk\w*  
+\q2 \w in\w* \w darkness\w* \w instead\w* \w of\w* light.   
+\q1
+\v 3 \w Indeed\w*, \w He\w* \w keeps\w* \w turning\w* \w His\w* \w hand\w*  
+\q2 \w against\w* \w me\w* \w all\w* \w day\w* \w long\w*.   
+\b  
+\q1
+\v 4 \w He\w* \w has\w* \w worn\w* \w away\w* \w my\w* \w flesh\w* \w and\w* \w skin\w*;  
+\q2 \w He\w* \w has\w* \w shattered\w* \w my\w* \w bones\w*.   
+\q1
+\v 5 \w He\w* has \w besieged\w* \w me\w* \w and\w* \w surrounded\w* \w me\w*  
+\q2 \w with\w* \w bitterness\w* \w and\w* \w hardship\w*.   
+\q1
+\v 6 \w He\w* has made \w me\w* \w dwell\w* \w in\w* \w darkness\w*  
+\q2 \w like\w* \w those\w* \w dead\w* \w for\w* \w ages\w*.   
+\b  
+\q1
+\v 7 \w He\w* \w has\w* \w walled\w* \w me\w* \w in\w* \w so\w* \w I\w* \w cannot\w* \w escape\w*;  
+\q2 \w He\w* \w has\w* weighed \w me\w* down \w with\w* \w chains\w*.   
+\q1
+\v 8 \w Even\w* \w when\w* \w I\w* \w cry\w* \w out\w* \w and\w* plead \w for\w* \w help\w*,  
+\q2 \w He\w* shuts \w out\w* \w my\w* \w prayer\w*.   
+\q1
+\v 9 He has barred \w my\w* \w ways\w* \w with\w* \w cut\w* \w stones\w*;  
+\q2 He has \w made\w* \w my\w* \w paths\w* \w crooked\w*.   
+\b  
+\q1
+\v 10 \w He\w* \w is\w* \w a\w* \w bear\w* lying \w in\w* wait,  
+\q2 \w a\w* lion \w hiding\w* \w in\w* ambush.   
+\q1
+\v 11 \w He\w* forced \w me\w* \w off\w* \w my\w* \w path\w* \w and\w* tore \w me\w* \w to\w* \w pieces\w*;  
+\q2 \w He\w* \w left\w* \w me\w* \w without\w* help.   
+\q1
+\v 12 He \w bent\w* \w His\w* \w bow\w*  
+\q2 \w and\w* \w set\w* \w me\w* as \w the\w* \w target\w* for \w His\w* \w arrow\w*.   
+\b  
+\q1
+\v 13 \w He\w* pierced my \w kidneys\w*  
+\q2 \w with\w* \w His\w* \w arrows\w*.   
+\q1
+\v 14 \w I\w* \w am\w* \w a\w* \w laughingstock\w* \w to\w* \w all\w* \w my\w* \w people\w*;  
+\q2 \w they\w* mock \w me\w* \w in\w* \w song\w* \w all\w* \w day\w* \w long\w*.   
+\q1
+\v 15 He has \w filled\w* \w me\w* \w with\w* \w bitterness\w*;  
+\q2 He has intoxicated \w me\w* \w with\w* \w wormwood\w*.   
+\b  
+\q1
+\v 16 He has ground \w my\w* \w teeth\w* \w with\w* \w gravel\w*  
+\q2 \w and\w* trampled me \w in\w* the dust.   
+\q1
+\v 17 \w My\w* \w soul\w* \w has\w* \w been\w* \w deprived\w* \w of\w* \w peace\w*;  
+\q2 \w I\w* \w have\w* \w forgotten\w* \w what\w* \w prosperity\w* \w is\w*.   
+\q1
+\v 18 So \w I\w* say, “\w My\w* \w strength\w* \w has\w* perished,  
+\q2 along \w with\w* \w my\w* \w hope\w* \w from\w* \w the\w* \w LORD\w*.”   
+\s1 The Prophet’s Hope  
+\b  
+\q1
+\v 19 \w Remember\w* \w my\w* \w affliction\w* \w and\w* \w wandering\w*,  
+\q2 \w the\w* \w wormwood\w* \w and\w* \w the\w* \w gall\w*.   
+\q1
+\v 20 \w Surely\w* \w my\w* \w soul\w* \w remembers\w*  
+\q2 \w and\w* \w is\w* \w humbled\w* \w within\w* \w me\w*.   
+\q1
+\v 21 \w Yet\w* \w I\w* \w call\w* \w this\w* \w to\w* \w mind\w*,  
+\q2 \w and\w* \w therefore\w* \w I\w* \w have\w* \w hope\w*:   
+\b  
+\q1
+\v 22 \w Because\w* \w of\w* \w the\w* loving \w devotion\w* \f + \fr 3:22 \ft Forms of the Hebrew chesed are translated here and in most cases throughout the Scriptures as loving devotion; the range of meaning includes love, goodness, kindness, faithfulness, and mercy, as well as loyalty to a covenant.\f* \w of\w* \w the\w* \w LORD\w* \w we\w* \w are\w* \w not\w* \w consumed\w*,  
+\q2 \w for\w* \w His\w* \w mercies\w* \w never\w* \w fail\w*.   
+\q1
+\v 23 \w They\w* \w are\w* \w new\w* \w every\w* \w morning\w*;  
+\q2 \w great\w* \w is\w* Your faithfulness!   
+\q1
+\v 24 “\w The\w* \w LORD\w* \w is\w* \w my\w* \w portion\w*,” says \w my\w* \w soul\w*,  
+\q2 “\w therefore\w* \w I\w* \w will\w* \w hope\w* \w in\w* \w Him\w*.”   
+\b  
+\q1
+\v 25 \w The\w* \w LORD\w* \w is\w* \w good\w* \w to\w* \w those\w* \w who\w* \w wait\w* \w for\w* \w Him\w*,  
+\q2 \w to\w* \w the\w* \w soul\w* \w who\w* \w seeks\w* \w Him\w*.   
+\q1
+\v 26 \w It\w* \w is\w* \w good\w* \w to\w* \w wait\w* quietly  
+\q2 \w for\w* \w the\w* \w salvation\w* \w of\w* \w the\w* \w LORD\w*.   
+\q1
+\v 27 \w It\w* \w is\w* \w good\w* \w for\w* \w a\w* \w man\w* \w to\w* \w bear\w* \w the\w* \w yoke\w*  
+\q2 \w while\w* \w he\w* \w is\w* \w still\w* \w young\w*.   
+\b  
+\q1
+\v 28 Let \w him\w* \w sit\w* alone \w in\w* \w silence\w*,  
+\q2 \w for\w* God \w has\w* disciplined \w him\w*.   
+\q1
+\v 29 \w Let\w* \w him\w* bury \w his\w* \w face\w* \w in\w* \w the\w* \w dust\w*—  
+\q2 perhaps \w there\w* \w is\w* still \w hope\w*.   
+\q1
+\v 30 \w Let\w* \w him\w* \w offer\w* \w his\w* \w cheek\w* \w to\w* \w the\w* one \w who\w* would \w strike\w* \w him\w*;  
+\q2 \w let\w* \w him\w* \w be\w* \w filled\w* \w with\w* \w reproach\w*.   
+\b  
+\q1
+\v 31 \w For\w* \w the\w* Lord \w will\w* \w not\w*  
+\q2 \w cast\w* \w us\w* \w off\w* \w forever\w*.   
+\q1
+\v 32 \w Even\w* \w if\w* \w He\w* \w causes\w* \w grief\w*, \w He\w* \w will\w* \w show\w* \w compassion\w*  
+\q2 according \w to\w* \w His\w* \w abundant\w* loving \w devotion\w*.   
+\q1
+\v 33 \w For\w* \w He\w* \w does\w* \w not\w* \w willingly\w* \w afflict\w*  
+\q2 \w or\w* \w grieve\w* \w the\w* \w sons\w* \w of\w* \w men\w*.   
+\b  
+\q1
+\v 34 \w To\w* \w crush\w* \w underfoot\w*  
+\q2 \w all\w* \w the\w* prisoners \w of\w* \w the\w* land,   
+\q1
+\v 35 \w to\w* deny \w a\w* \w man\w* \w justice\w*  
+\q2 \w before\w* \w the\w* \w Most\w* \w High\w*,   
+\q1
+\v 36 \w to\w* \w subvert\w* \w a\w* \w man\w* \w in\w* \w his\w* \w lawsuit\w*—  
+\q2 \w of\w* these \w the\w* Lord \w does\w* \w not\w* \w approve\w*.   
+\s1 God’s Justice  
+\b  
+\q1
+\v 37 \w Who\w* \w has\w* spoken \w and\w* \w it\w* \w came\w* \w to\w* \w pass\w*,  
+\q2 \w unless\w* \w the\w* Lord \w has\w* \w ordained\w* \w it\w*?   
+\q1
+\v 38 \w Do\w* \w not\w* both \w adversity\w* \w and\w* \w good\w*  
+\q2 \w come\w* \w from\w* \w the\w* \w mouth\w* \w of\w* \w the\w* \w Most\w* \w High\w*?   
+\q1
+\v 39 \w Why\w* \w should\w* any mortal \w man\w* complain,  
+\q2 \w in\w* \w view\w* \w of\w* \w his\w* \w sins\w*?   
+\b  
+\q1
+\v 40 \w Let\w* \w us\w* \w examine\w* \w and\w* test \w our\w* \w ways\w*,  
+\q2 \w and\w* \w turn\w* \w back\w* \w to\w* \w the\w* \w LORD\w*.   
+\q1
+\v 41 Let \w us\w* \w lift\w* \w up\w* \w our\w* \w hearts\w* \w and\w* \w hands\w*  
+\q2 \w to\w* \w God\w* \w in\w* \w heaven\w*:   
+\q1
+\v 42 “\w We\w* \w have\w* sinned \w and\w* \w rebelled\w*;  
+\q2 \w You\w* \w have\w* \w not\w* \w forgiven\w*.”   
+\b  
+\q1
+\v 43 \w You\w* \w have\w* \w covered\w* Yourself \w in\w* anger \w and\w* \w pursued\w* us;  
+\q2 \w You\w* \w have\w* \w killed\w* \w without\w* \w pity\w*.   
+\q1
+\v 44 You have \w covered\w* Yourself \w with\w* \w a\w* \w cloud\w*  
+\q2 \w that\w* no \w prayer\w* \w can\w* \w pass\w* \w through\w*.   
+\q1
+\v 45 \w You\w* \w have\w* \w made\w* \w us\w* scum \w and\w* \w refuse\w*  
+\q2 \w among\w* \w the\w* \w nations\w*.   
+\b  
+\q1
+\v 46 \w All\w* \w our\w* enemies  
+\q2 \w open\w* \w their\w* \w mouths\w* \w against\w* \w us\w*.   
+\q1
+\v 47 \w Panic\w* \w and\w* \w pitfall\w* \w have\w* \w come\w* \w upon\w* \w us\w*—  
+\q2 \w devastation\w* \w and\w* \w destruction\w*.   
+\q1
+\v 48 \w Streams\w* \w of\w* \w tears\w* \w flow\w* \w from\w* \w my\w* \w eyes\w*  
+\q2 \w over\w* \w the\w* \w destruction\w* \w of\w* \w the\w* \w daughter\w* \w of\w* \w my\w* \w people\w*.   
+\b  
+\q1
+\v 49 \w My\w* \w eyes\w* overflow \w unceasingly\w*,  
+\q2 \w without\w* relief,   
+\q1
+\v 50 \w until\w* \w the\w* \w LORD\w*  
+\q2 \w looks\w* \w down\w* \w from\w* \w heaven\w* \w and\w* \w sees\w*.   
+\q1
+\v 51 \w My\w* \w eyes\w* \w bring\w* grief \w to\w* \w my\w* \w soul\w*  
+\q2 \w because\w* \w of\w* \w all\w* \w the\w* \w daughters\w* \w of\w* \w my\w* \w city\w*.   
+\b  
+\q1
+\v 52 \w Without\w* \w cause\w* my enemies  
+\q2 \w hunted\w* \w me\w* like \w a\w* \w bird\w*.   
+\q1
+\v 53 They dropped \w me\w* \w alive\w* \w into\w* \w a\w* pit  
+\q2 \w and\w* \w cast\w* stones upon \w me\w*.   
+\q1
+\v 54 \w The\w* \w waters\w* \w flowed\w* \w over\w* \w my\w* \w head\w*,  
+\q2 \w and\w* \w I\w* thought \w I\w* \w was\w* going \w to\w* die.   
+\b  
+\q1
+\v 55 \w I\w* \w called\w* \w on\w* \w Your\w* \w name\w*, \w O\w* \w LORD\w*,  
+\q2 out \w of\w* \w the\w* \w depths\w* \w of\w* \w the\w* Pit.   
+\q1
+\v 56 \w You\w* \w heard\w* \w my\w* plea:  
+\q2 “\w Do\w* \w not\w* \w ignore\w* \w my\w* \w cry\w* \w for\w* \w relief\w*.”   
+\q1
+\v 57 \w You\w* \w drew\w* \w near\w* \w when\w* \w I\w* \w called\w* \w on\w* \w You\w*;  
+\q2 \w You\w* \w said\w*, “Do \w not\w* \w be\w* \w afraid\w*.”   
+\b  
+\q1
+\v 58 \w You\w* \w defend\w* \w my\w* \w cause\w*, \w O\w* Lord;  
+\q2 \w You\w* \w redeem\w* \w my\w* \w life\w*.   
+\q1
+\v 59 \w You\w* \w have\w* \w seen\w*, \w O\w* \w LORD\w*, \w the\w* \w wrong\w* done \w to\w* \w me\w*;  
+\q2 \w vindicate\w* \w my\w* \w cause\w*!   
+\q1
+\v 60 \w You\w* \w have\w* \w seen\w* \w all\w* \w their\w* malice,  
+\q2 \w all\w* \w their\w* \w plots\w* \w against\w* \w me\w*.   
+\b  
+\q1
+\v 61 \w O\w* \w LORD\w*, \w You\w* \w have\w* \w heard\w* \w their\w* \w insults\w*,  
+\q2 \w all\w* \w their\w* \w plots\w* \w against\w* \w me\w*—   
+\q1
+\v 62 \w the\w* slander \w and\w* murmuring \w of\w* \w my\w* \w assailants\w*  
+\q2 \w against\w* \w me\w* \w all\w* \w day\w* \w long\w*.   
+\q1
+\v 63 \w When\w* they \w sit\w* \w and\w* \w when\w* they rise,  
+\q2 \w see\w* how they mock me \w in\w* \w song\w*.   
+\b  
+\q1
+\v 64 \w You\w* \w will\w* \w pay\w* \w them\w* \w back\w* \w what\w* \w they\w* deserve, \w O\w* \w LORD\w*,  
+\q2 \w according\w* \w to\w* \w the\w* \w work\w* \w of\w* \w their\w* \w hands\w*.   
+\q1
+\v 65 \w Put\w* \w a\w* veil \w of\w* anguish \w over\w* \w their\w* \w hearts\w*;  
+\q2 \w may\w* \w Your\w* \w curse\w* \w be\w* \w upon\w* \w them\w*!   
+\q1
+\v 66 \w You\w* \w will\w* \w pursue\w* \w them\w* \w in\w* anger \w and\w* \w exterminate\w* \w them\w*  
+\q2 \w from\w* \w under\w* \w Your\w* \w heavens\w*, \w O\w* \w LORD\w*.   
+\c 4  
+\s1 The Distress of Zion  
+\q1
+\v 1 How \f + \fr 4:1 \ft This chapter is an acrostic poem, each verse beginning with the successive letters of the Hebrew alphabet.\f* \w the\w* \w gold\w* \w has\w* \w become\w* tarnished,  
+\q2 \w the\w* \w pure\w* \w gold\w* \w has\w* \w become\w* dull!  
+\q1 \w The\w* gems \w of\w* \w the\w* temple lie scattered  
+\q2 \w on\w* \w every\w* \w street\w* \w corner\w*.   
+\b  
+\q1
+\v 2 \w How\w* \w the\w* \w precious\w* \w sons\w* \w of\w* \w Zion\w*,  
+\q2 once worth \w their\w* weight \w in\w* \w pure\w* \w gold\w*,  
+\q1 \w are\w* \w now\w* \w esteemed\w* \w as\w* \w jars\w* \w of\w* \w clay\w*,  
+\q2 \w the\w* \w work\w* \w of\w* \w a\w* \w potter\w*’s \w hands\w*!   
+\b  
+\q1
+\v 3 \w Even\w* jackals \f + \fr 4:3 \ft Or serpents or dragons\f* \w offer\w* \w their\w* \w breasts\w*  
+\q2 \w to\w* \w nurse\w* \w their\w* \w young\w*,  
+\q1 \w but\w* \w the\w* \w daughter\w* \w of\w* \w my\w* \w people\w* \w has\w* become cruel,  
+\q2 \w like\w* \w an\w* ostrich \w in\w* \w the\w* \w wilderness\w*.   
+\b  
+\q1
+\v 4 \w The\w* \w nursing\w* \w infant\w*’s \w tongue\w*  
+\q2 \w clings\w* \w in\w* \w thirst\w* \w to\w* \w the\w* \w roof\w* \w of\w* \w his\w* \w mouth\w*.  
+\q1 \w Little\w* \w children\w* \w beg\w* \w for\w* \w bread\w*,  
+\q2 \w but\w* no \w one\w* gives \w them\w* any.   
+\b  
+\q1
+\v 5 \w Those\w* who once ate \w delicacies\w*  
+\q2 \w are\w* \w destitute\w* \w in\w* \w the\w* \w streets\w*;  
+\q1 \w those\w* brought \w up\w* \w in\w* \w crimson\w*  
+\q2 huddle \w in\w* ash heaps.   
+\b  
+\q1
+\v 6 \w The\w* \w punishment\w* \f + \fr 4:6 \ft Or iniquity\f* \w of\w* \w the\w* \w daughter\w* \w of\w* \w my\w* \w people\w*  
+\q2 \w is\w* \w greater\w* \w than\w* \w that\w* \w of\w* \w Sodom\w*,  
+\q1 \w which\w* \w was\w* \w overthrown\w* \w in\w* \w an\w* \w instant\w*  
+\q2 \w without\w* \w a\w* \w hand\w* \w turned\w* \w to\w* \w help\w* \w her\w*.   
+\b  
+\q1
+\v 7 Her dignitaries \w were\w* brighter \w than\w* \w snow\w*,  
+\q2 \w whiter\w* \w than\w* \w milk\w*;  
+\q1 their bodies \w were\w* more ruddy \w than\w* \w rubies\w*,  
+\q2 their appearance \f + \fr 4:7 \ft Or their polishing or their hair\f* \w like\w* \w sapphires\w*.\f + \fr 4:7 \ft Hebrew lapis lazuli\f*   
+\b  
+\q1
+\v 8 \w But\w* \w now\w* \w their\w* \w appearance\w* \w is\w* \w blacker\w* \w than\w* \w soot\w*;  
+\q2 \w they\w* \w are\w* \w not\w* \w recognized\w* \w in\w* \w the\w* \w streets\w*.  
+\q1 \w Their\w* \w skin\w* \w has\w* \w shriveled\w* \w on\w* \w their\w* \w bones\w*;  
+\q2 \w it\w* \w has\w* \w become\w* \w as\w* \w dry\w* \w as\w* \w a\w* \w stick\w*.   
+\b  
+\q1
+\v 9 \w Those\w* \w slain\w* \w by\w* \w the\w* \w sword\w* \w are\w* \w better\w* \w off\w*  
+\q2 \w than\w* \w those\w* \w who\w* \w die\w* \w of\w* \w hunger\w*,  
+\q1 \w who\w* waste \w away\w*, \w pierced\w* \w with\w* pain  
+\q2 because \w the\w* \w fields\w* lack \w produce\w*.   
+\b  
+\q1
+\v 10 \w The\w* \w hands\w* \w of\w* \w compassionate\w* \w women\w*  
+\q2 \w have\w* cooked \w their\w* \w own\w* \w children\w*,  
+\q1 \w who\w* \w became\w* \w their\w* \w food\w*  
+\q2 \w in\w* \w the\w* \w destruction\w* \w of\w* \w the\w* \w daughter\w* \w of\w* \w my\w* \w people\w*.   
+\b  
+\q1
+\v 11 \w The\w* \w LORD\w* \w has\w* \w exhausted\w* \w His\w* \w wrath\w*;  
+\q2 \w He\w* \w has\w* \w poured\w* \w out\w* \w His\w* \w fierce\w* \w anger\w*;  
+\q1 \w He\w* \w has\w* \w kindled\w* \w a\w* \w fire\w* \w in\w* \w Zion\w*,  
+\q2 \w and\w* \w it\w* \w has\w* \w consumed\w* \w her\w* \w foundations\w*.   
+\b  
+\q1
+\v 12 \w The\w* \w kings\w* \w of\w* \w the\w* earth \w did\w* \w not\w* believe,  
+\q2 \w nor\w* \w any\w* \w people\w* \w of\w* \w the\w* \w world\w*,  
+\q1 \w that\w* \w an\w* \w enemy\w* \w or\w* \w a\w* \w foe\w*  
+\q2 could enter \w the\w* \w gates\w* \w of\w* \w Jerusalem\w*.   
+\b  
+\q1
+\v 13 \w But\w* \w this\w* \w was\w* \w for\w* \w the\w* \w sins\w* \w of\w* \w her\w* \w prophets\w*  
+\q2 \w and\w* \w the\w* \w guilt\w* \w of\w* \w her\w* \w priests\w*,  
+\q1 \w who\w* \w shed\w* \w the\w* \w blood\w* \w of\w* \w the\w* \w righteous\w*  
+\q2 \w in\w* \w her\w* \w midst\w*.   
+\b  
+\q1
+\v 14 \w They\w* \w wandered\w* \w blind\w* \w in\w* \w the\w* \w streets\w*,  
+\q2 \w defiled\w* \w by\w* \w this\w* \w blood\w*,  
+\q1 \w so\w* \w that\w* \w no\w* \w one\w* dared  
+\q2 \w to\w* \w touch\w* \w their\w* \w garments\w*.   
+\b  
+\q1
+\v 15 “\w Go\w* \w away\w*! \w Unclean\w*!”  
+\q2 \w men\w* \w shouted\w* \w at\w* \w them\w*.  
+\q1 “\w Away\w*, \w away\w*! \w Do\w* \w not\w* \w touch\w* \w us\w*!”  
+\q2 \w So\w* \w they\w* fled \w and\w* \w wandered\w*.  
+\q1 \w Among\w* \w the\w* \w nations\w* \w it\w* \w was\w* \w said\w*,  
+\q2 “\w They\w* \w can\w* \w stay\w* here \w no\w* \w longer\w*.”   
+\b  
+\q1
+\v 16 \w The\w* \w presence\w* \w of\w* \w the\w* \w LORD\w* \w has\w* \w scattered\w* \w them\w*;  
+\q2 \w He\w* regards \w them\w* \w no\w* \w more\w*.  
+\q1 \w The\w* \w priests\w* \w are\w* \w shown\w* \w no\w* \w honor\w*;  
+\q2 \w the\w* \w elders\w* find \w no\w* \w favor\w*.   
+\b  
+\q1
+\v 17 \w All\w* \w the\w* \w while\w* \w our\w* \w eyes\w* \w were\w* failing  
+\q2 \w as\w* \w we\w* \w looked\w* \w in\w* \w vain\w* \w for\w* \w help\w*.  
+\q1 We \w watched\w* \w from\w* \w our\w* towers  
+\q2 \w for\w* \w a\w* \w nation\w* \w that\w* could \w not\w* \w save\w* \w us\w*.   
+\b  
+\q1
+\v 18 \w They\w* stalked \w our\w* \w every\w* step,  
+\q2 \w so\w* \w that\w* \w we\w* could \w not\w* \w walk\w* \w in\w* \w our\w* \w streets\w*.  
+\q1 \w Our\w* \w end\w* \w drew\w* \w near\w*, \w our\w* \w time\w* \w ran\w* \w out\w*,  
+\q2 \w for\w* \w our\w* \w end\w* \w had\w* \w come\w*!   
+\b  
+\q1
+\v 19 \w Those\w* \w who\w* \w chased\w* \w us\w* \w were\w* \w swifter\w*  
+\q2 \w than\w* \w the\w* \w eagles\w* \w in\w* \w the\w* \w sky\w*;  
+\q1 \w they\w* \w pursued\w* \w us\w* \w over\w* \w the\w* \w mountains\w*  
+\q2 \w and\w* ambushed \w us\w* \w in\w* \w the\w* \w wilderness\w*.   
+\b  
+\q1
+\v 20 \w The\w* \w LORD\w*’s \w anointed\w*, \w the\w* \w breath\w* \w of\w* \w our\w* \w life\w*,  
+\q2 \w was\w* \w captured\w* \w in\w* \w their\w* \w pits\w*.  
+\q1 We \w had\w* said \w of\w* \w him\w*,  
+\q2 “Under \w his\w* \w shadow\w* \w we\w* \w will\w* \w live\w* among \w the\w* \w nations\w*.”   
+\b  
+\q1
+\v 21 \w So\w* \w rejoice\w* \w and\w* \w be\w* \w glad\w*, \w O\w* \w Daughter\w* \w of\w* Edom,  
+\q2 \w you\w* \w who\w* \w dwell\w* \w in\w* \w the\w* land \w of\w* \w Uz\w*.  
+\q1 \w Yet\w* \w the\w* \w cup\w* \w will\w* \w pass\w* \w to\w* \w you\w* \w as\w* \w well\w*;  
+\q2 \w you\w* \w will\w* get \w drunk\w* \w and\w* \w expose\w* \w yourself\w*.   
+\b  
+\q1
+\v 22 \w O\w* \w Daughter\w* \w of\w* \w Zion\w*, \w your\w* \w punishment\w* \w is\w* \w complete\w*;  
+\q2 \w He\w* \w will\w* \w not\w* \w prolong\w* \w your\w* \w exile\w*.\f + \fr 4:22 \ft Or He will not exile you again\f*  
+\q1 \w But\w* \w He\w* \w will\w* \w punish\w* \w your\w* \w iniquity\w*, \w O\w* \w Daughter\w* \w of\w* Edom;  
+\q2 \w He\w* \w will\w* \w expose\w* \w your\w* \w sins\w*.   
+\c 5  
+\s1 A Prayer for Restoration  
+\q1
+\v 1 \w Remember\w*, \w O\w* \w LORD\w*, \w what\w* \w has\w* \w happened\w* \w to\w* \w us\w*.  
+\q2 \w Look\w* \w and\w* \w see\w* \w our\w* \w disgrace\w*!   
+\q1
+\v 2 Our \w inheritance\w* \w has\w* been \w turned\w* \w over\w* \w to\w* \w strangers\w*,  
+\q2 our \w houses\w* \w to\w* \w foreigners\w*.   
+\q1
+\v 3 We \w have\w* \w become\w* \w fatherless\w* \w orphans\w*;  
+\q2 \w our\w* mothers \w are\w* widows.   
+\q1
+\v 4 We must buy \w the\w* \w water\w* \w we\w* \w drink\w*;  
+\q2 \w our\w* \w wood\w* comes \w at\w* \w a\w* \w price\w*.   
+\q1
+\v 5 We \w are\w* closely \w pursued\w*;  
+\q2 \w we\w* \w are\w* \w weary\w* \w and\w* \w find\w* \w no\w* \w rest\w*.   
+\b  
+\q1
+\v 6 We \w submitted\w* \w to\w* \w Egypt\w* \w and\w* Assyria  
+\q2 \w to\w* \w get\w* \w enough\w* \w bread\w*.   
+\q1
+\v 7 \w Our\w* fathers \w sinned\w* \w and\w* \w are\w* no more,  
+\q2 but \w we\w* \w bear\w* \w their\w* \w punishment\w*.   
+\q1
+\v 8 \w Slaves\w* \w rule\w* \w over\w* \w us\w*;  
+\q2 there \w is\w* no \w one\w* \w to\w* \w deliver\w* \w us\w* \w from\w* \w their\w* \w hands\w*.   
+\q1
+\v 9 \w We\w* get \w our\w* \w bread\w* \w at\w* \w the\w* risk \w of\w* \w our\w* \w lives\w*  
+\q2 \w because\w* \w of\w* \w the\w* \w sword\w* \w in\w* \w the\w* \w wilderness\w*.   
+\q1
+\v 10 \w Our\w* \w skin\w* \w is\w* \w as\w* \w hot\w* \w as\w* \w an\w* \w oven\w*  
+\q2 \w with\w* fever \w from\w* \w our\w* \w hunger\w*.   
+\b  
+\q1
+\v 11 \w Women\w* \w have\w* been \w ravished\w* \w in\w* \w Zion\w*,  
+\q2 \w virgins\w* \w in\w* \w the\w* \w cities\w* \w of\w* \w Judah\w*.   
+\q1
+\v 12 \w Princes\w* \w have\w* \w been\w* \w hung\w* \w up\w* \w by\w* \w their\w* \w hands\w*;  
+\q2 \w elders\w* receive \w no\w* \w respect\w*.   
+\q1
+\v 13 \w Young\w* \w men\w* toil \w at\w* millstones;  
+\q2 \w boys\w* \w stagger\w* \w under\w* loads \w of\w* \w wood\w*.   
+\q1
+\v 14 \w The\w* \w elders\w* \w have\w* \w left\w* \w the\w* \w city\w* \w gate\w*;  
+\q2 \w the\w* young \w men\w* \w have\w* \w stopped\w* their \w music\w*.   
+\q1
+\v 15 \w Joy\w* \w has\w* \w left\w* \w our\w* \w hearts\w*;  
+\q2 \w our\w* \w dancing\w* \w has\w* \w turned\w* \w to\w* mourning.   
+\q1
+\v 16 \w The\w* \w crown\w* \w has\w* \w fallen\w* \w from\w* \w our\w* \w head\w*.  
+\q2 Woe \w to\w* \w us\w*, \w for\w* \w we\w* \w have\w* \w sinned\w*!   
+\b  
+\q1
+\v 17 \w Because\w* \w of\w* \w this\w*, \w our\w* \w hearts\w* \w are\w* \w faint\w*;  
+\q2 \w because\w* \w of\w* \w these\w*, \w our\w* \w eyes\w* \w grow\w* \w dim\w*—   
+\q1
+\v 18 \w because\w* \w of\w* \w Mount\w* \w Zion\w*, \w which\w* \w lies\w* \w desolate\w*,  
+\q2 \w patrolled\w* \w by\w* \w foxes\w*.   
+\b  
+\q1
+\v 19 \w You\w*, \w O\w* \w LORD\w*, reign \w forever\w*;  
+\q2 \w Your\w* \w throne\w* \w endures\w* \w from\w* \w generation\w* \w to\w* \w generation\w*.   
+\q1
+\v 20 \w Why\w* \w have\w* \w You\w* \w forgotten\w* \w us\w* \w forever\w*?  
+\q2 \w Why\w* \w have\w* \w You\w* \w forsaken\w* \w us\w* \w for\w* \w so\w* \w long\w*?   
+\q1
+\v 21 \w Restore\w* \w us\w* \w to\w* Yourself, \w O\w* \w LORD\w*, \w so\w* \w we\w* \w may\w* \w return\w*;  
+\q2 \w renew\w* \w our\w* \w days\w* \w as\w* \w of\w* \w old\w*,   
+\q1
+\v 22 \w unless\w* \w You\w* \w have\w* \w utterly\w* \w rejected\w* \w us\w*  
+\q2 \w and\w* remain \w angry\w* \w with\w* \w us\w* \w beyond\w* \w measure\w*.   

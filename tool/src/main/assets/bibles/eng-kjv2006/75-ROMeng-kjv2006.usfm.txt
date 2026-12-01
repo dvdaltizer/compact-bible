@@ -1,0 +1,496 @@
+\id ROM  Paul’s Letter to the Romans 
+\h Romans 
+\toc1 THE EPISTLE OF PAUL THE APOSTLE TO THE ROMANS 
+\toc2 Romans 
+\toc3 Rom 
+\mt1 THE EPISTLE OF PAUL THE APOSTLE TO THE ROMANS  
+\c 1  
+\p
+\v 1 \w Paul\w*, a \w servant\w* of \w Jesus\w* \w Christ\w*, \w called\w* \add to be\add* an \w apostle\w*, \w separated\w* \w unto\w* the \w gospel\w* of \w God\w*,  
+\v 2 (\w Which\w* he had promised \w afore\w* \w by\w* \w his\w* \w prophets\w* \w in\w* the \w holy\w* \w scriptures\w*,)  
+\v 3 \w Concerning\w* \w his\w* \w Son\w* Jesus Christ our Lord, \w which\w* was \w made\w* \w of\w* the \w seed\w* of \w David\w* according \w to\w* the \w flesh\w*;  
+\v 4 And \w declared\w* \add to be\add* the \w Son\w* of \w God\w* \w with\w* \w power\w*, according \w to\w* the \w spirit\w* of \w holiness\w*, \w by\w* the \w resurrection\w* from the \w dead\w*:  
+\v 5 \w By\w* \w whom\w* we have \w received\w* \w grace\w* \w and\w* \w apostleship\w*, \w for\w* \w obedience\w* to the \w faith\w* \w among\w* \w all\w* \w nations\w*, \w for\w* \w his\w* \w name\w*:  
+\v 6 \w Among\w* \w whom\w* \w are\w* \w ye\w* \w also\w* the \w called\w* of \w Jesus\w* \w Christ\w*:  
+\v 7 To \w all\w* that \w be\w* \w in\w* \w Rome\w*, \w beloved\w* of \w God\w*, \w called\w* \add to be\add* \w saints\w*: \w Grace\w* to \w you\w* \w and\w* \w peace\w* \w from\w* \w God\w* \w our\w* \w Father\w*, \w and\w* the \w Lord\w* \w Jesus\w* \w Christ\w*.   
+\p
+\v 8 \w First\w*, I \w thank\w* \w my\w* \w God\w* \w through\w* \w Jesus\w* \w Christ\w* \w for\w* \w you\w* \w all\w*, \w that\w* \w your\w* \w faith\w* is spoken \w of\w* \w throughout\w* the \w whole\w* \w world\w*.  
+\v 9 \w For\w* \w God\w* \w is\w* \w my\w* \w witness\w*, \w whom\w* I \w serve\w* \w with\w* \w my\w* \w spirit\w* \w in\w* the \w gospel\w* of \w his\w* \w Son\w*, \w that\w* without \w ceasing\w* I \w make\w* \w mention\w* of \w you\w* always in my prayers;  
+\v 10 Making \w request\w*, if by any \w means\w* \w now\w* at \w length\w* I might have a prosperous \w journey\w* \w by\w* the \w will\w* of \w God\w* to \w come\w* \w unto\w* \w you\w*.  
+\v 11 \w For\w* I \w long\w* to \w see\w* \w you\w*, \w that\w* I may \w impart\w* unto \w you\w* \w some\w* \w spiritual\w* \w gift\w*, to the \w end\w* \w ye\w* may be \w established\w*;  
+\v 12 \w That\w* \w is\w*, that I may be comforted \w together\w* \w with\w* \w you\w* \w by\w* the \w mutual\w* \w faith\w* \w both\w* of \w you\w* \w and\w* \w me\w*.  
+\v 13 \w Now\w* I \w would\w* \w not\w* \w have\w* \w you\w* \w ignorant\w*, \w brethren\w*, \w that\w* \w oftentimes\w* I \w purposed\w* to \w come\w* \w unto\w* \w you\w*, (\w but\w* was \w let\w* \w hitherto\w*,) \w that\w* I might \w have\w* \w some\w* \w fruit\w* \w among\w* \w you\w* \w also\w*, \w even\w* \w as\w* \w among\w* \w other\w* \w Gentiles\w*.  
+\v 14 I \w am\w* \w debtor\w* \w both\w* to the \w Greeks\w*, \w and\w* to the \w Barbarians\w*; \w both\w* to the \w wise\w*, \w and\w* to the \w unwise\w*.  
+\v 15 So, as much \w as\w* \w in\w* \w me\w* \w is\w*, I am \w ready\w* to preach the \w gospel\w* to \w you\w* that \w are\w* \w at\w* \w Rome\w* \w also\w*.  
+\v 16 \w For\w* I \w am\w* \w not\w* \w ashamed\w* of the \w gospel\w* of \w Christ\w*: \w for\w* it \w is\w* the \w power\w* of \w God\w* \w unto\w* \w salvation\w* to every \w one\w* \w that\w* \w believeth\w*; to the \w Jew\w* \w first\w*, \w and\w* \w also\w* to the \w Greek\w*.  
+\v 17 \w For\w* \w therein\w* \w is\w* the \w righteousness\w* of \w God\w* \w revealed\w* \w from\w* \w faith\w* \w to\w* \w faith\w*: \w as\w* it is \w written\w*, The \w just\w* shall \w live\w* \w by\w* \w faith\w*.   
+\p
+\v 18 \w For\w* the \w wrath\w* of \w God\w* is \w revealed\w* \w from\w* \w heaven\w* \w against\w* \w all\w* \w ungodliness\w* \w and\w* \w unrighteousness\w* of \w men\w*, \w who\w* \w hold\w* the \w truth\w* \w in\w* \w unrighteousness\w*;  
+\v 19 \w Because\w* that which may be \w known\w* of \w God\w* \w is\w* \w manifest\w* \w in\w* \w them\w*; \w for\w* \w God\w* hath \w shewed\w* \add it\add* unto \w them\w*.  
+\v 20 \w For\w* the invisible \w things\w* of \w him\w* \w from\w* the \w creation\w* of the \w world\w* are clearly \w seen\w*, being \w understood\w* by the things that are \w made\w*, \add even\add* \w his\w* \w eternal\w* \w power\w* \w and\w* \w Godhead\w*; so \w that\w* \w they\w* \w are\w* without \w excuse\w*:  
+\v 21 Because \w that\w*, when they \w knew\w* \w God\w*, they \w glorified\w* \add him\add* \w not\w* \w as\w* \w God\w*, \w neither\w* were \w thankful\w*; \w but\w* became \w vain\w* \w in\w* \w their\w* \w imaginations\w*, \w and\w* \w their\w* \w foolish\w* \w heart\w* was \w darkened\w*.  
+\v 22 Professing \w themselves\w* to \w be\w* \w wise\w*, they became \w fools\w*,  
+\v 23 \w And\w* \w changed\w* the \w glory\w* of the \w uncorruptible\w* \w God\w* \w into\w* an \w image\w* made like \w to\w* \w corruptible\w* \w man\w*, \w and\w* to \w birds\w*, \w and\w* fourfooted \w beasts\w*, \w and\w* creeping \w things\w*.   
+\p
+\v 24 \w Wherefore\w* \w God\w* \w also\w* \w gave\w* \w them\w* \w up\w* \w to\w* \w uncleanness\w* \w through\w* the \w lusts\w* of their \w own\w* \w hearts\w*, to \w dishonour\w* their \w own\w* \w bodies\w* \w between\w* \w themselves\w*:  
+\v 25 \w Who\w* \w changed\w* the \w truth\w* of \w God\w* \w into\w* a \w lie\w*, \w and\w* \w worshipped\w* \w and\w* \w served\w* the \w creature\w* more \w than\w* the \w Creator\w*, \w who\w* \w is\w* \w blessed\w* \w for\w* \w ever\w*. \w Amen\w*.  
+\v 26 \w For\w* \w this\w* \w cause\w* \w God\w* \w gave\w* \w them\w* \w up\w* \w unto\w* \w vile\w* \w affections\w*: \w for\w* \w even\w* \w their\w* \w women\w* did \w change\w* the \w natural\w* \w use\w* \w into\w* that which \w is\w* \w against\w* \w nature\w*:  
+\v 27 \w And\w* \w likewise\w* \w also\w* the \w men\w*, \w leaving\w* the \w natural\w* \w use\w* of the \w woman\w*, \w burned\w* \w in\w* \w their\w* \w lust\w* \w one\w* \w toward\w* \w another\w*; \w men\w* \w with\w* \w men\w* \w working\w* that which is \w unseemly\w*, \w and\w* \w receiving\w* \w in\w* \w themselves\w* that \w recompence\w* of \w their\w* \w error\w* \w which\w* was \w meet\w*.  
+\v 28 \w And\w* even \w as\w* they \w did\w* \w not\w* \w like\w* to \w retain\w* \w God\w* \w in\w* \add their\add* \w knowledge\w*, \w God\w* \w gave\w* \w them\w* \w over\w* \w to\w* a \w reprobate\w* \w mind\w*, to \w do\w* those \w things\w* which \w are\w* \w not\w* \w convenient\w*;  
+\v 29 Being filled \w with\w* \w all\w* \w unrighteousness\w*, \w fornication\w*, \w wickedness\w*, \w covetousness\w*, \w maliciousness\w*; \w full\w* of \w envy\w*, \w murder\w*, \w debate\w*, \w deceit\w*, \w malignity\w*; \w whisperers\w*,  
+\v 30 \w Backbiters\w*, haters of \w God\w*, \w despiteful\w*, \w proud\w*, \w boasters\w*, \w inventors\w* of evil \w things\w*, \w disobedient\w* to \w parents\w*,  
+\v 31 Without \w understanding\w*, \w covenantbreakers\w*, without natural \w affection\w*, \w implacable\w*, \w unmerciful\w*:  
+\v 32 \w Who\w* \w knowing\w* the \w judgment\w* of \w God\w*, \w that\w* they \w which\w* \w commit\w* such \w things\w* \w are\w* \w worthy\w* of \w death\w*, \w not\w* \w only\w* \w do\w* the \w same\w*, \w but\w* have pleasure \w in\w* them \w that\w* do \w them\w*.   
+\c 2  
+\p
+\v 1 \w Therefore\w* thou \w art\w* \w inexcusable\w*, \w O\w* \w man\w*, whosoever thou \w art\w* that \w judgest\w*: \w for\w* \w wherein\w* thou \w judgest\w* \w another\w*, thou \w condemnest\w* \w thyself\w*; \w for\w* thou that \w judgest\w* \w doest\w* the same \w things\w*.  
+\v 2 \w But\w* we are \w sure\w* \w that\w* the \w judgment\w* of \w God\w* \w is\w* according \w to\w* \w truth\w* \w against\w* them which \w commit\w* such \w things\w*.  
+\v 3 \w And\w* thinkest \w thou\w* \w this\w*, \w O\w* \w man\w*, that \w judgest\w* them which \w do\w* such \w things\w*, \w and\w* \w doest\w* the \w same\w*, \w that\w* \w thou\w* shalt \w escape\w* the \w judgment\w* of \w God\w*?  
+\v 4 \w Or\w* despisest \w thou\w* the \w riches\w* of \w his\w* \w goodness\w* \w and\w* \w forbearance\w* \w and\w* \w longsuffering\w*; not \w knowing\w* \w that\w* the \w goodness\w* of \w God\w* \w leadeth\w* \w thee\w* \w to\w* \w repentance\w*?  
+\v 5 \w But\w* \w after\w* \w thy\w* \w hardness\w* \w and\w* \w impenitent\w* \w heart\w* treasurest \w up\w* unto \w thyself\w* \w wrath\w* \w against\w* the \w day\w* of \w wrath\w* \w and\w* \w revelation\w* of the righteous \w judgment\w* of \w God\w*;  
+\v 6 \w Who\w* will \w render\w* to every \w man\w* according \w to\w* \w his\w* \w deeds\w*:  
+\v 7 To \w them\w* who \w by\w* patient \w continuance\w* in \w well\w* \w doing\w* seek \w for\w* \w glory\w* \w and\w* \w honour\w* \w and\w* \w immortality\w*, \w eternal\w* \w life\w*:  
+\v 8 \w But\w* unto \w them\w* that are \w contentious\w*, \w and\w* do not \w obey\w* the \w truth\w*, \w but\w* \w obey\w* \w unrighteousness\w*, \w indignation\w* \w and\w* \w wrath\w*,  
+\v 9 \w Tribulation\w* \w and\w* \w anguish\w*, \w upon\w* \w every\w* \w soul\w* of \w man\w* that \w doeth\w* \w evil\w*, of the \w Jew\w* \w first\w*, \w and\w* \w also\w* of the \w Gentile\w*;  
+\v 10 \w But\w* \w glory\w*, \w honour\w*, \w and\w* \w peace\w*, to every \w man\w* that \w worketh\w* \w good\w*, to the \w Jew\w* \w first\w*, \w and\w* \w also\w* to the \w Gentile\w*:  
+\v 11 \w For\w* there \w is\w* \w no\w* respect of \w persons\w* \w with\w* \w God\w*.  
+\v 12 \w For\w* as many \w as\w* have \w sinned\w* without \w law\w* \w shall\w* \w also\w* \w perish\w* without \w law\w*: \w and\w* as many \w as\w* have \w sinned\w* \w in\w* the \w law\w* shall be \w judged\w* \w by\w* the \w law\w*;  
+\v 13 (\w For\w* \w not\w* the \w hearers\w* of the \w law\w* \add are\add* \w just\w* \w before\w* \w God\w*, \w but\w* the \w doers\w* of the \w law\w* shall be \w justified\w*.  
+\v 14 \w For\w* \w when\w* the \w Gentiles\w*, which \w have\w* \w not\w* the \w law\w*, \w do\w* by \w nature\w* the \w things\w* contained in the \w law\w*, \w these\w*, \w having\w* \w not\w* the \w law\w*, \w are\w* a \w law\w* unto \w themselves\w*:  
+\v 15 \w Which\w* \w shew\w* the \w work\w* of the \w law\w* \w written\w* \w in\w* \w their\w* \w hearts\w*, \w their\w* \w conscience\w* also bearing \w witness\w*, \w and\w* \add their\add* \w thoughts\w* the mean \w while\w* \w accusing\w* or \w else\w* \w excusing\w* one \w another\w*;)  
+\v 16 \w In\w* the \w day\w* \w when\w* \w God\w* shall \w judge\w* the \w secrets\w* of \w men\w* \w by\w* \w Jesus\w* \w Christ\w* according \w to\w* \w my\w* \w gospel\w*.   
+\p
+\v 17 \w Behold\w*, \w thou\w* art \w called\w* a \w Jew\w*, \w and\w* \w restest\w* in the \w law\w*, \w and\w* makest thy \w boast\w* \w of\w* \w God\w*,  
+\v 18 \w And\w* \w knowest\w* \add his\add* \w will\w*, \w and\w* \w approvest\w* the things that are more \w excellent\w*, being \w instructed\w* out \w of\w* the \w law\w*;  
+\v 19 \w And\w* art confident \w that\w* thou \w thyself\w* \w art\w* a \w guide\w* of the \w blind\w*, a \w light\w* of \w them\w* which are \w in\w* \w darkness\w*,  
+\v 20 An \w instructor\w* of the \w foolish\w*, a \w teacher\w* of \w babes\w*, which \w hast\w* the \w form\w* of \w knowledge\w* \w and\w* of the \w truth\w* \w in\w* the \w law\w*.  
+\v 21 \w Thou\w* \w therefore\w* which \w teachest\w* \w another\w*, teachest \w thou\w* \w not\w* \w thyself\w*? thou that \w preachest\w* a man should \w not\w* \w steal\w*, dost thou \w steal\w*?  
+\v 22 Thou that \w sayest\w* a man should \w not\w* commit \w adultery\w*, dost thou commit \w adultery\w*? thou that \w abhorrest\w* \w idols\w*, dost thou commit \w sacrilege\w*?  
+\v 23 Thou \w that\w* makest thy \w boast\w* \w of\w* the \w law\w*, \w through\w* \w breaking\w* the \w law\w* dishonourest \w thou\w* \w God\w*?  
+\v 24 \w For\w* the \w name\w* of \w God\w* is \w blasphemed\w* \w among\w* the \w Gentiles\w* \w through\w* \w you\w*, \w as\w* it is \w written\w*.  
+\v 25 \w For\w* \w circumcision\w* \w verily\w* \w profiteth\w*, \w if\w* thou \w keep\w* the \w law\w*: \w but\w* \w if\w* thou \w be\w* a \w breaker\w* of the \w law\w*, \w thy\w* \w circumcision\w* is \w made\w* \w uncircumcision\w*.  
+\v 26 \w Therefore\w* \w if\w* the \w uncircumcision\w* \w keep\w* the \w righteousness\w* of the \w law\w*, shall \w not\w* \w his\w* \w uncircumcision\w* be \w counted\w* \w for\w* \w circumcision\w*?  
+\v 27 \w And\w* shall \w not\w* \w uncircumcision\w* which is \w by\w* \w nature\w*, if it \w fulfil\w* the \w law\w*, \w judge\w* \w thee\w*, \w who\w* \w by\w* the \w letter\w* \w and\w* \w circumcision\w* dost \w transgress\w* the \w law\w*?  
+\v 28 \w For\w* \w he\w* \w is\w* \w not\w* a \w Jew\w*, which is \w one\w* \w outwardly\w*; \w neither\w* \add is that\add* \w circumcision\w*, which is \w outward\w* \w in\w* the \w flesh\w*:  
+\v 29 \w But\w* \w he\w* \add is\add* a \w Jew\w*, which is \w one\w* \w inwardly\w*; \w and\w* \w circumcision\w* \add is that\add* of the \w heart\w*, \w in\w* the \w spirit\w*, \add and\add* \w not\w* in the \w letter\w*; \w whose\w* \w praise\w* \add is\add* \w not\w* \w of\w* \w men\w*, \w but\w* \w of\w* \w God\w*.   
+\c 3  
+\p
+\v 1 \w What\w* \w advantage\w* \w then\w* hath the \w Jew\w*? \w or\w* \w what\w* \w profit\w* \add is there\add* of \w circumcision\w*?  
+\v 2 \w Much\w* \w every\w* \w way\w*: \w chiefly\w*, because \w that\w* unto them were \w committed\w* the \w oracles\w* of \w God\w*.  
+\v 3 \w For\w* \w what\w* \w if\w* \w some\w* did not \w believe\w*? \w shall\w* \w their\w* \w unbelief\w* \w make\w* the \w faith\w* of \w God\w* without \w effect\w*?  
+\v 4 God \w forbid\w*: \w yea\w*, \w let\w* \w God\w* \w be\w* \w true\w*, \w but\w* \w every\w* \w man\w* a \w liar\w*; \w as\w* it is \w written\w*, \w That\w* thou mightest be \w justified\w* \w in\w* \w thy\w* \w sayings\w*, \w and\w* mightest \w overcome\w* \w when\w* \w thou\w* art \w judged\w*.  
+\v 5 \w But\w* \w if\w* \w our\w* \w unrighteousness\w* \w commend\w* the \w righteousness\w* of \w God\w*, \w what\w* shall we \w say\w*? \add Is\add* \w God\w* \w unrighteous\w* who \w taketh\w* \w vengeance\w*? (I \w speak\w* \w as\w* a \w man\w*)  
+\v 6 God \w forbid\w*: for \w then\w* \w how\w* \w shall\w* \w God\w* \w judge\w* the \w world\w*?  
+\v 7 \w For\w* \w if\w* the \w truth\w* of \w God\w* hath more \w abounded\w* \w through\w* \w my\w* \w lie\w* \w unto\w* \w his\w* \w glory\w*; \w why\w* \w yet\w* am I \w also\w* \w judged\w* \w as\w* a \w sinner\w*?  
+\v 8 \w And\w* \w not\w* \add rather\add*, (\w as\w* we be slanderously \w reported\w*, \w and\w* \w as\w* \w some\w* affirm \w that\w* \w we\w* \w say\w*,) Let us \w do\w* \w evil\w*, \w that\w* \w good\w* may \w come\w*? \w whose\w* \w damnation\w* \w is\w* \w just\w*.   
+\p
+\v 9 \w What\w* \w then\w*? are we \w better\w* \add than they\add*? \w No\w*, in no \w wise\w*: \w for\w* we have before \w proved\w* \w both\w* \w Jews\w* \w and\w* \w Gentiles\w*, that they \w are\w* \w all\w* \w under\w* \w sin\w*;  
+\v 10 \w As\w* it is \w written\w*, There \w is\w* \w none\w* \w righteous\w*, no, \w not\w* \w one\w*:  
+\v 11 There \w is\w* \w none\w* that \w understandeth\w*, there \w is\w* \w none\w* that seeketh \w after\w* \w God\w*.  
+\v 12 They are \w all\w* gone out of the \w way\w*, they \w are\w* \w together\w* become \w unprofitable\w*; there \w is\w* \w none\w* that \w doeth\w* \w good\w*, no, \w not\w* \w one\w*.  
+\v 13 \w Their\w* \w throat\w* \add is\add* an \w open\w* \w sepulchre\w*; \w with\w* \w their\w* \w tongues\w* they have used \w deceit\w*; the \w poison\w* of \w asps\w* \add is\add* \w under\w* \w their\w* \w lips\w*:  
+\v 14 \w Whose\w* \w mouth\w* \add is\add* \w full\w* of \w cursing\w* \w and\w* \w bitterness\w*:  
+\v 15 \w Their\w* \w feet\w* \add are\add* \w swift\w* to \w shed\w* \w blood\w*:  
+\v 16 \w Destruction\w* \w and\w* \w misery\w* \add are\add* \w in\w* \w their\w* \w ways\w*:  
+\v 17 \w And\w* the \w way\w* of \w peace\w* have \w they\w* \w not\w* \w known\w*:  
+\v 18 There \w is\w* \w no\w* \w fear\w* of \w God\w* \w before\w* \w their\w* \w eyes\w*.   
+\p
+\v 19 \w Now\w* we \w know\w* \w that\w* what things \w soever\w* the \w law\w* \w saith\w*, it \w saith\w* to them who \w are\w* \w under\w* the \w law\w*: \w that\w* \w every\w* \w mouth\w* may be \w stopped\w*, \w and\w* \w all\w* the \w world\w* may \w become\w* \w guilty\w* before \w God\w*.  
+\v 20 \w Therefore\w* \w by\w* the \w deeds\w* of the \w law\w* there \w shall\w* \w no\w* \w flesh\w* be \w justified\w* \w in\w* \w his\w* \w sight\w*: \w for\w* \w by\w* the \w law\w* \add is\add* the \w knowledge\w* of \w sin\w*.   
+\p
+\v 21 \w But\w* \w now\w* the \w righteousness\w* of \w God\w* \w without\w* the \w law\w* is \w manifested\w*, being \w witnessed\w* \w by\w* the \w law\w* \w and\w* the \w prophets\w*;  
+\v 22 \w Even\w* the \w righteousness\w* of \w God\w* \add which is\add* \w by\w* \w faith\w* of \w Jesus\w* \w Christ\w* \w unto\w* \w all\w* \w and\w* \w upon\w* \w all\w* them that \w believe\w*: \w for\w* there \w is\w* \w no\w* \w difference\w*:  
+\v 23 \w For\w* \w all\w* have \w sinned\w*, \w and\w* come \w short\w* of the \w glory\w* of \w God\w*;  
+\v 24 Being \w justified\w* \w freely\w* \w by\w* \w his\w* \w grace\w* \w through\w* the \w redemption\w* that \w is\w* \w in\w* \w Christ\w* \w Jesus\w*:  
+\v 25 \w Whom\w* \w God\w* hath set \w forth\w* \add to be\add* a \w propitiation\w* \w through\w* \w faith\w* \w in\w* \w his\w* \w blood\w*, \w to\w* \w declare\w* \w his\w* \w righteousness\w* \w for\w* the \w remission\w* of \w sins\w* that are \w past\w*, through the forbearance of God;  
+\v 26 \w To\w* \w declare\w*, \add I say\add*, \w at\w* \w this\w* \w time\w* \w his\w* \w righteousness\w*: \w that\w* \w he\w* might \w be\w* \w just\w*, \w and\w* the \w justifier\w* of him which \w believeth\w* in \w Jesus\w*.  
+\v 27 \w Where\w* \add is\add* \w boasting\w* \w then\w*? It is \w excluded\w*. \w By\w* \w what\w* \w law\w*? of \w works\w*? \w Nay\w*: \w but\w* \w by\w* the \w law\w* of \w faith\w*.  
+\v 28 \w Therefore\w* we conclude \w that\w* a \w man\w* is \w justified\w* by \w faith\w* \w without\w* the \w deeds\w* of the \w law\w*.  
+\v 29 \add Is he\add* the \w God\w* of the \w Jews\w* \w only\w*? \add is he\add* \w not\w* \w also\w* of the \w Gentiles\w*? \w Yes\w*, of the \w Gentiles\w* \w also\w*:  
+\v 30 \w Seeing\w* \add it is\add* \w one\w* \w God\w*, \w which\w* shall \w justify\w* the \w circumcision\w* \w by\w* \w faith\w*, \w and\w* \w uncircumcision\w* \w through\w* \w faith\w*.  
+\v 31 Do \w we\w* \w then\w* make \w void\w* the \w law\w* \w through\w* \w faith\w*? God \w forbid\w*: \w yea\w*, we \w establish\w* the \w law\w*.   
+\c 4  
+\p
+\v 1 \w What\w* shall we \w say\w* \w then\w* that \w Abraham\w* \w our\w* \w father\w*, as pertaining \w to\w* the \w flesh\w*, hath \w found\w*?  
+\v 2 \w For\w* \w if\w* \w Abraham\w* were \w justified\w* \w by\w* \w works\w*, he \w hath\w* \add whereof\add* to \w glory\w*; \w but\w* \w not\w* \w before\w* \w God\w*.  
+\v 3 \w For\w* \w what\w* \w saith\w* the \w scripture\w*? \w Abraham\w* \w believed\w* \w God\w*, \w and\w* it was \w counted\w* unto \w him\w* \w for\w* \w righteousness\w*.  
+\v 4 \w Now\w* to him that \w worketh\w* \w is\w* the \w reward\w* \w not\w* \w reckoned\w* \w of\w* \w grace\w*, \w but\w* \w of\w* \w debt\w*.  
+\v 5 \w But\w* to him that \w worketh\w* \w not\w*, \w but\w* \w believeth\w* \w on\w* him that \w justifieth\w* the \w ungodly\w*, \w his\w* \w faith\w* is \w counted\w* \w for\w* \w righteousness\w*.  
+\v 6 Even \w as\w* \w David\w* \w also\w* \w describeth\w* the \w blessedness\w* of the \w man\w*, unto \w whom\w* \w God\w* \w imputeth\w* \w righteousness\w* \w without\w* \w works\w*,  
+\v 7 \add Saying\add*, \w Blessed\w* \add are\add* they \w whose\w* \w iniquities\w* are \w forgiven\w*, \w and\w* \w whose\w* \w sins\w* are \w covered\w*.  
+\v 8 \w Blessed\w* \add is\add* the \w man\w* to \w whom\w* the \w Lord\w* \w will\w* \w not\w* \w impute\w* \w sin\w*.  
+\v 9 \add Cometh\add* \w this\w* \w blessedness\w* \w then\w* \w upon\w* the \w circumcision\w* \add only\add*, \w or\w* \w upon\w* the \w uncircumcision\w* \w also\w*? \w for\w* we \w say\w* \w that\w* \w faith\w* was \w reckoned\w* to \w Abraham\w* \w for\w* \w righteousness\w*.  
+\v 10 \w How\w* was \w it\w* \w then\w* \w reckoned\w*? when he \w was\w* \w in\w* \w circumcision\w*, \w or\w* \w in\w* \w uncircumcision\w*? \w Not\w* \w in\w* \w circumcision\w*, \w but\w* \w in\w* \w uncircumcision\w*.  
+\v 11 \w And\w* he \w received\w* the \w sign\w* of \w circumcision\w*, a \w seal\w* of the \w righteousness\w* of the \w faith\w* \w which\w* \add he had yet\add* \w being\w* \w uncircumcised\w*: \w that\w* \w he\w* might \w be\w* the \w father\w* of \w all\w* them that \w believe\w*, though they \w be\w* not \w circumcised\w*; \w that\w* \w righteousness\w* might be \w imputed\w* unto \w them\w* \w also\w*:  
+\v 12 \w And\w* the \w father\w* of \w circumcision\w* to them who \w are\w* \w not\w* \w of\w* the \w circumcision\w* \w only\w*, \w but\w* \w who\w* \w also\w* \w walk\w* in the \w steps\w* of that \w faith\w* \w of\w* \w our\w* \w father\w* \w Abraham\w*, \w which\w* \add he had\add* \w being\w* \add yet\add* \w uncircumcised\w*.  
+\v 13 \w For\w* the \w promise\w*, that \w he\w* should \w be\w* the \w heir\w* of the \w world\w*, \add was\add* \w not\w* to \w Abraham\w*, \w or\w* \w to\w* \w his\w* \w seed\w*, \w through\w* the \w law\w*, \w but\w* \w through\w* the \w righteousness\w* of \w faith\w*.  
+\v 14 \w For\w* \w if\w* they which \w are\w* \w of\w* the \w law\w* \add be\add* \w heirs\w*, \w faith\w* is made \w void\w*, \w and\w* the \w promise\w* made of none \w effect\w*:  
+\v 15 \w Because\w* the \w law\w* \w worketh\w* \w wrath\w*: \w for\w* \w where\w* \w no\w* \w law\w* \w is\w*, \add there is\add* \w no\w* \w transgression\w*.  
+\v 16 \w Therefore\w* \add it is\add* \w of\w* \w faith\w*, \w that\w* \add it might be\add* \w by\w* \w grace\w*; to the \w end\w* the \w promise\w* might \w be\w* \w sure\w* to \w all\w* the \w seed\w*; \w not\w* to \w that\w* \w only\w* which is \w of\w* the \w law\w*, \w but\w* to \w that\w* \w also\w* which is \w of\w* the \w faith\w* of \w Abraham\w*; \w who\w* \w is\w* the \w father\w* of \w us\w* \w all\w*,  
+\v 17 (\w As\w* it is \w written\w*, I have \w made\w* \w thee\w* a \w father\w* of \w many\w* \w nations\w*,) \w before\w* him \w whom\w* he \w believed\w*, \add even\add* \w God\w*, who \w quickeneth\w* the \w dead\w*, \w and\w* \w calleth\w* those things which \w be\w* \w not\w* \w as\w* though they \w were\w*.  
+\v 18 \w Who\w* \w against\w* \w hope\w* \w believed\w* \w in\w* \w hope\w*, \w that\w* \w he\w* might \w become\w* the \w father\w* of \w many\w* \w nations\w*; according \w to\w* that which was \w spoken\w*, \w So\w* \w shall\w* \w thy\w* \w seed\w* \w be\w*.  
+\v 19 \w And\w* \w being\w* \w not\w* \w weak\w* in \w faith\w*, he \w considered\w* \w not\w* his \w own\w* \w body\w* \w now\w* \w dead\w*, when he was \w about\w* an hundred years \w old\w*, neither \w yet\w* the \w deadness\w* \w of\w* \w Sara’s\w* \w womb\w*:  
+\v 20 He \w staggered\w* \w not\w* \w at\w* the \w promise\w* of \w God\w* through \w unbelief\w*; \w but\w* was \w strong\w* in \w faith\w*, \w giving\w* \w glory\w* to \w God\w*;  
+\v 21 \w And\w* being fully \w persuaded\w* \w that\w*, \w what\w* he had \w promised\w*, he \w was\w* \w able\w* \w also\w* to \w perform\w*.  
+\v 22 \w And\w* \w therefore\w* it was \w imputed\w* to \w him\w* \w for\w* \w righteousness\w*.  
+\v 23 \w Now\w* it \w was\w* \w not\w* \w written\w* \w for\w* \w his\w* \w sake\w* \w alone\w*, \w that\w* it was \w imputed\w* to \w him\w*;  
+\v 24 \w But\w* \w for\w* \w us\w* \w also\w*, to \w whom\w* it \w shall\w* be \w imputed\w*, if \w we\w* \w believe\w* \w on\w* him that raised \w up\w* \w Jesus\w* \w our\w* \w Lord\w* \w from\w* the \w dead\w*;  
+\v 25 \w Who\w* was \w delivered\w* \w for\w* \w our\w* \w offences\w*, \w and\w* was raised \w again\w* \w for\w* \w our\w* \w justification\w*.   
+\c 5  
+\p
+\v 1 \w Therefore\w* being \w justified\w* \w by\w* \w faith\w*, we \w have\w* \w peace\w* \w with\w* \w God\w* \w through\w* \w our\w* \w Lord\w* \w Jesus\w* \w Christ\w*:  
+\v 2 \w By\w* \w whom\w* \w also\w* we \w have\w* \w access\w* by \w faith\w* \w into\w* \w this\w* \w grace\w* \w wherein\w* we \w stand\w*, \w and\w* \w rejoice\w* \w in\w* \w hope\w* of the \w glory\w* of \w God\w*.  
+\v 3 \w And\w* \w not\w* \w only\w* \add so\add*, \w but\w* we \w glory\w* \w in\w* \w tribulations\w* \w also\w*: \w knowing\w* \w that\w* \w tribulation\w* \w worketh\w* \w patience\w*;  
+\v 4 \w And\w* \w patience\w*, \w experience\w*; \w and\w* \w experience\w*, \w hope\w*:  
+\v 5 \w And\w* \w hope\w* \w maketh\w* \w not\w* \w ashamed\w*; \w because\w* the \w love\w* of \w God\w* is shed \w abroad\w* \w in\w* \w our\w* \w hearts\w* \w by\w* \w the\w* \w Holy\w* \w Ghost\w* which is \w given\w* unto \w us\w*.  
+\v 6 \w For\w* \w when\w* \w we\w* \w were\w* \w yet\w* without \w strength\w*, in \w due\w* \w time\w* \w Christ\w* \w died\w* \w for\w* the \w ungodly\w*.  
+\v 7 \w For\w* \w scarcely\w* \w for\w* a righteous \w man\w* \w will\w* \w one\w* \w die\w*: \w yet\w* \w peradventure\w* \w for\w* a good \w man\w* \w some\w* \w would\w* \w even\w* \w dare\w* to \w die\w*.  
+\v 8 \w But\w* \w God\w* \w commendeth\w* \w his\w* \w love\w* \w toward\w* \w us\w*, in \w that\w*, \w while\w* \w we\w* \w were\w* \w yet\w* \w sinners\w*, \w Christ\w* \w died\w* \w for\w* \w us\w*.  
+\v 9 \w Much\w* \w more\w* \w then\w*, \w being\w* \w now\w* \w justified\w* \w by\w* \w his\w* \w blood\w*, we shall be \w saved\w* \w from\w* \w wrath\w* \w through\w* \w him\w*.  
+\v 10 \w For\w* \w if\w*, when we \w were\w* \w enemies\w*, we were \w reconciled\w* to \w God\w* \w by\w* the \w death\w* of \w his\w* \w Son\w*, \w much\w* \w more\w*, being \w reconciled\w*, we shall be \w saved\w* \w by\w* \w his\w* \w life\w*.  
+\v 11 \w And\w* \w not\w* \w only\w* \add so\add*, \w but\w* \w we\w* \w also\w* \w joy\w* \w in\w* \w God\w* \w through\w* \w our\w* \w Lord\w* \w Jesus\w* \w Christ\w*, \w by\w* \w whom\w* we \w have\w* \w now\w* \w received\w* the \w atonement\w*.   
+\p
+\v 12 \w Wherefore\w*, \w as\w* \w by\w* \w one\w* \w man\w* \w sin\w* \w entered\w* \w into\w* the \w world\w*, \w and\w* \w death\w* \w by\w* \w sin\w*; \w and\w* \w so\w* \w death\w* \w passed\w* \w upon\w* \w all\w* \w men\w*, \w for\w* \w that\w* \w all\w* have \w sinned\w*:  
+\v 13 (\w For\w* \w until\w* the \w law\w* \w sin\w* \w was\w* \w in\w* the \w world\w*: \w but\w* \w sin\w* \w is\w* \w not\w* \w imputed\w* when there \w is\w* \w no\w* \w law\w*.  
+\v 14 \w Nevertheless\w* \w death\w* \w reigned\w* \w from\w* \w Adam\w* \w to\w* \w Moses\w*, \w even\w* \w over\w* them that \w had\w* \w not\w* \w sinned\w* \w after\w* the \w similitude\w* \w of\w* \w Adam’s\w* \w transgression\w*, \w who\w* \w is\w* the \w figure\w* of him that was to \w come\w*.  
+\v 15 \w But\w* \w not\w* \w as\w* the \w offence\w*, \w so\w* \w also\w* \add is\add* the free \w gift\w*. \w For\w* \w if\w* through the \w offence\w* of \w one\w* \w many\w* be \w dead\w*, \w much\w* \w more\w* the \w grace\w* of \w God\w*, \w and\w* the \w gift\w* \w by\w* \w grace\w*, \add which is\add* by \w one\w* \w man\w*, \w Jesus\w* \w Christ\w*, hath \w abounded\w* \w unto\w* \w many\w*.  
+\v 16 \w And\w* \w not\w* \w as\w* \add it was\add* \w by\w* \w one\w* that \w sinned\w*, \add so is\add* the \w gift\w*: \w for\w* the \w judgment\w* \add was\add* \w by\w* \w one\w* \w to\w* \w condemnation\w*, \w but\w* the free \w gift\w* \add is\add* \w of\w* \w many\w* \w offences\w* \w unto\w* \w justification\w*.  
+\v 17 \w For\w* \w if\w* \w by\w* one \w man’s\w* \w offence\w* \w death\w* \w reigned\w* \w by\w* \w one\w*; \w much\w* \w more\w* they which \w receive\w* \w abundance\w* of \w grace\w* \w and\w* of the \w gift\w* of \w righteousness\w* shall \w reign\w* \w in\w* \w life\w* \w by\w* \w one\w*, \w Jesus\w* \w Christ\w*.)  
+\v 18 \w Therefore\w* \w as\w* \w by\w* the \w offence\w* of \w one\w* \add judgment came\add* \w upon\w* \w all\w* \w men\w* \w to\w* \w condemnation\w*; \w even\w* \w so\w* \w by\w* the \w righteousness\w* of \w one\w* \add the free gift came\add* \w upon\w* \w all\w* \w men\w* \w unto\w* \w justification\w* of \w life\w*.  
+\v 19 \w For\w* \w as\w* \w by\w* \w one\w* \w man’s\w* \w disobedience\w* \w many\w* were \w made\w* \w sinners\w*, \w so\w* \w by\w* the \w obedience\w* of \w one\w* \w shall\w* \w many\w* be \w made\w* \w righteous\w*.  
+\v 20 \w Moreover\w* the \w law\w* \w entered\w*, \w that\w* the \w offence\w* might \w abound\w*. \w But\w* \w where\w* \w sin\w* \w abounded\w*, \w grace\w* did much more \w abound\w*:  
+\v 21 \w That\w* \w as\w* \w sin\w* hath \w reigned\w* \w unto\w* \w death\w*, \w even\w* \w so\w* \w might\w* \w grace\w* \w reign\w* \w through\w* \w righteousness\w* \w unto\w* \w eternal\w* \w life\w* \w by\w* \w Jesus\w* \w Christ\w* \w our\w* \w Lord\w*.   
+\c 6  
+\p
+\v 1 \w What\w* shall we \w say\w* \w then\w*? Shall we \w continue\w* in \w sin\w*, \w that\w* \w grace\w* may \w abound\w*?  
+\v 2 God \w forbid\w*. \w How\w* shall \w we\w*, \w that\w* are \w dead\w* to \w sin\w*, \w live\w* any \w longer\w* \w therein\w*?  
+\v 3 Know ye \w not\w*, \w that\w* so many of us \w as\w* were \w baptized\w* \w into\w* \w Jesus\w* \w Christ\w* were \w baptized\w* \w into\w* \w his\w* \w death\w*?  
+\v 4 \w Therefore\w* we are buried \w with\w* \w him\w* \w by\w* \w baptism\w* \w into\w* \w death\w*: \w that\w* like \w as\w* \w Christ\w* was raised \w up\w* \w from\w* the \w dead\w* \w by\w* the \w glory\w* of the \w Father\w*, even \w so\w* \w we\w* \w also\w* should \w walk\w* \w in\w* \w newness\w* of \w life\w*.  
+\v 5 \w For\w* \w if\w* we have \w been\w* planted \w together\w* in the \w likeness\w* of \w his\w* \w death\w*, we shall \w be\w* \w also\w* \add in the likeness\add* of \add his\add* \w resurrection\w*:  
+\v 6 \w Knowing\w* \w this\w*, \w that\w* \w our\w* \w old\w* \w man\w* is crucified \w with\w* \add him\add*, \w that\w* the \w body\w* of \w sin\w* might be \w destroyed\w*, \w that\w* \w henceforth\w* \w we\w* \w should\w* \w not\w* \w serve\w* \w sin\w*.  
+\v 7 \w For\w* he that is \w dead\w* is \w freed\w* \w from\w* \w sin\w*.  
+\v 8 \w Now\w* \w if\w* we be \w dead\w* \w with\w* \w Christ\w*, we \w believe\w* \w that\w* we \w shall\w* \w also\w* live \w with\w* \w him\w*:  
+\v 9 \w Knowing\w* \w that\w* \w Christ\w* being \w raised\w* \w from\w* the \w dead\w* \w dieth\w* no \w more\w*; \w death\w* \w hath\w* no \w more\w* \w dominion\w* over \w him\w*.  
+\v 10 \w For\w* in \w that\w* he \w died\w*, he \w died\w* unto \w sin\w* \w once\w*: \w but\w* in \w that\w* he \w liveth\w*, he \w liveth\w* unto \w God\w*.  
+\v 11 \w Likewise\w* \w reckon\w* \w ye\w* \w also\w* \w yourselves\w* to \w be\w* \w dead\w* \w indeed\w* unto \w sin\w*, \w but\w* \w alive\w* unto \w God\w* \w through\w* \w Jesus\w* \w Christ\w* \w our\w* \w Lord\w*.  
+\v 12 \w Let\w* \w not\w* \w sin\w* \w therefore\w* \w reign\w* \w in\w* \w your\w* \w mortal\w* \w body\w*, that ye \w should\w* \w obey\w* \w it\w* \w in\w* the \w lusts\w* \w thereof\w*.  
+\v 13 \w Neither\w* yield \w ye\w* \w your\w* \w members\w* \add as\add* \w instruments\w* of \w unrighteousness\w* unto \w sin\w*: \w but\w* \w yield\w* \w yourselves\w* unto \w God\w*, \w as\w* those that are \w alive\w* \w from\w* the \w dead\w*, \w and\w* \w your\w* \w members\w* \add as\add* \w instruments\w* of \w righteousness\w* unto \w God\w*.  
+\v 14 \w For\w* \w sin\w* \w shall\w* \w not\w* have dominion \w over\w* \w you\w*: \w for\w* ye \w are\w* \w not\w* \w under\w* the \w law\w*, \w but\w* \w under\w* \w grace\w*.  
+\v 15 \w What\w* \w then\w*? shall we \w sin\w*, \w because\w* we \w are\w* \w not\w* \w under\w* the \w law\w*, \w but\w* \w under\w* \w grace\w*? God \w forbid\w*.  
+\v 16 Know \w ye\w* \w not\w*, \w that\w* to \w whom\w* ye \w yield\w* \w yourselves\w* \w servants\w* \w to\w* \w obey\w*, his \w servants\w* ye \w are\w* to \w whom\w* ye \w obey\w*; \w whether\w* of \w sin\w* \w unto\w* \w death\w*, \w or\w* of \w obedience\w* \w unto\w* \w righteousness\w*?  
+\v 17 \w But\w* \w God\w* be \w thanked\w*, \w that\w* ye \w were\w* the \w servants\w* of \w sin\w*, \w but\w* ye have \w obeyed\w* \w from\w* the \w heart\w* that \w form\w* of \w doctrine\w* \w which\w* was delivered \w you\w*.  
+\v 18 \w Being\w* \w then\w* made \w free\w* \w from\w* \w sin\w*, ye became the \w servants\w* of \w righteousness\w*.  
+\v 19 I \w speak\w* after the manner of \w men\w* because \w of\w* the \w infirmity\w* of \w your\w* \w flesh\w*: \w for\w* \w as\w* ye have \w yielded\w* \w your\w* \w members\w* \w servants\w* to \w uncleanness\w* \w and\w* to \w iniquity\w* \w unto\w* \w iniquity\w*; even \w so\w* \w now\w* \w yield\w* \w your\w* \w members\w* \w servants\w* to \w righteousness\w* \w unto\w* \w holiness\w*.  
+\v 20 \w For\w* \w when\w* ye \w were\w* the \w servants\w* of \w sin\w*, ye \w were\w* \w free\w* from \w righteousness\w*.  
+\v 21 \w What\w* \w fruit\w* had \w ye\w* \w then\w* \w in\w* those things \w whereof\w* ye \w are\w* \w now\w* \w ashamed\w*? \w for\w* the \w end\w* of those \w things\w* \add is\add* \w death\w*.  
+\v 22 \w But\w* \w now\w* being made \w free\w* \w from\w* \w sin\w*, \w and\w* become \w servants\w* to \w God\w*, ye \w have\w* \w your\w* \w fruit\w* \w unto\w* \w holiness\w*, \w and\w* the \w end\w* \w everlasting\w* \w life\w*.  
+\v 23 \w For\w* the \w wages\w* of \w sin\w* \add is\add* \w death\w*; \w but\w* the \w gift\w* of \w God\w* \add is\add* \w eternal\w* \w life\w* \w through\w* \w Jesus\w* \w Christ\w* \w our\w* \w Lord\w*.   
+\c 7  
+\p
+\v 1 Know ye \w not\w*, \w brethren\w*, (\w for\w* I \w speak\w* to them that \w know\w* the \w law\w*,) how \w that\w* the \w law\w* hath dominion \w over\w* a \w man\w* \w as\w* \w long\w* \w as\w* he \w liveth\w*?  
+\v 2 \w For\w* the \w woman\w* which hath an \w husband\w* is \w bound\w* by the \w law\w* \w to\w* \add her\add* \w husband\w* so long as he \w liveth\w*; \w but\w* \w if\w* the \w husband\w* be \w dead\w*, she is \w loosed\w* \w from\w* the \w law\w* \w of\w* \add her\add* \w husband\w*.  
+\v 3 \w So\w* \w then\w* \w if\w*, \w while\w* \add her\add* \w husband\w* \w liveth\w*, she be \w married\w* \w to\w* \w another\w* \w man\w*, she shall be \w called\w* an \w adulteress\w*: \w but\w* \w if\w* her \w husband\w* be \w dead\w*, she \w is\w* \w free\w* \w from\w* that \w law\w*; so \w that\w* \w she\w* \w is\w* \w no\w* \w adulteress\w*, though she be \w married\w* \w to\w* \w another\w* \w man\w*.  
+\v 4 \w Wherefore\w*, \w my\w* \w brethren\w*, \w ye\w* \w also\w* are become \w dead\w* to the \w law\w* \w by\w* the \w body\w* of \w Christ\w*; \w that\w* \w ye\w* should be \w married\w* to \w another\w*, \add even\add* to him who is \w raised\w* \w from\w* the \w dead\w*, \w that\w* we should bring forth \w fruit\w* unto \w God\w*.  
+\v 5 \w For\w* \w when\w* we \w were\w* \w in\w* the \w flesh\w*, the \w motions\w* of \w sins\w*, which \w were\w* \w by\w* the \w law\w*, did \w work\w* \w in\w* \w our\w* \w members\w* \w to\w* bring forth \w fruit\w* unto \w death\w*.  
+\v 6 \w But\w* \w now\w* we are \w delivered\w* \w from\w* the \w law\w*, that being \w dead\w* \w wherein\w* we were \w held\w*; \w that\w* \w we\w* should \w serve\w* \w in\w* \w newness\w* of \w spirit\w*, \w and\w* \w not\w* \add in\add* the \w oldness\w* of the \w letter\w*.   
+\p
+\v 7 \w What\w* shall we \w say\w* \w then\w*? \add Is\add* the \w law\w* \w sin\w*? God \w forbid\w*. \w Nay\w*, I \w had\w* \w not\w* \w known\w* \w sin\w*, \w but\w* \w by\w* the \w law\w*: \w for\w* I \w had\w* \w not\w* \w known\w* \w lust\w*, \w except\w* the \w law\w* had \w said\w*, Thou \w shalt\w* \w not\w* \w covet\w*.  
+\v 8 \w But\w* \w sin\w*, \w taking\w* \w occasion\w* \w by\w* the \w commandment\w*, \w wrought\w* \w in\w* \w me\w* all manner \w of\w* \w concupiscence\w*. \w For\w* \w without\w* the \w law\w* \w sin\w* \add was\add* \w dead\w*.  
+\v 9 \w For\w* \w I\w* was \w alive\w* \w without\w* the \w law\w* \w once\w*: \w but\w* \w when\w* the \w commandment\w* \w came\w*, \w sin\w* \w revived\w*, \w and\w* \w I\w* \w died\w*.  
+\v 10 \w And\w* the \w commandment\w*, \w which\w* \add was ordained\add* \w to\w* \w life\w*, \w I\w* \w found\w* \add to be\add* \w unto\w* \w death\w*.  
+\v 11 \w For\w* \w sin\w*, \w taking\w* \w occasion\w* \w by\w* the \w commandment\w*, \w deceived\w* \w me\w*, \w and\w* \w by\w* \w it\w* \w slew\w* \add me\add*.  
+\v 12 \w Wherefore\w* the \w law\w* \add is\add* \w holy\w*, \w and\w* the \w commandment\w* \w holy\w*, \w and\w* \w just\w*, \w and\w* \w good\w*.  
+\v 13 \w Was\w* \w then\w* that which is \w good\w* \w made\w* \w death\w* unto \w me\w*? God \w forbid\w*. \w But\w* \w sin\w*, \w that\w* it might \w appear\w* \w sin\w*, \w working\w* \w death\w* in \w me\w* \w by\w* that which is \w good\w*; \w that\w* \w sin\w* \w by\w* the \w commandment\w* might \w become\w* \w exceeding\w* \w sinful\w*.  
+\v 14 \w For\w* we \w know\w* \w that\w* the \w law\w* \w is\w* \w spiritual\w*: \w but\w* \w I\w* \w am\w* \w carnal\w*, \w sold\w* \w under\w* \w sin\w*.  
+\v 15 \w For\w* that \w which\w* I \w do\w* I \w allow\w* \w not\w*: \w for\w* \w what\w* I \w would\w*, \w that\w* do \w I\w* \w not\w*; \w but\w* \w what\w* I \w hate\w*, \w that\w* do \w I\w*.  
+\v 16 \w If\w* \w then\w* I \w do\w* that \w which\w* I \w would\w* \w not\w*, I consent \w unto\w* the \w law\w* \w that\w* \add it is\add* \w good\w*.  
+\v 17 \w Now\w* \w then\w* it is no \w more\w* \w I\w* \w that\w* \w do\w* \w it\w*, \w but\w* \w sin\w* that \w dwelleth\w* \w in\w* \w me\w*.  
+\v 18 \w For\w* I \w know\w* \w that\w* \w in\w* \w me\w* (\w that\w* \w is\w*, \w in\w* \w my\w* \w flesh\w*,) \w dwelleth\w* \w no\w* good \w thing\w*: \w for\w* to \w will\w* is \w present\w* with \w me\w*; \w but\w* \add how\add* to \w perform\w* that which is \w good\w* I \w find\w* \w not\w*.  
+\v 19 \w For\w* the \w good\w* \w that\w* I \w would\w* I \w do\w* \w not\w*: \w but\w* the \w evil\w* \w which\w* I \w would\w* \w not\w*, \w that\w* I \w do\w*.  
+\v 20 \w Now\w* \w if\w* I \w do\w* \w that\w* \w I\w* \w would\w* \w not\w*, it is no \w more\w* \w I\w* \w that\w* \w do\w* \w it\w*, \w but\w* \w sin\w* that \w dwelleth\w* \w in\w* \w me\w*.  
+\v 21 I \w find\w* \w then\w* a \w law\w*, \w that\w*, \w when\w* \w I\w* \w would\w* \w do\w* \w good\w*, \w evil\w* is \w present\w* with \w me\w*.  
+\v 22 \w For\w* I \w delight\w* in the \w law\w* of \w God\w* \w after\w* \w the\w* \w inward\w* \w man\w*:  
+\v 23 \w But\w* I \w see\w* \w another\w* \w law\w* \w in\w* \w my\w* \w members\w*, warring \w against\w* the \w law\w* \w of\w* \w my\w* \w mind\w*, \w and\w* \w bringing\w* \w me\w* into \w captivity\w* to the \w law\w* of \w sin\w* which \w is\w* \w in\w* \w my\w* \w members\w*.  
+\v 24 \w O\w* \w wretched\w* \w man\w* that I \w am\w*! \w who\w* shall \w deliver\w* \w me\w* \w from\w* the \w body\w* \w of\w* \w this\w* \w death\w*?  
+\v 25 I \w thank\w* \w God\w* \w through\w* \w Jesus\w* \w Christ\w* \w our\w* \w Lord\w*. \w So\w* \w then\w* with the \w mind\w* \w I\w* \w myself\w* \w serve\w* the \w law\w* of \w God\w*; \w but\w* with the \w flesh\w* the \w law\w* of \w sin\w*.   
+\c 8  
+\p
+\v 1 \add There is\add* \w therefore\w* \w now\w* \w no\w* \w condemnation\w* to them which \w are\w* \w in\w* \w Christ\w* \w Jesus\w*, who \w walk\w* \w not\w* \w after\w* the \w flesh\w*, \w but\w* \w after\w* the \w Spirit\w*.  
+\v 2 \w For\w* the \w law\w* of the \w Spirit\w* of \w life\w* \w in\w* \w Christ\w* \w Jesus\w* hath \w made\w* \w me\w* \w free\w* \w from\w* the \w law\w* of \w sin\w* \w and\w* \w death\w*.  
+\v 3 \w For\w* \w what\w* the \w law\w* could not \w do\w*, \w in\w* \w that\w* it was \w weak\w* \w through\w* the \w flesh\w*, \w God\w* \w sending\w* his \w own\w* \w Son\w* \w in\w* the \w likeness\w* of \w sinful\w* \w flesh\w*, \w and\w* \w for\w* \w sin\w*, \w condemned\w* \w sin\w* \w in\w* the \w flesh\w*:  
+\v 4 \w That\w* the \w righteousness\w* of the \w law\w* might be \w fulfilled\w* \w in\w* \w us\w*, who \w walk\w* \w not\w* \w after\w* the \w flesh\w*, \w but\w* \w after\w* the \w Spirit\w*.  
+\v 5 \w For\w* they that \w are\w* \w after\w* the \w flesh\w* do \w mind\w* the \w things\w* of the \w flesh\w*; \w but\w* they that \w are\w* \w after\w* the \w Spirit\w* the \w things\w* of the \w Spirit\w*.  
+\v 6 \w For\w* to \w be\w* \w carnally\w* \w minded\w* \add is\add* \w death\w*; \w but\w* to \w be\w* \w spiritually\w* \w minded\w* \add is\add* \w life\w* \w and\w* \w peace\w*.  
+\v 7 \w Because\w* the \w carnal\w* \w mind\w* \add is\add* \w enmity\w* \w against\w* \w God\w*: \w for\w* it \w is\w* \w not\w* \w subject\w* to the \w law\w* of \w God\w*, \w neither\w* \w indeed\w* can \w be\w*.  
+\v 8 So \w then\w* they that \w are\w* \w in\w* the \w flesh\w* \w cannot\w* \w please\w* \w God\w*.  
+\v 9 \w But\w* \w ye\w* \w are\w* \w not\w* \w in\w* the \w flesh\w*, \w but\w* \w in\w* the \w Spirit\w*, if so be \w that\w* the \w Spirit\w* of \w God\w* \w dwell\w* \w in\w* \w you\w*. \w Now\w* \w if\w* any \w man\w* \w have\w* \w not\w* the \w Spirit\w* of \w Christ\w*, \w he\w* \w is\w* \w none\w* of \w his\w*.  
+\v 10 \w And\w* \w if\w* \w Christ\w* \add be\add* \w in\w* \w you\w*, the \w body\w* \add is\add* \w dead\w* because \w of\w* \w sin\w*; \w but\w* the \w Spirit\w* \add is\add* \w life\w* because \w of\w* \w righteousness\w*.  
+\v 11 \w But\w* \w if\w* the \w Spirit\w* of him that raised \w up\w* \w Jesus\w* \w from\w* the \w dead\w* \w dwell\w* \w in\w* \w you\w*, he that raised \w up\w* \w Christ\w* \w from\w* the \w dead\w* \w shall\w* \w also\w* \w quicken\w* \w your\w* \w mortal\w* \w bodies\w* \w by\w* \w his\w* \w Spirit\w* that \w dwelleth\w* \w in\w* \w you\w*.   
+\p
+\v 12 \w Therefore\w*, \w brethren\w*, we \w are\w* \w debtors\w*, \w not\w* to the \w flesh\w*, to \w live\w* \w after\w* the \w flesh\w*.  
+\v 13 \w For\w* \w if\w* ye \w live\w* \w after\w* the \w flesh\w*, ye \w shall\w* \w die\w*: \w but\w* \w if\w* \w ye\w* through the \w Spirit\w* do \w mortify\w* the \w deeds\w* of the \w body\w*, ye shall \w live\w*.  
+\v 14 \w For\w* as many \w as\w* are \w led\w* by the \w Spirit\w* of \w God\w*, \w they\w* \w are\w* the \w sons\w* of \w God\w*.  
+\v 15 \w For\w* ye \w have\w* \w not\w* \w received\w* the \w spirit\w* of \w bondage\w* \w again\w* \w to\w* \w fear\w*; \w but\w* ye have \w received\w* the \w Spirit\w* of \w adoption\w*, \w whereby\w* we \w cry\w*, \w Abba\w*, \w Father\w*.  
+\v 16 The \w Spirit\w* \w itself\w* beareth witness \w with\w* \w our\w* \w spirit\w*, \w that\w* we \w are\w* the \w children\w* of \w God\w*:  
+\v 17 \w And\w* \w if\w* \w children\w*, \w then\w* \w heirs\w*; \w heirs\w* of \w God\w*, \w and\w* \w joint-heirs\w* with \w Christ\w*; if so be \w that\w* we suffer \w with\w* \add him\add*, \w that\w* we may \w be\w* \w also\w* glorified \w together\w*.   
+\p
+\v 18 \w For\w* I \w reckon\w* \w that\w* the \w sufferings\w* \w of\w* this \w present\w* \w time\w* \add are\add* \w not\w* \w worthy\w* \add to be compared\add* \w with\w* the \w glory\w* which \w shall\w* be \w revealed\w* \w in\w* \w us\w*.  
+\v 19 \w For\w* the earnest \w expectation\w* of the \w creature\w* waiteth \w for\w* the \w manifestation\w* of the \w sons\w* of \w God\w*.  
+\v 20 \w For\w* the \w creature\w* was made \w subject\w* to \w vanity\w*, \w not\w* \w willingly\w*, \w but\w* by reason \w of\w* him who hath \w subjected\w* \add the same\add* \w in\w* \w hope\w*,  
+\v 21 \w Because\w* the \w creature\w* \w itself\w* \w also\w* shall be \w delivered\w* \w from\w* the \w bondage\w* of \w corruption\w* \w into\w* the \w glorious\w* \w liberty\w* of the \w children\w* of \w God\w*.  
+\v 22 \w For\w* we \w know\w* \w that\w* the \w whole\w* \w creation\w* \w groaneth\w* \w and\w* travaileth in pain \w together\w* \w until\w* \w now\w*.  
+\v 23 \w And\w* \w not\w* \w only\w* \add they\add*, \w but\w* \w ourselves\w* \w also\w*, which \w have\w* the \w firstfruits\w* of the \w Spirit\w*, \w even\w* \w we\w* \w ourselves\w* \w groan\w* \w within\w* \w ourselves\w*, waiting \w for\w* the \w adoption\w*, \add to wit\add*, the \w redemption\w* \w of\w* \w our\w* \w body\w*.  
+\v 24 \w For\w* we are \w saved\w* by \w hope\w*: \w but\w* \w hope\w* that is \w seen\w* \w is\w* \w not\w* \w hope\w*: \w for\w* \w what\w* a \w man\w* \w seeth\w*, \w why\w* doth \w he\w* \w yet\w* hope \w for\w*?  
+\v 25 \w But\w* \w if\w* we hope \w for\w* \w that\w* we \w see\w* \w not\w*, \add then\add* do \w we\w* \w with\w* \w patience\w* wait \w for\w* \add it\add*.  
+\v 26 \w Likewise\w* the \w Spirit\w* \w also\w* \w helpeth\w* \w our\w* \w infirmities\w*: \w for\w* we \w know\w* \w not\w* \w what\w* we should pray \w for\w* \w as\w* we \w ought\w*: \w but\w* the \w Spirit\w* \w itself\w* maketh \w intercession\w* \w for\w* \w us\w* with \w groanings\w* which cannot be \w uttered\w*.  
+\v 27 \w And\w* he that \w searcheth\w* the \w hearts\w* \w knoweth\w* \w what\w* \add is\add* the \w mind\w* of the \w Spirit\w*, \w because\w* he maketh \w intercession\w* \w for\w* the \w saints\w* according \w to\w* \add the will of\add* \w God\w*.  
+\v 28 \w And\w* we \w know\w* \w that\w* all \w things\w* work \w together\w* \w for\w* \w good\w* to them that \w love\w* \w God\w*, to them who \w are\w* the \w called\w* according \w to\w* \add his\add* \w purpose\w*.  
+\v 29 \w For\w* \w whom\w* he did \w foreknow\w*, \w he\w* \w also\w* did \w predestinate\w* \add to be\add* conformed \w to\w* the \w image\w* \w of\w* \w his\w* \w Son\w*, \w that\w* \w he\w* might \w be\w* the \w firstborn\w* \w among\w* \w many\w* \w brethren\w*.  
+\v 30 \w Moreover\w* \w whom\w* he did \w predestinate\w*, \w them\w* he \w also\w* \w called\w*: \w and\w* \w whom\w* he \w called\w*, \w them\w* \w he\w* \w also\w* \w justified\w*: \w and\w* \w whom\w* he \w justified\w*, \w them\w* \w he\w* \w also\w* \w glorified\w*.  
+\v 31 \w What\w* shall \w we\w* \w then\w* \w say\w* \w to\w* these \w things\w*? \w If\w* \w God\w* \add be\add* \w for\w* \w us\w*, \w who\w* \add can be\add* \w against\w* \w us\w*?  
+\v 32 He \w that\w* \w spared\w* \w not\w* his \w own\w* \w Son\w*, \w but\w* \w delivered\w* \w him\w* \w up\w* \w for\w* \w us\w* \w all\w*, \w how\w* shall \w he\w* \w not\w* \w with\w* \w him\w* \w also\w* freely \w give\w* \w us\w* all \w things\w*?  
+\v 33 \w Who\w* shall lay any thing to the \w charge\w* \w of\w* \w God’s\w* \w elect\w*? \add It is\add* \w God\w* that \w justifieth\w*.  
+\v 34 \w Who\w* \add is\add* he that \w condemneth\w*? \add It is\add* \w Christ\w* that \w died\w*, \w yea\w* \w rather\w*, that is \w risen\w* \w again\w*, \w who\w* \w is\w* \w even\w* \w at\w* the right \w hand\w* of \w God\w*, \w who\w* \w also\w* maketh \w intercession\w* \w for\w* \w us\w*.  
+\v 35 \w Who\w* shall \w separate\w* \w us\w* \w from\w* the \w love\w* of \w Christ\w*? \add shall\add* \w tribulation\w*, \w or\w* \w distress\w*, \w or\w* \w persecution\w*, \w or\w* \w famine\w*, \w or\w* \w nakedness\w*, \w or\w* \w peril\w*, \w or\w* \w sword\w*?  
+\v 36 \w As\w* it is \w written\w*, \w For\w* \w thy\w* \w sake\w* we are \w killed\w* \w all\w* the day \w long\w*; we are \w accounted\w* \w as\w* \w sheep\w* for the \w slaughter\w*.  
+\v 37 \w Nay\w*, \w in\w* \w all\w* these \w things\w* we are more than \w conquerors\w* \w through\w* him that \w loved\w* \w us\w*.  
+\v 38 \w For\w* I am \w persuaded\w*, \w that\w* \w neither\w* \w death\w*, \w nor\w* \w life\w*, \w nor\w* \w angels\w*, \w nor\w* \w principalities\w*, \w nor\w* \w powers\w*, \w nor\w* things \w present\w*, \w nor\w* things to \w come\w*,  
+\v 39 \w Nor\w* \w height\w*, \w nor\w* \w depth\w*, \w nor\w* \w any\w* \w other\w* \w creature\w*, shall be \w able\w* to \w separate\w* \w us\w* \w from\w* the \w love\w* of \w God\w*, which \w is\w* \w in\w* \w Christ\w* \w Jesus\w* \w our\w* \w Lord\w*.   
+\c 9  
+\p
+\v 1 I \w say\w* the \w truth\w* \w in\w* \w Christ\w*, I \w lie\w* \w not\w*, \w my\w* \w conscience\w* also \w bearing\w* \w me\w* \w witness\w* \w in\w* the \w Holy\w* \w Ghost\w*,  
+\v 2 \w That\w* \w I\w* \w have\w* \w great\w* \w heaviness\w* \w and\w* \w continual\w* \w sorrow\w* \w in\w* \w my\w* \w heart\w*.  
+\v 3 \w For\w* \w I\w* could wish \w that\w* \w myself\w* \w were\w* \w accursed\w* \w from\w* \w Christ\w* \w for\w* \w my\w* \w brethren\w*, \w my\w* \w kinsmen\w* according \w to\w* the \w flesh\w*:  
+\v 4 \w Who\w* \w are\w* \w Israelites\w*; to \w whom\w* \add pertaineth\add* the \w adoption\w*, \w and\w* the \w glory\w*, \w and\w* the \w covenants\w*, \w and\w* the giving of the \w law\w*, \w and\w* the \w service\w* \add of God\add*, \w and\w* the \w promises\w*;  
+\v 5 \w Whose\w* \add are\add* the \w fathers\w*, \w and\w* \w of\w* \w whom\w* as \w concerning\w* the \w flesh\w* \w Christ\w* \add came\add*, who \w is\w* \w over\w* \w all\w*, \w God\w* \w blessed\w* \w for\w* \w ever\w*. \w Amen\w*.   
+\p
+\v 6 \w Not\w* as \w though\w* the \w word\w* of \w God\w* hath taken none \w effect\w*. \w For\w* \w they\w* \add are\add* \w not\w* \w all\w* \w Israel\w*, which \w are\w* \w of\w* \w Israel\w*:  
+\v 7 \w Neither\w*, \w because\w* they \w are\w* the \w seed\w* of \w Abraham\w*, \add are they\add* \w all\w* \w children\w*: \w but\w*, \w In\w* \w Isaac\w* \w shall\w* \w thy\w* \w seed\w* be \w called\w*.  
+\v 8 \w That\w* \w is\w*, They which are the \w children\w* of the \w flesh\w*, \w these\w* \add are\add* \w not\w* the \w children\w* of \w God\w*: \w but\w* the \w children\w* of the \w promise\w* are \w counted\w* \w for\w* the \w seed\w*.  
+\v 9 \w For\w* \w this\w* \add is\add* the \w word\w* of \w promise\w*, \w At\w* \w this\w* \w time\w* will I \w come\w*, \w and\w* \w Sara\w* shall \w have\w* a \w son\w*.  
+\v 10 \w And\w* \w not\w* \w only\w* \add this\add*; \w but\w* \w when\w* \w Rebecca\w* \w also\w* \w had\w* \w conceived\w* \w by\w* \w one\w*, \add even\add* \w by\w* \w our\w* \w father\w* \w Isaac\w*;  
+\v 11 (\w For\w* \add the children\add* \w being\w* not \w yet\w* \w born\w*, \w neither\w* having \w done\w* \w any\w* \w good\w* \w or\w* \w evil\w*, \w that\w* the \w purpose\w* of \w God\w* according \w to\w* \w election\w* might \w stand\w*, \w not\w* \w of\w* \w works\w*, \w but\w* \w of\w* him that \w calleth\w*;)  
+\v 12 It was \w said\w* unto \w her\w*, The \w elder\w* shall \w serve\w* the \w younger\w*.  
+\v 13 \w As\w* it is \w written\w*, \w Jacob\w* have I \w loved\w*, \w but\w* \w Esau\w* have I \w hated\w*.   
+\p
+\v 14 \w What\w* shall we \w say\w* \w then\w*? \add Is there\add* \w unrighteousness\w* \w with\w* \w God\w*? God \w forbid\w*.  
+\v 15 \w For\w* he \w saith\w* to \w Moses\w*, I will have mercy \w on\w* \w whom\w* I will have \w mercy\w*, \w and\w* I will have compassion \w on\w* \w whom\w* I will have \w compassion\w*.  
+\v 16 \w So\w* \w then\w* \add it is\add* \w not\w* of him that \w willeth\w*, \w nor\w* of him that \w runneth\w*, \w but\w* of \w God\w* that sheweth \w mercy\w*.  
+\v 17 \w For\w* the \w scripture\w* \w saith\w* unto \w Pharaoh\w*, Even \w for\w* \w this\w* \w same\w* \w purpose\w* have I \w raised\w* \w thee\w* \w up\w*, \w that\w* I might \w shew\w* \w my\w* \w power\w* \w in\w* \w thee\w*, \w and\w* \w that\w* \w my\w* \w name\w* might be \w declared\w* \w throughout\w* \w all\w* the \w earth\w*.  
+\v 18 \w Therefore\w* hath he mercy \w on\w* \w whom\w* he \w will\w* \add have mercy\add*, \w and\w* \w whom\w* he \w will\w* he \w hardeneth\w*.  
+\v 19 Thou wilt \w say\w* \w then\w* unto \w me\w*, \w Why\w* doth \w he\w* \w yet\w* find \w fault\w*? \w For\w* \w who\w* hath \w resisted\w* \w his\w* \w will\w*?  
+\v 20 Nay \w but\w*, \w O\w* \w man\w*, \w who\w* \w art\w* \w thou\w* that repliest \w against\w* \w God\w*? \w Shall\w* the thing \w formed\w* \w say\w* to him that \w formed\w* \add it\add*, \w Why\w* hast thou \w made\w* \w me\w* \w thus\w*?  
+\v 21 \w Hath\w* \w not\w* the \w potter\w* \w power\w* over the \w clay\w*, \w of\w* the \w same\w* \w lump\w* to \w make\w* \w one\w* \w vessel\w* \w unto\w* \w honour\w*, \w and\w* \w another\w* \w unto\w* \w dishonour\w*?  
+\v 22 \add What\add* \w if\w* \w God\w*, \w willing\w* to \w shew\w* \add his\add* \w wrath\w*, \w and\w* to \w make\w* \w his\w* \w power\w* \w known\w*, \w endured\w* \w with\w* \w much\w* \w longsuffering\w* the \w vessels\w* of \w wrath\w* \w fitted\w* \w to\w* \w destruction\w*:  
+\v 23 \w And\w* \w that\w* he might make \w known\w* the \w riches\w* of \w his\w* \w glory\w* \w on\w* the \w vessels\w* of \w mercy\w*, \w which\w* he had afore \w prepared\w* \w unto\w* \w glory\w*,  
+\v 24 \w Even\w* \w us\w*, \w whom\w* he hath \w called\w*, \w not\w* \w of\w* the \w Jews\w* \w only\w*, \w but\w* \w also\w* \w of\w* the \w Gentiles\w*?  
+\v 25 \w As\w* he \w saith\w* \w also\w* \w in\w* \w Osee\w*, I will \w call\w* \w them\w* \w my\w* \w people\w*, which \w were\w* \w not\w* \w my\w* \w people\w*; \w and\w* \w her\w* \w beloved\w*, which \w was\w* \w not\w* \w beloved\w*.  
+\v 26 \w And\w* it shall come to \w pass\w*, \add that\add* \w in\w* the \w place\w* \w where\w* it was \w said\w* unto \w them\w*, \w Ye\w* \add are\add* \w not\w* \w my\w* \w people\w*; \w there\w* shall they be \w called\w* the \w children\w* of \w the\w* \w living\w* \w God\w*.  
+\v 27 \w Esaias\w* \w also\w* \w crieth\w* \w concerning\w* \w Israel\w*, \w Though\w* the \w number\w* of the \w children\w* of \w Israel\w* \w be\w* \w as\w* the \w sand\w* of the \w sea\w*, a \w remnant\w* shall be \w saved\w*:  
+\v 28 \w For\w* he will \w finish\w* the \w work\w*, \w and\w* \w cut\w* \add it\add* \w short\w* \w in\w* \w righteousness\w*: \w because\w* \w a\w* \w short\w* \w work\w* \w will\w* the \w Lord\w* \w make\w* \w upon\w* the \w earth\w*.  
+\v 29 \w And\w* \w as\w* \w Esaias\w* said \w before\w*, \w Except\w* the \w Lord\w* of \w Sabaoth\w* had \w left\w* \w us\w* a \w seed\w*, we had \w been\w* \w as\w* \w Sodoma\w*, \w and\w* been made \w like\w* unto \w Gomorrha\w*.  
+\v 30 \w What\w* shall we \w say\w* \w then\w*? \w That\w* the \w Gentiles\w*, which \w followed\w* \w not\w* \w after\w* \w righteousness\w*, have attained \w to\w* \w righteousness\w*, \w even\w* the \w righteousness\w* which \w is\w* \w of\w* \w faith\w*.  
+\v 31 \w But\w* \w Israel\w*, which followed \w after\w* the \w law\w* of \w righteousness\w*, \w hath\w* \w not\w* \w attained\w* \w to\w* the \w law\w* of \w righteousness\w*.  
+\v 32 \w Wherefore\w*? \w Because\w* \add they sought it\add* \w not\w* \w by\w* \w faith\w*, \w but\w* as it \w were\w* \w by\w* the \w works\w* of the \w law\w*. \w For\w* they \w stumbled\w* at \w that\w* \w stumblingstone\w*;  
+\v 33 \w As\w* it is \w written\w*, \w Behold\w*, I \w lay\w* \w in\w* \w Sion\w* a \w stumblingstone\w* \w and\w* \w rock\w* of \w offence\w*: \w and\w* \w whosoever\w* \w believeth\w* \w on\w* \w him\w* \w shall\w* \w not\w* be \w ashamed\w*.   
+\c 10  
+\p
+\v 1 \w Brethren\w*, \w my\w* \w heart’s\w* \w desire\w* \w and\w* \w prayer\w* \w to\w* \w God\w* \w for\w* \w Israel\w* \w is\w*, \w that\w* they might be \w saved\w*.  
+\v 2 \w For\w* I \w bear\w* \w them\w* \w record\w* \w that\w* they \w have\w* a \w zeal\w* of \w God\w*, \w but\w* \w not\w* according \w to\w* \w knowledge\w*.  
+\v 3 \w For\w* they being ignorant \w of\w* \w God’s\w* \w righteousness\w*, \w and\w* going \w about\w* to \w establish\w* their \w own\w* \w righteousness\w*, \w have\w* \w not\w* submitted \w themselves\w* unto the \w righteousness\w* of \w God\w*.  
+\v 4 \w For\w* \w Christ\w* \add is\add* the \w end\w* of the \w law\w* \w for\w* \w righteousness\w* to every \w one\w* that \w believeth\w*.  
+\v 5 \w For\w* \w Moses\w* \w describeth\w* the \w righteousness\w* which \w is\w* \w of\w* the \w law\w*, \w That\w* the \w man\w* which \w doeth\w* those \w things\w* shall \w live\w* \w by\w* \w them\w*.  
+\v 6 \w But\w* the \w righteousness\w* which is \w of\w* \w faith\w* \w speaketh\w* on this \w wise\w*, \w Say\w* \w not\w* \w in\w* \w thine\w* \w heart\w*, \w Who\w* shall \w ascend\w* \w into\w* \w heaven\w*? (\w that\w* \w is\w*, to \w bring\w* \w Christ\w* \w down\w* \add from above\add*:)  
+\v 7 \w Or\w*, \w Who\w* shall \w descend\w* \w into\w* the \w deep\w*? (\w that\w* \w is\w*, to bring \w up\w* \w Christ\w* \w again\w* \w from\w* the \w dead\w*.)  
+\v 8 \w But\w* \w what\w* saith \w it\w*? The \w word\w* \w is\w* \w nigh\w* \w thee\w*, \add even\add* \w in\w* \w thy\w* \w mouth\w*, \w and\w* \w in\w* \w thy\w* \w heart\w*: \w that\w* \w is\w*, the \w word\w* of \w faith\w*, \w which\w* we \w preach\w*;  
+\v 9 \w That\w* \w if\w* thou shalt \w confess\w* \w with\w* \w thy\w* \w mouth\w* the \w Lord\w* \w Jesus\w*, \w and\w* shalt \w believe\w* \w in\w* \w thine\w* \w heart\w* \w that\w* \w God\w* hath \w raised\w* \w him\w* \w from\w* the \w dead\w*, thou shalt be \w saved\w*.  
+\v 10 \w For\w* with the \w heart\w* man \w believeth\w* \w unto\w* \w righteousness\w*; \w and\w* with the \w mouth\w* confession is \w made\w* \w unto\w* \w salvation\w*.  
+\v 11 \w For\w* the \w scripture\w* \w saith\w*, \w Whosoever\w* \w believeth\w* \w on\w* \w him\w* \w shall\w* \w not\w* be \w ashamed\w*.  
+\v 12 \w For\w* there \w is\w* \w no\w* \w difference\w* \w between\w* the \w Jew\w* \w and\w* the \w Greek\w*: \w for\w* \w the\w* \w same\w* \w Lord\w* over \w all\w* is \w rich\w* \w unto\w* \w all\w* that call \w upon\w* \w him\w*.  
+\v 13 \w For\w* \w whosoever\w* shall call \w upon\w* the \w name\w* of the \w Lord\w* shall be \w saved\w*.  
+\v 14 \w How\w* \w then\w* shall they call on \w him\w* \w in\w* \w whom\w* they \w have\w* \w not\w* \w believed\w*? \w and\w* \w how\w* shall they \w believe\w* in him of \w whom\w* they \w have\w* \w not\w* \w heard\w*? \w and\w* \w how\w* shall they \w hear\w* \w without\w* a \w preacher\w*?  
+\v 15 \w And\w* \w how\w* shall they \w preach\w*, \w except\w* they be \w sent\w*? \w as\w* it is \w written\w*, \w How\w* \w beautiful\w* are the \w feet\w* of them that preach the \w gospel\w* of \w peace\w*, and bring glad \w tidings\w* of good \w things\w*!  
+\v 16 \w But\w* they \w have\w* \w not\w* \w all\w* \w obeyed\w* the \w gospel\w*. \w For\w* \w Esaias\w* \w saith\w*, \w Lord\w*, \w who\w* hath \w believed\w* \w our\w* \w report\w*?  
+\v 17 So \w then\w* \w faith\w* \add cometh\add* \w by\w* \w hearing\w*, \w and\w* \w hearing\w* \w by\w* the \w word\w* of \w God\w*.  
+\v 18 \w But\w* I \w say\w*, Have \w they\w* \w not\w* \w heard\w*? Yes \w verily\w*, \w their\w* \w sound\w* \w went\w* \w into\w* \w all\w* the \w earth\w*, \w and\w* \w their\w* \w words\w* \w unto\w* the \w ends\w* of the \w world\w*.  
+\v 19 \w But\w* I \w say\w*, \w Did\w* \w not\w* \w Israel\w* \w know\w*? \w First\w* \w Moses\w* \w saith\w*, \w I\w* will \w provoke\w* \w you\w* to \w jealousy\w* \w by\w* \add them that are\add* \w no\w* \w people\w*, \add and\add* \w by\w* a \w foolish\w* \w nation\w* I will \w anger\w* \w you\w*.  
+\v 20 \w But\w* \w Esaias\w* is very \w bold\w*, \w and\w* \w saith\w*, I was \w found\w* of \w them\w* that \w sought\w* \w me\w* \w not\w*; I was \w made\w* \w manifest\w* unto \w them\w* that \w asked\w* \w not\w* \w after\w* \w me\w*.  
+\v 21 \w But\w* \w to\w* \w Israel\w* he \w saith\w*, \w All\w* day \w long\w* I have stretched \w forth\w* \w my\w* \w hands\w* \w unto\w* a \w disobedient\w* \w and\w* \w gainsaying\w* \w people\w*.   
+\c 11  
+\p
+\v 1 I \w say\w* \w then\w*, \w Hath\w* \w God\w* cast \w away\w* \w his\w* \w people\w*? God \w forbid\w*. \w For\w* \w I\w* \w also\w* \w am\w* an \w Israelite\w*, \w of\w* the \w seed\w* of \w Abraham\w*, \add of\add* the \w tribe\w* of \w Benjamin\w*.  
+\v 2 \w God\w* \w hath\w* \w not\w* cast \w away\w* \w his\w* \w people\w* \w which\w* he \w foreknew\w*. Wot \w ye\w* \w not\w* \w what\w* the \w scripture\w* \w saith\w* \w of\w* \w Elias\w*? \w how\w* he maketh \w intercession\w* to \w God\w* \w against\w* \w Israel\w*, \w saying\w*,  
+\v 3 \w Lord\w*, they have \w killed\w* \w thy\w* \w prophets\w*, \w and\w* digged \w down\w* \w thine\w* \w altars\w*; and \w I\w* am \w left\w* \w alone\w*, \w and\w* they \w seek\w* \w my\w* \w life\w*.  
+\v 4 \w But\w* \w what\w* \w saith\w* the answer of \w God\w* unto \w him\w*? I have \w reserved\w* to \w myself\w* seven \w thousand\w* \w men\w*, \w who\w* \w have\w* \w not\w* \w bowed\w* the \w knee\w* \w to\w* \add the image of\add* \w Baal\w*.  
+\v 5 Even \w so\w* \w then\w* \w at\w* this \w present\w* \w time\w* \w also\w* there \w is\w* a \w remnant\w* according \w to\w* the \w election\w* of \w grace\w*.  
+\v 6 \w And\w* \w if\w* by \w grace\w*, \w then\w* \add is it\add* no \w more\w* \w of\w* \w works\w*: \w otherwise\w* \w grace\w* \w is\w* no \w more\w* \w grace\w*. \w But\w* \w if\w* \add it be\add* \w of\w* \w works\w*, \w then\w* is \w it\w* no \w more\w* \w grace\w*: \w otherwise\w* \w work\w* \w is\w* no \w more\w* \w work\w*.   
+\p
+\v 7 \w What\w* \w then\w*? \w Israel\w* \w hath\w* \w not\w* \w obtained\w* \w that\w* \w which\w* he seeketh \w for\w*; \w but\w* the \w election\w* hath obtained \w it\w*, \w and\w* the \w rest\w* were \w blinded\w*  
+\v 8 (According \w as\w* it is \w written\w*, \w God\w* hath \w given\w* \w them\w* the \w spirit\w* of \w slumber\w*, \w eyes\w* that they \w should\w* \w not\w* \w see\w*, \w and\w* \w ears\w* that they \w should\w* \w not\w* \w hear\w*;) \w unto\w* \w this\w* \w day\w*.  
+\v 9 \w And\w* \w David\w* \w saith\w*, \w Let\w* \w their\w* \w table\w* be \w made\w* a \w snare\w*, \w and\w* a \w trap\w*, \w and\w* a \w stumblingblock\w*, \w and\w* a \w recompence\w* unto \w them\w*:  
+\v 10 \w Let\w* \w their\w* \w eyes\w* be \w darkened\w*, that they \w may\w* \w not\w* \w see\w*, \w and\w* bow \w down\w* \w their\w* \w back\w* \w alway\w*.  
+\v 11 I \w say\w* \w then\w*, Have they \w stumbled\w* \w that\w* they should \w fall\w*? God \w forbid\w*: \w but\w* \add rather\add* \w through\w* \w their\w* \w fall\w* \w salvation\w* \add is come\add* unto the \w Gentiles\w*, \w for\w* to \w provoke\w* \w them\w* to \w jealousy\w*.  
+\v 12 \w Now\w* \w if\w* the \w fall\w* of \w them\w* \add be\add* the \w riches\w* of the \w world\w*, \w and\w* the \w diminishing\w* of \w them\w* the \w riches\w* of the \w Gentiles\w*; how \w much\w* \w more\w* \w their\w* \w fulness\w*?   
+\p
+\v 13 \w For\w* I \w speak\w* to \w you\w* \w Gentiles\w*, inasmuch \w as\w* \w I\w* \w am\w* the \w apostle\w* of the \w Gentiles\w*, I \w magnify\w* \w mine\w* \w office\w*:  
+\v 14 \w If\w* by any \w means\w* I may provoke to \w emulation\w* \add them which are\add* \w my\w* \w flesh\w*, \w and\w* might \w save\w* \w some\w* \w of\w* \w them\w*.  
+\v 15 \w For\w* \w if\w* the casting \w away\w* of \w them\w* \add be\add* the \w reconciling\w* of the \w world\w*, \w what\w* \add shall\add* the \w receiving\w* \add of them be\add*, \w but\w* \w life\w* \w from\w* the \w dead\w*?  
+\v 16 \w For\w* \w if\w* the \w firstfruit\w* \add be\add* \w holy\w*, the \w lump\w* \add is\add* \w also\w* \add holy\add*: \w and\w* \w if\w* the \w root\w* \add be\add* \w holy\w*, \w so\w* \add are\add* the \w branches\w*.  
+\v 17 \w And\w* \w if\w* \w some\w* of the \w branches\w* be broken \w off\w*, \w and\w* \w thou\w*, \w being\w* a wild olive \w tree\w*, wert \w graffed\w* \w in\w* among \w them\w*, \w and\w* with them \w partakest\w* of the \w root\w* \w and\w* \w fatness\w* of the olive \w tree\w*;  
+\v 18 \w Boast\w* \w not\w* against the \w branches\w*. \w But\w* \w if\w* thou \w boast\w*, \w thou\w* \w bearest\w* \w not\w* the \w root\w*, \w but\w* the \w root\w* \w thee\w*.  
+\v 19 Thou wilt \w say\w* \w then\w*, The \w branches\w* were broken \w off\w*, \w that\w* \w I\w* might be graffed \w in\w*.  
+\v 20 \w Well\w*; because of \w unbelief\w* they were broken \w off\w*, \w and\w* \w thou\w* \w standest\w* by \w faith\w*. \w Be\w* \w not\w* \w highminded\w*, \w but\w* \w fear\w*:  
+\v 21 \w For\w* \w if\w* \w God\w* \w spared\w* \w not\w* \w the\w* \w natural\w* \w branches\w*, \add take heed\add* \w lest\w* \w he\w* \w also\w* \w spare\w* \w not\w* \w thee\w*.  
+\v 22 \w Behold\w* \w therefore\w* the \w goodness\w* \w and\w* \w severity\w* of \w God\w*: \w on\w* them which \w fell\w*, \w severity\w*; \w but\w* \w toward\w* \w thee\w*, \w goodness\w*, \w if\w* thou \w continue\w* \w in\w* \add his\add* \w goodness\w*: \w otherwise\w* \w thou\w* \w also\w* shalt be cut \w off\w*.  
+\v 23 \w And\w* \w they\w* \w also\w*, \w if\w* they \w abide\w* \w not\w* \w still\w* in \w unbelief\w*, shall be graffed \w in\w*: \w for\w* \w God\w* \w is\w* \w able\w* to \w graff\w* \w them\w* \w in\w* \w again\w*.  
+\v 24 \w For\w* \w if\w* \w thou\w* wert cut \w out\w* \w of\w* the olive tree which is \w wild\w* \w by\w* \w nature\w*, \w and\w* wert \w graffed\w* contrary \w to\w* \w nature\w* \w into\w* a good olive \w tree\w*: how \w much\w* \w more\w* \w shall\w* \w these\w*, which \w be\w* the \w natural\w* \add branches\add*, be graffed \w into\w* their \w own\w* olive \w tree\w*?   
+\p
+\v 25 \w For\w* I \w would\w* \w not\w*, \w brethren\w*, \w that\w* \w ye\w* should be ignorant \w of\w* \w this\w* \w mystery\w*, \w lest\w* ye should \w be\w* \w wise\w* \w in\w* your own \w conceits\w*; \w that\w* \w blindness\w* \w in\w* \w part\w* is \w happened\w* to \w Israel\w*, \w until\w* the \w fulness\w* of the \w Gentiles\w* be come \w in\w*.  
+\v 26 \w And\w* \w so\w* \w all\w* \w Israel\w* shall be \w saved\w*: \w as\w* it is \w written\w*, There shall \w come\w* out \w of\w* \w Sion\w* the \w Deliverer\w*, \w and\w* shall turn \w away\w* \w ungodliness\w* \w from\w* \w Jacob\w*:  
+\v 27 \w For\w* \w this\w* \add is\add* \w my\w* \w covenant\w* unto \w them\w*, \w when\w* I shall take \w away\w* \w their\w* \w sins\w*.  
+\v 28 As \w concerning\w* the \w gospel\w*, \add they are\add* \w enemies\w* \w for\w* \w your\w* \w sakes\w*: \w but\w* as \w touching\w* the \w election\w*, \add they are\add* \w beloved\w* \w for\w* the \w fathers’\w* \w sakes\w*.  
+\v 29 \w For\w* the \w gifts\w* \w and\w* \w calling\w* of \w God\w* \add are\add* without \w repentance\w*.  
+\v 30 \w For\w* \w as\w* \w ye\w* in times \w past\w* have not \w believed\w* \w God\w*, \w yet\w* \w have\w* \w now\w* obtained \w mercy\w* \w through\w* \w their\w* \w unbelief\w*:  
+\v 31 Even \w so\w* \w have\w* \w these\w* \w also\w* \w now\w* not \w believed\w*, \w that\w* through \w your\w* \w mercy\w* \w they\w* \w also\w* may obtain \w mercy\w*.  
+\v 32 \w For\w* \w God\w* hath \w concluded\w* them \w all\w* \w in\w* \w unbelief\w*, \w that\w* he might have mercy \w upon\w* \w all\w*.   
+\p
+\v 33 \w O\w* the \w depth\w* of the \w riches\w* \w both\w* of the \w wisdom\w* \w and\w* \w knowledge\w* of \w God\w*! \w how\w* \w unsearchable\w* \add are\add* \w his\w* \w judgments\w*, \w and\w* \w his\w* \w ways\w* past finding \w out\w*!  
+\v 34 \w For\w* \w who\w* hath \w known\w* the \w mind\w* of the \w Lord\w*? \w or\w* \w who\w* hath \w been\w* \w his\w* \w counsellor\w*?  
+\v 35 \w Or\w* \w who\w* hath first \w given\w* to \w him\w*, \w and\w* it shall be \w recompensed\w* unto \w him\w* \w again\w*?  
+\v 36 \w For\w* \w of\w* \w him\w*, \w and\w* \w through\w* \w him\w*, \w and\w* \w to\w* \w him\w*, \add are\add* all \w things\w*: to \w whom\w* \add be\add* \w glory\w* \w for\w* \w ever\w*. \w Amen\w*.   
+\c 12  
+\p
+\v 1 I \w beseech\w* \w you\w* \w therefore\w*, \w brethren\w*, \w by\w* the \w mercies\w* of \w God\w*, that ye \w present\w* \w your\w* \w bodies\w* \w a\w* \w living\w* \w sacrifice\w*, \w holy\w*, \w acceptable\w* unto \w God\w*, \add which is\add* \w your\w* \w reasonable\w* \w service\w*.  
+\v 2 \w And\w* \w be\w* \w not\w* \w conformed\w* \w to\w* \w this\w* \w world\w*: \w but\w* be ye \w transformed\w* by the \w renewing\w* \w of\w* \w your\w* \w mind\w*, \w that\w* \w ye\w* may \w prove\w* \w what\w* \add is\add* \w that\w* \w good\w*, \w and\w* \w acceptable\w*, \w and\w* \w perfect\w*, \w will\w* of \w God\w*.   
+\p
+\v 3 \w For\w* I \w say\w*, \w through\w* the \w grace\w* \w given\w* unto \w me\w*, to every \w man\w* that \w is\w* \w among\w* \w you\w*, \w not\w* to \w think\w* \add of himself\add* more \w highly\w* \w than\w* he \w ought\w* to \w think\w*; \w but\w* to \w think\w* \w soberly\w*, according \w as\w* \w God\w* hath \w dealt\w* to every \w man\w* the \w measure\w* of \w faith\w*.  
+\v 4 \w For\w* \w as\w* we \w have\w* \w many\w* \w members\w* \w in\w* \w one\w* \w body\w*, \w and\w* \w all\w* \w members\w* \w have\w* \w not\w* \w the\w* \w same\w* \w office\w*:  
+\v 5 \w So\w* \w we\w*, \add being\add* \w many\w*, \w are\w* \w one\w* \w body\w* \w in\w* \w Christ\w*, \w and\w* \w every\w* \w one\w* \w members\w* one of \w another\w*.  
+\v 6 \w Having\w* \w then\w* \w gifts\w* \w differing\w* according \w to\w* the \w grace\w* that is \w given\w* to \w us\w*, \w whether\w* \w prophecy\w*, \add let us prophesy\add* according \w to\w* the \w proportion\w* of \w faith\w*;  
+\v 7 \w Or\w* \w ministry\w*, \add let us wait\add* \w on\w* \add our\add* \w ministering\w*: \w or\w* he that \w teacheth\w*, \w on\w* \w teaching\w*;  
+\v 8 \w Or\w* he that \w exhorteth\w*, \w on\w* \w exhortation\w*: he that \w giveth\w*, \add let him do it\add* \w with\w* \w simplicity\w*; he that \w ruleth\w*, \w with\w* \w diligence\w*; he that sheweth \w mercy\w*, \w with\w* \w cheerfulness\w*.   
+\p
+\v 9 \add Let\add* \w love\w* be without \w dissimulation\w*. \w Abhor\w* that which is \w evil\w*; \w cleave\w* to that which is \w good\w*.  
+\v 10 \add Be\add* kindly \w affectioned\w* \w one\w* \w to\w* \w another\w* with brotherly \w love\w*; in \w honour\w* \w preferring\w* one \w another\w*;  
+\v 11 \w Not\w* \w slothful\w* in \w business\w*; \w fervent\w* in \w spirit\w*; \w serving\w* the \w Lord\w*;  
+\v 12 \w Rejoicing\w* in \w hope\w*; \w patient\w* in \w tribulation\w*; continuing \w instant\w* in \w prayer\w*;  
+\v 13 \w Distributing\w* to the \w necessity\w* of \w saints\w*; given \w to\w* \w hospitality\w*.  
+\v 14 \w Bless\w* them which \w persecute\w* \w you\w*: \w bless\w*, \w and\w* \w curse\w* \w not\w*.  
+\v 15 \w Rejoice\w* \w with\w* them that do \w rejoice\w*, \w and\w* \w weep\w* \w with\w* them that \w weep\w*.  
+\v 16 \add Be\add* \w of\w* the \w same\w* \w mind\w* \w one\w* \w toward\w* \w another\w*. \w Mind\w* \w not\w* high \w things\w*, \w but\w* \w condescend\w* to men of low \w estate\w*. \w Be\w* \w not\w* \w wise\w* \w in\w* your own \w conceits\w*.  
+\v 17 \w Recompense\w* to no \w man\w* \w evil\w* \w for\w* \w evil\w*. \w Provide\w* things \w honest\w* in the sight \w of\w* \w all\w* \w men\w*.  
+\v 18 \w If\w* it be \w possible\w*, as much as lieth \w in\w* \w you\w*, live \w peaceably\w* \w with\w* \w all\w* \w men\w*.  
+\v 19 Dearly \w beloved\w*, \w avenge\w* \w not\w* \w yourselves\w*, \w but\w* \add rather\add* \w give\w* \w place\w* unto \w wrath\w*: \w for\w* it is \w written\w*, \w Vengeance\w* \add is\add* \w mine\w*; \w I\w* will \w repay\w*, \w saith\w* the \w Lord\w*.  
+\v 20 \w Therefore\w* \w if\w* \w thine\w* \w enemy\w* \w hunger\w*, \w feed\w* \w him\w*; \w if\w* he \w thirst\w*, \w give\w* \w him\w* \w drink\w*: \w for\w* in \w so\w* \w doing\w* thou shalt \w heap\w* \w coals\w* of \w fire\w* \w on\w* \w his\w* \w head\w*.  
+\v 21 \w Be\w* \w not\w* \w overcome\w* \w of\w* \w evil\w*, \w but\w* \w overcome\w* \w evil\w* \w with\w* \w good\w*.   
+\c 13  
+\p
+\v 1 \w Let\w* \w every\w* \w soul\w* be subject \w unto\w* the \w higher\w* \w powers\w*. \w For\w* there \w is\w* \w no\w* \w power\w* \w but\w* \w of\w* \w God\w*: the \w powers\w* that \w be\w* \w are\w* \w ordained\w* \w of\w* \w God\w*.  
+\v 2 \w Whosoever\w* \w therefore\w* \w resisteth\w* the \w power\w*, \w resisteth\w* the \w ordinance\w* of \w God\w*: \w and\w* they that \w resist\w* shall \w receive\w* to \w themselves\w* \w damnation\w*.  
+\v 3 \w For\w* \w rulers\w* \w are\w* \w not\w* a \w terror\w* \w to\w* \w good\w* \w works\w*, \w but\w* to the \w evil\w*. Wilt \w thou\w* \w then\w* \w not\w* be afraid \w of\w* the \w power\w*? \w do\w* that which is \w good\w*, \w and\w* thou shalt \w have\w* \w praise\w* \w of\w* the \w same\w*:  
+\v 4 \w For\w* he \w is\w* the \w minister\w* of \w God\w* to \w thee\w* \w for\w* \w good\w*. \w But\w* \w if\w* thou \w do\w* that which is \w evil\w*, be \w afraid\w*; \w for\w* he \w beareth\w* \w not\w* the \w sword\w* in \w vain\w*: \w for\w* he \w is\w* the \w minister\w* of \w God\w*, a \w revenger\w* \w to\w* \add execute\add* \w wrath\w* upon him that \w doeth\w* \w evil\w*.  
+\v 5 \w Wherefore\w* \add ye\add* must \w needs\w* be \w subject\w*, \w not\w* \w only\w* \w for\w* \w wrath\w*, \w but\w* \w also\w* \w for\w* conscience \w sake\w*.  
+\v 6 \w For\w* \w for\w* this \w cause\w* pay \w ye\w* \w tribute\w* \w also\w*: \w for\w* they \w are\w* \w God’s\w* \w ministers\w*, attending \w continually\w* \w upon\w* \w this\w* very \w thing\w*.  
+\v 7 \w Render\w* \w therefore\w* to \w all\w* their \w dues\w*: \w tribute\w* to \w whom\w* \w tribute\w* \add is due\add*; \w custom\w* to \w whom\w* \w custom\w*; \w fear\w* to \w whom\w* \w fear\w*; \w honour\w* to \w whom\w* \w honour\w*.  
+\v 8 \w Owe\w* no \w man\w* any \w thing\w*, \w but\w* to \w love\w* one \w another\w*: \w for\w* he that \w loveth\w* \w another\w* hath \w fulfilled\w* the \w law\w*.  
+\v 9 \w For\w* \w this\w*, Thou \w shalt\w* \w not\w* commit \w adultery\w*, Thou \w shalt\w* \w not\w* \w kill\w*, Thou \w shalt\w* \w not\w* \w steal\w*, Thou \w shalt\w* \w not\w* bear false \w witness\w*, Thou \w shalt\w* \w not\w* \w covet\w*; \w and\w* \w if\w* \add there be\add* \w any\w* \w other\w* \w commandment\w*, it is briefly \w comprehended\w* \w in\w* \w this\w* \w saying\w*, \w namely\w*, Thou shalt \w love\w* \w thy\w* \w neighbour\w* \w as\w* \w thyself\w*.  
+\v 10 \w Love\w* \w worketh\w* \w no\w* \w ill\w* to his \w neighbour\w*: \w therefore\w* \w love\w* \add is\add* the \w fulfilling\w* of the \w law\w*.  
+\v 11 \w And\w* \w that\w*, \w knowing\w* the \w time\w*, \w that\w* \w now\w* \add it is\add* high \w time\w* to \w awake\w* out \w of\w* \w sleep\w*: \w for\w* \w now\w* \add is\add* \w our\w* \w salvation\w* \w nearer\w* \w than\w* \w when\w* we \w believed\w*.  
+\v 12 The \w night\w* is far \w spent\w*, the \w day\w* is at \w hand\w*: let \w us\w* \w therefore\w* cast \w off\w* the \w works\w* of \w darkness\w*, \w and\w* let us put \w on\w* the \w armour\w* of \w light\w*.  
+\v 13 Let us \w walk\w* \w honestly\w*, \w as\w* \w in\w* the \w day\w*; \w not\w* in \w rioting\w* \w and\w* \w drunkenness\w*, \w not\w* in \w chambering\w* \w and\w* \w wantonness\w*, \w not\w* in \w strife\w* \w and\w* \w envying\w*.  
+\v 14 \w But\w* put ye \w on\w* the \w Lord\w* \w Jesus\w* \w Christ\w*, \w and\w* \w make\w* \w not\w* \w provision\w* for the \w flesh\w*, \w to\w* \add fulfil\add* the \w lusts\w* \add thereof.\add*   
+\c 14  
+\p
+\v 1 Him that is \w weak\w* in the \w faith\w* receive \w ye\w*, \add but\add* \w not\w* \w to\w* \w doubtful\w* \w disputations\w*.  
+\v 2 \w For\w* \w one\w* \w believeth\w* that he may \w eat\w* all \w things\w*: \w another\w*, who is \w weak\w*, \w eateth\w* \w herbs\w*.  
+\v 3 \w Let\w* \w not\w* him that \w eateth\w* \w despise\w* him that \w eateth\w* \w not\w*; \w and\w* \w let\w* \w not\w* him which \w eateth\w* \w not\w* \w judge\w* him that \w eateth\w*: \w for\w* \w God\w* hath \w received\w* \w him\w*.  
+\v 4 \w Who\w* \w art\w* \w thou\w* that \w judgest\w* another \w man’s\w* \w servant\w*? to his \w own\w* \w master\w* he \w standeth\w* \w or\w* \w falleth\w*. \w Yea\w*, he shall be holden \w up\w*: \w for\w* \w God\w* \w is\w* \w able\w* to \w make\w* \w him\w* \w stand\w*.  
+\v 5 One \w man\w* \w esteemeth\w* one \w day\w* \w above\w* \w another\w*: \w another\w* \w esteemeth\w* \w every\w* \w day\w* \add alike\add*. \w Let\w* every \w man\w* be fully \w persuaded\w* \w in\w* his \w own\w* \w mind\w*.  
+\v 6 He that \w regardeth\w* the \w day\w*, \w regardeth\w* \add it\add* unto the \w Lord\w*; \w and\w* he that \w regardeth\w* \w not\w* the \w day\w*, to the \w Lord\w* he \w doth\w* \w not\w* \w regard\w* \add it\add*. He that \w eateth\w*, \w eateth\w* to the \w Lord\w*, \w for\w* he \w giveth\w* \w God\w* \w thanks\w*; \w and\w* he that \w eateth\w* \w not\w*, to the \w Lord\w* he \w eateth\w* \w not\w*, \w and\w* \w giveth\w* \w God\w* \w thanks\w*.  
+\v 7 \w For\w* \w none\w* of \w us\w* \w liveth\w* to \w himself\w*, \w and\w* no \w man\w* \w dieth\w* to \w himself\w*.  
+\v 8 \w For\w* \w whether\w* we \w live\w*, we \w live\w* unto the \w Lord\w*; \w and\w* \w whether\w* we \w die\w*, we \w die\w* unto the \w Lord\w*: \w whether\w* we \w live\w* \w therefore\w*, \w or\w* \w die\w*, we \w are\w* the \w Lord’s\w*.  
+\v 9 \w For\w* \w to\w* this \w end\w* \w Christ\w* \w both\w* \w died\w*, \w and\w* \w rose\w*, \w and\w* \w revived\w*, \w that\w* he might be \w Lord\w* \w both\w* of the \w dead\w* \w and\w* \w living\w*.  
+\v 10 \w But\w* \w why\w* \w dost\w* \w thou\w* \w judge\w* \w thy\w* \w brother\w*? \w or\w* \w why\w* \w dost\w* \w thou\w* set at \w nought\w* \w thy\w* \w brother\w*? \w for\w* we \w shall\w* \w all\w* \w stand\w* before the judgment \w seat\w* of \w Christ\w*.  
+\v 11 \w For\w* it is \w written\w*, \add As\add* \w I\w* \w live\w*, \w saith\w* the \w Lord\w*, \w every\w* \w knee\w* shall \w bow\w* to \w me\w*, \w and\w* \w every\w* \w tongue\w* shall \w confess\w* to \w God\w*.  
+\v 12 \w So\w* \w then\w* every \w one\w* of \w us\w* shall \w give\w* \w account\w* \w of\w* \w himself\w* to \w God\w*.  
+\v 13 Let \w us\w* \w not\w* \w therefore\w* \w judge\w* one \w another\w* any \w more\w*: \w but\w* \w judge\w* \w this\w* \w rather\w*, \w that\w* no \w man\w* \w put\w* a \w stumblingblock\w* \w or\w* an occasion to \w fall\w* \w in\w* \add his\add* \w brother’s way\w*.  
+\v 14 I \w know\w*, \w and\w* am \w persuaded\w* \w by\w* the \w Lord\w* \w Jesus\w*, \w that\w* \add there is\add* \w nothing\w* \w unclean\w* \w of\w* \w itself\w*: \w but\w* to him that \w esteemeth\w* any \w thing\w* to \w be\w* \w unclean\w*, to \w him\w* \add it is\add* \w unclean\w*.  
+\v 15 \w But\w* \w if\w* \w thy\w* \w brother\w* be \w grieved\w* \w with\w* \add thy\add* \w meat\w*, \w now\w* walkest \w thou\w* \w not\w* \w charitably\w*. \w Destroy\w* \w not\w* \w him\w* \w with\w* \w thy\w* \w meat\w*, \w for\w* \w whom\w* \w Christ\w* \w died\w*.  
+\v 16 \w Let\w* \w not\w* \w then\w* \w your\w* \w good\w* be evil spoken \w of\w*:  
+\v 17 \w For\w* the \w kingdom\w* of \w God\w* \w is\w* \w not\w* \w meat\w* \w and\w* \w drink\w*; \w but\w* \w righteousness\w*, \w and\w* \w peace\w*, \w and\w* \w joy\w* \w in\w* \w the\w* \w Holy\w* \w Ghost\w*.  
+\v 18 \w For\w* he \w that\w* \w in\w* these \w things\w* \w serveth\w* \w Christ\w* \add is\add* \w acceptable\w* to \w God\w*, \w and\w* \w approved\w* of \w men\w*.  
+\v 19 Let \w us\w* \w therefore\w* follow \w after\w* the \w things\w* which make for \w peace\w*, \w and\w* \w things\w* wherewith one may \w edify\w* \w another\w*.  
+\v 20 \w For\w* \w meat\w* \w destroy\w* \w not\w* the \w work\w* of \w God\w*. All \w things\w* \w indeed\w* \add are\add* \w pure\w*; \w but\w* \add it is\add* \w evil\w* for that \w man\w* who \w eateth\w* \w with\w* \w offence\w*.  
+\v 21 \add It is\add* \w good\w* \w neither\w* to \w eat\w* \w flesh\w*, \w nor\w* to \w drink\w* \w wine\w*, \w nor\w* \add any thing\add* \w whereby\w* \w thy\w* \w brother\w* \w stumbleth\w*, \w or\w* is \w offended\w*, \w or\w* is made \w weak\w*.  
+\v 22 \w Hast\w* \w thou\w* \w faith\w*? \w have\w* \add it\add* \w to\w* \w thyself\w* \w before\w* \w God\w*. \w Happy\w* \add is\add* he that \w condemneth\w* \w not\w* \w himself\w* \w in\w* that thing \w which\w* he \w alloweth\w*.  
+\v 23 \w And\w* he that \w doubteth\w* is \w damned\w* \w if\w* he \w eat\w*, \w because\w* \add he eateth\add* \w not\w* \w of\w* \w faith\w*: \w for\w* \w whatsoever\w* \add is\add* \w not\w* \w of\w* \w faith\w* \w is\w* \w sin\w*.   
+\c 15  
+\p
+\v 1 \w We\w* \w then\w* that are \w strong\w* \w ought\w* to \w bear\w* the \w infirmities\w* of the \w weak\w*, \w and\w* \w not\w* to \w please\w* \w ourselves\w*.  
+\v 2 \w Let\w* every \w one\w* of \w us\w* \w please\w* \add his\add* \w neighbour\w* \w for\w* \add his\add* \w good\w* \w to\w* \w edification\w*.  
+\v 3 \w For\w* \w even\w* \w Christ\w* \w pleased\w* \w not\w* \w himself\w*; \w but\w*, \w as\w* it is \w written\w*, The \w reproaches\w* of them that \w reproached\w* \w thee\w* \w fell\w* \w on\w* \w me\w*.  
+\v 4 \w For\w* whatsoever \w things\w* were written aforetime were \w written\w* \w for\w* \w our\w* \w learning\w*, \w that\w* \w we\w* \w through\w* \w patience\w* \w and\w* \w comfort\w* of the \w scriptures\w* might \w have\w* \w hope\w*.  
+\v 5 \w Now\w* the \w God\w* of \w patience\w* \w and\w* \w consolation\w* \w grant\w* \w you\w* to be \w likeminded\w* \w one\w* toward \w another\w* according \w to\w* \w Christ\w* \w Jesus\w*:  
+\v 6 \w That\w* ye \w may\w* with one \w mind\w* \add and\add* \w one\w* \w mouth\w* \w glorify\w* \w God\w*, \w even\w* the \w Father\w* \w of\w* \w our\w* \w Lord\w* \w Jesus\w* \w Christ\w*.   
+\p
+\v 7 \w Wherefore\w* receive \w ye\w* one \w another\w*, \w as\w* \w Christ\w* \w also\w* \w received\w* \w us\w* \w to\w* the \w glory\w* of \w God\w*.  
+\v 8 \w Now\w* I say \w that\w* \w Jesus\w* \w Christ\w* \w was\w* a \w minister\w* of the \w circumcision\w* \w for\w* the \w truth\w* of \w God\w*, \w to\w* \w confirm\w* the \w promises\w* \add made\add* unto the \w fathers\w*:  
+\v 9 \w And\w* \w that\w* the \w Gentiles\w* might \w glorify\w* \w God\w* \w for\w* \add his\add* \w mercy\w*; \w as\w* it is \w written\w*, \w For\w* this \w cause\w* I will \w confess\w* to \w thee\w* \w among\w* the \w Gentiles\w*, \w and\w* \w sing\w* \w unto\w* \w thy\w* \w name\w*.  
+\v 10 \w And\w* \w again\w* he \w saith\w*, \w Rejoice\w*, ye \w Gentiles\w*, \w with\w* \w his\w* \w people\w*.  
+\v 11 \w And\w* \w again\w*, \w Praise\w* the \w Lord\w*, \w all\w* ye \w Gentiles\w*; \w and\w* \w laud\w* \w him\w*, \w all\w* ye \w people\w*.  
+\v 12 \w And\w* \w again\w*, \w Esaias\w* \w saith\w*, There shall \w be\w* a \w root\w* of \w Jesse\w*, \w and\w* he that shall \w rise\w* to reign \w over\w* the \w Gentiles\w*; \w in\w* \w him\w* \w shall\w* the \w Gentiles\w* \w trust\w*.  
+\v 13 \w Now\w* the \w God\w* of \w hope\w* \w fill\w* \w you\w* \w with\w* \w all\w* \w joy\w* \w and\w* \w peace\w* \w in\w* \w believing\w*, \w that\w* \w ye\w* may \w abound\w* \w in\w* \w hope\w*, \w through\w* the \w power\w* of \w the\w* \w Holy\w* \w Ghost\w*.  
+\v 14 \w And\w* \w I\w* \w myself\w* \w also\w* am \w persuaded\w* \w of\w* \w you\w*, \w my\w* \w brethren\w*, \w that\w* \w ye\w* \w also\w* \w are\w* \w full\w* of \w goodness\w*, \w filled\w* \w with\w* \w all\w* \w knowledge\w*, \w able\w* \w also\w* to \w admonish\w* one \w another\w*.  
+\v 15 \w Nevertheless\w*, \w brethren\w*, I have \w written\w* the more \w boldly\w* unto \w you\w* \w in\w* some \w sort\w*, \w as\w* \w putting\w* \w you\w* in \w mind\w*, because \w of\w* the \w grace\w* that is \w given\w* to \w me\w* \w of\w* \w God\w*,  
+\v 16 \w That\w* \w I\w* should \w be\w* the \w minister\w* of \w Jesus\w* \w Christ\w* \w to\w* the \w Gentiles\w*, \w ministering\w* the \w gospel\w* of \w God\w*, \w that\w* the offering \w up\w* of the \w Gentiles\w* might \w be\w* \w acceptable\w*, being \w sanctified\w* \w by\w* \w the\w* \w Holy\w* \w Ghost\w*.  
+\v 17 I \w have\w* \w therefore\w* whereof I may \w glory\w* \w through\w* \w Jesus\w* \w Christ\w* \w in\w* those things which \w pertain\w* \w to\w* \w God\w*.  
+\v 18 \w For\w* I \w will\w* \w not\w* \w dare\w* to \w speak\w* of any of those \w things\w* \w which\w* \w Christ\w* \w hath\w* \w not\w* \w wrought\w* \w by\w* \w me\w*, to \w make\w* the \w Gentiles\w* \w obedient\w*, by \w word\w* \w and\w* \w deed\w*,  
+\v 19 \w Through\w* \w mighty\w* \w signs\w* \w and\w* \w wonders\w*, \w by\w* the \w power\w* of the \w Spirit\w* of \w God\w*; so \w that\w* \w from\w* \w Jerusalem\w*, \w and\w* round \w about\w* \w unto\w* \w Illyricum\w*, I have fully \w preached\w* the \w gospel\w* of \w Christ\w*.  
+\v 20 \w Yea\w*, \w so\w* have I \w strived\w* to preach the \w gospel\w*, \w not\w* \w where\w* \w Christ\w* was \w named\w*, \w lest\w* I should \w build\w* \w upon\w* another \w man’s\w* \w foundation\w*:  
+\v 21 \w But\w* \w as\w* it is \w written\w*, To \w whom\w* \w he\w* \w was\w* \w not\w* \w spoken\w* \w of\w*, they shall \w see\w*: \w and\w* they that \w have\w* \w not\w* \w heard\w* shall \w understand\w*.  
+\v 22 For which \w cause\w* \w also\w* I have \w been\w* \w much\w* \w hindered\w* from \w coming\w* \w to\w* \w you\w*.  
+\v 23 \w But\w* \w now\w* \w having\w* no \w more\w* \w place\w* \w in\w* \w these\w* \w parts\w*, \w and\w* \w having\w* a great \w desire\w* \w these\w* \w many\w* \w years\w* to \w come\w* \w unto\w* \w you\w*;  
+\v 24 \w Whensoever\w* I take my \w journey\w* \w into\w* \w Spain\w*, I will \w come\w* \w to\w* \w you\w*: \w for\w* I \w trust\w* to \w see\w* \w you\w* in my \w journey\w*, \w and\w* to be brought on my \w way\w* \w thitherward\w* \w by\w* \w you\w*, \w if\w* \w first\w* I \w be\w* \w somewhat\w* filled \w with\w* \w your\w* \add company\add*.  
+\v 25 \w But\w* \w now\w* I \w go\w* \w unto\w* \w Jerusalem\w* to \w minister\w* unto the \w saints\w*.  
+\v 26 \w For\w* it hath pleased \w them\w* of \w Macedonia\w* \w and\w* \w Achaia\w* to \w make\w* \w a\w* \w certain\w* \w contribution\w* \w for\w* the \w poor\w* \w saints\w* which \w are\w* \w at\w* \w Jerusalem\w*.  
+\v 27 It hath pleased \w them\w* \w verily\w*; \w and\w* \w their\w* \w debtors\w* they \w are\w*. \w For\w* \w if\w* the \w Gentiles\w* have been made partakers \w of\w* \w their\w* spiritual \w things\w*, their duty \w is\w* \w also\w* to \w minister\w* unto \w them\w* \w in\w* carnal \w things\w*.  
+\v 28 \w When\w* \w therefore\w* I have \w performed\w* \w this\w*, \w and\w* have \w sealed\w* to \w them\w* \w this\w* \w fruit\w*, I will \w come\w* \w by\w* \w you\w* \w into\w* \w Spain\w*.  
+\v 29 \w And\w* I am \w sure\w* \w that\w*, when I \w come\w* \w unto\w* \w you\w*, I shall \w come\w* \w in\w* the \w fulness\w* of the \w blessing\w* of the \w gospel\w* of \w Christ\w*.   
+\p
+\v 30 \w Now\w* I \w beseech\w* \w you\w*, \w brethren\w*, for \w the\w* \w Lord\w* \w Jesus\w* \w Christ’s\w* \w sake\w*, \w and\w* \w for\w* the \w love\w* of the \w Spirit\w*, that ye strive \w together\w* with \w me\w* \w in\w* \add your\add* \w prayers\w* \w to\w* \w God\w* \w for\w* \w me\w*;  
+\v 31 \w That\w* I may be \w delivered\w* \w from\w* them that do not \w believe\w* \w in\w* \w Judaea\w*; \w and\w* \w that\w* \w my\w* \w service\w* \w which\w* \add I have\add* \w for\w* \w Jerusalem\w* may \w be\w* \w accepted\w* of the \w saints\w*;  
+\v 32 \w That\w* I may \w come\w* \w unto\w* \w you\w* \w with\w* \w joy\w* \w by\w* the \w will\w* of \w God\w*, \w and\w* may \w with\w* \w you\w* be \w refreshed\w*.  
+\v 33 \w Now\w* the \w God\w* of \w peace\w* \add be\add* \w with\w* \w you\w* \w all\w*. \w Amen\w*.   
+\c 16  
+\p
+\v 1 I \w commend\w* unto \w you\w* \w Phebe\w* \w our\w* \w sister\w*, which \w is\w* a \w servant\w* of the \w church\w* which \w is\w* \w at\w* \w Cenchrea\w*:  
+\v 2 \w That\w* ye \w receive\w* \w her\w* \w in\w* the \w Lord\w*, as \w becometh\w* \w saints\w*, \w and\w* \w that\w* ye \w assist\w* \w her\w* \w in\w* \w whatsoever\w* \w business\w* she hath \w need\w* of \w you\w*: \w for\w* \w she\w* hath \w been\w* a \w succourer\w* of \w many\w*, \w and\w* of \w myself\w* \w also\w*.  
+\v 3 \w Greet\w* \w Priscilla\w* \w and\w* \w Aquila\w* \w my\w* \w helpers\w* \w in\w* \w Christ\w* \w Jesus\w*:  
+\v 4 \w Who\w* \w have\w* \w for\w* \w my\w* \w life\w* laid \w down\w* their \w own\w* \w necks\w*: unto \w whom\w* \w not\w* \w only\w* \w I\w* give \w thanks\w*, \w but\w* \w also\w* \w all\w* the \w churches\w* of the \w Gentiles\w*.  
+\v 5 \w Likewise\w* \add greet\add* the \w church\w* that is \w in\w* \w their\w* \w house\w*. \w Salute\w* \w my\w* \w wellbeloved\w* \w Epaenetus\w*, \w who\w* \w is\w* the \w firstfruits\w* of \w Achaia\w* \w unto\w* \w Christ\w*.  
+\v 6 \w Greet\w* \w Mary\w*, \w who\w* \w bestowed\w* \w much\w* \w labour\w* \w on\w* \w us\w*.  
+\v 7 \w Salute\w* \w Andronicus\w* \w and\w* \w Junia\w*, \w my\w* \w kinsmen\w*, \w and\w* \w my\w* \w fellowprisoners\w*, \w who\w* \w are\w* of \w note\w* \w among\w* the \w apostles\w*, \w who\w* \w also\w* \w were\w* \w in\w* \w Christ\w* \w before\w* \w me\w*.  
+\v 8 \w Greet\w* \w Amplias\w* \w my\w* \w beloved\w* \w in\w* the \w Lord\w*.  
+\v 9 \w Salute\w* \w Urbane\w*, \w our\w* \w helper\w* \w in\w* \w Christ\w*, \w and\w* \w Stachys\w* \w my\w* \w beloved\w*.  
+\v 10 \w Salute\w* \w Apelles\w* \w approved\w* \w in\w* \w Christ\w*. \w Salute\w* them which \w are\w* \w of\w* \w Aristobulus’\w* \add household\add*.  
+\v 11 \w Salute\w* \w Herodion\w* \w my\w* \w kinsman\w*. \w Greet\w* them that \w be\w* \w of\w* \w the\w* \add household\add* of \w Narcissus\w*, which \w are\w* \w in\w* the \w Lord\w*.  
+\v 12 \w Salute\w* \w Tryphena\w* \w and\w* \w Tryphosa\w*, who \w labour\w* \w in\w* the \w Lord\w*. \w Salute\w* the \w beloved\w* \w Persis\w*, \w which\w* \w laboured\w* \w much\w* \w in\w* the \w Lord\w*.  
+\v 13 \w Salute\w* \w Rufus\w* \w chosen\w* \w in\w* the \w Lord\w*, \w and\w* \w his\w* \w mother\w* \w and\w* \w mine\w*.  
+\v 14 \w Salute\w* \w Asyncritus\w*, \w Phlegon\w*, \w Hermas\w*, \w Patrobas\w*, \w Hermes\w*, \w and\w* the \w brethren\w* which are \w with\w* \w them\w*.  
+\v 15 \w Salute\w* \w Philologus\w*, \w and\w* \w Julia\w*, \w Nereus\w*, \w and\w* \w his\w* \w sister\w*, \w and\w* \w Olympas\w*, \w and\w* \w all\w* the \w saints\w* which are \w with\w* \w them\w*.  
+\v 16 \w Salute\w* one \w another\w* \w with\w* \w an\w* \w holy\w* \w kiss\w*. The \w churches\w* of \w Christ\w* \w salute\w* \w you\w*.   
+\p
+\v 17 \w Now\w* I \w beseech\w* \w you\w*, \w brethren\w*, \w mark\w* them which \w cause\w* \w divisions\w* \w and\w* \w offences\w* contrary \w to\w* the \w doctrine\w* \w which\w* \w ye\w* have \w learned\w*; \w and\w* \w avoid\w* \w them\w*.  
+\v 18 \w For\w* they that are \w such\w* \w serve\w* \w not\w* \w our\w* \w Lord\w* \w Jesus\w* \w Christ\w*, \w but\w* their \w own\w* \w belly\w*; \w and\w* \w by\w* good \w words\w* \w and\w* fair \w speeches\w* \w deceive\w* the \w hearts\w* of the \w simple\w*.  
+\v 19 \w For\w* \w your\w* \w obedience\w* is come \w abroad\w* \w unto\w* \w all\w* \add men\add*. I am \w glad\w* \w therefore\w* \w on\w* \w your\w* \w behalf\w*: but \w yet\w* I would \w have\w* \w you\w* \w wise\w* \w unto\w* that which is \w good\w*, \w and\w* \w simple\w* \w concerning\w* \w evil\w*.  
+\v 20 \w And\w* the \w God\w* of \w peace\w* shall \w bruise\w* \w Satan\w* \w under\w* \w your\w* \w feet\w* \w shortly\w*. The \w grace\w* \w of\w* \w our\w* \w Lord\w* \w Jesus\w* \w Christ\w* \add be\add* \w with\w* \w you\w*. \w Amen\w*.   
+\p
+\v 21 \w Timotheus\w* \w my\w* \w workfellow\w*, \w and\w* \w Lucius\w*, \w and\w* \w Jason\w*, \w and\w* \w Sosipater\w*, \w my\w* \w kinsmen\w*, \w salute\w* \w you\w*.  
+\v 22 \w I\w* \w Tertius\w*, who \w wrote\w* \add this\add* \w epistle\w*, \w salute\w* \w you\w* \w in\w* the \w Lord\w*.  
+\v 23 \w Gaius\w* \w mine\w* \w host\w*, \w and\w* of \w the\w* \w whole\w* \w church\w*, \w saluteth\w* \w you\w*. \w Erastus\w* the \w chamberlain\w* of the \w city\w* \w saluteth\w* \w you\w*, \w and\w* \w Quartus\w* a \w brother\w*.  
+\v 24 The \w grace\w* \w of\w* \w our\w* \w Lord\w* \w Jesus\w* \w Christ\w* \add be\add* \w with\w* \w you\w* \w all\w*. \w Amen\w*.   
+\p
+\v 25 \w Now\w* to him that is of \w power\w* to \w stablish\w* \w you\w* according \w to\w* \w my\w* \w gospel\w*, \w and\w* the \w preaching\w* of \w Jesus\w* \w Christ\w*, according \w to\w* the \w revelation\w* of the \w mystery\w*, which was kept \w secret\w* since the world \w began\w*,  
+\v 26 \w But\w* \w now\w* is made \w manifest\w*, \w and\w* \w by\w* the \w scriptures\w* of the \w prophets\w*, according \w to\w* the \w commandment\w* of \w the\w* \w everlasting\w* \w God\w*, made \w known\w* \w to\w* \w all\w* \w nations\w* \w for\w* the \w obedience\w* of \w faith\w*:  
+\v 27 To \w God\w* \w only\w* \w wise\w*, \add be\add* \w glory\w* \w through\w* \w Jesus\w* \w Christ\w* \w for\w* \w ever\w*. \w Amen\w*.   
+\s1 Written to the Romans from Corinthus, \add and sent\add* by Phebe servant of the church at Cenchrea.  

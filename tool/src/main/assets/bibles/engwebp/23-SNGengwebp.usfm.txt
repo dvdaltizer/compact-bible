@@ -1,0 +1,549 @@
+\id SNG World English Bible (WEB) 
+\ide UTF-8
+\h Song of Solomon 
+\toc1 The Song of Solomon 
+\toc2 Song of Solomon 
+\toc3 Sng 
+\mt1 The Song of Solomon  
+\c 1  
+\p
+\v 1 \w The\w* \w Song\w* \w of\w* \w songs\w*, which \w is\w* \w Solomon\w*’s.   
+\sp Beloved  
+\q1
+\v 2 Let \w him\w* \w kiss\w* \w me\w* \w with\w* \w the\w* \w kisses\w* \w of\w* \w his\w* \w mouth\w*;  
+\q2 \w for\w* \w your\w* \w love\w* \w is\w* \w better\w* \w than\w* \w wine\w*.   
+\q1
+\v 3 \w Your\w* \w oils\w* \w have\w* \w a\w* \w pleasing\w* \w fragrance\w*.  
+\q2 \w Your\w* \w name\w* \w is\w* \w oil\w* \w poured\w* \w out\w*,  
+\q2 \w therefore\w* \w the\w* \w virgins\w* love \w you\w*.   
+\q1
+\v 4 \w Take\w* \w me\w* \w away\w* \w with\w* \w you\w*.  
+\q2 \w Let\w*’s hurry.  
+\q2 \w The\w* \w king\w* \w has\w* \w brought\w* \w me\w* into \w his\w* \w rooms\w*.  
+\sp Friends  
+\q1 We \w will\w* \w be\w* \w glad\w* \w and\w* \w rejoice\w* \w in\w* \w you\w*.  
+\q2 We \w will\w* praise \w your\w* \w love\w* more \w than\w* \w wine\w*!  
+\sp Beloved  
+\q1 \w They\w* \w are\w* \w right\w* \w to\w* \w love\w* \w you\w*.   
+\q1
+\v 5 I am dark, \w but\w* \w lovely\w*,  
+\q2 you \w daughters\w* \w of\w* \w Jerusalem\w*,  
+\q2 \w like\w* \w Kedar\w*’s tents,  
+\q2 \w like\w* \w Solomon\w*’s \w curtains\w*.   
+\q1
+\v 6 Don’t \w stare\w* \w at\w* \w me\w* because \w I\w* am \w dark\w*,  
+\q2 because \w the\w* \w sun\w* \w has\w* \w scorched\w* \w me\w*.  
+\q1 \w My\w* mother’s \w sons\w* \w were\w* \w angry\w* \w with\w* \w me\w*.  
+\q2 \w They\w* \w made\w* \w me\w* \w keeper\w* \w of\w* \w the\w* \w vineyards\w*.  
+\q2 \w I\w* haven’t \w kept\w* \w my\w* own \w vineyard\w*.   
+\q1
+\v 7 \w Tell\w* \w me\w*, \w you\w* whom \w my\w* \w soul\w* loves,  
+\q2 \w where\w* \w you\w* \w graze\w* \w your\w* \w flock\w*,  
+\q2 \w where\w* \w you\w* \w rest\w* \w them\w* \w at\w* \w noon\w*;  
+\q2 \w for\w* \w why\w* \w should\w* \w I\w* \w be\w* \w as\w* \w one\w* \w who\w* \w is\w* veiled  
+\q2 \w beside\w* \w the\w* \w flocks\w* \w of\w* \w your\w* \w companions\w*?   
+\sp Lover  
+\q1
+\v 8 If \w you\w* don’t \w know\w*, most \w beautiful\w* \w among\w* women,  
+\q2 follow \w the\w* tracks \w of\w* \w the\w* \w sheep\w*.  
+\q2 \w Graze\w* \w your\w* \w young\w* \w goats\w* \w beside\w* \w the\w* \w shepherds\w*’ \w tents\w*.   
+\b  
+\q1
+\v 9 \w I\w* have \w compared\w* you, my \w love\w*,  
+\q2 \w to\w* \w a\w* steed \w in\w* \w Pharaoh\w*’s \w chariots\w*.   
+\q1
+\v 10 \w Your\w* \w cheeks\w* \w are\w* \w beautiful\w* \w with\w* earrings,  
+\q2 \w your\w* \w neck\w* \w with\w* \w strings\w* \w of\w* jewels.   
+\sp Friends  
+\q1
+\v 11 \w We\w* \w will\w* \w make\w* \w you\w* earrings \w of\w* \w gold\w*,  
+\q2 \w with\w* \w studs\w* \w of\w* \w silver\w*.   
+\sp Beloved  
+\q1
+\v 12 \w While\w* \w the\w* \w king\w* sat \w at\w* \w his\w* \w table\w*,  
+\q2 \w my\w* \w perfume\w* \w spread\w* \w its\w* \w fragrance\w*.   
+\q1
+\v 13 My \w beloved\w* \w is\w* \w to\w* me \w a\w* sachet \w of\w* \w myrrh\w*,  
+\q2 \w that\w* \w lies\w* between my \w breasts\w*.   
+\q1
+\v 14 My \w beloved\w* \w is\w* \w to\w* me \w a\w* cluster \w of\w* \w henna\w* \w blossoms\w*  
+\q2 \w from\w* the \w vineyards\w* \w of\w* En Gedi.   
+\sp Lover  
+\q1
+\v 15 \w Behold\w*,\f + \fr 1:15 \ft “Behold”, from “\+wh הִנֵּה\+wh*”, means look at, take notice, observe, see, or gaze at. It is often used as an interjection.\f* \w you\w* \w are\w* \w beautiful\w*, my \w love\w*.  
+\q2 \w Behold\w*, \w you\w* \w are\w* \w beautiful\w*.  
+\q2 \w Your\w* \w eyes\w* \w are\w* \w like\w* \w doves\w*.   
+\sp Beloved  
+\q1
+\v 16 \w Behold\w*, you are \w beautiful\w*, my \w beloved\w*, \w yes\w*, \w pleasant\w*;  
+\q2 \w and\w* our \w couch\w* \w is\w* verdant.   
+\sp Lover  
+\q1
+\v 17 \w The\w* \w beams\w* \w of\w* our \w house\w* \w are\w* cedars.  
+\q2 Our \w rafters\w* \w are\w* firs.   
+\c 2  
+\sp Beloved  
+\q1
+\v 1 I am \w a\w* \w rose\w* \w of\w* \w Sharon\w*,  
+\q2 \w a\w* \w lily\w* \w of\w* the \w valleys\w*.   
+\sp Lover  
+\q1
+\v 2 \w As\w* \w a\w* \w lily\w* \w among\w* \w thorns\w*,  
+\q2 \w so\w* \w is\w* \w my\w* \w love\w* \w among\w* \w the\w* \w daughters\w*.   
+\sp Beloved  
+\q1
+\v 3 \w As\w* \w the\w* \w apple\w* \w tree\w* \w among\w* \w the\w* \w trees\w* \w of\w* \w the\w* \w wood\w*,  
+\q2 \w so\w* \w is\w* \w my\w* \w beloved\w* \w among\w* \w the\w* \w sons\w*.  
+\q1 \w I\w* \w sat\w* \w down\w* \w under\w* \w his\w* \w shadow\w* \w with\w* \w great\w* \w delight\w*,  
+\q2 \w his\w* \w fruit\w* \w was\w* \w sweet\w* \w to\w* \w my\w* \w taste\w*.   
+\q1
+\v 4 \w He\w* brought \w me\w* \w to\w* \w the\w* \w banquet\w* \w hall\w*.  
+\q2 \w His\w* \w banner\w* \w over\w* \w me\w* \w is\w* love.   
+\q1
+\v 5 Strengthen \w me\w* \w with\w* raisins,  
+\q2 \w refresh\w* \w me\w* \w with\w* \w apples\w*;  
+\q2 \w for\w* \w I\w* \w am\w* \w faint\w* \w with\w* love.   
+\q1
+\v 6 \w His\w* \w left\w* \w hand\w* \w is\w* \w under\w* \w my\w* \w head\w*.  
+\q2 \w His\w* \w right\w* \w hand\w* embraces \w me\w*.   
+\q1
+\v 7 \w I\w* \w adjure\w* \w you\w*, \w daughters\w* \w of\w* \w Jerusalem\w*,  
+\q2 \w by\w* \w the\w* \w roes\w*, \w or\w* \w by\w* \w the\w* hinds \w of\w* \w the\w* \w field\w*,  
+\q2 \w that\w* \w you\w* \w not\w* \w stir\w* \w up\w*, nor \w awaken\w* \w love\w*,  
+\q2 \w until\w* \w it\w* \w so\w* \w desires\w*.   
+\b  
+\q1
+\v 8 \w The\w* \w voice\w* \w of\w* \w my\w* \w beloved\w*!  
+\q2 \w Behold\w*, \w he\w* comes,  
+\q2 \w leaping\w* \w on\w* \w the\w* \w mountains\w*,  
+\q2 \w skipping\w* \w on\w* \w the\w* \w hills\w*.   
+\q1
+\v 9 \w My\w* \w beloved\w* \w is\w* \w like\w* \w a\w* \w roe\w* \w or\w* \w a\w* \w young\w* deer.  
+\q2 \w Behold\w*, \w he\w* \w stands\w* \w behind\w* \w our\w* \w wall\w*!  
+\q1 \w He\w* \w looks\w* \w in\w* \w at\w* \w the\w* \w windows\w*.  
+\q2 \w He\w* glances \w through\w* \w the\w* \w lattice\w*.   
+\b  
+\q1
+\v 10 \w My\w* \w beloved\w* \w spoke\w*, \w and\w* \w said\w* \w to\w* \w me\w*,  
+\q2 “\w Rise\w* \w up\w*, \w my\w* \w love\w*, \w my\w* \w beautiful\w* \w one\w*, \w and\w* \w come\w* \w away\w*.   
+\q1
+\v 11 \w For\w* \w behold\w*, \w the\w* \w winter\w* \w is\w* \w past\w*.  
+\q2 \w The\w* \w rain\w* \w is\w* \w over\w* \w and\w* \w gone\w*.   
+\q1
+\v 12 \w The\w* \w flowers\w* \w appear\w* \w on\w* \w the\w* earth.  
+\q2 \w The\w* \w time\w* \w of\w* \w the\w* singing \w has\w* \w come\w*,  
+\q2 \w and\w* \w the\w* \w voice\w* \w of\w* \w the\w* \w turtledove\w* \w is\w* \w heard\w* \w in\w* \w our\w* land.   
+\q1
+\v 13 \w The\w* \w fig\w* \w tree\w* ripens \w her\w* green \w figs\w*.  
+\q2 \w The\w* \w vines\w* are \w in\w* \w blossom\w*.  
+\q2 \w They\w* \w give\w* \w out\w* \w their\w* \w fragrance\w*.  
+\q1 \w Arise\w*, \w my\w* \w love\w*, \w my\w* \w beautiful\w* \w one\w*,  
+\q2 \w and\w* \w come\w* \w away\w*.”   
+\sp Lover  
+\q1
+\v 14 \w My\w* \w dove\w* \w in\w* \w the\w* \w clefts\w* \w of\w* \w the\w* \w rock\w*,  
+\q2 \w in\w* \w the\w* \w hiding\w* \w places\w* \w of\w* \w the\w* mountainside,  
+\q2 let \w me\w* \w see\w* \w your\w* \w face\w*.  
+\q2 Let \w me\w* \w hear\w* \w your\w* \w voice\w*;  
+\q2 \w for\w* \w your\w* \w voice\w* \w is\w* \w sweet\w* \w and\w* \w your\w* \w face\w* \w is\w* \w lovely\w*.   
+\q1
+\v 15 Catch \w for\w* us \w the\w* \w foxes\w*,  
+\q2 \w the\w* \w little\w* \w foxes\w* that plunder \w the\w* \w vineyards\w*;  
+\q2 \w for\w* our \w vineyards\w* are in \w blossom\w*.   
+\sp Beloved  
+\q1
+\v 16 \w My\w* \w beloved\w* \w is\w* mine, \w and\w* I am \w his\w*.  
+\q2 He browses \w among\w* \w the\w* \w lilies\w*.   
+\q1
+\v 17 \w Until\w* \w the\w* \w day\w* \w is\w* \w cool\w*, \w and\w* \w the\w* \w shadows\w* \w flee\w* \w away\w*,  
+\q2 \w turn\w*, \w my\w* \w beloved\w*,  
+\q2 \w and\w* \w be\w* \w like\w* \w a\w* \w roe\w* \w or\w* \w a\w* \w young\w* deer \w on\w* \w the\w* \w mountains\w* \w of\w* \w Bether\w*.   
+\c 3  
+\p
+\v 1 \w By\w* \w night\w* \w on\w* \w my\w* \w bed\w*,  
+\q2 \w I\w* \w sought\w* \w him\w* whom \w my\w* \w soul\w* loves.  
+\q2 \w I\w* \w sought\w* \w him\w*, \w but\w* \w I\w* didn’t \w find\w* \w him\w*.   
+\q1
+\v 2 \w I\w* \w will\w* \w get\w* \w up\w* \w now\w*, \w and\w* \w go\w* \w about\w* \w the\w* \w city\w*;  
+\q2 \w in\w* \w the\w* \w streets\w* \w and\w* \w in\w* \w the\w* \w squares\w* \w I\w* \w will\w* \w seek\w* \w him\w* whom \w my\w* \w soul\w* loves.  
+\q2 \w I\w* \w sought\w* \w him\w*, \w but\w* \w I\w* didn’t \w find\w* \w him\w*.   
+\q1
+\v 3 \w The\w* \w watchmen\w* \w who\w* \w go\w* \w about\w* \w the\w* \w city\w* \w found\w* \w me\w*;  
+\q2 “\w Have\w* \w you\w* \w seen\w* \w him\w* whom \w my\w* \w soul\w* loves?”   
+\q1
+\v 4 \w I\w* \w had\w* \w scarcely\w* \w passed\w* \w from\w* \w them\w*,  
+\q2 \w when\w* \w I\w* \w found\w* \w him\w* \w whom\w* \w my\w* \w soul\w* loves.  
+\q1 \w I\w* held \w him\w*, \w and\w* \w would\w* \w not\w* \w let\w* \w him\w* \w go\w*,  
+\q2 \w until\w* \w I\w* \w had\w* \w brought\w* \w him\w* \w into\w* \w my\w* mother’s \w house\w*,  
+\q2 \w into\w* \w the\w* \w room\w* \w of\w* \w her\w* \w who\w* \w conceived\w* \w me\w*.   
+\b  
+\q1
+\v 5 \w I\w* \w adjure\w* \w you\w*, \w daughters\w* \w of\w* \w Jerusalem\w*,  
+\q2 \w by\w* \w the\w* \w roes\w*, \w or\w* \w by\w* \w the\w* hinds \w of\w* \w the\w* \w field\w*,  
+\q2 \w that\w* \w you\w* \w not\w* \w stir\w* \w up\w* nor \w awaken\w* \w love\w*,  
+\q2 \w until\w* \w it\w* \w so\w* \w desires\w*.   
+\b  
+\q1
+\v 6 \w Who\w* \w is\w* \w this\w* \w who\w* \w comes\w* \w up\w* \w from\w* \w the\w* \w wilderness\w* \w like\w* \w pillars\w* \w of\w* \w smoke\w*,  
+\q2 \w perfumed\w* \w with\w* \w myrrh\w* \w and\w* \w frankincense\w*,  
+\q2 \w with\w* \w all\w* spices \w of\w* \w the\w* \w merchant\w*?   
+\q1
+\v 7 \w Behold\w*, \w it\w* \w is\w* \w Solomon\w*’s carriage!  
+\q2 \w Sixty\w* \w mighty\w* \w men\w* \w are\w* \w around\w* \w it\w*,  
+\q2 \w of\w* \w the\w* \w mighty\w* \w men\w* \w of\w* \w Israel\w*.   
+\q1
+\v 8 \w They\w* \w all\w* handle \w the\w* \w sword\w*, \w and\w* \w are\w* \w expert\w* \w in\w* \w war\w*.  
+\q2 \w Every\w* \w man\w* \w has\w* \w his\w* \w sword\w* \w on\w* \w his\w* \w thigh\w*,  
+\q2 \w because\w* \w of\w* \w fear\w* \w in\w* \w the\w* \w night\w*.   
+\b  
+\q1
+\v 9 \w King\w* \w Solomon\w* \w made\w* \w himself\w* \w a\w* carriage  
+\q2 \w of\w* \w the\w* \w wood\w* \w of\w* \w Lebanon\w*.   
+\q1
+\v 10 \w He\w* \w made\w* \w its\w* \w pillars\w* \w of\w* \w silver\w*,  
+\q2 \w its\w* \w bottom\w* \w of\w* \w gold\w*, \w its\w* \w seat\w* \w of\w* purple,  
+\q2 \w the\w* \w middle\w* \w of\w* \w it\w* being \w paved\w* \w with\w* love,  
+\q2 \w from\w* \w the\w* \w daughters\w* \w of\w* \w Jerusalem\w*.   
+\q1
+\v 11 \w Go\w* \w out\w*, \w you\w* \w daughters\w* \w of\w* \w Zion\w*, \w and\w* \w see\w* \w King\w* \w Solomon\w*,  
+\q2 \w with\w* \w the\w* \w crown\w* \w with\w* \w which\w* \w his\w* mother \w has\w* \w crowned\w* \w him\w*,  
+\q2 \w in\w* \w the\w* \w day\w* \w of\w* \w his\w* weddings,  
+\q2 \w in\w* \w the\w* \w day\w* \w of\w* \w the\w* \w gladness\w* \w of\w* \w his\w* \w heart\w*.   
+\c 4  
+\sp Lover  
+\p
+\v 1 \w Behold\w*, \w you\w* \w are\w* \w beautiful\w*, \w my\w* \w love\w*.  
+\q2 \w Behold\w*, \w you\w* \w are\w* \w beautiful\w*.  
+\q1 \w Your\w* \w eyes\w* \w are\w* \w like\w* \w doves\w* \w behind\w* \w your\w* \w veil\w*.  
+\q2 \w Your\w* \w hair\w* \w is\w* \w as\w* \w a\w* \w flock\w* \w of\w* \w goats\w*,  
+\q2 \w that\w* descend \w from\w* \w Mount\w* \w Gilead\w*.   
+\q1
+\v 2 \w Your\w* \w teeth\w* \w are\w* \w like\w* \w a\w* newly \w shorn\w* \w flock\w*,  
+\q2 \w which\w* \w have\w* \w come\w* \w up\w* \w from\w* \w the\w* \w washing\w*,  
+\q2 \w where\w* \w every\w* \w one\w* \w of\w* \w them\w* \w has\w* \w twins\w*.  
+\q2 \w None\w* \w is\w* \w bereaved\w* \w among\w* \w them\w*.   
+\q1
+\v 3 \w Your\w* \w lips\w* \w are\w* \w like\w* \w scarlet\w* \w thread\w*.  
+\q2 \w Your\w* \w mouth\w* \w is\w* \w lovely\w*.  
+\q2 \w Your\w* \w temples\w* \w are\w* \w like\w* \w a\w* \w piece\w* \w of\w* \w a\w* \w pomegranate\w* \w behind\w* \w your\w* \w veil\w*.   
+\q1
+\v 4 \w Your\w* \w neck\w* \w is\w* \w like\w* \w David\w*’s \w tower\w* \w built\w* \w for\w* \w an\w* armory,  
+\q2 \w on\w* \w which\w* \w a\w* thousand \w shields\w* \w hang\w*,  
+\q2 \w all\w* \w the\w* \w shields\w* \w of\w* \w the\w* \w mighty\w* \w men\w*.   
+\q1
+\v 5 \w Your\w* \w two\w* \w breasts\w* \w are\w* \w like\w* \w two\w* \w fawns\w*  
+\q2 \w that\w* \w are\w* \w twins\w* \w of\w* \w a\w* roe,  
+\q2 which \w feed\w* \w among\w* \w the\w* \w lilies\w*.   
+\b  
+\q1
+\v 6 \w Until\w* \w the\w* \w day\w* \w is\w* \w cool\w*, \w and\w* \w the\w* \w shadows\w* \w flee\w* \w away\w*,  
+\q2 \w I\w* \w will\w* \w go\w* \w to\w* \w the\w* \w mountain\w* \w of\w* \w myrrh\w*,  
+\q2 \w to\w* \w the\w* \w hill\w* \w of\w* \w frankincense\w*.   
+\b  
+\q1
+\v 7 \w You\w* are \w all\w* \w beautiful\w*, \w my\w* \w love\w*.  
+\q2 \w There\w* \w is\w* \w no\w* \w spot\w* \w in\w* \w you\w*.   
+\q1
+\v 8 Come \w with\w* \w me\w* \w from\w* \w Lebanon\w*, \w my\w* \w bride\w*,  
+\q2 \w with\w* \w me\w* \w from\w* \w Lebanon\w*.  
+\q2 \w Look\w* \w from\w* \w the\w* \w top\w* \w of\w* Amana,  
+\q2 \w from\w* \w the\w* \w top\w* \w of\w* \w Senir\w* \w and\w* \w Hermon\w*,  
+\q2 \w from\w* \w the\w* lions’ \w dens\w*,  
+\q2 \w from\w* \w the\w* \w mountains\w* \w of\w* \w the\w* \w leopards\w*.   
+\b  
+\q1
+\v 9 \w You\w* \w have\w* ravished my \w heart\w*, my sister, my \w bride\w*.  
+\q2 \w You\w* \w have\w* ravished my \w heart\w* \w with\w* one \w of\w* \w your\w* \w eyes\w*,  
+\q2 \w with\w* one \w chain\w* \w of\w* \w your\w* \w neck\w*.   
+\q1
+\v 10 \w How\w* \w beautiful\w* \w is\w* \w your\w* \w love\w*, \w my\w* sister, \w my\w* \w bride\w*!  
+\q2 \w How\w* \w much\w* \w better\w* \w is\w* \w your\w* \w love\w* \w than\w* \w wine\w*,  
+\q2 \w the\w* \w fragrance\w* \w of\w* \w your\w* perfumes \w than\w* \w all\w* \w kinds\w* \w of\w* \w spices\w*!   
+\q1
+\v 11 \w Your\w* \w lips\w*, \w my\w* \w bride\w*, \w drip\w* \w like\w* \w the\w* \w honeycomb\w*.  
+\q2 \w Honey\w* \w and\w* \w milk\w* \w are\w* \w under\w* \w your\w* \w tongue\w*.  
+\q2 \w The\w* \w smell\w* \w of\w* \w your\w* \w garments\w* \w is\w* \w like\w* \w the\w* \w smell\w* \w of\w* \w Lebanon\w*.   
+\q1
+\v 12 My sister, my \w bride\w*, is \w a\w* \w locked\w* \w up\w* \w garden\w*;  
+\q2 \w a\w* \w locked\w* \w up\w* \w spring\w*,  
+\q2 \w a\w* \w sealed\w* \w fountain\w*.   
+\q1
+\v 13 \w Your\w* \w shoots\w* \w are\w* an \w orchard\w* \w of\w* \w pomegranates\w*, \w with\w* \w precious\w* \w fruits\w*,  
+\q2 \w henna\w* \w with\w* \w spikenard\w* \w plants\w*,   
+\q2
+\v 14 \w spikenard\w* \w and\w* \w saffron\w*,  
+\q2 \w calamus\w* \w and\w* \w cinnamon\w*, \w with\w* \w every\w* kind \w of\w* \w incense\w* \w tree\w*;  
+\q2 \w myrrh\w* \w and\w* aloes, \w with\w* \w all\w* \w the\w* \w best\w* \w spices\w*,   
+\q2
+\v 15 \w a\w* \w fountain\w* \w of\w* \w gardens\w*,  
+\q2 \w a\w* \w well\w* \w of\w* \w living\w* \w waters\w*,  
+\q2 \w flowing\w* \w streams\w* \w from\w* \w Lebanon\w*.   
+\sp Beloved  
+\q1
+\v 16 \w Awake\w*, \w north\w* \w wind\w*, \w and\w* come, you \w south\w*!  
+\q2 \w Blow\w* on \w my\w* \w garden\w*, \w that\w* \w its\w* \w spices\w* may \w flow\w* \w out\w*.  
+\q1 Let \w my\w* \w beloved\w* come into \w his\w* \w garden\w*,  
+\q2 \w and\w* taste \w his\w* \w precious\w* \w fruits\w*.   
+\c 5  
+\sp Lover  
+\q1
+\v 1 I \w have\w* come into \w my\w* \w garden\w*, \w my\w* sister, \w my\w* \w bride\w*.  
+\q2 I \w have\w* gathered \w my\w* \w myrrh\w* \w with\w* \w my\w* \w spice\w*;  
+\q2 I \w have\w* eaten \w my\w* \w honeycomb\w* \w with\w* \w my\w* \w honey\w*;  
+\q2 I \w have\w* \w drunk\w* \w my\w* \w wine\w* \w with\w* \w my\w* \w milk\w*.  
+\sp Friends  
+\q1 Eat, \w friends\w*!  
+\q2 \w Drink\w*, yes, \w drink\w* \w abundantly\w*, \w beloved\w*.   
+\sp Beloved  
+\q1
+\v 2 \w I\w* \w was\w* \w asleep\w*, \w but\w* \w my\w* \w heart\w* \w was\w* \w awake\w*.  
+\q2 \w It\w* \w is\w* \w the\w* \w voice\w* \w of\w* \w my\w* \w beloved\w* who knocks:  
+\q2 “\w Open\w* \w to\w* \w me\w*, \w my\w* sister, \w my\w* \w love\w*, \w my\w* \w dove\w*, \w my\w* \w undefiled\w*;  
+\q2 \w for\w* \w my\w* \w head\w* \w is\w* \w filled\w* \w with\w* \w dew\w*,  
+\q2 \w and\w* \w my\w* \w hair\w* \w with\w* \w the\w* dampness \w of\w* \w the\w* \w night\w*.”   
+\q1
+\v 3 I \w have\w* \w taken\w* \w off\w* \w my\w* \w robe\w*. Indeed, must I \w put\w* it \w on\w*?  
+\q2 I \w have\w* \w washed\w* \w my\w* \w feet\w*. Indeed, must I soil \w them\w*?   
+\q1
+\v 4 \w My\w* \w beloved\w* \w thrust\w* \w his\w* \w hand\w* \w in\w* \w through\w* \w the\w* latch \w opening\w*.  
+\q2 \w My\w* \w heart\w* pounded \w for\w* \w him\w*.   
+\q1
+\v 5 \w I\w* \w rose\w* \w up\w* \w to\w* \w open\w* \w for\w* \w my\w* \w beloved\w*.  
+\q2 \w My\w* \w hands\w* \w dripped\w* \w with\w* \w myrrh\w*,  
+\q2 \w my\w* fingers \w with\w* \w liquid\w* \w myrrh\w*,  
+\q2 \w on\w* \w the\w* \w handles\w* \w of\w* \w the\w* \w lock\w*.   
+\q1
+\v 6 \w I\w* \w opened\w* \w to\w* \w my\w* \w beloved\w*;  
+\q2 \w but\w* \w my\w* \w beloved\w* \w left\w*, \w and\w* \w had\w* \w gone\w* \w away\w*.  
+\q1 \w My\w* \w heart\w* \w went\w* \w out\w* \w when\w* \w he\w* \w spoke\w*.  
+\q2 \w I\w* \w looked\w* \w for\w* \w him\w*, \w but\w* \w I\w* didn’t \w find\w* \w him\w*.  
+\q2 \w I\w* \w called\w* \w him\w*, \w but\w* \w he\w* didn’t \w answer\w*.   
+\q1
+\v 7 \w The\w* \w watchmen\w* \w who\w* \w go\w* \w about\w* \w the\w* \w city\w* \w found\w* \w me\w*.  
+\q2 \w They\w* \w beat\w* \w me\w*.  
+\q2 \w They\w* bruised \w me\w*.  
+\q2 \w The\w* \w keepers\w* \w of\w* \w the\w* \w walls\w* \w took\w* \w my\w* cloak \w away\w* \w from\w* \w me\w*.   
+\b  
+\q1
+\v 8 \w I\w* \w adjure\w* \w you\w*, \w daughters\w* \w of\w* \w Jerusalem\w*,  
+\q2 If \w you\w* \w find\w* \w my\w* \w beloved\w*,  
+\q2 \w that\w* \w you\w* \w tell\w* \w him\w* \w that\w* \w I\w* \w am\w* \w faint\w* \w with\w* \w love\w*.   
+\sp Friends  
+\q1
+\v 9 \w How\w* \w is\w* \w your\w* \w beloved\w* better \w than\w* another \w beloved\w*,  
+\q2 \w you\w* \w fairest\w* \w among\w* women?  
+\q1 \w How\w* \w is\w* \w your\w* \w beloved\w* better \w than\w* another \w beloved\w*,  
+\q1 \w that\w* \w you\w* \w do\w* \w so\w* \w adjure\w* us?   
+\sp Beloved  
+\q1
+\v 10 My \w beloved\w* \w is\w* \w white\w* \w and\w* ruddy.  
+\q2 \w The\w* best among \w ten\w* \w thousand\w*.   
+\q1
+\v 11 \w His\w* \w head\w* \w is\w* \w like\w* \w the\w* purest \w gold\w*.  
+\q2 \w His\w* \w hair\w* \w is\w* \w bushy\w*, \w black\w* as \w a\w* \w raven\w*.   
+\q1
+\v 12 \w His\w* \w eyes\w* \w are\w* \w like\w* \w doves\w* \w beside\w* \w the\w* \w water\w* brooks,  
+\q2 \w washed\w* \w with\w* \w milk\w*, \w mounted\w* \w like\w* \w jewels\w*.   
+\q1
+\v 13 \w His\w* \w cheeks\w* \w are\w* \w like\w* \w a\w* \w bed\w* \w of\w* \w spices\w* \w with\w* \w towers\w* \w of\w* perfumes.  
+\q2 \w His\w* \w lips\w* \w are\w* \w like\w* \w lilies\w*, \w dropping\w* \w liquid\w* \w myrrh\w*.   
+\q1
+\v 14 \w His\w* \w hands\w* \w are\w* \w like\w* \w rings\w* \w of\w* \w gold\w* \w set\w* \w with\w* \w beryl\w*.  
+\q2 \w His\w* \w body\w* \w is\w* \w like\w* \w ivory\w* \w work\w* \w overlaid\w* \w with\w* \w sapphires\w*.   
+\q1
+\v 15 \w His\w* \w legs\w* \w are\w* \w like\w* \w pillars\w* \w of\w* \w marble\w* \w set\w* \w on\w* sockets \w of\w* \w fine\w* \w gold\w*.  
+\q2 \w His\w* \w appearance\w* \w is\w* \w like\w* \w Lebanon\w*, excellent \w as\w* \w the\w* cedars.   
+\q1
+\v 16 \w His\w* \w mouth\w* \w is\w* \w sweetness\w*;  
+\q2 yes, \w he\w* \w is\w* \w altogether\w* \w lovely\w*.  
+\q1 \w This\w* \w is\w* \w my\w* \w beloved\w*, \w and\w* \w this\w* \w is\w* \w my\w* \w friend\w*,  
+\q2 \w daughters\w* \w of\w* \w Jerusalem\w*.   
+\c 6  
+\sp Friends  
+\q1
+\v 1 Where \w has\w* \w your\w* \w beloved\w* \w gone\w*, \w you\w* \w fairest\w* \w among\w* women?  
+\q2 Where \w has\w* \w your\w* \w beloved\w* \w turned\w*, \w that\w* \w we\w* may \w seek\w* \w him\w* \w with\w* \w you\w*?   
+\sp Beloved  
+\q1
+\v 2 \w My\w* \w beloved\w* \w has\w* \w gone\w* \w down\w* \w to\w* \w his\w* \w garden\w*,  
+\q2 \w to\w* \w the\w* \w beds\w* \w of\w* \w spices\w*,  
+\q2 \w to\w* \w pasture\w* \w his\w* flock \w in\w* \w the\w* \w gardens\w*, \w and\w* \w to\w* \w gather\w* \w lilies\w*.   
+\q1
+\v 3 I am \w my\w* \w beloved\w*’s, \w and\w* \w my\w* \w beloved\w* \w is\w* mine.  
+\q2 He browses \w among\w* \w the\w* \w lilies\w*.   
+\b  
+\sp Lover  
+\q1
+\v 4 You are \w beautiful\w*, my \w love\w*, \w as\w* \w Tirzah\w*,  
+\q2 \w lovely\w* \w as\w* \w Jerusalem\w*,  
+\q2 awesome \w as\w* an \w army\w* \w with\w* \w banners\w*.   
+\q1
+\v 5 \w Turn\w* \w away\w* \w your\w* \w eyes\w* \w from\w* \w me\w*,  
+\q2 \w for\w* \w they\w* \w have\w* \w overcome\w* \w me\w*.  
+\q1 \w Your\w* \w hair\w* \w is\w* \w like\w* \w a\w* \w flock\w* \w of\w* \w goats\w*,  
+\q2 \w that\w* lie along \w the\w* \w side\w* \w of\w* \w Gilead\w*.   
+\q1
+\v 6 \w Your\w* \w teeth\w* \w are\w* \w like\w* \w a\w* \w flock\w* \w of\w* \w ewes\w*,  
+\q2 \w which\w* \w have\w* \w come\w* \w up\w* \w from\w* \w the\w* \w washing\w*,  
+\q2 \w of\w* \w which\w* \w every\w* \w one\w* \w has\w* \w twins\w*;  
+\q2 \w not\w* \w one\w* \w is\w* \w bereaved\w* \w among\w* \w them\w*.   
+\q1
+\v 7 \w Your\w* \w temples\w* are like \w a\w* \w piece\w* \w of\w* \w a\w* \w pomegranate\w* \w behind\w* \w your\w* \w veil\w*.   
+\b  
+\q1
+\v 8 \w There\w* \w are\w* \w sixty\w* \w queens\w*, \w eighty\w* \w concubines\w*,  
+\q2 \w and\w* \w virgins\w* \w without\w* \w number\w*.   
+\q1
+\v 9 \w My\w* \w dove\w*, \w my\w* \w perfect\w* \w one\w*, \w is\w* unique.  
+\q2 \w She\w* \w is\w* \w her\w* mother’s only \w daughter\w*.  
+\q2 \w She\w* \w is\w* \w the\w* favorite \w one\w* \w of\w* \w her\w* \w who\w* \w bore\w* \w her\w*.  
+\q1 \w The\w* \w daughters\w* \w saw\w* \w her\w*, \w and\w* called \w her\w* blessed.  
+\q2 \w The\w* \w queens\w* \w and\w* \w the\w* \w concubines\w* \w saw\w* \w her\w*, \w and\w* \w they\w* \w praised\w* \w her\w*.   
+\b  
+\q1
+\v 10 \w Who\w* \w is\w* \w she\w* \w who\w* \w looks\w* \w out\w* \w as\w* \w the\w* \w morning\w*,  
+\q2 \w beautiful\w* \w as\w* \w the\w* \w moon\w*,  
+\q2 \w clear\w* \w as\w* \w the\w* \w sun\w*,  
+\q2 \w and\w* awesome \w as\w* \w an\w* \w army\w* \w with\w* \w banners\w*?   
+\b  
+\q1
+\v 11 \w I\w* \w went\w* \w down\w* \w into\w* \w the\w* nut \w tree\w* grove,  
+\q2 \w to\w* \w see\w* \w the\w* green plants \w of\w* \w the\w* \w valley\w*,  
+\q2 \w to\w* \w see\w* \w whether\w* \w the\w* \w vine\w* \w budded\w*,  
+\q2 \w and\w* \w the\w* \w pomegranates\w* \w were\w* \w in\w* flower.   
+\q1
+\v 12 \w Without\w* realizing \w it\w*,  
+\q2 \w my\w* \w desire\w* \w set\w* \w me\w* \w with\w* \w my\w* royal \w people\w*’s \w chariots\w*.   
+\sp Friends  
+\q1
+\v 13 Return, return, Shulammite!  
+\q2 Return, return, that \w we\w* may gaze at you.  
+\sp Lover  
+\q1 Why do you desire to gaze at the Shulammite,  
+\q2 as at the dance of Mahanaim?   
+\c 7  
+\p
+\v 1 \w How\w* beautiful \w are\w* \w your\w* feet \w in\w* sandals, prince’s daughter!  
+\q2 \w Your\w* rounded thighs \w are\w* \w like\w* jewels,  
+\q2 \w the\w* work \w of\w* \w the\w* hands \w of\w* \w a\w* skillful workman.   
+\q1
+\v 2 \w Your\w* \w body\w* \w is\w* \w like\w* \w a\w* \w round\w* goblet,  
+\q2 no mixed wine \w is\w* wanting.  
+\q1 \w Your\w* waist \w is\w* \w like\w* \w a\w* heap \w of\w* wheat,  
+\q2 \w set\w* \w about\w* \w with\w* lilies.   
+\q1
+\v 3 Your two breasts are \w like\w* two fawns,  
+\q2 that are twins \w of\w* \w a\w* roe.   
+\q1
+\v 4 Your neck is \w like\w* an ivory tower.  
+\q2 Your eyes \w are\w* \w like\w* \w the\w* pools \w in\w* Heshbon \w by\w* \w the\w* gate \w of\w* Bathrabbim.  
+\q2 Your nose is \w like\w* \w the\w* tower \w of\w* Lebanon which looks toward Damascus.   
+\q1
+\v 5 \w Your\w* \w head\w* \w on\w* \w you\w* \w is\w* \w like\w* Carmel.  
+\q2 \w The\w* hair \w of\w* \w your\w* \w head\w* \w like\w* purple.  
+\q2 \w The\w* \w king\w* \w is\w* held captive \w in\w* \w its\w* tresses.   
+\q1
+\v 6 How beautiful \w and\w* how pleasant \w you\w* \w are\w*,  
+\q2 love, \w for\w* delights!   
+\q1
+\v 7 \w This\w*, \w your\w* stature, \w is\w* like \w a\w* palm tree,  
+\q2 \w your\w* breasts like its fruit.   
+\q1
+\v 8 \w I\w* said, “\w I\w* will climb up into \w the\w* \w palm\w* \w tree\w*.  
+\q2 \w I\w* will take hold \w of\w* its fruit.”  
+\q1 Let your \w breasts\w* be \w like\w* clusters \w of\w* \w the\w* vine,  
+\q2 \w the\w* smell \w of\w* your breath \w like\w* apples.   
+\q1
+\v 9 \w Your\w* mouth \w is\w* \w like\w* \w the\w* best wine,  
+\q2 \w that\w* \w goes\w* down smoothly \w for\w* \w my\w* beloved,  
+\q2 gliding \w through\w* \w the\w* lips \w of\w* \w those\w* who \w are\w* asleep.   
+\sp Beloved  
+\q1
+\v 10 \w I\w* \w am\w* \w my\w* \w beloved\w*’s.  
+\q2 \w His\w* desire \w is\w* \w toward\w* \w me\w*.   
+\q1
+\v 11 Come, \w my\w* \w beloved\w*! Let’s go \w out\w* \w into\w* \w the\w* field.  
+\q2 Let’s lodge \w in\w* \w the\w* villages.   
+\q1
+\v 12 \w Let\w*’s \w go\w* early \w up\w* \w to\w* \w the\w* vineyards.  
+\q2 \w Let\w*’s see whether \w the\w* vine \w has\w* budded,  
+\q2 \w its\w* blossom \w is\w* open,  
+\q2 \w and\w* \w the\w* pomegranates are \w in\w* flower.  
+\q2 \w There\w* \w I\w* \w will\w* \w give\w* \w you\w* \w my\w* \w love\w*.   
+\q1
+\v 13 \w The\w* mandrakes \w produce\w* fragrance.  
+\q2 \w At\w* \w our\w* doors \w are\w* \w all\w* kinds \w of\w* precious fruits, new \w and\w* old,  
+\q2 \w which\w* \w I\w* \w have\w* \w stored\w* \w up\w* \w for\w* \w you\w*, \w my\w* \w beloved\w*.   
+\c 8  
+\p
+\v 1 \w Oh\w* \w that\w* \w you\w* \w were\w* \w like\w* \w my\w* brother,  
+\q2 \w who\w* \w nursed\w* \w from\w* \w the\w* \w breasts\w* \w of\w* \w my\w* mother!  
+\q1 If \w I\w* \w found\w* \w you\w* \w outside\w*, \w I\w* \w would\w* \w kiss\w* \w you\w*;  
+\q2 \w yes\w*, \w and\w* \w no\w* \w one\w* \w would\w* despise \w me\w*.   
+\q1
+\v 2 \w I\w* would \w lead\w* \w you\w*, bringing \w you\w* into \w the\w* \w house\w* \w of\w* \w my\w* mother,  
+\q2 \w who\w* would \w instruct\w* \w me\w*.  
+\q1 \w I\w* would \w have\w* \w you\w* \w drink\w* \w spiced\w* \w wine\w*,  
+\q2 \w of\w* \w the\w* \w juice\w* \w of\w* \w my\w* \w pomegranate\w*.   
+\q1
+\v 3 \w His\w* \w left\w* \w hand\w* would \w be\w* \w under\w* \w my\w* \w head\w*.  
+\q2 \w His\w* \w right\w* \w hand\w* would \w embrace\w* \w me\w*.   
+\b  
+\q1
+\v 4 \w I\w* \w adjure\w* \w you\w*, \w daughters\w* \w of\w* \w Jerusalem\w*,  
+\q2 \w that\w* \w you\w* \w not\w* \w stir\w* \w up\w*, nor \w awaken\w* \w love\w*,  
+\q2 \w until\w* \w it\w* \w so\w* \w desires\w*.   
+\sp Friends  
+\q1
+\v 5 \w Who\w* \w is\w* \w this\w* \w who\w* \w comes\w* \w up\w* \w from\w* \w the\w* \w wilderness\w*,  
+\q2 \w leaning\w* \w on\w* \w her\w* \w beloved\w*?  
+\b  
+\sp Beloved  
+\q1 \w Under\w* \w the\w* \w apple\w* \w tree\w* \w I\w* \w awakened\w* \w you\w*.  
+\q2 \w There\w* \w your\w* mother \w conceived\w* \w you\w*.  
+\q2 \w There\w* \w she\w* \w was\w* \w in\w* \w labor\w* \w and\w* \w bore\w* \w you\w*.   
+\b  
+\q1
+\v 6 \w Set\w* \w me\w* \w as\w* \w a\w* \w seal\w* \w on\w* \w your\w* \w heart\w*,  
+\q2 \w as\w* \w a\w* \w seal\w* \w on\w* \w your\w* \w arm\w*;  
+\q2 \w for\w* love \w is\w* \w strong\w* \w as\w* \w death\w*.  
+\q2 \w Jealousy\w* \w is\w* \w as\w* \w cruel\w* \w as\w* \w Sheol\w*.\f + \fr 8:6 \ft Sheol is the place of the dead. \f*  
+\q2 \w Its\w* \w flashes\w* \w are\w* \w flashes\w* \w of\w* \w fire\w*,  
+\q2 \w a\w* very \w flame\w* \w of\w* \w the\w* \w LORD\w*.\f + \fr 8:6 \ft Hebrew: יה Yah\f*   
+\q1
+\v 7 \w Many\w* \w waters\w* \w can\w*’t \w quench\w* love,  
+\q2 \w neither\w* \w can\w* \w floods\w* \w drown\w* \w it\w*.  
+\q1 If \w a\w* \w man\w* \w would\w* \w give\w* \w all\w* \w the\w* \w wealth\w* \w of\w* \w his\w* \w house\w* \w for\w* love,  
+\q2 \w he\w* \w would\w* \w be\w* utterly scorned.   
+\sp Brothers  
+\q1
+\v 8 \w We\w* \w have\w* \w a\w* \w little\w* sister.  
+\q2 \w She\w* \w has\w* \w no\w* \w breasts\w*.  
+\q1 \w What\w* \w shall\w* \w we\w* \w do\w* \w for\w* \w our\w* sister  
+\q2 \w in\w* \w the\w* \w day\w* \w when\w* \w she\w* \w is\w* \w to\w* \w be\w* \w spoken\w* \w for\w*?   
+\b  
+\q1
+\v 9 \w If\w* \w she\w* \w is\w* \w a\w* \w wall\w*,  
+\q2 \w we\w* \w will\w* \w build\w* \w on\w* \w her\w* \w a\w* turret \w of\w* \w silver\w*.  
+\q1 \w If\w* \w she\w* \w is\w* \w a\w* \w door\w*,  
+\q2 \w we\w* \w will\w* enclose \w her\w* \w with\w* \w boards\w* \w of\w* cedar.   
+\sp Beloved  
+\q1
+\v 10 \w I\w* \w am\w* \w a\w* \w wall\w*, \w and\w* \w my\w* \w breasts\w* \w like\w* \w towers\w*,  
+\q2 \w then\w* \w I\w* \w was\w* \w in\w* \w his\w* \w eyes\w* \w like\w* \w one\w* \w who\w* \w found\w* \w peace\w*.   
+\q1
+\v 11 \w Solomon\w* \w had\w* \w a\w* \w vineyard\w* \w at\w* Baal Hamon.  
+\q2 \w He\w* leased \w out\w* \w the\w* \w vineyard\w* \w to\w* \w keepers\w*.  
+\q2 \w Each\w* \w was\w* \w to\w* \w bring\w* \w a\w* thousand \w shekels\w*\f + \fr 8:11 \ft A shekel is about 10 grams or about 0.35 ounces, so 1000 shekels is about 10 kilograms or about 22 pounds.\f* \w of\w* \w silver\w* \w for\w* \w its\w* \w fruit\w*.   
+\q1
+\v 12 \w My\w* \w own\w* \w vineyard\w* \w is\w* \w before\w* \w me\w*.  
+\q2 \w The\w* thousand \w are\w* \w for\w* \w you\w*, \w Solomon\w*,  
+\q2 \w two\w* \w hundred\w* \w for\w* those who tend \w its\w* \w fruit\w*.   
+\sp Lover  
+\q1
+\v 13 \w You\w* \w who\w* \w dwell\w* \w in\w* \w the\w* \w gardens\w*, \w with\w* friends \w in\w* attendance,  
+\q2 let \w me\w* \w hear\w* \w your\w* \w voice\w*!   
+\sp Beloved  
+\q1
+\v 14 Come \w away\w*, \w my\w* \w beloved\w*!  
+\q2 \w Be\w* \w like\w* \w a\w* \w gazelle\w* \w or\w* \w a\w* \w young\w* stag \w on\w* \w the\w* \w mountains\w* \w of\w* \w spices\w*!   

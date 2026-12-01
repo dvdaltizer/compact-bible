@@ -1,0 +1,998 @@
+\id MRK 41-MRK-web.sfm World English Bible (WEB) 
+\ide UTF-8
+\h Mark 
+\toc1 The Good News According to Mark 
+\toc2 Mark 
+\toc3 Mrk 
+\mt2 The Good News According to  
+\mt1 Mark  
+\c 1  
+\p
+\v 1 \w The\w* beginning \w of\w* \w the\w* \w Good\w* \w News\w* \w of\w* \w Jesus\w* \w Christ\w*, \w the\w* Son \w of\w* \w God\w*.   
+\p
+\v 2 \w As\w* \w it\w* \w is\w* \w written\w* \w in\w* \w the\w* \w prophets\w*,  
+\q1 “\w Behold\w*,\f + \fr 1:2 \ft “Behold”, from “ἰδοὺ”, means look at, take notice, observe, see, or gaze at. It is often used as an interjection.\f* \w I\w* send \w my\w* messenger \w before\w* \w your\w* \w face\w*,  
+\q2 \w who\w* \w will\w* \w prepare\w* \w your\w* \w way\w* \w before\w* \w you\w*:\x + \xo 1:2 \xt Malachi 3:1\x*   
+\q1
+\v 3 \w the\w* \w voice\w* \w of\w* \w one\w* crying \w in\w* \w the\w* \w wilderness\w*,  
+\q2 ‘\w Make\w* \w ready\w* \w the\w* \w way\w* \w of\w* \w the\w* \w Lord\w*!  
+\q2 \w Make\w* \w his\w* \w paths\w* \w straight\w*!’”\x + \xo 1:3 \xt Isaiah 40:3\x*   
+\p
+\v 4 \w John\w* \w came\w* baptizing\f + \fr 1:4 \ft or, immersing\f* \w in\w* \w the\w* \w wilderness\w* \w and\w* \w preaching\w* \w the\w* baptism \w of\w* \w repentance\w* \w for\w* forgiveness \w of\w* sins.  
+\v 5 \w All\w* \w the\w* \w country\w* \w of\w* \w Judea\w* \w and\w* \w all\w* \w those\w* \w of\w* \w Jerusalem\w* \w went\w* \w out\w* \w to\w* \w him\w*. \w They\w* \w were\w* baptized \w by\w* \w him\w* \w in\w* \w the\w* \w Jordan\w* \w river\w*, \w confessing\w* \w their\w* sins.  
+\v 6 \w John\w* \w was\w* \w clothed\w* \w with\w* \w camel\w*’s \w hair\w* \w and\w* \w a\w* \w leather\w* \w belt\w* \w around\w* \w his\w* \w waist\w*. \w He\w* \w ate\w* locusts \w and\w* \w wild\w* \w honey\w*.  
+\v 7 \w He\w* \w preached\w*, \w saying\w*, “\w After\w* \w me\w* \w comes\w* \w he\w* \w who\w* \w is\w* \w mightier\w* \w than\w* \w I\w*, \w the\w* strap \w of\w* \w whose\w* \w sandals\w* \w I\w* \w am\w* \w not\w* \w worthy\w* \w to\w* \w stoop\w* \w down\w* \w and\w* loosen.  
+\v 8 \w I\w* baptized \w you\w* \w in\w*\f + \fr 1:8 \ft The Greek word (en) translated here as “in” could also be translated as “with” in some contexts.\f* \w water\w*, \w but\w* \w he\w* \w will\w* baptize \w you\w* \w in\w* \w the\w* \w Holy\w* \w Spirit\w*.”   
+\p
+\v 9 \w In\w* \w those\w* \w days\w*, \w Jesus\w* \w came\w* \w from\w* \w Nazareth\w* \w of\w* \w Galilee\w*, \w and\w* \w was\w* baptized \w by\w* \w John\w* \w in\w* \w the\w* \w Jordan\w*.  
+\v 10 \w Immediately\w* \w coming\w* \w up\w* \w from\w* \w the\w* \w water\w*, \w he\w* \w saw\w* \w the\w* \w heavens\w* parting \w and\w* \w the\w* \w Spirit\w* \w descending\w* \w on\w* \w him\w* \w like\w* \w a\w* \w dove\w*.  
+\v 11 \w A\w* \w voice\w* \w came\w* \w out\w* \w of\w* \w the\w* \w sky\w*, “\w You\w* \w are\w* \w my\w* beloved \w Son\w*, \w in\w* \w whom\w* \w I\w* \w am\w* \w well\w* \w pleased\w*.”   
+\p
+\v 12 \w Immediately\w* \w the\w* \w Spirit\w* \w drove\w* \w him\w* \w out\w* \w into\w* \w the\w* \w wilderness\w*.  
+\v 13 \w He\w* \w was\w* \w there\w* \w in\w* \w the\w* \w wilderness\w* \w forty\w* \w days\w*, \w tempted\w* \w by\w* \w Satan\w*. \w He\w* \w was\w* \w with\w* \w the\w* \w wild\w* animals; \w and\w* \w the\w* angels \w were\w* \w serving\w* \w him\w*.   
+\p
+\v 14 \w Now\w* \w after\w* \w John\w* \w was\w* \w taken\w* \w into\w* \w custody\w*, \w Jesus\w* \w came\w* \w into\w* \w Galilee\w*, \w preaching\w* \w the\w* \w Good\w* \w News\w* \w of\w* \w God\w*’s Kingdom,  
+\v 15 \w and\w* \w saying\w*, \wj “\+w The\+w* \+w time\+w* \+w is\+w* \+w fulfilled\+w*, \+w and\+w* \+w God\+w*’s Kingdom \+w is\+w* \+w at\+w* \+w hand\+w*! \+w Repent\+w*, \+w and\+w* \+w believe\+w* \+w in\+w* \+w the\+w* \+w Good\+w* \+w News\+w*.”\wj*   
+\p
+\v 16 \w Passing\w* \w along\w* \w by\w* \w the\w* \w sea\w* \w of\w* \w Galilee\w*, \w he\w* \w saw\w* \w Simon\w* \w and\w* Andrew, \w the\w* brother \w of\w* \w Simon\w*, casting \w a\w* net \w into\w* \w the\w* \w sea\w*, \w for\w* \w they\w* \w were\w* fishermen.  
+\v 17 \w Jesus\w* \w said\w* \w to\w* \w them\w*, \wj “\+w Come\+w* \+w after\+w* \+w me\+w*, \+w and\+w* \+w I\+w* \+w will\+w* \+w make\+w* \+w you\+w* \+w into\+w* fishers \+w for\+w* \+w men\+w*.”\wj*   
+\p
+\v 18 \w Immediately\w* \w they\w* left \w their\w* \w nets\w*, \w and\w* followed \w him\w*.   
+\p
+\v 19 \w Going\w* \w on\w* \w a\w* \w little\w* \w further\w* \w from\w* \w there\w*, \w he\w* \w saw\w* \w James\w* \w the\w* son \w of\w* \w Zebedee\w*, \w and\w* \w John\w* \w his\w* brother, \w who\w* \w were\w* \w also\w* \w in\w* \w the\w* \w boat\w* \w mending\w* \w the\w* \w nets\w*.  
+\v 20 \w Immediately\w* \w he\w* \w called\w* \w them\w*, \w and\w* \w they\w* left \w their\w* \w father\w*, \w Zebedee\w*, \w in\w* \w the\w* \w boat\w* \w with\w* \w the\w* \w hired\w* \w servants\w*, \w and\w* \w went\w* \w after\w* \w him\w*.   
+\p
+\v 21 \w They\w* \w went\w* \w into\w* \w Capernaum\w*, \w and\w* \w immediately\w* \w on\w* \w the\w* \w Sabbath\w* \w day\w* \w he\w* \w entered\w* \w into\w* \w the\w* \w synagogue\w* \w and\w* \w taught\w*.  
+\v 22 \w They\w* \w were\w* \w astonished\w* \w at\w* \w his\w* \w teaching\w*, \w for\w* \w he\w* \w taught\w* \w them\w* \w as\w* \w having\w* \w authority\w*, \w and\w* \w not\w* \w as\w* \w the\w* \w scribes\w*.  
+\v 23 \w Immediately\w* \w there\w* \w was\w* \w in\w* \w their\w* \w synagogue\w* \w a\w* man \w with\w* \w an\w* unclean \w spirit\w*, \w and\w* \w he\w* \w cried\w* \w out\w*,  
+\v 24 \w saying\w*, “Ha! \w What\w* \w do\w* \w we\w* \w have\w* \w to\w* \w do\w* \w with\w* \w you\w*, \w Jesus\w*, \w you\w* \w Nazarene\w*? \w Have\w* \w you\w* \w come\w* \w to\w* destroy \w us\w*? \w I\w* \w know\w* \w who\w* \w you\w* \w are\w*: \w the\w* Holy \w One\w* \w of\w* \w God\w*!”   
+\p
+\v 25 \w Jesus\w* \w rebuked\w* \w him\w*, \w saying\w*, \wj “\+w Be\+w* \+w quiet\+w*, \+w and\+w* \+w come\+w* \+w out\+w* \+w of\+w* \+w him\+w*!” \wj*   
+\p
+\v 26 \w The\w* unclean \w spirit\w*, convulsing \w him\w* \w and\w* \w crying\w* \w with\w* \w a\w* \w loud\w* \w voice\w*, \w came\w* \w out\w* \w of\w* \w him\w*.  
+\v 27 \w They\w* \w were\w* \w all\w* \w amazed\w*, \w so\w* \w that\w* \w they\w* \w questioned\w* \w among\w* \w themselves\w*, \w saying\w*, “\w What\w* \w is\w* \w this\w*? \w What\w* \w can\w* \w this\w* \w new\w* \w doctrine\w* \w be\w*? \w For\w* \w with\w* \w authority\w* \w he\w* \w commands\w* \w even\w* \w the\w* unclean \w spirits\w*, \w and\w* \w they\w* \w obey\w* \w him\w*!”  
+\v 28 \w The\w* report \w of\w* \w him\w* \w went\w* \w out\w* \w immediately\w* \w into\w* \w all\w* \w the\w* \w region\w* \w of\w* \w Galilee\w* \w and\w* its \w surrounding\w* area.   
+\p
+\v 29 \w Immediately\w*, \w when\w* \w they\w* \w had\w* \w come\w* \w out\w* \w of\w* \w the\w* \w synagogue\w*, \w they\w* \w came\w* \w into\w* \w the\w* \w house\w* \w of\w* \w Simon\w* \w and\w* Andrew, \w with\w* \w James\w* \w and\w* \w John\w*.  
+\v 30 \w Now\w* \w Simon\w*’s wife’s mother \w lay\w* \w sick\w* \w with\w* \w a\w* \w fever\w*, \w and\w* \w immediately\w* \w they\w* \w told\w* \w him\w* \w about\w* \w her\w*.  
+\v 31 \w He\w* \w came\w* \w and\w* \w took\w* \w her\w* \w by\w* \w the\w* \w hand\w* \w and\w* \w raised\w* \w her\w* \w up\w*. \w The\w* \w fever\w* left \w her\w* immediately,\f + \fr 1:31 \ft NU omits “immediately”.\f* \w and\w* \w she\w* \w served\w* \w them\w*.   
+\p
+\v 32 \w At\w* \w evening\w*, \w when\w* \w the\w* \w sun\w* \w had\w* \w set\w*, \w they\w* \w brought\w* \w to\w* \w him\w* \w all\w* \w who\w* \w were\w* \w sick\w* \w and\w* \w those\w* \w who\w* \w were\w* \w possessed\w* \w by\w* demons.  
+\v 33 \w All\w* \w the\w* \w city\w* \w was\w* \w gathered\w* \w together\w* \w at\w* \w the\w* \w door\w*.  
+\v 34 \w He\w* \w healed\w* \w many\w* \w who\w* \w were\w* \w sick\w* \w with\w* \w various\w* \w diseases\w* \w and\w* \w cast\w* \w out\w* \w many\w* \w demons\w*. \w He\w* didn’\w t\w* allow \w the\w* \w demons\w* \w to\w* \w speak\w*, \w because\w* \w they\w* \w knew\w* \w him\w*.   
+\p
+\v 35 \w Early\w* \w in\w* \w the\w* \w morning\w*, \w while\w* \w it\w* \w was\w* \w still\w* \w dark\w*, \w he\w* \w rose\w* \w up\w* \w and\w* \w went\w* \w out\w*, \w and\w* \w departed\w* \w into\w* \w a\w* \w deserted\w* \w place\w*, \w and\w* \w prayed\w* \w there\w*.  
+\v 36 \w Simon\w* \w and\w* \w those\w* \w who\w* \w were\w* \w with\w* \w him\w* \w searched\w* \w for\w* \w him\w*.  
+\v 37 \w They\w* \w found\w* \w him\w* \w and\w* \w told\w* \w him\w*, “\w Everyone\w* \w is\w* \w looking\w* \w for\w* \w you\w*.”   
+\p
+\v 38 \w He\w* \w said\w* \w to\w* \w them\w*, \wj “\+w Let\+w*’\+w s\+w* \+w go\+w* elsewhere \+w into\+w* \+w the\+w* \+w next\+w* \+w towns\+w*, \+w that\+w* \+w I\+w* \+w may\+w* \+w preach\+w* \+w there\+w* \+w also\+w*, \+w because\+w* \+w I\+w* \+w came\+w* \+w out\+w* \+w for\+w* \+w this\+w* reason.”\wj*  
+\v 39 \w He\w* \w went\w* \w into\w* \w their\w* \w synagogues\w* \w throughout\w* \w all\w* \w Galilee\w*, \w preaching\w* \w and\w* \w casting\w* \w out\w* \w demons\w*.   
+\p
+\v 40 \w A\w* \w leper\w* \w came\w* \w to\w* \w him\w*, \w begging\w* \w him\w*, \w kneeling\w* \w down\w* \w to\w* \w him\w*, \w and\w* \w saying\w* \w to\w* \w him\w*, “\w If\w* \w you\w* \w want\w* \w to\w*, \w you\w* \w can\w* \w make\w* \w me\w* \w clean\w*.”   
+\p
+\v 41 \w Being\w* \w moved\w* \w with\w* \w compassion\w*, \w he\w* \w stretched\w* \w out\w* \w his\w* \w hand\w*, \w and\w* touched \w him\w*, \w and\w* \w said\w* \w to\w* \w him\w*, \wj “\+w I\+w* \+w want\+w* \+w to\+w*. \+w Be\+w* \+w made\+w* \+w clean\+w*.”\wj*  
+\v 42 \w When\w* \w he\w* \w had\w* \w said\w* \w this\w*, \w immediately\w* \w the\w* \w leprosy\w* departed \w from\w* \w him\w* \w and\w* \w he\w* \w was\w* made \w clean\w*.  
+\v 43 \w He\w* strictly \w warned\w* \w him\w* \w and\w* \w immediately\w* \w sent\w* \w him\w* \w out\w*,  
+\v 44 \w and\w* \w said\w* \w to\w* \w him\w*, \wj “\+w See\+w* \+w that\+w* \+w you\+w* \+w say\+w* \+w nothing\+w* \+w to\+w* anybody, \+w but\+w* \+w go\+w* \+w show\+w* \+w yourself\+w* \+w to\+w* \+w the\+w* \+w priest\+w* \+w and\+w* \+w offer\+w* \+w for\+w* \+w your\+w* \+w cleansing\+w* \+w the\+w* \+w things\+w* \+w which\+w* \+w Moses\+w* \+w commanded\+w*, \+w for\+w* \+w a\+w* \+w testimony\+w* \+w to\+w* \+w them\+w*.”\wj*   
+\p
+\v 45 \w But\w* \w he\w* \w went\w* \w out\w*, \w and\w* \w began\w* \w to\w* \w proclaim\w* \w it\w* \w much\w*, \w and\w* \w to\w* \w spread\w* \w about\w* \w the\w* \w matter\w*, \w so\w* \w that\w* \w Jesus\w* \w could\w* \w no\w* \w more\w* \w openly\w* \w enter\w* \w into\w* \w a\w* \w city\w*, \w but\w* \w was\w* \w outside\w* \w in\w* \w desert\w* \w places\w*. \w People\w* \w came\w* \w to\w* \w him\w* \w from\w* \w everywhere\w*.   
+\c 2  
+\p
+\v 1 \w When\w* \w he\w* \w entered\w* \w again\w* \w into\w* \w Capernaum\w* \w after\w* \w some\w* \w days\w*, \w it\w* \w was\w* heard \w that\w* \w he\w* \w was\w* \w at\w* \w home\w*.  
+\v 2 Immediately \w many\w* \w were\w* \w gathered\w* \w together\w*, \w so\w* \w that\w* \w there\w* \w was\w* \w no\w* \w more\w* \w room\w*, \w not\w* \w even\w* \w around\w* \w the\w* \w door\w*; \w and\w* \w he\w* \w spoke\w* \w the\w* \w word\w* \w to\w* \w them\w*.  
+\v 3 \w Four\w* people \w came\w*, \w carrying\w* \w a\w* \w paralytic\w* \w to\w* \w him\w*.  
+\v 4 \w When\w* \w they\w* \w could\w* \w not\w* \w come\w* near \w to\w* \w him\w* \w for\w* \w the\w* \w crowd\w*, \w they\w* removed \w the\w* \w roof\w* \w where\w* \w he\w* \w was\w*. \w When\w* \w they\w* \w had\w* \w broken\w* \w it\w* \w up\w*, \w they\w* \w let\w* \w down\w* \w the\w* \w mat\w* \w that\w* \w the\w* \w paralytic\w* \w was\w* \w lying\w* \w on\w*.  
+\v 5 \w Jesus\w*, \w seeing\w* \w their\w* \w faith\w*, \w said\w* \w to\w* \w the\w* \w paralytic\w*, \wj “\+w Son\+w*, \+w your\+w* sins \+w are\+w* forgiven \+w you\+w*.”\wj*   
+\p
+\v 6 \w But\w* \w there\w* \w were\w* \w some\w* \w of\w* \w the\w* \w scribes\w* \w sitting\w* \w there\w* \w and\w* \w reasoning\w* \w in\w* \w their\w* \w hearts\w*,  
+\v 7 “\w Why\w* \w does\w* \w this\w* \w man\w* \w speak\w* blasphemies \w like\w* \w that\w*? \w Who\w* \w can\w* forgive sins \w but\w* \w God\w* \w alone\w*?”   
+\p
+\v 8 \w Immediately\w* \w Jesus\w*, \w perceiving\w* \w in\w* \w his\w* \w spirit\w* \w that\w* \w they\w* \w so\w* \w reasoned\w* \w within\w* \w themselves\w*, \w said\w* \w to\w* \w them\w*, \wj “\+w Why\+w* \+w do\+w* \+w you\+w* \+w reason\+w* \+w these\+w* \+w things\+w* \+w in\+w* \+w your\+w* \+w hearts\+w*? \wj*  
+\v 9 \wj \+w Which\+w* \+w is\+w* \+w easier\+w*, \+w to\+w* \+w tell\+w* \+w the\+w* \+w paralytic\+w*, ‘\+w Your\+w* sins \+w are\+w* forgiven;’ \+w or\+w* \+w to\+w* \+w say\+w*, ‘\+w Arise\+w*, \+w and\+w* \+w take\+w* \+w up\+w* \+w your\+w* \+w bed\+w*, \+w and\+w* \+w walk\+w*’? \wj*  
+\v 10 \wj \+w But\+w* \+w that\+w* \+w you\+w* \+w may\+w* \+w know\+w* \+w that\+w* \+w the\+w* \+w Son\+w* \+w of\+w* \+w Man\+w* \+w has\+w* \+w authority\+w* \+w on\+w* \+w earth\+w* \+w to\+w* forgive sins”\wj*—\w he\w* \w said\w* \w to\w* \w the\w* \w paralytic\w*—  
+\v 11 \wj “\+w I\+w* \+w tell\+w* \+w you\+w*, \+w arise\+w*, \+w take\+w* \+w up\+w* \+w your\+w* \+w mat\+w*, \+w and\+w* \+w go\+w* \+w to\+w* \+w your\+w* \+w house\+w*.” \wj*   
+\p
+\v 12 \w He\w* \w arose\w*, \w and\w* \w immediately\w* \w took\w* \w up\w* \w the\w* \w mat\w* \w and\w* \w went\w* \w out\w* \w in\w* \w front\w* \w of\w* \w them\w* \w all\w*, \w so\w* \w that\w* \w they\w* \w were\w* \w all\w* \w amazed\w* \w and\w* \w glorified\w* \w God\w*, \w saying\w*, “\w We\w* \w never\w* \w saw\w* \w anything\w* \w like\w* \w this\w*!”   
+\p
+\v 13 \w He\w* \w went\w* \w out\w* \w again\w* \w by\w* \w the\w* seaside. \w All\w* \w the\w* \w multitude\w* \w came\w* \w to\w* \w him\w*, \w and\w* \w he\w* \w taught\w* \w them\w*.  
+\v 14 \w As\w* \w he\w* \w passed\w* \w by\w*, \w he\w* \w saw\w* \w Levi\w* \w the\w* son \w of\w* Alphaeus \w sitting\w* \w at\w* \w the\w* \w tax\w* office. \w He\w* \w said\w* \w to\w* \w him\w*, \wj “Follow \+w me\+w*.”\wj* \w And\w* \w he\w* arose \w and\w* followed \w him\w*.   
+\p
+\v 15 \w He\w* \w was\w* \w reclining\w* \w at\w* \w the\w* \w table\w* \w in\w* \w his\w* \w house\w*, \w and\w* \w many\w* \w tax\w* \w collectors\w* \w and\w* sinners \w sat\w* \w down\w* \w with\w* \w Jesus\w* \w and\w* \w his\w* \w disciples\w*, \w for\w* \w there\w* \w were\w* \w many\w*, \w and\w* \w they\w* \w followed\w* \w him\w*.  
+\v 16 \w The\w* \w scribes\w* \w and\w* \w the\w* \w Pharisees\w*, \w when\w* \w they\w* \w saw\w* \w that\w* \w he\w* \w was\w* \w eating\w* \w with\w* \w the\w* sinners \w and\w* \w tax\w* \w collectors\w*, \w said\w* \w to\w* \w his\w* \w disciples\w*, “\w Why\w* \w is\w* \w it\w* \w that\w* \w he\w* \w eats\w* \w and\w* \w drinks\w* \w with\w* \w tax\w* \w collectors\w* \w and\w* sinners?”   
+\p
+\v 17 \w When\w* \w Jesus\w* heard \w it\w*, \w he\w* \w said\w* \w to\w* \w them\w*, \wj “\+w Those\+w* \+w who\+w* \+w are\+w* \+w healthy\+w* \+w have\+w* \+w no\+w* \+w need\+w* \+w for\+w* \+w a\+w* \+w physician\+w*, \+w but\+w* \+w those\+w* \+w who\+w* \+w are\+w* \+w sick\+w*. \+w I\+w* \+w came\+w* \+w not\+w* \+w to\+w* \+w call\+w* \+w the\+w* \+w righteous\+w*, \+w but\+w* sinners \+w to\+w* repentance.”\wj*   
+\p
+\v 18 \w John\w*’s \w disciples\w* \w and\w* \w the\w* \w Pharisees\w* \w were\w* \w fasting\w*, \w and\w* \w they\w* \w came\w* \w and\w* \w asked\w* \w him\w*, “\w Why\w* \w do\w* \w John\w*’s \w disciples\w* \w and\w* \w the\w* \w disciples\w* \w of\w* \w the\w* \w Pharisees\w* \w fast\w*, \w but\w* \w your\w* \w disciples\w* don’\w t\w* \w fast\w*?”   
+\p
+\v 19 \w Jesus\w* \w said\w* \w to\w* \w them\w*, \wj “\+w Can\+w* \+w the\+w* groomsmen \+w fast\+w* \+w while\+w* \+w the\+w* \+w bridegroom\+w* \+w is\+w* \+w with\+w* \+w them\+w*? \+w As\+w* \+w long\+w* \+w as\+w* \+w they\+w* \+w have\+w* \+w the\+w* \+w bridegroom\+w* \+w with\+w* \+w them\+w*, \+w they\+w* \+w can\+w*’\+w t\+w* \+w fast\+w*. \wj*  
+\v 20 \wj \+w But\+w* \+w the\+w* \+w days\+w* \+w will\+w* \+w come\+w* \+w when\+w* \+w the\+w* \+w bridegroom\+w* \+w will\+w* \+w be\+w* taken away \+w from\+w* \+w them\+w*, \+w and\+w* \+w then\+w* \+w they\+w* \+w will\+w* \+w fast\+w* \+w in\+w* \+w that\+w* \+w day\+w*. \wj*  
+\v 21 \wj \+w No\+w* \+w one\+w* \+w sews\+w* \+w a\+w* \+w piece\+w* \+w of\+w* unshrunk \+w cloth\+w* \+w on\+w* \+w an\+w* \+w old\+w* \+w garment\+w*, \+w or\+w* \+w else\+w* \+w the\+w* \+w patch\+w* shrinks \+w and\+w* \+w the\+w* \+w new\+w* tears away \+w from\+w* \+w the\+w* \+w old\+w*, \+w and\+w* \+w a\+w* \+w worse\+w* hole \+w is\+w* \+w made\+w*. \wj*  
+\v 22 \wj \+w No\+w* \+w one\+w* puts \+w new\+w* \+w wine\+w* \+w into\+w* \+w old\+w* wineskins; \+w or\+w* \+w else\+w* \+w the\+w* \+w new\+w* \+w wine\+w* \+w will\+w* \+w burst\+w* \+w the\+w* skins, \+w and\+w* \+w the\+w* \+w wine\+w* pours \+w out\+w*, \+w and\+w* \+w the\+w* skins \+w will\+w* \+w be\+w* destroyed; \+w but\+w* \+w they\+w* \+w put\+w* \+w new\+w* \+w wine\+w* \+w into\+w* \+w fresh\+w* wineskins.”\wj*   
+\p
+\v 23 \w He\w* \w was\w* \w going\w* \w on\w* \w the\w* \w Sabbath\w* \w day\w* \w through\w* \w the\w* \w grain\w* \w fields\w*; \w and\w* \w his\w* \w disciples\w* \w began\w*, \w as\w* \w they\w* \w went\w*, \w to\w* \w pluck\w* \w the\w* ears \w of\w* \w grain\w*.  
+\v 24 \w The\w* \w Pharisees\w* \w said\w* \w to\w* \w him\w*, “\w Behold\w*, \w why\w* \w do\w* \w they\w* \w do\w* \w that\w* \w which\w* \w is\w* \w not\w* \w lawful\w* \w on\w* \w the\w* \w Sabbath\w* \w day\w*?”   
+\p
+\v 25 \w He\w* \w said\w* \w to\w* \w them\w*, \wj “\+w Did\+w* \+w you\+w* \+w never\+w* read \+w what\+w* \+w David\+w* \+w did\+w* \+w when\+w* \+w he\+w* \+w had\+w* \+w need\+w* \+w and\+w* \+w was\+w* \+w hungry\+w*—\+w he\+w*, \+w and\+w* \+w those\+w* \+w who\+w* \+w were\+w* \+w with\+w* \+w him\+w*? \wj*  
+\v 26 \wj \+w How\+w* \+w he\+w* \+w entered\+w* \+w into\+w* \+w God\+w*’s \+w house\+w* \+w at\+w* \+w the\+w* \+w time\+w* \+w of\+w* Abiathar \+w the\+w* \+w high\+w* \+w priest\+w*, \+w and\+w* \+w ate\+w* \+w the\+w* \+w show\+w* bread, \+w which\+w* \+w is\+w* \+w not\+w* \+w lawful\+w* \+w to\+w* \+w eat\+w* \+w except\+w* \+w for\+w* \+w the\+w* \+w priests\+w*, \+w and\+w* \+w gave\+w* \+w also\+w* \+w to\+w* \+w those\+w* \+w who\+w* \+w were\+w* \+w with\+w* \+w him\+w*?”\wj*   
+\p
+\v 27 \w He\w* \w said\w* \w to\w* \w them\w*, \wj “\+w The\+w* \+w Sabbath\+w* \+w was\+w* \+w made\+w* \+w for\+w* \+w man\+w*, \+w not\+w* \+w man\+w* \+w for\+w* \+w the\+w* \+w Sabbath\+w*. \wj*  
+\v 28 \wj \+w Therefore\+w* \+w the\+w* \+w Son\+w* \+w of\+w* \+w Man\+w* \+w is\+w* \+w lord\+w* \+w even\+w* \+w of\+w* \+w the\+w* \+w Sabbath\+w*.”\wj*   
+\c 3  
+\p
+\v 1 \w He\w* \w entered\w* \w again\w* \w into\w* \w the\w* \w synagogue\w*, \w and\w* \w there\w* \w was\w* \w a\w* \w man\w* \w there\w* \w whose\w* \w hand\w* \w was\w* \w withered\w*.  
+\v 2 \w They\w* \w watched\w* \w him\w*, \w whether\w* \w he\w* \w would\w* \w heal\w* \w him\w* \w on\w* \w the\w* \w Sabbath\w* \w day\w*, \w that\w* \w they\w* \w might\w* \w accuse\w* \w him\w*.  
+\v 3 \w He\w* \w said\w* \w to\w* \w the\w* \w man\w* \w whose\w* \w hand\w* \w was\w* \w withered\w*, \wj “\+w Stand\+w* \+w up\+w*.”\wj*  
+\v 4 \w He\w* \w said\w* \w to\w* \w them\w*, \wj “\+w Is\+w* \+w it\+w* \+w lawful\+w* \+w on\+w* \+w the\+w* \+w Sabbath\+w* \+w day\+w* \+w to\+w* \+w do\+w* \+w good\+w* \+w or\+w* \+w to\+w* \+w do\+w* \+w harm\+w*? \+w To\+w* \+w save\+w* \+w a\+w* \+w life\+w* \+w or\+w* \+w to\+w* kill?”\wj* \w But\w* \w they\w* \w were\w* \w silent\w*.  
+\v 5 \w When\w* \w he\w* \w had\w* \w looked\w* \w around\w* \w at\w* \w them\w* \w with\w* \w anger\w*, \w being\w* \w grieved\w* \w at\w* \w the\w* \w hardening\w* \w of\w* \w their\w* \w hearts\w*, \w he\w* \w said\w* \w to\w* \w the\w* \w man\w*, \wj “\+w Stretch\+w* \+w out\+w* \+w your\+w* \+w hand\+w*.” \wj* \w He\w* \w stretched\w* \w it\w* \w out\w*, \w and\w* \w his\w* \w hand\w* \w was\w* restored \w as\w* healthy \w as\w* \w the\w* \w other\w*.  
+\v 6 \w The\w* \w Pharisees\w* \w went\w* \w out\w*, \w and\w* \w immediately\w* \w conspired\w* \w with\w* \w the\w* \w Herodians\w* \w against\w* \w him\w*, \w how\w* \w they\w* \w might\w* destroy \w him\w*.   
+\p
+\v 7 \w Jesus\w* \w withdrew\w* \w to\w* \w the\w* \w sea\w* \w with\w* \w his\w* \w disciples\w*; \w and\w* \w a\w* \w great\w* \w multitude\w* followed \w him\w* \w from\w* \w Galilee\w*, \w from\w* \w Judea\w*,  
+\v 8 \w from\w* \w Jerusalem\w*, \w from\w* \w Idumaea\w*, \w beyond\w* \w the\w* \w Jordan\w*, \w and\w* \w those\w* \w from\w* \w around\w* \w Tyre\w* \w and\w* \w Sidon\w*. \w A\w* \w great\w* \w multitude\w*, hearing \w what\w* \w great\w* \w things\w* \w he\w* \w did\w*, \w came\w* \w to\w* \w him\w*.  
+\v 9 \w He\w* \w spoke\w* \w to\w* \w his\w* \w disciples\w* \w that\w* \w a\w* \w little\w* \w boat\w* \w should\w* stay near \w him\w* \w because\w* \w of\w* \w the\w* \w crowd\w*, \w so\w* \w that\w* \w they\w* wouldn’\w t\w* \w press\w* \w on\w* \w him\w*.  
+\v 10 \w For\w* \w he\w* \w had\w* \w healed\w* \w many\w*, \w so\w* \w that\w* \w as\w* \w many\w* \w as\w* \w had\w* diseases \w pressed\w* \w on\w* \w him\w* \w that\w* \w they\w* \w might\w* touch \w him\w*.  
+\v 11 \w The\w* unclean \w spirits\w*, \w whenever\w* \w they\w* \w saw\w* \w him\w*, \w fell\w* \w down\w* \w before\w* \w him\w* \w and\w* \w cried\w*, “\w You\w* \w are\w* \w the\w* \w Son\w* \w of\w* \w God\w*!”  
+\v 12 \w He\w* \w sternly\w* \w warned\w* \w them\w* \w that\w* \w they\w* \w should\w* \w not\w* \w make\w* \w him\w* \w known\w*.   
+\p
+\v 13 \w He\w* \w went\w* \w up\w* \w into\w* \w the\w* \w mountain\w* \w and\w* \w called\w* \w to\w* \w himself\w* \w those\w* \w whom\w* \w he\w* \w wanted\w*, \w and\w* \w they\w* \w went\w* \w to\w* \w him\w*.  
+\v 14 \w He\w* \w appointed\w* \w twelve\w*, \w that\w* \w they\w* \w might\w* \w be\w* \w with\w* \w him\w*, \w and\w* \w that\w* \w he\w* \w might\w* send \w them\w* \w out\w* \w to\w* \w preach\w*  
+\v 15 \w and\w* \w to\w* \w have\w* \w authority\w* \w to\w* heal sicknesses \w and\w* \w to\w* \w cast\w* \w out\w* \w demons\w*:  
+\v 16 \w Simon\w* (\w to\w* \w whom\w* \w he\w* \w gave\w* \w the\w* \w name\w* \w Peter\w*);  
+\v 17 \w James\w* \w the\w* \w son\w* \w of\w* \w Zebedee\w*; \w and\w* \w John\w*, \w the\w* brother \w of\w* \w James\w*, (\w whom\w* \w he\w* \w called\w* Boanerges, \w which\w* \w means\w*, \w Sons\w* \w of\w* \w Thunder\w*);  
+\v 18 Andrew; \w Philip\w*; Bartholomew; \w Matthew\w*; \w Thomas\w*; \w James\w*, \w the\w* son \w of\w* Alphaeus; \w Thaddaeus\w*; \w Simon\w* \w the\w* \w Zealot\w*;  
+\v 19 \w and\w* \w Judas\w* \w Iscariot\w*, \w who\w* \w also\w* \w betrayed\w* \w him\w*.  
+\p \w Then\w* \w he\w* \w came\w* \w into\w* \w a\w* \w house\w*.  
+\v 20 \w The\w* \w multitude\w* \w came\w* \w together\w* \w again\w*, \w so\w* \w that\w* \w they\w* \w could\w* \w not\w* \w so\w* much \w as\w* \w eat\w* bread.  
+\v 21 \w When\w* \w his\w* \w friends\w* heard \w it\w*, \w they\w* \w went\w* \w out\w* \w to\w* \w seize\w* \w him\w*; \w for\w* \w they\w* \w said\w*, “\w He\w* \w is\w* insane.”  
+\v 22 \w The\w* \w scribes\w* \w who\w* \w came\w* \w down\w* \w from\w* \w Jerusalem\w* \w said\w*, “\w He\w* \w has\w* Beelzebul,” \w and\w*, “\w By\w* \w the\w* prince \w of\w* \w the\w* \w demons\w* \w he\w* \w casts\w* \w out\w* \w the\w* \w demons\w*.”   
+\p
+\v 23 \w He\w* \w summoned\w* \w them\w* \w and\w* \w said\w* \w to\w* \w them\w* \w in\w* \w parables\w*, \wj “\+w How\+w* \+w can\+w* \+w Satan\+w* \+w cast\+w* \+w out\+w* \+w Satan\+w*? \wj*  
+\v 24 \wj \+w If\+w* \+w a\+w* kingdom \+w is\+w* \+w divided\+w* \+w against\+w* \+w itself\+w*, \+w that\+w* kingdom \+w cannot\+w* \+w stand\+w*. \wj*  
+\v 25 \wj \+w If\+w* \+w a\+w* \+w house\+w* \+w is\+w* \+w divided\+w* \+w against\+w* \+w itself\+w*, \+w that\+w* \+w house\+w* \+w cannot\+w* \+w stand\+w*. \wj*  
+\v 26 \wj \+w If\+w* \+w Satan\+w* \+w has\+w* \+w risen\+w* \+w up\+w* \+w against\+w* \+w himself\+w*, \+w and\+w* \+w is\+w* \+w divided\+w*, \+w he\+w* \+w can\+w*’\+w t\+w* \+w stand\+w*, \+w but\+w* \+w has\+w* \+w an\+w* \+w end\+w*. \wj*  
+\v 27 \wj \+w But\+w* \+w no\+w* \+w one\+w* \+w can\+w* \+w enter\+w* \+w into\+w* \+w the\+w* \+w house\+w* \+w of\+w* \+w the\+w* \+w strong\+w* \+w man\+w* \+w to\+w* \+w plunder\+w* \+w unless\+w* \+w he\+w* \+w first\+w* \+w binds\+w* \+w the\+w* \+w strong\+w* \+w man\+w*; \+w then\+w* \+w he\+w* \+w will\+w* \+w plunder\+w* \+w his\+w* \+w house\+w*. \wj*   
+\p
+\v 28 \wj “Most \+w certainly\+w* \+w I\+w* \+w tell\+w* \+w you\+w*, \+w all\+w* sins \+w of\+w* \+w the\+w* \+w descendants\+w* \+w of\+w* \+w man\+w* \+w will\+w* \+w be\+w* forgiven, \+w including\+w* \+w their\+w* blasphemies \+w with\+w* \+w which\+w* \+w they\+w* \+w may\+w* blaspheme; \wj*  
+\v 29 \wj \+w but\+w* \+w whoever\+w* \+w may\+w* blaspheme \+w against\+w* \+w the\+w* \+w Holy\+w* \+w Spirit\+w* \+w never\+w* \+w has\+w* forgiveness, \+w but\+w* \+w is\+w* \+w subject\+w* \+w to\+w* eternal condemnation.”\wj*\f + \fr 3:29 \ft NU reads, guilty of an eternal sin.\f*  
+\v 30 —\w because\w* \w they\w* \w said\w*, “\w He\w* \w has\w* \w an\w* unclean \w spirit\w*.”   
+\p
+\v 31 \w His\w* \w mother\w* \w and\w* \w his\w* brothers \w came\w*, \w and\w* \w standing\w* \w outside\w*, \w they\w* \w sent\w* \w to\w* \w him\w*, \w calling\w* \w him\w*.  
+\v 32 \w A\w* \w multitude\w* \w was\w* \w sitting\w* \w around\w* \w him\w*, \w and\w* \w they\w* \w told\w* \w him\w*, “\w Behold\w*, \w your\w* \w mother\w*, \w your\w* brothers, \w and\w* \w your\w* sisters\f + \fr 3:32 \ft TR omits “your sisters”\f* \w are\w* \w outside\w* \w looking\w* \w for\w* \w you\w*.”   
+\p
+\v 33 \w He\w* \w answered\w* \w them\w*, \wj “\+w Who\+w* \+w are\+w* \+w my\+w* \+w mother\+w* \+w and\+w* \+w my\+w* brothers?”\wj*  
+\v 34 \w Looking\w* \w around\w* \w at\w* \w those\w* \w who\w* \w sat\w* \w around\w* \w him\w*, \w he\w* \w said\w*, \wj “\+w Behold\+w*, \+w my\+w* \+w mother\+w* \+w and\+w* \+w my\+w* brothers! \wj*  
+\v 35 \wj \+w For\+w* \+w whoever\+w* \+w does\+w* \+w the\+w* \+w will\+w* \+w of\+w* \+w God\+w* \+w is\+w* \+w my\+w* brother, \+w my\+w* sister, \+w and\+w* \+w mother\+w*.”\wj*   
+\c 4  
+\p
+\v 1 \w Again\w* \w he\w* \w began\w* \w to\w* \w teach\w* \w by\w* \w the\w* seaside. \w A\w* \w great\w* \w multitude\w* \w was\w* \w gathered\w* \w to\w* \w him\w*, \w so\w* \w that\w* \w he\w* \w entered\w* \w into\w* \w a\w* \w boat\w* \w in\w* \w the\w* \w sea\w* \w and\w* \w sat\w* \w down\w*. \w All\w* \w the\w* \w multitude\w* \w were\w* \w on\w* \w the\w* \w land\w* \w by\w* \w the\w* \w sea\w*.  
+\v 2 \w He\w* \w taught\w* \w them\w* \w many\w* \w things\w* \w in\w* \w parables\w*, \w and\w* \w told\w* \w them\w* \w in\w* \w his\w* \w teaching\w*,  
+\v 3 \wj “\+w Listen\+w*! \+w Behold\+w*, \+w the\+w* farmer \+w went\+w* \+w out\+w* \+w to\+w* \+w sow\+w*. \wj*  
+\v 4 \wj \+w As\+w* \+w he\+w* \+w sowed\+w*, \+w some\+w* \+w seed\+w* \+w fell\+w* \+w by\+w* \+w the\+w* \+w road\+w*, \+w and\+w* \+w the\+w* \+w birds\+w*\wj*\f + \fr 4:4 \ft TR adds “of the air”\f* \wj \+w came\+w* \+w and\+w* \+w devoured\+w* \+w it\+w*. \wj*  
+\v 5 \wj \+w Others\+w* \+w fell\+w* \+w on\+w* \+w the\+w* \+w rocky\+w* \+w ground\+w*, \+w where\+w* \+w it\+w* \+w had\+w* little \+w soil\+w*, \+w and\+w* \+w immediately\+w* \+w it\+w* \+w sprang\+w* \+w up\+w*, \+w because\+w* \+w it\+w* \+w had\+w* \+w no\+w* depth \+w of\+w* \+w soil\+w*. \wj*  
+\v 6 \wj \+w When\+w* \+w the\+w* \+w sun\+w* \+w had\+w* \+w risen\+w*, \+w it\+w* \+w was\+w* \+w scorched\+w*; \+w and\+w* \+w because\+w* \+w it\+w* \+w had\+w* \+w no\+w* \+w root\+w*, \+w it\+w* \+w withered\+w* \+w away\+w*. \wj*  
+\v 7 \wj \+w Others\+w* \+w fell\+w* \+w among\+w* \+w the\+w* thorns, \+w and\+w* \+w the\+w* thorns grew \+w up\+w* \+w and\+w* \+w choked\+w* \+w it\+w*, \+w and\+w* \+w it\+w* \+w yielded\+w* \+w no\+w* \+w fruit\+w*. \wj*  
+\v 8 \wj \+w Others\+w* \+w fell\+w* \+w into\+w* \+w the\+w* \+w good\+w* \+w ground\+w* \+w and\+w* \+w yielded\+w* \+w fruit\+w*, growing \+w up\+w* \+w and\+w* increasing. \+w Some\+w* \+w produced\+w* \+w thirty\+w* times, \+w some\+w* \+w sixty\+w* times, \+w and\+w* \+w some\+w* \+w one\+w* \+w hundred\+w* times \+w as\+w* much.”\wj*  
+\v 9 \w He\w* \w said\w*, \wj “\+w Whoever\+w* \+w has\+w* \+w ears\+w* \+w to\+w* hear, \+w let\+w* \+w him\+w* hear.”\wj*   
+\p
+\v 10 \w When\w* \w he\w* \w was\w* \w alone\w*, \w those\w* \w who\w* \w were\w* \w around\w* \w him\w* \w with\w* \w the\w* \w twelve\w* \w asked\w* \w him\w* \w about\w* \w the\w* \w parables\w*.  
+\v 11 \w He\w* \w said\w* \w to\w* \w them\w*, \wj “\+w To\+w* \+w you\+w* \+w is\+w* \+w given\+w* \+w the\+w* \+w mystery\+w* \+w of\+w* \+w God\+w*’s Kingdom, \+w but\+w* \+w to\+w* \+w those\+w* \+w who\+w* \+w are\+w* \+w outside\+w*, \+w all\+w* \+w things\+w* \+w are\+w* \+w done\+w* \+w in\+w* \+w parables\+w*, \wj*  
+\v 12 \wj \+w that\+w* ‘\+w seeing\+w* \+w they\+w* \+w may\+w* \+w see\+w* \+w and\+w* \+w not\+w* \+w perceive\+w*, \+w and\+w* hearing \+w they\+w* \+w may\+w* hear \+w and\+w* \+w not\+w* \+w understand\+w*, \+w lest\+w* \+w perhaps\+w* \+w they\+w* \+w should\+w* \+w turn\+w* \+w again\+w*, \+w and\+w* \+w their\+w* sins \+w should\+w* \+w be\+w* forgiven \+w them\+w*.’”\wj*\x + \xo 4:12 \xt Isaiah 6:9-10\x*   
+\p
+\v 13 \w He\w* \w said\w* \w to\w* \w them\w*, \wj “Don’\+w t\+w* \+w you\+w* \+w understand\+w* \+w this\+w* \+w parable\+w*? \+w How\+w* \+w will\+w* \+w you\+w* \+w understand\+w* \+w all\+w* \+w of\+w* \+w the\+w* \+w parables\+w*? \wj*  
+\v 14 \wj \+w The\+w* farmer \+w sows\+w* \+w the\+w* \+w word\+w*. \wj*  
+\v 15 \wj \+w The\+w* ones \+w by\+w* \+w the\+w* \+w road\+w* \+w are\+w* \+w the\+w* ones \+w where\+w* \+w the\+w* \+w word\+w* \+w is\+w* \+w sown\+w*; \+w and\+w* \+w when\+w* \+w they\+w* \+w have\+w* heard, \+w immediately\+w* \+w Satan\+w* \+w comes\+w* \+w and\+w* takes away \+w the\+w* \+w word\+w* \+w which\+w* \+w has\+w* \+w been\+w* \+w sown\+w* \+w in\+w* \+w them\+w*. \wj*  
+\v 16 \wj \+w These\+w* \+w in\+w* \+w the\+w* \+w same\+w* \+w way\+w* \+w are\+w* \+w those\+w* \+w who\+w* \+w are\+w* \+w sown\+w* \+w on\+w* \+w the\+w* \+w rocky\+w* places, \+w who\+w*, \+w when\+w* \+w they\+w* \+w have\+w* heard \+w the\+w* \+w word\+w*, \+w immediately\+w* \+w receive\+w* \+w it\+w* \+w with\+w* \+w joy\+w*. \wj*  
+\v 17 \wj \+w They\+w* \+w have\+w* \+w no\+w* \+w root\+w* \+w in\+w* \+w themselves\+w*, \+w but\+w* \+w are\+w* short-lived. \+w When\+w* oppression \+w or\+w* \+w persecution\+w* \+w arises\+w* \+w because\+w* \+w of\+w* \+w the\+w* \+w word\+w*, \+w immediately\+w* \+w they\+w* \+w stumble\+w*. \wj*  
+\v 18 \wj \+w Others\+w* \+w are\+w* \+w those\+w* \+w who\+w* \+w are\+w* \+w sown\+w* \+w among\+w* \+w the\+w* thorns. \+w These\+w* \+w are\+w* \+w those\+w* \+w who\+w* \+w have\+w* heard \+w the\+w* \+w word\+w*, \wj*  
+\v 19 \wj \+w and\+w* \+w the\+w* \+w cares\+w* \+w of\+w* \+w this\+w* age, \+w and\+w* \+w the\+w* deceitfulness \+w of\+w* \+w riches\+w*, \+w and\+w* \+w the\+w* \+w lusts\+w* \+w of\+w* \+w other\+w* \+w things\+w* \+w entering\+w* \+w in\+w* \+w choke\+w* \+w the\+w* \+w word\+w*, \+w and\+w* \+w it\+w* \+w becomes\+w* unfruitful. \wj*  
+\v 20 \wj \+w Those\+w* \+w which\+w* \+w were\+w* \+w sown\+w* \+w on\+w* \+w the\+w* \+w good\+w* \+w ground\+w* \+w are\+w* \+w those\+w* \+w who\+w* hear \+w the\+w* \+w word\+w*, \+w accept\+w* \+w it\+w*, \+w and\+w* \+w bear\+w* \+w fruit\+w*, \+w some\+w* \+w thirty\+w* times, \+w some\+w* \+w sixty\+w* times, \+w and\+w* \+w some\+w* \+w one\+w* \+w hundred\+w* times.”\wj*   
+\p
+\v 21 \w He\w* \w said\w* \w to\w* \w them\w*, \wj “\+w Is\+w* \+w a\+w* \+w lamp\+w* \+w brought\+w* \+w to\+w* \+w be\+w* \+w put\+w* \+w under\+w* \+w a\+w* \+w basket\+w* \wj*\f + \fr 4:21 \ft literally, a modion, a dry measuring basket containing about a peck (about 9 liters)\f* \wj \+w or\+w* \+w under\+w* \+w a\+w* \+w bed\+w*? Isn’\+w t\+w* \+w it\+w* \+w put\+w* \+w on\+w* \+w a\+w* stand? \wj*  
+\v 22 \wj \+w For\+w* \+w there\+w* \+w is\+w* \+w nothing\+w* \+w hidden\+w* \+w except\+w* \+w that\+w* \+w it\+w* \+w should\+w* \+w be\+w* \+w made\+w* \+w known\+w*, \+w neither\+w* \+w was\+w* \+w anything\+w* \+w made\+w* \+w secret\+w* \+w but\+w* \+w that\+w* \+w it\+w* \+w should\+w* \+w come\+w* \+w to\+w* \+w light\+w*. \wj*  
+\v 23 \wj \+w If\+w* \+w any\+w* \+w man\+w* \+w has\+w* \+w ears\+w* \+w to\+w* hear, \+w let\+w* him hear.”\wj*   
+\p
+\v 24 \w He\w* \w said\w* \w to\w* \w them\w*, \wj “\+w Take\+w* heed \+w what\+w* \+w you\+w* \+w hear\+w*. \+w With\+w* \+w whatever\+w* \+w measure\+w* \+w you\+w* \+w measure\+w*, \+w it\+w* \+w will\+w* \+w be\+w* \+w measured\+w* \+w to\+w* \+w you\+w*; \+w and\+w* \+w more\+w* \+w will\+w* \+w be\+w* \+w given\+w* \+w to\+w* \+w you\+w* \+w who\+w* \+w hear\+w*. \wj*  
+\v 25 \wj \+w For\+w* \+w whoever\+w* \+w has\+w*, \+w to\+w* \+w him\+w* \+w more\+w* \+w will\+w* \+w be\+w* \+w given\+w*; \+w and\+w* \+w he\+w* \+w who\+w* doesn’t \+w have\+w*, \+w even\+w* \+w that\+w* \+w which\+w* \+w he\+w* \+w has\+w* \+w will\+w* \+w be\+w* taken away \+w from\+w* \+w him\+w*.”\wj*   
+\p
+\v 26 \w He\w* \w said\w*, \wj “\+w God\+w*’s Kingdom \+w is\+w* \+w as\+w* \+w if\+w* \+w a\+w* \+w man\+w* \+w should\+w* \+w cast\+w* \+w seed\+w* \+w on\+w* \+w the\+w* \+w earth\+w*, \wj*  
+\v 27 \wj \+w and\+w* \+w should\+w* \+w sleep\+w* \+w and\+w* \+w rise\+w* \+w night\+w* \+w and\+w* \+w day\+w*, \+w and\+w* \+w the\+w* \+w seed\+w* \+w should\+w* spring \+w up\+w* \+w and\+w* grow, \+w though\+w* \+w he\+w* doesn’\+w t\+w* \+w know\+w* \+w how\+w*. \wj*  
+\v 28 \wj \+w For\+w* \+w the\+w* \+w earth\+w* \+w bears\+w* \+w fruit\+w* \+w by\+w* itself: \+w first\+w* \+w the\+w* \+w blade\+w*, \+w then\+w* \+w the\+w* ear, \+w then\+w* \+w the\+w* \+w full\+w* \+w grain\+w* \+w in\+w* \+w the\+w* ear. \wj*  
+\v 29 \wj \+w But\+w* \+w when\+w* \+w the\+w* \+w fruit\+w* \+w is\+w* ripe, \+w immediately\+w* \+w he\+w* puts \+w in\+w* \+w the\+w* \+w sickle\+w*, \+w because\+w* \+w the\+w* \+w harvest\+w* \+w has\+w* \+w come\+w*.”\wj*   
+\p
+\v 30 \w He\w* \w said\w*, \wj “\+w How\+w* \+w will\+w* \+w we\+w* liken \+w God\+w*’s Kingdom? \+w Or\+w* \+w with\+w* \+w what\+w* \+w parable\+w* \+w will\+w* \+w we\+w* illustrate \+w it\+w*? \wj*  
+\v 31 \wj \+w It\+w*’s \+w like\+w* \+w a\+w* \+w grain\+w* \+w of\+w* \+w mustard\+w* \+w seed\+w*, \+w which\+w*, \+w when\+w* \+w it\+w* \+w is\+w* \+w sown\+w* \+w in\+w* \+w the\+w* \+w earth\+w*, \+w though\+w* \+w it\+w* \+w is\+w* \+w less\+w* \+w than\+w* \+w all\+w* \+w the\+w* \+w seeds\+w* \+w that\+w* \+w are\+w* \+w on\+w* \+w the\+w* \+w earth\+w*, \wj*  
+\v 32 \wj \+w yet\+w* \+w when\+w* \+w it\+w* \+w is\+w* \+w sown\+w*, \+w grows\+w* \+w up\+w* \+w and\+w* \+w becomes\+w* \+w greater\+w* \+w than\+w* \+w all\+w* \+w the\+w* \+w herbs\+w*, \+w and\+w* \+w puts\+w* \+w out\+w* \+w great\+w* \+w branches\+w*, \+w so\+w* \+w that\+w* \+w the\+w* \+w birds\+w* \+w of\+w* \+w the\+w* \+w sky\+w* \+w can\+w* \+w lodge\+w* \+w under\+w* \+w its\+w* \+w shadow\+w*.”\wj*   
+\p
+\v 33 \w With\w* \w many\w* \w such\w* \w parables\w* \w he\w* \w spoke\w* \w the\w* \w word\w* \w to\w* \w them\w*, \w as\w* \w they\w* \w were\w* \w able\w* \w to\w* hear \w it\w*.  
+\v 34 \w Without\w* \w a\w* \w parable\w* \w he\w* didn’\w t\w* \w speak\w* \w to\w* \w them\w*; \w but\w* \w privately\w* \w to\w* \w his\w* \w own\w* \w disciples\w* \w he\w* explained \w everything\w*.   
+\p
+\v 35 \w On\w* \w that\w* \w day\w*, \w when\w* \w evening\w* \w had\w* \w come\w*, \w he\w* \w said\w* \w to\w* \w them\w*, \wj “\+w Let\+w*’s \+w go\+w* \+w over\+w* \+w to\+w* \+w the\+w* \+w other\+w* \+w side\+w*.”\wj*  
+\v 36 \w Leaving\w* \w the\w* \w multitude\w*, \w they\w* \w took\w* \w him\w* \w with\w* \w them\w*, \w even\w* \w as\w* \w he\w* \w was\w*, \w in\w* \w the\w* \w boat\w*. \w Other\w* small \w boats\w* \w were\w* \w also\w* \w with\w* \w him\w*.  
+\v 37 \w A\w* \w big\w* wind \w storm\w* \w arose\w*, \w and\w* \w the\w* \w waves\w* \w beat\w* \w into\w* \w the\w* \w boat\w*, \w so\w* \w much\w* \w that\w* \w the\w* \w boat\w* \w was\w* \w already\w* \w filled\w*.  
+\v 38 \w He\w* himself \w was\w* \w in\w* \w the\w* \w stern\w*, \w asleep\w* \w on\w* \w the\w* \w cushion\w*; \w and\w* \w they\w* \w woke\w* \w him\w* \w up\w* \w and\w* \w asked\w* \w him\w*, “\w Teacher\w*, don’\w t\w* \w you\w* \w care\w* \w that\w* \w we\w* \w are\w* dying?”   
+\p
+\v 39 \w He\w* \w awoke\w* \w and\w* \w rebuked\w* \w the\w* wind, \w and\w* \w said\w* \w to\w* \w the\w* \w sea\w*, \wj “\+w Peace\+w*! \+w Be\+w* \+w still\+w*!”\wj* \w The\w* wind \w ceased\w* \w and\w* \w there\w* \w was\w* \w a\w* \w great\w* \w calm\w*.  
+\v 40 \w He\w* \w said\w* \w to\w* \w them\w*, \wj “\+w Why\+w* \+w are\+w* \+w you\+w* \+w so\+w* \+w afraid\+w*? \+w How\+w* \+w is\+w* \+w it\+w* \+w that\+w* \+w you\+w* \+w have\+w* \+w no\+w* \+w faith\+w*?”\wj*   
+\p
+\v 41 \w They\w* \w were\w* \w greatly\w* \w afraid\w* \w and\w* \w said\w* \w to\w* \w one\w* \w another\w*, “\w Who\w* \w then\w* \w is\w* \w this\w*, \w that\w* \w even\w* \w the\w* wind \w and\w* \w the\w* \w sea\w* \w obey\w* \w him\w*?”   
+\c 5  
+\p
+\v 1 \w They\w* \w came\w* \w to\w* \w the\w* \w other\w* \w side\w* \w of\w* \w the\w* \w sea\w*, \w into\w* \w the\w* \w country\w* \w of\w* \w the\w* Gadarenes.  
+\v 2 \w When\w* \w he\w* \w had\w* \w come\w* \w out\w* \w of\w* \w the\w* \w boat\w*, \w immediately\w* \w a\w* man \w with\w* \w an\w* unclean \w spirit\w* \w met\w* \w him\w* \w out\w* \w of\w* \w the\w* \w tombs\w*.  
+\v 3 \w He\w* \w lived\w* \w in\w* \w the\w* \w tombs\w*. \w Nobody\w* \w could\w* \w bind\w* \w him\w* \w any\w* \w more\w*, \w not\w* \w even\w* \w with\w* \w chains\w*,  
+\v 4 \w because\w* \w he\w* \w had\w* \w been\w* \w often\w* \w bound\w* \w with\w* \w fetters\w* \w and\w* \w chains\w*, \w and\w* \w the\w* \w chains\w* \w had\w* \w been\w* \w torn\w* \w apart\w* \w by\w* \w him\w*, \w and\w* \w the\w* \w fetters\w* \w broken\w* \w in\w* \w pieces\w*. \w Nobody\w* \w had\w* \w the\w* \w strength\w* \w to\w* \w tame\w* \w him\w*.  
+\v 5 \w Always\w*, \w night\w* \w and\w* \w day\w*, \w in\w* \w the\w* \w tombs\w* \w and\w* \w in\w* \w the\w* \w mountains\w*, \w he\w* \w was\w* \w crying\w* \w out\w*, \w and\w* \w cutting\w* \w himself\w* \w with\w* \w stones\w*.  
+\v 6 \w When\w* \w he\w* \w saw\w* \w Jesus\w* \w from\w* \w afar\w*, \w he\w* \w ran\w* \w and\w* \w bowed\w* \w down\w* \w to\w* \w him\w*,  
+\v 7 \w and\w* \w crying\w* \w out\w* \w with\w* \w a\w* \w loud\w* \w voice\w*, \w he\w* \w said\w*, “\w What\w* \w have\w* \w I\w* \w to\w* \w do\w* \w with\w* \w you\w*, \w Jesus\w*, \w you\w* \w Son\w* \w of\w* \w the\w* \w Most\w* \w High\w* \w God\w*? \w I\w* \w adjure\w* \w you\w* \w by\w* \w God\w*, don’\w t\w* torment \w me\w*.”  
+\v 8 \w For\w* \w he\w* \w said\w* \w to\w* \w him\w*, \wj “\+w Come\+w* \+w out\+w* \+w of\+w* \+w the\+w* man, \+w you\+w* unclean \+w spirit\+w*!” \wj*   
+\p
+\v 9 \w He\w* \w asked\w* \w him\w*, \wj “\+w What\+w* \+w is\+w* \+w your\+w* \+w name\+w*?”\wj*  
+\p \w He\w* \w said\w* \w to\w* \w him\w*, “\w My\w* \w name\w* \w is\w* \w Legion\w*, \w for\w* \w we\w* \w are\w* \w many\w*.”  
+\v 10 \w He\w* \w begged\w* \w him\w* \w much\w* \w that\w* \w he\w* \w would\w* \w not\w* send \w them\w* \w away\w* \w out\w* \w of\w* \w the\w* \w country\w*.  
+\v 11 \w Now\w* \w on\w* \w the\w* mountainside \w there\w* \w was\w* \w a\w* \w great\w* herd \w of\w* \w pigs\w* \w feeding\w*.  
+\v 12 \w All\w* \w the\w* demons \w begged\w* \w him\w*, \w saying\w*, “\w Send\w* \w us\w* \w into\w* \w the\w* \w pigs\w*, \w that\w* \w we\w* \w may\w* \w enter\w* \w into\w* \w them\w*.”   
+\p
+\v 13 \w At\w* once \w Jesus\w* \w gave\w* \w them\w* \w permission\w*. \w The\w* unclean \w spirits\w* \w came\w* \w out\w* \w and\w* \w entered\w* \w into\w* \w the\w* \w pigs\w*. \w The\w* herd \w of\w* \w about\w* \w two\w* \w thousand\w* \w rushed\w* \w down\w* \w the\w* \w steep\w* \w bank\w* \w into\w* \w the\w* \w sea\w*, \w and\w* \w they\w* \w were\w* \w drowned\w* \w in\w* \w the\w* \w sea\w*.  
+\v 14 \w Those\w* \w who\w* \w fed\w* \w the\w* pigs \w fled\w*, \w and\w* told \w it\w* \w in\w* \w the\w* \w city\w* \w and\w* \w in\w* \w the\w* country.  
+\p \w The\w* \w people\w* \w came\w* \w to\w* \w see\w* \w what\w* \w it\w* \w was\w* \w that\w* \w had\w* \w happened\w*.  
+\v 15 \w They\w* \w came\w* \w to\w* \w Jesus\w*, \w and\w* \w saw\w* \w him\w* \w who\w* \w had\w* \w been\w* \w possessed\w* \w by\w* demons \w sitting\w*, \w clothed\w*, \w and\w* \w in\w* \w his\w* \w right\w* \w mind\w*, \w even\w* \w him\w* \w who\w* \w had\w* \w the\w* \w legion\w*; \w and\w* \w they\w* \w were\w* \w afraid\w*.  
+\v 16 \w Those\w* \w who\w* \w saw\w* \w it\w* \w declared\w* \w to\w* \w them\w* \w what\w* \w happened\w* \w to\w* \w him\w* \w who\w* \w was\w* possessed \w by\w* demons, \w and\w* \w about\w* \w the\w* \w pigs\w*.  
+\v 17 \w They\w* began \w to\w* \w beg\w* \w him\w* \w to\w* depart \w from\w* \w their\w* \w region\w*.   
+\p
+\v 18 \w As\w* \w he\w* \w was\w* \w entering\w* \w into\w* \w the\w* \w boat\w*, \w he\w* \w who\w* \w had\w* \w been\w* possessed \w by\w* demons \w begged\w* \w him\w* \w that\w* \w he\w* \w might\w* \w be\w* \w with\w* \w him\w*.  
+\v 19 \w He\w* didn’\w t\w* allow \w him\w*, \w but\w* \w said\w* \w to\w* \w him\w*, \wj “\+w Go\+w* \+w to\+w* \+w your\+w* \+w house\+w*, \+w to\+w* \+w your\+w* friends, \+w and\+w* \+w tell\+w* \+w them\+w* \+w what\+w* \+w great\+w* \+w things\+w* \+w the\+w* \+w Lord\+w* \+w has\+w* \+w done\+w* \+w for\+w* \+w you\+w* \+w and\+w* \+w how\+w* \+w he\+w* \+w had\+w* \+w mercy\+w* \+w on\+w* \+w you\+w*.”\wj*   
+\p
+\v 20 \w He\w* \w went\w* \w his\w* \w way\w*, \w and\w* began \w to\w* \w proclaim\w* \w in\w* \w Decapolis\w* \w how\w* \w Jesus\w* \w had\w* \w done\w* \w great\w* \w things\w* \w for\w* \w him\w*, \w and\w* \w everyone\w* \w marveled\w*.   
+\p
+\v 21 \w When\w* \w Jesus\w* \w had\w* \w crossed\w* \w back\w* \w over\w* \w in\w* \w the\w* \w boat\w* \w to\w* \w the\w* \w other\w* \w side\w*, \w a\w* \w great\w* \w multitude\w* \w was\w* \w gathered\w* \w to\w* \w him\w*; \w and\w* \w he\w* \w was\w* \w by\w* \w the\w* \w sea\w*.  
+\v 22 \w Behold\w*, \w one\w* \w of\w* \w the\w* rulers \w of\w* \w the\w* synagogue, \w Jairus\w* \w by\w* \w name\w*, \w came\w*; \w and\w* \w seeing\w* \w him\w*, \w he\w* \w fell\w* \w at\w* \w his\w* \w feet\w*  
+\v 23 \w and\w* \w begged\w* \w him\w* \w much\w*, \w saying\w*, “\w My\w* \w little\w* \w daughter\w* \w is\w* \w at\w* \w the\w* \w point\w* \w of\w* \w death\w*. Please \w come\w* \w and\w* \w lay\w* \w your\w* \w hands\w* \w on\w* \w her\w*, \w that\w* \w she\w* \w may\w* \w be\w* \w made\w* healthy, \w and\w* \w live\w*.”   
+\p
+\v 24 \w He\w* \w went\w* \w with\w* \w him\w*, \w and\w* \w a\w* \w great\w* \w multitude\w* followed \w him\w*, \w and\w* \w they\w* \w pressed\w* \w upon\w* \w him\w* \w on\w* \w all\w* sides.  
+\v 25 \w A\w* \w certain\w* \w woman\w* \w who\w* \w had\w* \w a\w* discharge \w of\w* blood \w for\w* \w twelve\w* \w years\w*,  
+\v 26 \w and\w* \w had\w* \w suffered\w* \w many\w* \w things\w* \w by\w* \w many\w* \w physicians\w*, \w and\w* \w had\w* \w spent\w* \w all\w* \w that\w* \w she\w* \w had\w*, \w and\w* \w was\w* \w no\w* \w better\w*, \w but\w* \w rather\w* \w grew\w* \w worse\w*,  
+\v 27 having heard \w the\w* \w things\w* \w concerning\w* \w Jesus\w*, \w came\w* \w up\w* \w behind\w* \w him\w* \w in\w* \w the\w* \w crowd\w* \w and\w* touched \w his\w* \w clothes\w*.  
+\v 28 \w For\w* \w she\w* \w said\w*, “\w If\w* \w I\w* \w just\w* touch \w his\w* \w clothes\w*, \w I\w* \w will\w* \w be\w* \w made\w* \w well\w*.”  
+\v 29 \w Immediately\w* \w the\w* \w flow\w* \w of\w* \w her\w* blood \w was\w* \w dried\w* \w up\w*, \w and\w* \w she\w* \w felt\w* \w in\w* \w her\w* \w body\w* \w that\w* \w she\w* \w was\w* \w healed\w* \w of\w* \w her\w* \w affliction\w*.   
+\p
+\v 30 \w Immediately\w* \w Jesus\w*, \w perceiving\w* \w in\w* \w himself\w* \w that\w* \w the\w* \w power\w* \w had\w* \w gone\w* \w out\w* \w from\w* \w him\w*, \w turned\w* \w around\w* \w in\w* \w the\w* \w crowd\w* \w and\w* \w asked\w*, \wj “\+w Who\+w* touched \+w my\+w* \+w clothes\+w*?”\wj*   
+\p
+\v 31 \w His\w* \w disciples\w* \w said\w* \w to\w* \w him\w*, “\w You\w* see \w the\w* \w multitude\w* \w pressing\w* against \w you\w*, \w and\w* \w you\w* \w say\w*, ‘\w Who\w* touched \w me\w*?’”   
+\p
+\v 32 \w He\w* \w looked\w* \w around\w* \w to\w* \w see\w* \w her\w* \w who\w* \w had\w* \w done\w* \w this\w* \w thing\w*.  
+\v 33 \w But\w* \w the\w* \w woman\w*, \w fearing\w* \w and\w* \w trembling\w*, \w knowing\w* \w what\w* \w had\w* \w been\w* \w done\w* \w to\w* \w her\w*, \w came\w* \w and\w* \w fell\w* \w down\w* \w before\w* \w him\w*, \w and\w* \w told\w* \w him\w* \w all\w* \w the\w* truth.   
+\p
+\v 34 \w He\w* \w said\w* \w to\w* \w her\w*, \wj “\+w Daughter\+w*, \+w your\+w* \+w faith\+w* \+w has\+w* \+w made\+w* \+w you\+w* \+w well\+w*. \+w Go\+w* \+w in\+w* \+w peace\+w*, \+w and\+w* \+w be\+w* \+w cured\+w* \+w of\+w* \+w your\+w* \+w disease\+w*.”\wj*   
+\p
+\v 35 \w While\w* \w he\w* \w was\w* \w still\w* \w speaking\w*, \w people\w* \w came\w* \w from\w* \w the\w* synagogue ruler’s house, \w saying\w*, “\w Your\w* \w daughter\w* \w is\w* dead. \w Why\w* bother \w the\w* \w Teacher\w* \w any\w* \w more\w*?”   
+\p
+\v 36 \w But\w* \w Jesus\w*, \w when\w* \w he\w* heard \w the\w* \w message\w* \w spoken\w*, immediately \w said\w* \w to\w* \w the\w* ruler \w of\w* \w the\w* synagogue, \wj “Don’\+w t\+w* \+w be\+w* \+w afraid\+w*, \+w only\+w* \+w believe\+w*.”\wj*  
+\v 37 \w He\w* allowed \w no\w* \w one\w* \w to\w* \w follow\w* \w him\w* \w except\w* \w Peter\w*, \w James\w*, \w and\w* \w John\w* \w the\w* brother \w of\w* \w James\w*.  
+\v 38 \w He\w* \w came\w* \w to\w* \w the\w* synagogue ruler’s \w house\w*, \w and\w* \w he\w* \w saw\w* \w an\w* \w uproar\w*, \w weeping\w*, \w and\w* \w great\w* \w wailing\w*.  
+\v 39 \w When\w* \w he\w* \w had\w* \w entered\w* \w in\w*, \w he\w* \w said\w* \w to\w* \w them\w*, \wj “\+w Why\+w* \+w do\+w* \+w you\+w* \+w make\+w* \+w an\+w* \+w uproar\+w* \+w and\+w* \+w weep\+w*? \+w The\+w* \+w child\+w* \+w is\+w* \+w not\+w* dead, \+w but\+w* \+w is\+w* \+w asleep\+w*.”\wj*   
+\p
+\v 40 \w They\w* ridiculed \w him\w*. \w But\w* \w he\w*, \w having\w* \w put\w* \w them\w* \w all\w* \w out\w*, \w took\w* \w the\w* \w father\w* \w of\w* \w the\w* \w child\w*, \w her\w* \w mother\w*, \w and\w* \w those\w* \w who\w* \w were\w* \w with\w* \w him\w*, \w and\w* \w went\w* \w in\w* \w where\w* \w the\w* \w child\w* \w was\w* lying.  
+\v 41 \w Taking\w* \w the\w* \w child\w* \w by\w* \w the\w* \w hand\w*, \w he\w* \w said\w* \w to\w* \w her\w*, \wj “\+w Talitha\+w* \+w cumi\+w*!” \wj* \w which\w* \w means\w*, \w being\w* \w interpreted\w*, \wj “\+w Girl\+w*, \+w I\+w* \+w tell\+w* \+w you\+w*, \+w get\+w* \+w up\+w*!” \wj*  
+\v 42 \w Immediately\w* \w the\w* \w girl\w* \w rose\w* \w up\w* \w and\w* \w walked\w*, \w for\w* \w she\w* \w was\w* \w twelve\w* \w years\w* \w old\w*. \w They\w* \w were\w* \w amazed\w* \w with\w* \w great\w* \w amazement\w*.  
+\v 43 \w He\w* \w strictly\w* \w ordered\w* \w them\w* \w that\w* \w no\w* \w one\w* \w should\w* \w know\w* \w this\w*, \w and\w* \w commanded\w* \w that\w* \w something\w* \w should\w* \w be\w* \w given\w* \w to\w* \w her\w* \w to\w* \w eat\w*.   
+\c 6  
+\p
+\v 1 \w He\w* \w went\w* \w out\w* \w from\w* \w there\w*. \w He\w* \w came\w* \w into\w* \w his\w* \w own\w* \w country\w*, \w and\w* \w his\w* \w disciples\w* followed \w him\w*.  
+\v 2 \w When\w* \w the\w* \w Sabbath\w* \w had\w* \w come\w*, \w he\w* \w began\w* \w to\w* \w teach\w* \w in\w* \w the\w* \w synagogue\w*, \w and\w* \w many\w* hearing \w him\w* \w were\w* \w astonished\w*, \w saying\w*, “\w Where\w* \w did\w* \w this\w* \w man\w* \w get\w* \w these\w* \w things\w*?” \w and\w*, “\w What\w* \w is\w* \w the\w* \w wisdom\w* \w that\w* \w is\w* \w given\w* \w to\w* \w this\w* \w man\w*, \w that\w* \w such\w* \w mighty\w* \w works\w* \w come\w* \w about\w* \w by\w* \w his\w* \w hands\w*?  
+\v 3 Isn’\w t\w* \w this\w* \w the\w* \w carpenter\w*, \w the\w* \w son\w* \w of\w* \w Mary\w* \w and\w* brother \w of\w* \w James\w*, \w Joses\w*, \w Judah\w*, \w and\w* \w Simon\w*? Aren’\w t\w* \w his\w* sisters \w here\w* \w with\w* \w us\w*?” \w So\w* \w they\w* \w were\w* \w offended\w* \w at\w* \w him\w*.   
+\p
+\v 4 \w Jesus\w* \w said\w* \w to\w* \w them\w*, \wj “\+w A\+w* \+w prophet\+w* \+w is\+w* \+w not\+w* \+w without\+w* honor, \+w except\+w* \+w in\+w* \+w his\+w* \+w own\+w* \+w country\+w*, \+w and\+w* \+w among\+w* \+w his\+w* \+w own\+w* \+w relatives\+w*, \+w and\+w* \+w in\+w* \+w his\+w* \+w own\+w* \+w house\+w*.”\wj*  
+\v 5 \w He\w* \w could\w* \w do\w* \w no\w* \w mighty\w* \w work\w* \w there\w*, \w except\w* \w that\w* \w he\w* \w laid\w* \w his\w* \w hands\w* \w on\w* \w a\w* \w few\w* \w sick\w* \w people\w* \w and\w* \w healed\w* \w them\w*.  
+\v 6 \w He\w* \w marveled\w* \w because\w* \w of\w* \w their\w* unbelief.  
+\p \w He\w* \w went\w* \w around\w* \w the\w* \w villages\w* \w teaching\w*.  
+\v 7 \w He\w* \w called\w* \w to\w* \w himself\w* \w the\w* \w twelve\w*, \w and\w* began \w to\w* send \w them\w* \w out\w* \w two\w* \w by\w* \w two\w*; \w and\w* \w he\w* \w gave\w* \w them\w* \w authority\w* \w over\w* \w the\w* unclean \w spirits\w*.  
+\v 8 \w He\w* \w commanded\w* \w them\w* \w that\w* \w they\w* \w should\w* \w take\w* \w nothing\w* \w for\w* \w their\w* \w journey\w*, \w except\w* \w a\w* \w staff\w* \w only\w*: \w no\w* bread, \w no\w* wallet, \w no\w* \w money\w* \w in\w* \w their\w* \w purse\w*,  
+\v 9 \w but\w* \w to\w* \w wear\w* \w sandals\w*, \w and\w* \w not\w* \w put\w* \w on\w* \w two\w* \w tunics\w*.  
+\v 10 \w He\w* \w said\w* \w to\w* \w them\w*, \wj “\+w Wherever\+w* \+w you\+w* \+w enter\+w* \+w into\+w* \+w a\+w* \+w house\+w*, \+w stay\+w* \+w there\+w* \+w until\+w* \+w you\+w* \+w depart\+w* \+w from\+w* \+w there\+w*. \wj*  
+\v 11 \wj \+w Whoever\+w* \+w will\+w* \+w not\+w* \+w receive\+w* \+w you\+w* \+w nor\+w* hear \+w you\+w*, \+w as\+w* \+w you\+w* \+w depart\+w* \+w from\+w* \+w there\+w*, \+w shake\+w* \+w off\+w* \+w the\+w* \+w dust\+w* \+w that\+w* \+w is\+w* \+w under\+w* \+w your\+w* \+w feet\+w* \+w for\+w* \+w a\+w* \+w testimony\+w* \+w against\+w* \+w them\+w*. Assuredly, \+w I\+w* tell \+w you\+w*, \+w it\+w* \+w will\+w* \+w be\+w* \+w more\+w* tolerable \+w for\+w* Sodom \+w and\+w* Gomorrah \+w in\+w* \+w the\+w* \+w day\+w* \+w of\+w* judgment \+w than\+w* \+w for\+w* \+w that\+w* city!”\wj*   
+\p
+\v 12 \w They\w* \w went\w* \w out\w* \w and\w* \w preached\w* \w that\w* people \w should\w* \w repent\w*.  
+\v 13 \w They\w* \w cast\w* \w out\w* \w many\w* \w demons\w*, \w and\w* anointed \w many\w* \w with\w* \w oil\w* \w who\w* \w were\w* sick \w and\w* \w healed\w* \w them\w*.  
+\v 14 \w King\w* \w Herod\w* heard \w this\w*, \w for\w* \w his\w* \w name\w* \w had\w* \w become\w* \w known\w*, \w and\w* \w he\w* \w said\w*, “\w John\w* \w the\w* Baptizer \w has\w* \w risen\w* \w from\w* \w the\w* \w dead\w*, \w and\w* \w therefore\w* \w these\w* \w powers\w* \w are\w* \w at\w* \w work\w* \w in\w* \w him\w*.”  
+\v 15 \w But\w* \w others\w* \w said\w*, “\w He\w* \w is\w* \w Elijah\w*.” \w Others\w* \w said\w*, “\w He\w* \w is\w* \w a\w* \w prophet\w*, \w or\w* \w like\w* \w one\w* \w of\w* \w the\w* \w prophets\w*.”  
+\v 16 \w But\w* \w Herod\w*, \w when\w* \w he\w* heard \w this\w*, \w said\w*, “\w This\w* \w is\w* \w John\w*, \w whom\w* \w I\w* beheaded. \w He\w* \w has\w* \w risen\w* \w from\w* \w the\w* dead.”  
+\v 17 \w For\w* \w Herod\w* \w himself\w* \w had\w* \w sent\w* \w out\w* \w and\w* \w arrested\w* \w John\w* \w and\w* \w bound\w* \w him\w* \w in\w* \w prison\w* \w for\w* \w the\w* \w sake\w* \w of\w* \w Herodias\w*, \w his\w* brother \w Philip\w*’s \w wife\w*, \w for\w* \w he\w* \w had\w* \w married\w* \w her\w*.  
+\v 18 \w For\w* \w John\w* \w had\w* \w said\w* \w to\w* \w Herod\w*, “\w It\w* \w is\w* \w not\w* \w lawful\w* \w for\w* \w you\w* \w to\w* \w have\w* \w your\w* brother’\w s\w* \w wife\w*.”  
+\v 19 \w Herodias\w* \w set\w* herself \w against\w* \w him\w* \w and\w* \w desired\w* \w to\w* kill \w him\w*, \w but\w* \w she\w* couldn’\w t\w*,  
+\v 20 \w for\w* \w Herod\w* \w feared\w* \w John\w*, \w knowing\w* \w that\w* \w he\w* \w was\w* \w a\w* \w righteous\w* \w and\w* holy \w man\w*, \w and\w* \w kept\w* \w him\w* \w safe\w*. \w When\w* \w he\w* heard \w him\w*, \w he\w* \w did\w* \w many\w* \w things\w*, \w and\w* \w he\w* heard \w him\w* \w gladly\w*.   
+\p
+\v 21 \w Then\w* \w a\w* \w convenient\w* \w day\w* \w came\w* \w when\w* \w Herod\w* \w on\w* \w his\w* \w birthday\w* \w made\w* \w a\w* \w supper\w* \w for\w* \w his\w* nobles, \w the\w* \w high\w* officers, \w and\w* \w the\w* \w chief\w* \w men\w* \w of\w* \w Galilee\w*.  
+\v 22 \w When\w* \w the\w* \w daughter\w* \w of\w* \w Herodias\w* herself \w came\w* \w in\w* \w and\w* \w danced\w*, \w she\w* pleased \w Herod\w* \w and\w* \w those\w* \w sitting\w* \w with\w* \w him\w*. \w The\w* \w king\w* \w said\w* \w to\w* \w the\w* \w young\w* lady, “\w Ask\w* \w me\w* \w whatever\w* \w you\w* \w want\w*, \w and\w* \w I\w* \w will\w* \w give\w* \w it\w* \w to\w* \w you\w*.”  
+\v 23 \w He\w* \w swore\w* \w to\w* \w her\w*, “\w Whatever\w* \w you\w* ask \w of\w* \w me\w*, \w I\w* \w will\w* \w give\w* \w you\w*, \w up\w* \w to\w* \w half\w* \w of\w* \w my\w* kingdom.”   
+\p
+\v 24 \w She\w* \w went\w* \w out\w* \w and\w* \w said\w* \w to\w* \w her\w* \w mother\w*, “\w What\w* \w shall\w* \w I\w* \w ask\w*?”  
+\p \w She\w* \w said\w*, “\w The\w* \w head\w* \w of\w* \w John\w* \w the\w* Baptizer.”   
+\p
+\v 25 \w She\w* \w came\w* \w in\w* \w immediately\w* \w with\w* \w haste\w* \w to\w* \w the\w* \w king\w* \w and\w* requested, “\w I\w* \w want\w* \w you\w* \w to\w* \w give\w* \w me\w* \w right\w* \w now\w* \w the\w* \w head\w* \w of\w* \w John\w* \w the\w* Baptizer \w on\w* \w a\w* \w platter\w*.”   
+\p
+\v 26 \w The\w* \w king\w* \w was\w* exceedingly \w sorry\w*, \w but\w* \w for\w* \w the\w* \w sake\w* \w of\w* \w his\w* \w oaths\w* \w and\w* \w of\w* \w his\w* dinner guests, \w he\w* didn’\w t\w* \w wish\w* \w to\w* \w refuse\w* \w her\w*.  
+\v 27 \w Immediately\w* \w the\w* \w king\w* \w sent\w* \w out\w* \w a\w* soldier \w of\w* \w his\w* \w guard\w* \w and\w* \w commanded\w* \w to\w* \w bring\w* \w John\w*’s \w head\w*; \w and\w* \w he\w* \w went\w* \w and\w* beheaded \w him\w* \w in\w* \w the\w* \w prison\w*,  
+\v 28 \w and\w* \w brought\w* \w his\w* \w head\w* \w on\w* \w a\w* \w platter\w*, \w and\w* \w gave\w* \w it\w* \w to\w* \w the\w* young lady; \w and\w* \w the\w* young lady \w gave\w* \w it\w* \w to\w* \w her\w* \w mother\w*.   
+\p
+\v 29 \w When\w* \w his\w* \w disciples\w* heard \w this\w*, \w they\w* \w came\w* \w and\w* \w took\w* \w up\w* \w his\w* \w corpse\w* \w and\w* \w laid\w* \w it\w* \w in\w* \w a\w* \w tomb\w*.   
+\p
+\v 30 \w The\w* apostles \w gathered\w* \w themselves\w* \w together\w* \w to\w* \w Jesus\w*, \w and\w* \w they\w* \w told\w* \w him\w* \w all\w* \w things\w*, \w whatever\w* \w they\w* \w had\w* \w done\w*, \w and\w* \w whatever\w* \w they\w* \w had\w* \w taught\w*.  
+\v 31 \w He\w* \w said\w* \w to\w* \w them\w*, \wj “\+w Come\+w* \+w away\+w* \+w into\+w* \+w a\+w* \+w deserted\+w* \+w place\+w*, \+w and\+w* \+w rest\+w* awhile.”\wj* \w For\w* \w there\w* \w were\w* \w many\w* \w coming\w* \w and\w* \w going\w*, \w and\w* \w they\w* \w had\w* \w no\w* \w leisure\w* \w so\w* \w much\w* \w as\w* \w to\w* \w eat\w*.  
+\v 32 \w They\w* \w went\w* away \w in\w* \w the\w* \w boat\w* \w to\w* \w a\w* \w deserted\w* \w place\w* \w by\w* \w themselves\w*.  
+\v 33 \w They\w*\f + \fr 6:33 \ft TR reads “The multitudes” instead of “They”\f* \w saw\w* \w them\w* \w going\w*, \w and\w* \w many\w* \w recognized\w* \w him\w* \w and\w* \w ran\w* \w there\w* \w on\w* \w foot\w* \w from\w* \w all\w* \w the\w* \w cities\w*. \w They\w* arrived \w before\w* \w them\w* \w and\w* \w came\w* \w together\w* \w to\w* \w him\w*.  
+\v 34 \w Jesus\w* \w came\w* \w out\w*, \w saw\w* \w a\w* \w great\w* \w multitude\w*, \w and\w* \w he\w* \w had\w* \w compassion\w* \w on\w* \w them\w* \w because\w* \w they\w* \w were\w* \w like\w* \w sheep\w* \w without\w* \w a\w* \w shepherd\w*; \w and\w* \w he\w* \w began\w* \w to\w* \w teach\w* \w them\w* \w many\w* \w things\w*.  
+\v 35 \w When\w* \w it\w* \w was\w* \w late\w* \w in\w* \w the\w* \w day\w*, \w his\w* \w disciples\w* \w came\w* \w to\w* \w him\w* \w and\w* \w said\w*, “\w This\w* \w place\w* \w is\w* \w deserted\w*, \w and\w* \w it\w* \w is\w* \w late\w* \w in\w* \w the\w* \w day\w*.  
+\v 36 Send \w them\w* away, \w that\w* \w they\w* \w may\w* \w go\w* \w into\w* \w the\w* \w surrounding\w* country \w and\w* \w villages\w* \w and\w* buy \w themselves\w* bread, \w for\w* \w they\w* \w have\w* \w nothing\w* \w to\w* \w eat\w*.”   
+\p
+\v 37 \w But\w* \w he\w* \w answered\w* \w them\w*, \wj “\+w You\+w* \+w give\+w* \+w them\+w* something \+w to\+w* \+w eat\+w*.”\wj*  
+\p \w They\w* \w asked\w* \w him\w*, “\w Shall\w* \w we\w* \w go\w* \w and\w* buy \w two\w* \w hundred\w* \w denarii\w*\f + \fr 6:37 \ft 200 denarii was about 7 or 8 months wages for an agricultural laborer.\f* worth \w of\w* bread \w and\w* \w give\w* \w them\w* something \w to\w* \w eat\w*?”   
+\p
+\v 38 \w He\w* \w said\w* \w to\w* \w them\w*, \wj “\+w How\+w* \+w many\+w* loaves \+w do\+w* \+w you\+w* \+w have\+w*? \+w Go\+w* \+w see\+w*.”\wj*  
+\p \w When\w* \w they\w* \w knew\w*, \w they\w* \w said\w*, “\w Five\w*, \w and\w* \w two\w* \w fish\w*.”   
+\p
+\v 39 \w He\w* \w commanded\w* \w them\w* \w that\w* \w everyone\w* \w should\w* \w sit\w* down \w in\w* \w groups\w* \w on\w* \w the\w* \w green\w* \w grass\w*.  
+\v 40 \w They\w* \w sat\w* \w down\w* \w in\w* \w ranks\w*, \w by\w* \w hundreds\w* \w and\w* \w by\w* \w fifties\w*.  
+\v 41 \w He\w* \w took\w* \w the\w* \w five\w* loaves \w and\w* \w the\w* \w two\w* \w fish\w*; \w and\w* \w looking\w* \w up\w* \w to\w* \w heaven\w*, \w he\w* \w blessed\w* \w and\w* \w broke\w* \w the\w* loaves, \w and\w* \w he\w* \w gave\w* \w to\w* \w his\w* \w disciples\w* \w to\w* \w set\w* \w before\w* \w them\w*, \w and\w* \w he\w* \w divided\w* \w the\w* \w two\w* \w fish\w* \w among\w* \w them\w* \w all\w*.  
+\v 42 \w They\w* \w all\w* \w ate\w* \w and\w* \w were\w* \w filled\w*.  
+\v 43 \w They\w* \w took\w* \w up\w* \w twelve\w* \w baskets\w* \w full\w* \w of\w* \w broken\w* \w pieces\w* \w and\w* \w also\w* \w of\w* \w the\w* \w fish\w*.  
+\v 44 \w Those\w* \w who\w* \w ate\w* \w the\w* loaves \w were\w*\f + \fr 6:44 \ft TR adds “about”\f* \w five\w* \w thousand\w* \w men\w*.   
+\p
+\v 45 \w Immediately\w* \w he\w* \w made\w* \w his\w* \w disciples\w* \w get\w* \w into\w* \w the\w* \w boat\w* \w and\w* \w go\w* \w ahead\w* \w to\w* \w the\w* \w other\w* \w side\w*, \w to\w* Bethsaida, \w while\w* \w he\w* \w himself\w* \w sent\w* \w the\w* \w multitude\w* away.  
+\v 46 \w After\w* \w he\w* \w had\w* taken leave \w of\w* \w them\w*, \w he\w* \w went\w* \w up\w* \w the\w* \w mountain\w* \w to\w* \w pray\w*.   
+\p
+\v 47 \w When\w* \w evening\w* \w had\w* \w come\w*, \w the\w* \w boat\w* \w was\w* \w in\w* \w the\w* \w middle\w* \w of\w* \w the\w* \w sea\w*, \w and\w* \w he\w* \w was\w* \w alone\w* \w on\w* \w the\w* \w land\w*.  
+\v 48 \w Seeing\w* \w them\w* distressed \w in\w* \w rowing\w*, \w for\w* \w the\w* wind \w was\w* \w contrary\w* \w to\w* \w them\w*, \w about\w* \w the\w* \w fourth\w* \w watch\w* \w of\w* \w the\w* \w night\w* \w he\w* \w came\w* \w to\w* \w them\w*, \w walking\w* \w on\w* \w the\w* \w sea\w*;\x + \xo 6:48 \xt See Job 9:8\x* \w and\w* \w he\w* \w would\w* \w have\w* \w passed\w* \w by\w* \w them\w*,  
+\v 49 \w but\w* \w they\w*, \w when\w* \w they\w* \w saw\w* \w him\w* \w walking\w* \w on\w* \w the\w* \w sea\w*, \w supposed\w* \w that\w* \w it\w* \w was\w* \w a\w* \w ghost\w*, \w and\w* \w cried\w* \w out\w*;  
+\v 50 \w for\w* \w they\w* \w all\w* \w saw\w* \w him\w* \w and\w* \w were\w* \w troubled\w*. \w But\w* \w he\w* \w immediately\w* \w spoke\w* \w with\w* \w them\w* \w and\w* \w said\w* \w to\w* \w them\w*, \wj “Cheer \+w up\+w*! \+w It\+w* \+w is\+w* \+w I\+w*!\wj*\f + \fr 6:50 \ft or, “I AM!”\f* \wj Don’\+w t\+w* \+w be\+w* \+w afraid\+w*.”\wj*  
+\v 51 \w He\w* got \w into\w* \w the\w* \w boat\w* \w with\w* \w them\w*; \w and\w* \w the\w* wind \w ceased\w*, \w and\w* \w they\w* \w were\w* \w very\w* \w amazed\w* \w among\w* \w themselves\w*, \w and\w* marveled;  
+\v 52 \w for\w* \w they\w* hadn’\w t\w* \w understood\w* \w about\w* \w the\w* loaves, \w but\w* \w their\w* \w hearts\w* \w were\w* \w hardened\w*.   
+\p
+\v 53 \w When\w* \w they\w* \w had\w* \w crossed\w* \w over\w*, \w they\w* \w came\w* \w to\w* \w land\w* \w at\w* \w Gennesaret\w* \w and\w* \w moored\w* \w to\w* \w the\w* \w shore\w*.  
+\v 54 \w When\w* \w they\w* \w had\w* \w come\w* \w out\w* \w of\w* \w the\w* \w boat\w*, \w immediately\w* \w the\w* \w people\w* \w recognized\w* \w him\w*,  
+\v 55 \w and\w* \w ran\w* \w around\w* \w that\w* \w whole\w* \w region\w*, \w and\w* \w began\w* \w to\w* \w bring\w* \w those\w* \w who\w* \w were\w* \w sick\w* \w on\w* \w their\w* \w mats\w* \w to\w* \w where\w* \w they\w* heard \w he\w* \w was\w*.  
+\v 56 \w Wherever\w* \w he\w* \w entered\w*—\w into\w* \w villages\w*, \w or\w* \w into\w* \w cities\w*, \w or\w* \w into\w* \w the\w* country—\w they\w* \w laid\w* \w the\w* sick \w in\w* \w the\w* marketplaces \w and\w* \w begged\w* \w him\w* \w that\w* \w they\w* \w might\w* \w just\w* touch \w the\w* \w fringe\w*\f + \fr 6:56 \ft or, tassel\f* \w of\w* \w his\w* \w garment\w*; \w and\w* \w as\w* \w many\w* \w as\w* touched \w him\w* \w were\w* \w made\w* \w well\w*.   
+\c 7  
+\p
+\v 1 \w Then\w* \w the\w* \w Pharisees\w* \w and\w* \w some\w* \w of\w* \w the\w* \w scribes\w* \w gathered\w* \w together\w* \w to\w* \w him\w*, \w having\w* \w come\w* \w from\w* \w Jerusalem\w*.  
+\v 2 \w Now\w* \w when\w* \w they\w* \w saw\w* \w some\w* \w of\w* \w his\w* \w disciples\w* \w eating\w* bread \w with\w* \w defiled\w*, \w that\w* \w is\w* unwashed, \w hands\w*, \w they\w* \w found\w* fault.  
+\v 3 (\w For\w* \w the\w* \w Pharisees\w* \w and\w* \w all\w* \w the\w* \w Jews\w* don’\w t\w* \w eat\w* \w unless\w* \w they\w* \w wash\w* \w their\w* \w hands\w* \w and\w* forearms, \w holding\w* \w to\w* \w the\w* \w tradition\w* \w of\w* \w the\w* \w elders\w*.  
+\v 4 \w They\w* don’t \w eat\w* \w when\w* \w they\w* \w come\w* \w from\w* \w the\w* marketplace \w unless\w* \w they\w* bathe \w themselves\w*, \w and\w* \w there\w* \w are\w* \w many\w* \w other\w* \w things\w* \w which\w* \w they\w* \w have\w* \w received\w* \w to\w* \w hold\w* \w to\w*: washings \w of\w* \w cups\w*, \w pitchers\w*, bronze \w vessels\w*, \w and\w* couches.)  
+\v 5 \w The\w* \w Pharisees\w* \w and\w* \w the\w* \w scribes\w* \w asked\w* \w him\w*, “\w Why\w* don’\w t\w* \w your\w* \w disciples\w* \w walk\w* \w according\w* \w to\w* \w the\w* \w tradition\w* \w of\w* \w the\w* \w elders\w*, \w but\w* \w eat\w* \w their\w* bread \w with\w* unwashed \w hands\w*?”   
+\p
+\v 6 \w He\w* \w answered\w* \w them\w*, \wj “\+w Well\+w* \+w did\+w* \+w Isaiah\+w* \+w prophesy\+w* \+w of\+w* \+w you\+w* \+w hypocrites\+w*, \+w as\+w* \+w it\+w* \+w is\+w* \+w written\+w*,\wj*  
+\q1 \wj ‘\+w This\+w* \+w people\+w* \+w honors\+w* \+w me\+w* \+w with\+w* \+w their\+w* \+w lips\+w*,\wj*  
+\q2 \wj \+w but\+w* \+w their\+w* \+w heart\+w* \+w is\+w* \+w far\+w* \+w from\+w* \+w me\+w*.\wj*   
+\q1
+\v 7 \wj \+w They\+w* \+w worship\+w* \+w me\+w* \+w in\+w* \+w vain\+w*,\wj*  
+\q2 \wj \+w teaching\+w* \+w as\+w* \+w doctrines\+w* \+w the\+w* \+w commandments\+w* \+w of\+w* men.’\wj*\x + \xo 7:7 \xt Isaiah 29:13 \x*   
+\p
+\v 8 \wj “\+w For\+w* you set aside \+w the\+w* \+w commandment\+w* \+w of\+w* \+w God\+w*, \+w and\+w* \+w hold\+w* tightly \+w to\+w* \+w the\+w* \+w tradition\+w* \+w of\+w* \+w men\+w*—\+w the\+w* washing \+w of\+w* pitchers \+w and\+w* cups, \+w and\+w* you \+w do\+w* many \+w other\+w* \+w such\+w* \+w things\+w*.”\wj*  
+\v 9 \w He\w* \w said\w* \w to\w* \w them\w*, \wj “Full \+w well\+w* \+w do\+w* \+w you\+w* reject \+w the\+w* \+w commandment\+w* \+w of\+w* \+w God\+w*, \+w that\+w* \+w you\+w* \+w may\+w* \+w keep\+w* \+w your\+w* \+w tradition\+w*. \wj*  
+\v 10 \wj \+w For\+w* \+w Moses\+w* \+w said\+w*, ‘\+w Honor\+w* \+w your\+w* \+w father\+w* \+w and\+w* \+w your\+w* \+w mother\+w*;’\wj*\x + \xo 7:10 \xt Exodus 20:12; Deuteronomy 5:16\x* \wj \+w and\+w*, ‘\+w He\+w* \+w who\+w* \+w speaks\+w* \+w evil\+w* \+w of\+w* \+w father\+w* \+w or\+w* \+w mother\+w*, \+w let\+w* \+w him\+w* \+w be\+w* \+w put\+w* \+w to\+w* \+w death\+w*.’\wj*\x + \xo 7:10 \xt Exodus 21:17; Leviticus 20:9\x*  
+\v 11 \wj \+w But\+w* \+w you\+w* \+w say\+w*, ‘\+w If\+w* \+w a\+w* \+w man\+w* tells \+w his\+w* \+w father\+w* \+w or\+w* \+w his\+w* \+w mother\+w*, “\+w Whatever\+w* \+w profit\+w* \+w you\+w* \+w might\+w* \+w have\+w* received \+w from\+w* \+w me\+w* \+w is\+w* \+w Corban\+w*,”’”\wj*\f + \fr 7:11 \ft Corban is a Hebrew word for an offering devoted to God.\f* \w that\w* \w is\w* \w to\w* \w say\w*, \w given\w* \w to\w* \w God\w*,  
+\v 12 \wj “\+w then\+w* \+w you\+w* \+w no\+w* \+w longer\+w* allow \+w him\+w* \+w to\+w* \+w do\+w* \+w anything\+w* \+w for\+w* \+w his\+w* \+w father\+w* \+w or\+w* \+w his\+w* \+w mother\+w*, \wj*  
+\v 13 \wj \+w making\+w* void \+w the\+w* \+w word\+w* \+w of\+w* \+w God\+w* \+w by\+w* \+w your\+w* \+w tradition\+w* \+w which\+w* \+w you\+w* \+w have\+w* \+w handed\+w* \+w down\+w*. \+w You\+w* \+w do\+w* \+w many\+w* \+w things\+w* \+w like\+w* \+w this\+w*.”\wj*   
+\p
+\v 14 \w He\w* \w called\w* \w all\w* \w the\w* \w multitude\w* \w to\w* himself \w and\w* \w said\w* \w to\w* \w them\w*, \wj “Hear \+w me\+w*, \+w all\+w* \+w of\+w* \+w you\+w*, \+w and\+w* \+w understand\+w*. \wj*  
+\v 15 \wj \+w There\+w* \+w is\+w* \+w nothing\+w* \+w from\+w* \+w outside\+w* \+w of\+w* \+w the\+w* \+w man\+w* \+w that\+w* \+w going\+w* \+w into\+w* \+w him\+w* \+w can\+w* \+w defile\+w* \+w him\+w*; \+w but\+w* \+w the\+w* \+w things\+w* \+w which\+w* \+w proceed\+w* \+w out\+w* \+w of\+w* \+w the\+w* \+w man\+w* \+w are\+w* \+w those\+w* \+w that\+w* \+w defile\+w* \+w the\+w* \+w man\+w*. \wj*  
+\v 16 \wj If anyone has ears to hear, let him hear!”\wj*\f + \fr 7:16 \ft NU omits verse 16.\f*   
+\p
+\v 17 \w When\w* \w he\w* \w had\w* \w entered\w* \w into\w* \w a\w* \w house\w* away \w from\w* \w the\w* \w multitude\w*, \w his\w* \w disciples\w* \w asked\w* \w him\w* \w about\w* \w the\w* \w parable\w*.  
+\v 18 \w He\w* \w said\w* \w to\w* \w them\w*, \wj “\+w Are\+w* \+w you\+w* \+w also\+w* \+w without\+w* \+w understanding\+w*? Don’\+w t\+w* \+w you\+w* \+w perceive\+w* \+w that\+w* \+w whatever\+w* \+w goes\+w* \+w into\+w* \+w the\+w* \+w man\+w* \+w from\+w* \+w outside\+w* \+w can\+w*’\+w t\+w* \+w defile\+w* \+w him\+w*, \wj*  
+\v 19 \wj \+w because\+w* \+w it\+w* doesn’\+w t\+w* \+w go\+w* \+w into\+w* \+w his\+w* \+w heart\+w*, \+w but\+w* \+w into\+w* \+w his\+w* \+w stomach\+w*, \+w then\+w* \+w into\+w* \+w the\+w* latrine, \+w making\+w* \+w all\+w* \+w foods\+w* \+w clean\+w*?”\wj*\f + \fr 7:19 \ft NU ends Jesus’ direct quote and question after “latrine”, ending the verse with “Thus he declared all foods clean. \f*  
+\v 20 \w He\w* \w said\w*, \wj “\+w That\+w* \+w which\+w* \+w proceeds\+w* \+w out\+w* \+w of\+w* \+w the\+w* \+w man\+w*, \+w that\+w* \+w defiles\+w* \+w the\+w* \+w man\+w*. \wj*  
+\v 21 \wj \+w For\+w* \+w from\+w* \+w within\+w*, \+w out\+w* \+w of\+w* \+w the\+w* \+w hearts\+w* \+w of\+w* \+w men\+w*, \+w proceed\+w* \+w evil\+w* \+w thoughts\+w*, adulteries, \+w sexual\+w* sins, \+w murders\+w*, \+w thefts\+w*, \wj*  
+\v 22 \wj covetings, \+w wickedness\+w*, \+w deceit\+w*, lustful desires, \+w an\+w* \+w evil\+w* \+w eye\+w*, blasphemy, \+w pride\+w*, \+w and\+w* foolishness. \wj*  
+\v 23 \wj \+w All\+w* \+w these\+w* \+w evil\+w* \+w things\+w* \+w come\+w* \+w from\+w* \+w within\+w* \+w and\+w* \+w defile\+w* \+w the\+w* \+w man\+w*.” \wj*   
+\p
+\v 24 \w From\w* \w there\w* \w he\w* \w arose\w* \w and\w* \w went\w* away \w into\w* \w the\w* \w borders\w* \w of\w* \w Tyre\w* \w and\w* Sidon. \w He\w* \w entered\w* \w into\w* \w a\w* \w house\w* \w and\w* didn’\w t\w* \w want\w* \w anyone\w* \w to\w* \w know\w* \w it\w*, \w but\w* \w he\w* couldn’\w t\w* \w escape\w* \w notice\w*.  
+\v 25 \w For\w* \w a\w* \w woman\w* \w whose\w* \w little\w* \w daughter\w* \w had\w* \w an\w* unclean \w spirit\w*, \w having\w* heard \w of\w* \w him\w*, \w came\w* \w and\w* \w fell\w* \w down\w* \w at\w* \w his\w* \w feet\w*.  
+\v 26 \w Now\w* \w the\w* \w woman\w* \w was\w* \w a\w* \w Greek\w*, \w a\w* \w Syrophoenician\w* \w by\w* \w race\w*. \w She\w* \w begged\w* \w him\w* \w that\w* \w he\w* \w would\w* \w cast\w* \w the\w* \w demon\w* \w out\w* \w of\w* \w her\w* \w daughter\w*.  
+\v 27 \w But\w* \w Jesus\w* \w said\w* \w to\w* \w her\w*, \wj “\+w Let\+w* \+w the\+w* \+w children\+w* \+w be\+w* \+w filled\+w* \+w first\+w*, \+w for\+w* \+w it\+w* \+w is\+w* \+w not\+w* appropriate \+w to\+w* \+w take\+w* \+w the\+w* \+w children\+w*’s bread \+w and\+w* throw \+w it\+w* \+w to\+w* \+w the\+w* \+w dogs\+w*.” \wj*   
+\p
+\v 28 \w But\w* \w she\w* \w answered\w* \w him\w*, “\w Yes\w*, \w Lord\w*. \w Yet\w* \w even\w* \w the\w* \w dogs\w* \w under\w* \w the\w* \w table\w* \w eat\w* \w the\w* \w children\w*’\w s\w* \w crumbs\w*.”   
+\p
+\v 29 \w He\w* \w said\w* \w to\w* \w her\w*, \wj “\+w For\+w* \+w this\+w* \+w saying\+w*, \+w go\+w* \+w your\+w* \+w way\+w*. \+w The\+w* \+w demon\+w* \+w has\+w* \+w gone\+w* \+w out\+w* \+w of\+w* \+w your\+w* \+w daughter\+w*.”\wj*   
+\p
+\v 30 \w She\w* \w went\w* \w away\w* \w to\w* \w her\w* \w house\w*, \w and\w* \w found\w* \w the\w* \w child\w* \w having\w* \w been\w* \w laid\w* \w on\w* \w the\w* \w bed\w*, \w with\w* \w the\w* \w demon\w* \w gone\w* \w out\w*.   
+\p
+\v 31 \w Again\w* \w he\w* \w departed\w* \w from\w* \w the\w* \w borders\w* \w of\w* \w Tyre\w* \w and\w* \w Sidon\w*, \w and\w* \w came\w* \w to\w* \w the\w* \w sea\w* \w of\w* \w Galilee\w* \w through\w* \w the\w* \w middle\w* \w of\w* \w the\w* \w region\w* \w of\w* \w Decapolis\w*.  
+\v 32 \w They\w* \w brought\w* \w to\w* \w him\w* \w one\w* \w who\w* \w was\w* \w deaf\w* \w and\w* \w had\w* \w an\w* impediment \w in\w* \w his\w* \w speech\w*. \w They\w* \w begged\w* \w him\w* \w to\w* \w lay\w* \w his\w* \w hand\w* \w on\w* \w him\w*.  
+\v 33 \w He\w* \w took\w* \w him\w* \w aside\w* \w from\w* \w the\w* \w multitude\w* \w privately\w* \w and\w* \w put\w* \w his\w* \w fingers\w* \w into\w* \w his\w* \w ears\w*; \w and\w* \w he\w* \w spat\w* \w and\w* touched \w his\w* \w tongue\w*.  
+\v 34 \w Looking\w* \w up\w* \w to\w* \w heaven\w*, \w he\w* \w sighed\w*, \w and\w* \w said\w* \w to\w* \w him\w*, \wj “\+w Ephphatha\+w*!” \wj* \w that\w* \w is\w*, \wj “\+w Be\+w* \+w opened\+w*!”\wj*  
+\v 35 \w Immediately\w* \w his\w* ears \w were\w* opened, \w and\w* \w the\w* \w impediment\w* \w of\w* \w his\w* \w tongue\w* \w was\w* \w released\w*, \w and\w* \w he\w* \w spoke\w* clearly.  
+\v 36 \w He\w* \w commanded\w* \w them\w* \w that\w* \w they\w* \w should\w* \w tell\w* \w no\w* \w one\w*, \w but\w* \w the\w* \w more\w* \w he\w* \w commanded\w* \w them\w*, \w so\w* \w much\w* \w the\w* \w more\w* widely \w they\w* \w proclaimed\w* \w it\w*.  
+\v 37 \w They\w* \w were\w* \w astonished\w* \w beyond\w* \w measure\w*, \w saying\w*, “\w He\w* \w has\w* \w done\w* \w all\w* \w things\w* \w well\w*. \w He\w* \w makes\w* \w even\w* \w the\w* \w deaf\w* hear \w and\w* \w the\w* \w mute\w* \w speak\w*!”   
+\c 8  
+\p
+\v 1 \w In\w* \w those\w* \w days\w*, \w when\w* \w there\w* \w was\w* \w a\w* \w very\w* \w great\w* \w multitude\w*, \w and\w* \w they\w* \w had\w* \w nothing\w* \w to\w* \w eat\w*, \w Jesus\w* \w called\w* \w his\w* \w disciples\w* \w to\w* \w himself\w* \w and\w* \w said\w* \w to\w* \w them\w*,  
+\v 2 \wj “\+w I\+w* \+w have\+w* \+w compassion\+w* \+w on\+w* \+w the\+w* \+w multitude\+w*, \+w because\+w* \+w they\+w* \+w have\+w* stayed \+w with\+w* \+w me\+w* \+w now\+w* \+w three\+w* \+w days\+w* \+w and\+w* \+w have\+w* \+w nothing\+w* \+w to\+w* \+w eat\+w*. \wj*  
+\v 3 \wj \+w If\+w* \+w I\+w* send \+w them\+w* \+w away\+w* \+w fasting\+w* \+w to\+w* \+w their\+w* \+w home\+w*, \+w they\+w* \+w will\+w* \+w faint\+w* \+w on\+w* \+w the\+w* \+w way\+w*, \+w for\+w* \+w some\+w* \+w of\+w* \+w them\+w* \+w have\+w* \+w come\+w* \+w a\+w* long \+w way\+w*.”\wj*   
+\p
+\v 4 \w His\w* \w disciples\w* answered \w him\w*, “\w From\w* \w where\w* \w could\w* \w one\w* \w satisfy\w* \w these\w* \w people\w* \w with\w* bread \w here\w* \w in\w* \w a\w* deserted \w place\w*?”   
+\p
+\v 5 \w He\w* \w asked\w* \w them\w*, \wj “\+w How\+w* \+w many\+w* loaves \+w do\+w* \+w you\+w* \+w have\+w*?”\wj*  
+\p \w They\w* \w said\w*, “\w Seven\w*.”   
+\p
+\v 6 \w He\w* \w commanded\w* \w the\w* \w multitude\w* \w to\w* sit down \w on\w* \w the\w* \w ground\w*, \w and\w* \w he\w* \w took\w* \w the\w* \w seven\w* loaves. \w Having\w* \w given\w* \w thanks\w*, \w he\w* \w broke\w* \w them\w* \w and\w* \w gave\w* \w them\w* \w to\w* \w his\w* \w disciples\w* \w to\w* \w serve\w*, \w and\w* \w they\w* \w served\w* \w the\w* \w multitude\w*.  
+\v 7 \w They\w* \w also\w* \w had\w* \w a\w* \w few\w* \w small\w* \w fish\w*. \w Having\w* \w blessed\w* \w them\w*, \w he\w* \w said\w* \w to\w* \w serve\w* \w these\w* \w also\w*.  
+\v 8 \w They\w* \w ate\w* \w and\w* \w were\w* \w filled\w*. \w They\w* \w took\w* \w up\w* \w seven\w* \w baskets\w* \w of\w* \w broken\w* \w pieces\w* \w that\w* \w were\w* \w left\w* \w over\w*.  
+\v 9 \w Those\w* \w who\w* \w had\w* eaten \w were\w* \w about\w* \w four\w* \w thousand\w*. \w Then\w* \w he\w* \w sent\w* \w them\w* away.   
+\p
+\v 10 \w Immediately\w* \w he\w* \w entered\w* \w into\w* \w the\w* \w boat\w* \w with\w* \w his\w* \w disciples\w* \w and\w* \w came\w* \w into\w* \w the\w* region \w of\w* \w Dalmanutha\w*.  
+\v 11 \w The\w* \w Pharisees\w* \w came\w* \w out\w* \w and\w* began \w to\w* \w question\w* \w him\w*, \w seeking\w* \w from\w* \w him\w* \w a\w* \w sign\w* \w from\w* \w heaven\w* \w and\w* \w testing\w* \w him\w*.  
+\v 12 \w He\w* sighed deeply \w in\w* \w his\w* \w spirit\w* \w and\w* \w said\w*, \wj “\+w Why\+w* \+w does\+w* \+w this\+w* \+w generation\+w*\wj*\f + \fr 8:12 \ft The word translated “generation” here (genea) could also be translated “people”, “race”, or “family”.\f* \wj \+w seek\+w* \+w a\+w* \+w sign\+w*? Most \+w certainly\+w* \+w I\+w* \+w tell\+w* \+w you\+w*, \+w no\+w* \+w sign\+w* \+w will\+w* \+w be\+w* \+w given\+w* \+w to\+w* \+w this\+w* \+w generation\+w*.”\wj*   
+\p
+\v 13 \w He\w* left \w them\w*, \w and\w* \w again\w* \w entering\w* \w into\w* \w the\w* boat, departed \w to\w* \w the\w* \w other\w* \w side\w*.  
+\v 14 \w They\w* forgot \w to\w* \w take\w* bread; \w and\w* \w they\w* didn’\w t\w* \w have\w* \w more\w* \w than\w* \w one\w* loaf \w in\w* \w the\w* \w boat\w* \w with\w* \w them\w*.  
+\v 15 \w He\w* warned \w them\w*, \w saying\w*, \wj “\+w Take\+w* \+w heed\+w*: \+w beware\+w* \+w of\+w* \+w the\+w* \+w yeast\+w* \+w of\+w* \+w the\+w* \+w Pharisees\+w* \+w and\+w* \+w the\+w* \+w yeast\+w* \+w of\+w* \+w Herod\+w*.”\wj*   
+\p
+\v 16 \w They\w* \w reasoned\w* \w with\w* \w one\w* another, \w saying\w*, “\w It\w*’\w s\w* \w because\w* \w we\w* \w have\w* \w no\w* bread.”   
+\p
+\v 17 \w Jesus\w*, \w perceiving\w* \w it\w*, \w said\w* \w to\w* \w them\w*, \wj “\+w Why\+w* \+w do\+w* \+w you\+w* \+w reason\+w* \+w that\+w* \+w it\+w*’\+w s\+w* \+w because\+w* \+w you\+w* \+w have\+w* \+w no\+w* bread? Don’\+w t\+w* \+w you\+w* \+w perceive\+w* \+w yet\+w* \+w or\+w* \+w understand\+w*? \+w Is\+w* \+w your\+w* \+w heart\+w* \+w still\+w* \+w hardened\+w*? \wj*  
+\v 18 \wj \+w Having\+w* \+w eyes\+w*, don’t \+w you\+w* see? \+w Having\+w* \+w ears\+w*, don’t \+w you\+w* hear? Don’t \+w you\+w* \+w remember\+w*? \wj*  
+\v 19 \wj \+w When\+w* \+w I\+w* \+w broke\+w* \+w the\+w* \+w five\+w* loaves \+w among\+w* \+w the\+w* \+w five\+w* \+w thousand\+w*, \+w how\+w* \+w many\+w* \+w baskets\+w* \+w full\+w* \+w of\+w* \+w broken\+w* \+w pieces\+w* \+w did\+w* \+w you\+w* \+w take\+w* \+w up\+w*?”\wj*  
+\p \w They\w* \w told\w* \w him\w*, “\w Twelve\w*.”   
+\p
+\v 20 \wj “\+w When\+w* \+w the\+w* \+w seven\+w* loaves fed \+w the\+w* \+w four\+w* \+w thousand\+w*, \+w how\+w* \+w many\+w* \+w baskets\+w* \+w full\+w* \+w of\+w* \+w broken\+w* \+w pieces\+w* \+w did\+w* \+w you\+w* \+w take\+w* \+w up\+w*?”\wj*  
+\p \w They\w* \w told\w* \w him\w*, “\w Seven\w*.”   
+\p
+\v 21 \w He\w* \w asked\w* \w them\w*, \wj “Don’t \+w you\+w* \+w understand\+w* \+w yet\+w*?”\wj*   
+\p
+\v 22 \w He\w* \w came\w* \w to\w* Bethsaida. \w They\w* \w brought\w* \w a\w* \w blind\w* \w man\w* \w to\w* \w him\w* \w and\w* \w begged\w* \w him\w* \w to\w* touch \w him\w*.  
+\v 23 \w He\w* \w took\w* \w hold\w* \w of\w* \w the\w* \w blind\w* \w man\w* \w by\w* \w the\w* \w hand\w*, \w and\w* \w brought\w* \w him\w* \w out\w* \w of\w* \w the\w* \w village\w*. \w When\w* \w he\w* \w had\w* \w spat\w* \w on\w* \w his\w* \w eyes\w*, \w and\w* \w laid\w* \w his\w* \w hands\w* \w on\w* \w him\w*, \w he\w* \w asked\w* \w him\w* \w if\w* \w he\w* saw \w anything\w*.   
+\p
+\v 24 \w He\w* \w looked\w* \w up\w*, \w and\w* \w said\w*, “\w I\w* \w see\w* \w men\w*, \w but\w* \w I\w* \w see\w* \w them\w* \w like\w* \w walking\w* \w trees\w*.”   
+\p
+\v 25 \w Then\w* \w again\w* \w he\w* \w laid\w* \w his\w* \w hands\w* \w on\w* \w his\w* \w eyes\w*. \w He\w* \w looked\w* \w intently\w*, \w and\w* \w was\w* restored, \w and\w* \w saw\w* everyone \w clearly\w*.  
+\v 26 \w He\w* \w sent\w* \w him\w* away \w to\w* \w his\w* \w house\w*, \w saying\w*, \wj “Don’\+w t\+w* \+w enter\+w* \+w into\+w* \+w the\+w* \+w village\+w*, \+w nor\+w* \+w tell\+w* anyone \+w in\+w* \+w the\+w* \+w village\+w*.”\wj*   
+\p
+\v 27 \w Jesus\w* \w went\w* \w out\w*, \w with\w* \w his\w* \w disciples\w*, \w into\w* \w the\w* \w villages\w* \w of\w* \w Caesarea\w* \w Philippi\w*. \w On\w* \w the\w* \w way\w* \w he\w* \w asked\w* \w his\w* \w disciples\w*, \wj “\+w Who\+w* \+w do\+w* \+w men\+w* \+w say\+w* \+w that\+w* \+w I\+w* \+w am\+w*?” \wj*   
+\p
+\v 28 \w They\w* \w told\w* \w him\w*, “\w John\w* \w the\w* Baptizer, \w and\w* \w others\w* \w say\w* \w Elijah\w*, \w but\w* \w others\w*, \w one\w* \w of\w* \w the\w* \w prophets\w*.”   
+\p
+\v 29 \w He\w* \w said\w* \w to\w* \w them\w*, \wj “\+w But\+w* \+w who\+w* \+w do\+w* \+w you\+w* \+w say\+w* \+w that\+w* \+w I\+w* \+w am\+w*?”\wj*  
+\p \w Peter\w* \w answered\w*, “\w You\w* \w are\w* \w the\w* \w Christ\w*.”   
+\p
+\v 30 \w He\w* \w commanded\w* \w them\w* \w that\w* \w they\w* \w should\w* \w tell\w* \w no\w* \w one\w* \w about\w* \w him\w*.  
+\v 31 \w He\w* began \w to\w* \w teach\w* \w them\w* \w that\w* \w the\w* \w Son\w* \w of\w* \w Man\w* \w must\w* \w suffer\w* \w many\w* \w things\w*, \w and\w* \w be\w* rejected \w by\w* \w the\w* \w elders\w*, \w the\w* \w chief\w* priests, \w and\w* \w the\w* \w scribes\w*, \w and\w* \w be\w* killed, \w and\w* \w after\w* \w three\w* \w days\w* \w rise\w* \w again\w*.  
+\v 32 \w He\w* \w spoke\w* \w to\w* \w them\w* \w openly\w*. \w Peter\w* \w took\w* \w him\w* \w and\w* began \w to\w* \w rebuke\w* \w him\w*.  
+\v 33 \w But\w* \w he\w*, \w turning\w* \w around\w* \w and\w* \w seeing\w* \w his\w* \w disciples\w*, \w rebuked\w* \w Peter\w*, \w and\w* \w said\w*, \wj “\+w Get\+w* \+w behind\+w* \+w me\+w*, \+w Satan\+w*! \+w For\+w* \+w you\+w* \+w have\+w* \+w in\+w* \+w mind\+w* \+w not\+w* \+w the\+w* \+w things\+w* \+w of\+w* \+w God\+w*, \+w but\+w* \+w the\+w* \+w things\+w* \+w of\+w* \+w men\+w*.”\wj*   
+\p
+\v 34 \w He\w* \w called\w* \w the\w* \w multitude\w* \w to\w* \w himself\w* \w with\w* \w his\w* \w disciples\w* \w and\w* \w said\w* \w to\w* \w them\w*, \wj “\+w Whoever\+w* \+w wants\+w* \+w to\+w* \+w come\+w* \+w after\+w* \+w me\+w*, \+w let\+w* \+w him\+w* \+w deny\+w* \+w himself\+w*, \+w and\+w* \+w take\+w* \+w up\+w* \+w his\+w* \+w cross\+w*, \+w and\+w* \+w follow\+w* \+w me\+w*. \wj*  
+\v 35 \wj \+w For\+w* \+w whoever\+w* \+w wants\+w* \+w to\+w* \+w save\+w* \+w his\+w* \+w life\+w* \+w will\+w* lose \+w it\+w*; \+w and\+w* \+w whoever\+w* \+w will\+w* lose \+w his\+w* \+w life\+w* \+w for\+w* \+w my\+w* \+w sake\+w* \+w and\+w* \+w the\+w* \+w sake\+w* \+w of\+w* \+w the\+w* \+w Good\+w* \+w News\+w* \+w will\+w* \+w save\+w* \+w it\+w*. \wj*  
+\v 36 \wj \+w For\+w* \+w what\+w* \+w does\+w* \+w it\+w* \+w profit\+w* \+w a\+w* \+w man\+w* \+w to\+w* \+w gain\+w* \+w the\+w* \+w whole\+w* \+w world\+w* \+w and\+w* \+w forfeit\+w* \+w his\+w* \+w life\+w*? \wj*  
+\v 37 \wj \+w For\+w* \+w what\+w* \+w will\+w* \+w a\+w* \+w man\+w* \+w give\+w* \+w in\+w* exchange \+w for\+w* \+w his\+w* \+w life\+w*? \wj*  
+\v 38 \wj \+w For\+w* \+w whoever\+w* \+w will\+w* \+w be\+w* \+w ashamed\+w* \+w of\+w* \+w me\+w* \+w and\+w* \+w of\+w* \+w my\+w* \+w words\+w* \+w in\+w* \+w this\+w* \+w adulterous\+w* \+w and\+w* sinful \+w generation\+w*, \+w the\+w* \+w Son\+w* \+w of\+w* \+w Man\+w* \+w also\+w* \+w will\+w* \+w be\+w* \+w ashamed\+w* \+w of\+w* \+w him\+w* \+w when\+w* \+w he\+w* \+w comes\+w* \+w in\+w* \+w his\+w* \+w Father\+w*’s \+w glory\+w* \+w with\+w* \+w the\+w* holy angels.”\wj*   
+\c 9  
+\p
+\v 1 \w He\w* \w said\w* \w to\w* \w them\w*, \wj “\+w Most\+w* \+w certainly\+w* \+w I\+w* \+w tell\+w* \+w you\+w*, \+w there\+w* \+w are\+w* \+w some\+w* \+w standing\+w* \+w here\+w* \+w who\+w* \+w will\+w* \+w in\+w* \+w no\+w* \+w way\+w* \+w taste\+w* \+w death\+w* \+w until\+w* \+w they\+w* \+w see\+w* \+w God\+w*’s Kingdom \+w come\+w* \+w with\+w* \+w power\+w*.”\wj*   
+\p
+\v 2 \w After\w* \w six\w* \w days\w* \w Jesus\w* \w took\w* \w with\w* \w him\w* \w Peter\w*, \w James\w*, \w and\w* \w John\w*, \w and\w* \w brought\w* \w them\w* \w up\w* \w onto\w* \w a\w* \w high\w* \w mountain\w* \w privately\w* \w by\w* \w themselves\w*, \w and\w* \w he\w* \w was\w* \w changed\w* \w into\w* \w another\w* form \w in\w* \w front\w* \w of\w* \w them\w*.  
+\v 3 \w His\w* \w clothing\w* \w became\w* glistening, \w exceedingly\w* \w white\w*, \w like\w* snow, \w such\w* \w as\w* \w no\w* \w launderer\w* \w on\w* \w earth\w* \w can\w* \w whiten\w* \w them\w*.  
+\v 4 \w Elijah\w* \w and\w* \w Moses\w* \w appeared\w* \w to\w* \w them\w*, \w and\w* \w they\w* \w were\w* \w talking\w* \w with\w* \w Jesus\w*.   
+\p
+\v 5 \w Peter\w* \w answered\w* \w Jesus\w*, “\w Rabbi\w*, \w it\w* \w is\w* \w good\w* \w for\w* \w us\w* \w to\w* \w be\w* \w here\w*. \w Let\w*’s \w make\w* \w three\w* \w tents\w*: \w one\w* \w for\w* \w you\w*, \w one\w* \w for\w* \w Moses\w*, \w and\w* \w one\w* \w for\w* \w Elijah\w*.”  
+\v 6 \w For\w* \w he\w* didn’t \w know\w* \w what\w* \w to\w* \w say\w*, \w for\w* \w they\w* \w were\w* \w very\w* \w afraid\w*.   
+\p
+\v 7 \w A\w* \w cloud\w* \w came\w*, \w overshadowing\w* \w them\w*, \w and\w* \w a\w* \w voice\w* \w came\w* \w out\w* \w of\w* \w the\w* \w cloud\w*, “\w This\w* \w is\w* \w my\w* beloved \w Son\w*. Listen \w to\w* \w him\w*.”   
+\p
+\v 8 \w Suddenly\w* \w looking\w* \w around\w*, \w they\w* \w saw\w* \w no\w* \w one\w* \w with\w* \w them\w* \w any\w* \w more\w*, except \w Jesus\w* \w only\w*.   
+\p
+\v 9 \w As\w* \w they\w* \w were\w* \w coming\w* \w down\w* \w from\w* \w the\w* \w mountain\w*, \w he\w* \w commanded\w* \w them\w* \w that\w* \w they\w* \w should\w* \w tell\w* \w no\w* \w one\w* \w what\w* \w things\w* \w they\w* \w had\w* \w seen\w*, \w until\w* \w after\w* \w the\w* \w Son\w* \w of\w* \w Man\w* \w had\w* \w risen\w* \w from\w* \w the\w* \w dead\w*.  
+\v 10 \w They\w* \w kept\w* \w this\w* \w saying\w* \w to\w* \w themselves\w*, \w questioning\w* \w what\w* \w the\w* “\w rising\w* \w from\w* \w the\w* \w dead\w*” \w meant\w*.   
+\p
+\v 11 \w They\w* \w asked\w* \w him\w*, \w saying\w*, “\w Why\w* \w do\w* \w the\w* \w scribes\w* \w say\w* \w that\w* \w Elijah\w* \w must\w* \w come\w* \w first\w*?”   
+\p
+\v 12 \w He\w* \w said\w* \w to\w* \w them\w*, \wj “\+w Elijah\+w* \+w indeed\+w* \+w comes\+w* \+w first\+w*, \+w and\+w* restores \+w all\+w* \+w things\+w*. \+w How\+w* \+w is\+w* \+w it\+w* \+w written\+w* \+w about\+w* \+w the\+w* \+w Son\+w* \+w of\+w* \+w Man\+w*, \+w that\+w* \+w he\+w* \+w should\+w* \+w suffer\+w* \+w many\+w* \+w things\+w* \+w and\+w* \+w be\+w* \+w despised\+w*? \wj*  
+\v 13 \wj \+w But\+w* \+w I\+w* \+w tell\+w* \+w you\+w* \+w that\+w* \+w Elijah\+w* \+w has\+w* \+w come\+w*, \+w and\+w* \+w they\+w* \+w have\+w* \+w also\+w* \+w done\+w* \+w to\+w* \+w him\+w* \+w whatever\+w* \+w they\+w* \+w wanted\+w* \+w to\+w*, \+w even\+w* \+w as\+w* \+w it\+w* \+w is\+w* \+w written\+w* \+w about\+w* \+w him\+w*.”\wj*   
+\p
+\v 14 \w Coming\w* \w to\w* \w the\w* \w disciples\w*, \w he\w* \w saw\w* \w a\w* \w great\w* \w multitude\w* \w around\w* \w them\w*, \w and\w* \w scribes\w* \w questioning\w* \w them\w*.  
+\v 15 \w Immediately\w* \w all\w* \w the\w* \w multitude\w*, \w when\w* \w they\w* \w saw\w* \w him\w*, \w were\w* greatly \w amazed\w*, \w and\w* \w running\w* \w to\w* \w him\w*, greeted \w him\w*.  
+\v 16 \w He\w* \w asked\w* \w the\w* scribes, \wj “\+w What\+w* \+w are\+w* \+w you\+w* \+w asking\+w* \+w them\+w*?”\wj*   
+\p
+\v 17 \w One\w* \w of\w* \w the\w* \w multitude\w* answered, “\w Teacher\w*, \w I\w* \w brought\w* \w to\w* \w you\w* \w my\w* \w son\w*, \w who\w* \w has\w* \w a\w* mute \w spirit\w*;  
+\v 18 \w and\w* \w wherever\w* \w it\w* \w seizes\w* \w him\w*, \w it\w* \w throws\w* \w him\w* \w down\w*; \w and\w* \w he\w* foams \w at\w* \w the\w* mouth, \w grinds\w* \w his\w* \w teeth\w*, \w and\w* becomes rigid. \w I\w* \w asked\w* \w your\w* \w disciples\w* \w to\w* \w cast\w* \w it\w* \w out\w*, \w and\w* \w they\w* weren’\w t\w* \w able\w*.”   
+\p
+\v 19 \w He\w* \w answered\w* \w him\w*, \wj “Unbelieving \+w generation\+w*, \+w how\+w* \+w long\+w* \+w shall\+w* \+w I\+w* \+w be\+w* \+w with\+w* \+w you\+w*? \+w How\+w* \+w long\+w* \+w shall\+w* \+w I\+w* \+w bear\+w* \+w with\+w* \+w you\+w*? \+w Bring\+w* \+w him\+w* \+w to\+w* \+w me\+w*.”\wj*   
+\p
+\v 20 \w They\w* \w brought\w* \w him\w* \w to\w* \w him\w*, \w and\w* \w when\w* \w he\w* \w saw\w* \w him\w*, \w immediately\w* \w the\w* \w spirit\w* convulsed \w him\w* \w and\w* \w he\w* \w fell\w* \w on\w* \w the\w* \w ground\w*, wallowing \w and\w* foaming \w at\w* \w the\w* mouth.   
+\p
+\v 21 \w He\w* \w asked\w* \w his\w* \w father\w*, \wj “\+w How\+w* \+w long\+w* \+w has\+w* \+w it\+w* \+w been\+w* \+w since\+w* \+w this\+w* \+w has\+w* \+w been\+w* \+w happening\+w* \+w to\+w* \+w him\+w*?”\wj*  
+\p \w He\w* \w said\w*, “\w From\w* \w childhood\w*.  
+\v 22 \w Often\w* \w it\w* \w has\w* \w cast\w* \w him\w* \w both\w* \w into\w* \w the\w* \w fire\w* \w and\w* \w into\w* \w the\w* \w water\w* \w to\w* destroy \w him\w*. \w But\w* \w if\w* \w you\w* \w can\w* \w do\w* \w anything\w*, \w have\w* \w compassion\w* \w on\w* \w us\w* \w and\w* help \w us\w*.”   
+\p
+\v 23 \w Jesus\w* \w said\w* \w to\w* \w him\w*, \wj “\+w If\+w* \+w you\+w* \+w can\+w* \+w believe\+w*, \+w all\+w* \+w things\+w* \+w are\+w* \+w possible\+w* \+w to\+w* \+w him\+w* \+w who\+w* \+w believes\+w*.”\wj*   
+\p
+\v 24 \w Immediately\w* \w the\w* \w father\w* \w of\w* \w the\w* \w child\w* \w cried\w* \w out\w* \w with\w* tears, “\w I\w* \w believe\w*. Help \w my\w* unbelief!”   
+\p
+\v 25 \w When\w* \w Jesus\w* \w saw\w* \w that\w* \w a\w* \w multitude\w* \w came\w* \w running\w* \w together\w*, \w he\w* \w rebuked\w* \w the\w* unclean \w spirit\w*, \w saying\w* \w to\w* \w him\w*, \wj “\+w You\+w* \+w mute\+w* \+w and\+w* \+w deaf\+w* \+w spirit\+w*, \+w I\+w* \+w command\+w* \+w you\+w*, \+w come\+w* \+w out\+w* \+w of\+w* \+w him\+w*, \+w and\+w* \+w never\+w* \+w enter\+w* \+w him\+w* \+w again\+w*!”\wj*   
+\p
+\v 26 \w After\w* \w crying\w* \w out\w* \w and\w* convulsing \w him\w* \w greatly\w*, \w it\w* \w came\w* \w out\w* \w of\w* \w him\w*. \w The\w* boy \w became\w* \w like\w* \w one\w* \w dead\w*, \w so\w* \w much\w* \w that\w* \w most\w* \w of\w* \w them\w* \w said\w*, “\w He\w* \w is\w* \w dead\w*.”  
+\v 27 \w But\w* \w Jesus\w* \w took\w* \w him\w* \w by\w* \w the\w* \w hand\w* \w and\w* \w raised\w* \w him\w* \w up\w*; \w and\w* \w he\w* \w arose\w*.   
+\p
+\v 28 \w When\w* \w he\w* \w had\w* \w come\w* \w into\w* \w the\w* \w house\w*, \w his\w* \w disciples\w* \w asked\w* \w him\w* \w privately\w*, “\w Why\w* couldn’\w t\w* \w we\w* \w cast\w* \w it\w* \w out\w*?”   
+\p
+\v 29 \w He\w* \w said\w* \w to\w* \w them\w*, \wj “\+w This\+w* \+w kind\+w* \+w can\+w* \+w come\+w* \+w out\+w* \+w by\+w* \+w nothing\+w* \+w but\+w* \+w by\+w* \+w prayer\+w* \+w and\+w* fasting.”\wj*   
+\p
+\v 30 \w They\w* \w went\w* \w out\w* \w from\w* \w there\w* \w and\w* \w passed\w* \w through\w* \w Galilee\w*. \w He\w* didn’\w t\w* \w want\w* \w anyone\w* \w to\w* \w know\w* \w it\w*,  
+\v 31 \w for\w* \w he\w* \w was\w* \w teaching\w* \w his\w* \w disciples\w*, \w and\w* \w said\w* \w to\w* \w them\w*, \wj “\+w The\+w* \+w Son\+w* \+w of\+w* \+w Man\+w* \+w is\+w* \+w being\+w* \+w handed\+w* \+w over\+w* \+w to\+w* \+w the\+w* \+w hands\+w* \+w of\+w* \+w men\+w*, \+w and\+w* \+w they\+w* \+w will\+w* kill \+w him\+w*; \+w and\+w* \+w when\+w* \+w he\+w* \+w is\+w* killed, \+w on\+w* \+w the\+w* third \+w day\+w* \+w he\+w* \+w will\+w* \+w rise\+w* \+w again\+w*.”\wj*   
+\p
+\v 32 \w But\w* \w they\w* didn’\w t\w* understand \w the\w* \w saying\w*, \w and\w* \w were\w* \w afraid\w* \w to\w* \w ask\w* \w him\w*.   
+\p
+\v 33 \w He\w* \w came\w* \w to\w* \w Capernaum\w*, \w and\w* \w when\w* \w he\w* \w was\w* \w in\w* \w the\w* \w house\w* \w he\w* \w asked\w* \w them\w*, \wj “\+w What\+w* \+w were\+w* \+w you\+w* arguing \+w among\+w* \+w yourselves\+w* \+w on\+w* \+w the\+w* \+w way\+w*?”\wj*   
+\p
+\v 34 \w But\w* \w they\w* \w were\w* \w silent\w*, \w for\w* \w they\w* \w had\w* \w disputed\w* \w with\w* \w one\w* \w another\w* \w on\w* \w the\w* \w way\w* \w about\w* \w who\w* \w was\w* \w the\w* \w greatest\w*.   
+\p
+\v 35 \w He\w* \w sat\w* \w down\w* \w and\w* \w called\w* \w the\w* \w twelve\w*; \w and\w* \w he\w* \w said\w* \w to\w* \w them\w*, \wj “\+w If\+w* \+w any\+w* \+w man\+w* \+w wants\+w* \+w to\+w* \+w be\+w* \+w first\+w*, \+w he\+w* \+w shall\+w* \+w be\+w* \+w last\+w* \+w of\+w* \+w all\+w*, \+w and\+w* \+w servant\+w* \+w of\+w* \+w all\+w*.”\wj*  
+\v 36 \w He\w* \w took\w* \w a\w* little \w child\w* \w and\w* \w set\w* \w him\w* \w in\w* \w the\w* \w middle\w* \w of\w* \w them\w*. \w Taking\w* \w him\w* \w in\w* \w his\w* \w arms\w*, \w he\w* \w said\w* \w to\w* \w them\w*,  
+\v 37 \wj “\+w Whoever\+w* \+w receives\+w* \+w one\+w* \+w such\+w* little \+w child\+w* \+w in\+w* \+w my\+w* \+w name\+w* \+w receives\+w* \+w me\+w*; \+w and\+w* \+w whoever\+w* \+w receives\+w* \+w me\+w*, doesn’\+w t\+w* \+w receive\+w* \+w me\+w*, \+w but\+w* \+w him\+w* \+w who\+w* \+w sent\+w* \+w me\+w*.”\wj*   
+\p
+\v 38 \w John\w* \w said\w* \w to\w* \w him\w*, “\w Teacher\w*, \w we\w* \w saw\w* \w someone\w* \w who\w* doesn’\w t\w* follow \w us\w* \w casting\w* \w out\w* \w demons\w* \w in\w* \w your\w* \w name\w*; \w and\w* \w we\w* forbade \w him\w*, \w because\w* \w he\w* doesn’\w t\w* follow \w us\w*.”   
+\p
+\v 39 \w But\w* \w Jesus\w* \w said\w*, \wj “Don’\+w t\+w* \+w forbid\+w* \+w him\+w*, \+w for\+w* \+w there\+w* \+w is\+w* \+w no\+w* \+w one\+w* \+w who\+w* \+w will\+w* \+w do\+w* \+w a\+w* \+w mighty\+w* \+w work\+w* \+w in\+w* \+w my\+w* \+w name\+w* \+w and\+w* \+w be\+w* \+w able\+w* \+w quickly\+w* \+w to\+w* \+w speak\+w* \+w evil\+w* \+w of\+w* \+w me\+w*. \wj*  
+\v 40 \wj \+w For\+w* \+w whoever\+w* \+w is\+w* \+w not\+w* \+w against\+w* \+w us\+w* \+w is\+w* \+w on\+w* \+w our\+w* side. \wj*  
+\v 41 \wj \+w For\+w* \+w whoever\+w* \+w will\+w* \+w give\+w* \+w you\+w* \+w a\+w* \+w cup\+w* \+w of\+w* \+w water\+w* \+w to\+w* \+w drink\+w* \+w in\+w* \+w my\+w* \+w name\+w* \+w because\+w* \+w you\+w* \+w are\+w* \+w Christ\+w*’s, most \+w certainly\+w* \+w I\+w* \+w tell\+w* \+w you\+w*, \+w he\+w* \+w will\+w* \+w in\+w* \+w no\+w* \+w way\+w* lose \+w his\+w* \+w reward\+w*. \wj*   
+\p
+\v 42 \wj “\+w Whoever\+w* \+w will\+w* \+w cause\+w* \+w one\+w* \+w of\+w* \+w these\+w* \+w little\+w* \+w ones\+w* \+w who\+w* \+w believe\+w* \+w in\+w* \+w me\+w* \+w to\+w* \+w stumble\+w*, \+w it\+w* \+w would\+w* \+w be\+w* \+w better\+w* \+w for\+w* \+w him\+w* \+w if\+w* \+w he\+w* \+w were\+w* thrown \+w into\+w* \+w the\+w* \+w sea\+w* \+w with\+w* \+w a\+w* \+w millstone\+w* \+w hung\+w* \+w around\+w* \+w his\+w* \+w neck\+w*. \wj*  
+\v 43 \wj \+w If\+w* \+w your\+w* \+w hand\+w* \+w causes\+w* \+w you\+w* \+w to\+w* \+w stumble\+w*, \+w cut\+w* \+w it\+w* off. \+w It\+w* \+w is\+w* \+w better\+w* \+w for\+w* \+w you\+w* \+w to\+w* \+w enter\+w* \+w into\+w* \+w life\+w* \+w maimed\+w*, \+w rather\+w* \+w than\+w* \+w having\+w* \+w your\+w* \+w two\+w* \+w hands\+w* \+w to\+w* \+w go\+w* \+w into\+w* Gehenna, \wj*\f + \fr 9:43 \ft or, Hell\f* \wj \+w into\+w* \+w the\+w* unquenchable \+w fire\+w*, \wj*  
+\v 44 \wj ‘where their worm doesn’t die, and the fire is not quenched.’ \wj*\x + \xo 9:44 \xt Isaiah 66:24\x*\f + \fr 9:44 \ft NU omits verse 44.\f*  
+\v 45 \wj \+w If\+w* \+w your\+w* \+w foot\+w* \+w causes\+w* \+w you\+w* \+w to\+w* \+w stumble\+w*, \+w cut\+w* \+w it\+w* off. \+w It\+w* \+w is\+w* \+w better\+w* \+w for\+w* \+w you\+w* \+w to\+w* \+w enter\+w* \+w into\+w* \+w life\+w* \+w lame\+w*, \+w rather\+w* \+w than\+w* \+w having\+w* \+w your\+w* \+w two\+w* \+w feet\+w* \+w to\+w* \+w be\+w* \+w cast\+w* \+w into\+w* Gehenna, \wj*\f + \fr 9:45 \ft or, Hell\f* \wj \+w into\+w* \+w the\+w* fire \+w that\+w* \+w will\+w* never \+w be\+w* quenched—\wj*  
+\v 46 \wj ‘where their worm doesn’t die, and the fire is not quenched.’ \wj*\f + \fr 9:46 \ft NU omits verse 46.\f*  
+\v 47 \wj \+w If\+w* \+w your\+w* \+w eye\+w* \+w causes\+w* \+w you\+w* \+w to\+w* \+w stumble\+w*, \+w throw\+w* \+w it\+w* \+w out\+w*. \+w It\+w* \+w is\+w* \+w better\+w* \+w for\+w* \+w you\+w* \+w to\+w* \+w enter\+w* \+w into\+w* \+w God\+w*’\+w s\+w* Kingdom \+w with\+w* \+w one\+w* \+w eye\+w*, \+w rather\+w* \+w than\+w* \+w having\+w* \+w two\+w* \+w eyes\+w* \+w to\+w* \+w be\+w* \+w cast\+w* \+w into\+w* \+w the\+w* Gehenna\wj*\f + \fr 9:47 \ft or, Hell\f* \wj \+w of\+w* fire, \wj*  
+\v 48 \wj ‘\+w where\+w* \+w their\+w* \+w worm\+w* doesn’\+w t\+w* \+w die\+w*, \+w and\+w* \+w the\+w* \+w fire\+w* \+w is\+w* \+w not\+w* \+w quenched\+w*.’ \wj*\x + \xo 9:48 \xt Isaiah 66:24\x*  
+\v 49 \wj \+w For\+w* \+w everyone\+w* \+w will\+w* \+w be\+w* salted \+w with\+w* \+w fire\+w*, \+w and\+w* \+w every\+w* sacrifice \+w will\+w* \+w be\+w* seasoned \+w with\+w* salt. \wj*  
+\v 50 \wj Salt \+w is\+w* \+w good\+w*, \+w but\+w* \+w if\+w* \+w the\+w* salt \+w has\+w* lost its saltiness, \+w with\+w* \+w what\+w* \+w will\+w* \+w you\+w* season \+w it\+w*? \+w Have\+w* salt \+w in\+w* \+w yourselves\+w*, \+w and\+w* \+w be\+w* \+w at\+w* \+w peace\+w* \+w with\+w* \+w one\+w* \+w another\+w*.” \wj*   
+\c 10  
+\p
+\v 1 \w He\w* arose \w from\w* \w there\w* \w and\w* \w came\w* \w into\w* \w the\w* \w borders\w* \w of\w* \w Judea\w* \w and\w* \w beyond\w* \w the\w* \w Jordan\w*. \w Multitudes\w* \w came\w* \w together\w* \w to\w* \w him\w* \w again\w*. \w As\w* \w he\w* usually \w did\w*, \w he\w* \w was\w* \w again\w* \w teaching\w* \w them\w*.   
+\p
+\v 2 \w Pharisees\w* \w came\w* \w to\w* \w him\w* \w testing\w* \w him\w*, \w and\w* \w asked\w* \w him\w*, “\w Is\w* \w it\w* \w lawful\w* \w for\w* \w a\w* man \w to\w* divorce \w his\w* \w wife\w*?”   
+\p
+\v 3 \w He\w* \w answered\w*, \wj “\+w What\+w* \+w did\+w* \+w Moses\+w* \+w command\+w* \+w you\+w*?”\wj*   
+\p
+\v 4 \w They\w* \w said\w*, “\w Moses\w* \w allowed\w* \w a\w* certificate \w of\w* divorce \w to\w* \w be\w* \w written\w*, \w and\w* \w to\w* divorce \w her\w*.”   
+\p
+\v 5 \w But\w* \w Jesus\w* \w said\w* \w to\w* \w them\w*, \wj “\+w For\+w* \+w your\+w* \+w hardness\+w* \+w of\+w* \+w heart\+w*, \+w he\+w* \+w wrote\+w* \+w you\+w* \+w this\+w* \+w commandment\+w*. \wj*  
+\v 6 \wj \+w But\+w* \+w from\+w* \+w the\+w* beginning \+w of\+w* \+w the\+w* \+w creation\+w*, \+w God\+w* \+w made\+w* \+w them\+w* male \+w and\+w* \+w female\+w*.\wj*\x + \xo 10:6 \xt Genesis 1:27\x*  
+\v 7 \wj \+w For\+w* \+w this\+w* \+w cause\+w* \+w a\+w* \+w man\+w* \+w will\+w* \+w leave\+w* \+w his\+w* \+w father\+w* \+w and\+w* \+w mother\+w*, \+w and\+w* \+w will\+w* \+w join\+w* \+w to\+w* \+w his\+w* \+w wife\+w*, \wj*  
+\v 8 \wj \+w and\+w* \+w the\+w* \+w two\+w* \+w will\+w* \+w become\+w* \+w one\+w* \+w flesh\+w*,\wj*\x + \xo 10:8 \xt Genesis 2:24\x* \wj \+w so\+w* \+w that\+w* \+w they\+w* \+w are\+w* \+w no\+w* \+w longer\+w* \+w two\+w*, \+w but\+w* \+w one\+w* \+w flesh\+w*. \wj*  
+\v 9 \wj \+w What\+w* \+w therefore\+w* \+w God\+w* \+w has\+w* \+w joined\+w* \+w together\+w*, \+w let\+w* \+w no\+w* \+w man\+w* \+w separate\+w*.” \wj*   
+\p
+\v 10 \w In\w* \w the\w* \w house\w*, \w his\w* \w disciples\w* \w asked\w* \w him\w* \w again\w* \w about\w* \w the\w* \w same\w* matter.  
+\v 11 \w He\w* \w said\w* \w to\w* \w them\w*, \wj “\+w Whoever\+w* divorces \+w his\+w* \+w wife\+w* \+w and\+w* \+w marries\+w* \+w another\+w* \+w commits\+w* \+w adultery\+w* \+w against\+w* \+w her\+w*. \wj*  
+\v 12 \wj \+w If\+w* \+w a\+w* woman herself divorces \+w her\+w* husband \+w and\+w* \+w marries\+w* \+w another\+w*, \+w she\+w* \+w commits\+w* \+w adultery\+w*.”\wj*   
+\p
+\v 13 \w They\w* \w were\w* \w bringing\w* \w to\w* \w him\w* little \w children\w*, \w that\w* \w he\w* \w should\w* touch \w them\w*, \w but\w* \w the\w* \w disciples\w* \w rebuked\w* \w those\w* \w who\w* \w were\w* \w bringing\w* \w them\w*.  
+\v 14 \w But\w* \w when\w* \w Jesus\w* \w saw\w* \w it\w*, \w he\w* \w was\w* \w moved\w* \w with\w* indignation \w and\w* \w said\w* \w to\w* \w them\w*, \wj “Allow \+w the\+w* little \+w children\+w* \+w to\+w* \+w come\+w* \+w to\+w* \+w me\+w*! Don’\+w t\+w* \+w forbid\+w* \+w them\+w*, \+w for\+w* \+w God\+w*’s Kingdom \+w belongs\+w* \+w to\+w* \+w such\+w* \+w as\+w* \+w these\+w*. \wj*  
+\v 15 \wj \+w Most\+w* \+w certainly\+w* \+w I\+w* \+w tell\+w* \+w you\+w*, \+w whoever\+w* \+w will\+w* \+w not\+w* \+w receive\+w* \+w God\+w*’s Kingdom \+w like\+w* \+w a\+w* little \+w child\+w*, \+w he\+w* \+w will\+w* \+w in\+w* \+w no\+w* \+w way\+w* \+w enter\+w* \+w into\+w* \+w it\+w*.”\wj*  
+\v 16 \w He\w* \w took\w* \w them\w* \w in\w* \w his\w* \w arms\w* \w and\w* \w blessed\w* \w them\w*, \w laying\w* \w his\w* \w hands\w* \w on\w* \w them\w*.   
+\p
+\v 17 \w As\w* \w he\w* \w was\w* \w going\w* \w out\w* \w into\w* \w the\w* \w way\w*, \w one\w* \w ran\w* \w to\w* \w him\w*, \w knelt\w* \w before\w* \w him\w*, \w and\w* \w asked\w* \w him\w*, “\w Good\w* \w Teacher\w*, \w what\w* \w shall\w* \w I\w* \w do\w* \w that\w* \w I\w* \w may\w* \w inherit\w* eternal \w life\w*?”   
+\p
+\v 18 \w Jesus\w* \w said\w* \w to\w* \w him\w*, \wj “\+w Why\+w* \+w do\+w* \+w you\+w* \+w call\+w* \+w me\+w* \+w good\+w*? \+w No\+w* \+w one\+w* \+w is\+w* \+w good\+w* \+w except\+w* \+w one\+w*—\+w God\+w*. \wj*  
+\v 19 \wj \+w You\+w* \+w know\+w* \+w the\+w* \+w commandments\+w*: ‘\+w Do\+w* \+w not\+w* \+w murder\+w*,’ ‘\+w Do\+w* \+w not\+w* \+w commit\+w* \+w adultery\+w*,’ ‘\+w Do\+w* \+w not\+w* \+w steal\+w*,’ ‘\+w Do\+w* \+w not\+w* \+w give\+w* \+w false\+w* \+w testimony\+w*,’ ‘\+w Do\+w* \+w not\+w* defraud,’ ‘\+w Honor\+w* \+w your\+w* \+w father\+w* \+w and\+w* \+w mother\+w*.’”\wj*\x + \xo 10:19 \xt Exodus 20:12-16; Deuteronomy 5:16-20 \x*   
+\p
+\v 20 \w He\w* \w said\w* \w to\w* \w him\w*, “\w Teacher\w*, \w I\w* \w have\w* \w observed\w* \w all\w* \w these\w* \w things\w* \w from\w* \w my\w* \w youth\w*.”   
+\p
+\v 21 \w Jesus\w* \w looking\w* \w at\w* \w him\w* loved \w him\w*, \w and\w* \w said\w* \w to\w* \w him\w*, \wj “\+w One\+w* \+w thing\+w* \+w you\+w* \+w lack\+w*. \+w Go\+w*, \+w sell\+w* \+w whatever\+w* \+w you\+w* \+w have\+w* \+w and\+w* \+w give\+w* \+w to\+w* \+w the\+w* \+w poor\+w*, \+w and\+w* \+w you\+w* \+w will\+w* \+w have\+w* \+w treasure\+w* \+w in\+w* \+w heaven\+w*; \+w and\+w* \+w come\+w*, \+w follow\+w* \+w me\+w*, \+w taking\+w* \+w up\+w* \+w the\+w* cross.”\wj*   
+\p
+\v 22 \w But\w* \w his\w* face \w fell\w* \w at\w* \w that\w* \w saying\w*, \w and\w* \w he\w* \w went\w* away \w sorrowful\w*, \w for\w* \w he\w* \w was\w* \w one\w* \w who\w* \w had\w* \w great\w* \w possessions\w*.   
+\p
+\v 23 \w Jesus\w* \w looked\w* \w around\w* \w and\w* \w said\w* \w to\w* \w his\w* \w disciples\w*, \wj “\+w How\+w* difficult \+w it\+w* \+w is\+w* \+w for\+w* \+w those\+w* \+w who\+w* \+w have\+w* \+w riches\+w* \+w to\+w* \+w enter\+w* \+w into\+w* \+w God\+w*’\+w s\+w* Kingdom!”\wj*   
+\p
+\v 24 \w The\w* \w disciples\w* \w were\w* \w amazed\w* \w at\w* \w his\w* \w words\w*. \w But\w* \w Jesus\w* \w answered\w* \w again\w*, \wj “\+w Children\+w*, \+w how\+w* \+w hard\+w* \+w it\+w* \+w is\+w* \+w for\+w* \+w those\+w* \+w who\+w* trust \+w in\+w* riches \+w to\+w* \+w enter\+w* \+w into\+w* \+w God\+w*’s Kingdom! \wj*  
+\v 25 \wj \+w It\+w* \+w is\+w* \+w easier\+w* \+w for\+w* \+w a\+w* \+w camel\+w* \+w to\+w* \+w go\+w* \+w through\+w* \+w a\+w* \+w needle\+w*’s \+w eye\+w* \+w than\+w* \+w for\+w* \+w a\+w* \+w rich\+w* \+w man\+w* \+w to\+w* \+w enter\+w* \+w into\+w* \+w God\+w*’s Kingdom.”\wj*   
+\p
+\v 26 \w They\w* \w were\w* \w exceedingly\w* \w astonished\w*, \w saying\w* \w to\w* \w him\w*, “\w Then\w* \w who\w* \w can\w* \w be\w* \w saved\w*?”   
+\p
+\v 27 \w Jesus\w*, \w looking\w* \w at\w* \w them\w*, \w said\w*, \wj “\+w With\+w* \+w men\+w* \+w it\+w* \+w is\+w* \+w impossible\+w*, \+w but\+w* \+w not\+w* \+w with\+w* \+w God\+w*, \+w for\+w* \+w all\+w* \+w things\+w* \+w are\+w* \+w possible\+w* \+w with\+w* \+w God\+w*.”\wj*   
+\p
+\v 28 \w Peter\w* began \w to\w* \w tell\w* \w him\w*, “\w Behold\w*, \w we\w* \w have\w* left \w all\w* \w and\w* \w have\w* followed \w you\w*.”   
+\p
+\v 29 \w Jesus\w* \w said\w*, \wj “Most \+w certainly\+w* \+w I\+w* \+w tell\+w* \+w you\+w*, \+w there\+w* \+w is\+w* \+w no\+w* \+w one\+w* \+w who\+w* \+w has\+w* left \+w house\+w*, \+w or\+w* brothers, \+w or\+w* sisters, \+w or\+w* \+w father\+w*, \+w or\+w* \+w mother\+w*, \+w or\+w* wife, \+w or\+w* \+w children\+w*, \+w or\+w* land, \+w for\+w* \+w my\+w* \+w sake\+w*, \+w and\+w* \+w for\+w* \+w the\+w* \+w sake\+w* \+w of\+w* \+w the\+w* \+w Good\+w* \+w News\+w*, \wj*  
+\v 30 \wj \+w but\+w* \+w he\+w* \+w will\+w* \+w receive\+w* \+w one\+w* \+w hundred\+w* \+w times\+w* \+w more\+w* \+w now\+w* \+w in\+w* \+w this\+w* \+w time\+w*: \+w houses\+w*, brothers, sisters, \+w mothers\+w*, \+w children\+w*, \+w and\+w* land, \+w with\+w* \+w persecutions\+w*; \+w and\+w* \+w in\+w* \+w the\+w* \+w age\+w* \+w to\+w* \+w come\+w* eternal \+w life\+w*. \wj*  
+\v 31 \wj \+w But\+w* \+w many\+w* \+w who\+w* \+w are\+w* \+w first\+w* \+w will\+w* \+w be\+w* \+w last\+w*, \+w and\+w* \+w the\+w* \+w last\+w* \+w first\+w*.”\wj*   
+\p
+\v 32 \w They\w* \w were\w* \w on\w* \w the\w* \w way\w*, \w going\w* \w up\w* \w to\w* \w Jerusalem\w*; \w and\w* \w Jesus\w* \w was\w* \w going\w* \w in\w* \w front\w* \w of\w* \w them\w*, \w and\w* \w they\w* \w were\w* \w amazed\w*; \w and\w* \w those\w* \w who\w* followed \w were\w* \w afraid\w*. \w He\w* \w again\w* \w took\w* \w the\w* \w twelve\w*, \w and\w* \w began\w* \w to\w* \w tell\w* \w them\w* \w the\w* \w things\w* \w that\w* \w were\w* \w going\w* \w to\w* \w happen\w* \w to\w* \w him\w*.  
+\v 33 \wj “\+w Behold\+w*, \+w we\+w* \+w are\+w* \+w going\+w* \+w up\+w* \+w to\+w* \+w Jerusalem\+w*. \+w The\+w* \+w Son\+w* \+w of\+w* \+w Man\+w* \+w will\+w* \+w be\+w* \+w delivered\+w* \+w to\+w* \+w the\+w* \+w chief\+w* priests \+w and\+w* \+w the\+w* \+w scribes\+w*. \+w They\+w* \+w will\+w* \+w condemn\+w* \+w him\+w* \+w to\+w* \+w death\+w*, \+w and\+w* \+w will\+w* \+w deliver\+w* \+w him\+w* \+w to\+w* \+w the\+w* \+w Gentiles\+w*. \wj*  
+\v 34 \wj \+w They\+w* \+w will\+w* \+w mock\+w* \+w him\+w*, \+w spit\+w* \+w on\+w* \+w him\+w*, \+w scourge\+w* \+w him\+w*, \+w and\+w* kill \+w him\+w*. \+w On\+w* \+w the\+w* third \+w day\+w* \+w he\+w* \+w will\+w* \+w rise\+w* \+w again\+w*.”\wj*   
+\p
+\v 35 \w James\w* \w and\w* \w John\w*, \w the\w* \w sons\w* \w of\w* \w Zebedee\w*, \w came\w* near \w to\w* \w him\w*, \w saying\w*, “\w Teacher\w*, \w we\w* \w want\w* \w you\w* \w to\w* \w do\w* \w for\w* \w us\w* \w whatever\w* \w we\w* \w will\w* \w ask\w*.”   
+\p
+\v 36 \w He\w* \w said\w* \w to\w* \w them\w*, \wj “\+w What\+w* \+w do\+w* \+w you\+w* \+w want\+w* \+w me\+w* \+w to\+w* \+w do\+w* \+w for\+w* \+w you\+w*?”\wj*   
+\p
+\v 37 \w They\w* \w said\w* \w to\w* \w him\w*, “\w Grant\w* \w to\w* \w us\w* \w that\w* \w we\w* \w may\w* \w sit\w*, \w one\w* \w at\w* \w your\w* \w right\w* \w hand\w* \w and\w* \w one\w* \w at\w* \w your\w* left \w hand\w*, \w in\w* \w your\w* \w glory\w*.”   
+\p
+\v 38 \w But\w* \w Jesus\w* \w said\w* \w to\w* \w them\w*, \wj “\+w You\+w* don’\+w t\+w* \+w know\+w* \+w what\+w* \+w you\+w* \+w are\+w* \+w asking\+w*. \+w Are\+w* \+w you\+w* \+w able\+w* \+w to\+w* \+w drink\+w* \+w the\+w* \+w cup\+w* \+w that\+w* \+w I\+w* \+w drink\+w*, \+w and\+w* \+w to\+w* \+w be\+w* baptized \+w with\+w* \+w the\+w* baptism \+w that\+w* \+w I\+w* \+w am\+w* baptized \+w with\+w*?”\wj*   
+\p
+\v 39 \w They\w* \w said\w* \w to\w* \w him\w*, “\w We\w* \w are\w* \w able\w*.”  
+\p \w Jesus\w* \w said\w* \w to\w* \w them\w*, \wj “\+w You\+w* \+w shall\+w* \+w indeed\+w* \+w drink\+w* \+w the\+w* \+w cup\+w* \+w that\+w* \+w I\+w* \+w drink\+w*, \+w and\+w* \+w you\+w* \+w shall\+w* \+w be\+w* baptized \+w with\+w* \+w the\+w* baptism \+w that\+w* \+w I\+w* \+w am\+w* baptized \+w with\+w*; \wj*  
+\v 40 \wj \+w but\+w* \+w to\+w* \+w sit\+w* \+w at\+w* \+w my\+w* \+w right\+w* \+w hand\+w* \+w and\+w* \+w at\+w* \+w my\+w* \+w left\+w* \+w hand\+w* \+w is\+w* \+w not\+w* \+w mine\+w* \+w to\+w* \+w give\+w*, \+w but\+w* \+w for\+w* \+w whom\+w* \+w it\+w* \+w has\+w* \+w been\+w* \+w prepared\+w*.”\wj*   
+\p
+\v 41 \w When\w* \w the\w* \w ten\w* heard \w it\w*, \w they\w* began \w to\w* \w be\w* indignant toward \w James\w* \w and\w* \w John\w*.   
+\p
+\v 42 \w Jesus\w* \w summoned\w* \w them\w* \w and\w* \w said\w* \w to\w* \w them\w*, \wj “\+w You\+w* \+w know\+w* \+w that\+w* \+w they\+w* \+w who\+w* \+w are\+w* \+w recognized\+w* \+w as\+w* rulers \+w over\+w* \+w the\+w* \+w nations\+w* \+w lord\+w* \+w it\+w* \+w over\+w* \+w them\+w*, \+w and\+w* \+w their\+w* \+w great\+w* \+w ones\+w* \+w exercise\+w* \+w authority\+w* \+w over\+w* \+w them\+w*. \wj*  
+\v 43 \wj \+w But\+w* \+w it\+w* \+w shall\+w* \+w not\+w* \+w be\+w* \+w so\+w* \+w among\+w* \+w you\+w*, \+w but\+w* \+w whoever\+w* \+w wants\+w* \+w to\+w* \+w become\+w* \+w great\+w* \+w among\+w* \+w you\+w* \+w shall\+w* \+w be\+w* \+w your\+w* \+w servant\+w*. \wj*  
+\v 44 \wj \+w Whoever\+w* \+w of\+w* \+w you\+w* \+w wants\+w* \+w to\+w* \+w become\+w* \+w first\+w* \+w among\+w* \+w you\+w* \+w shall\+w* \+w be\+w* bondservant \+w of\+w* \+w all\+w*. \wj*  
+\v 45 \wj \+w For\+w* \+w the\+w* \+w Son\+w* \+w of\+w* \+w Man\+w* \+w also\+w* \+w came\+w* \+w not\+w* \+w to\+w* \+w be\+w* \+w served\+w* \+w but\+w* \+w to\+w* \+w serve\+w*, \+w and\+w* \+w to\+w* \+w give\+w* \+w his\+w* \+w life\+w* \+w as\+w* \+w a\+w* \+w ransom\+w* \+w for\+w* \+w many\+w*.”\wj*   
+\p
+\v 46 \w They\w* \w came\w* \w to\w* \w Jericho\w*. \w As\w* \w he\w* \w went\w* \w out\w* \w from\w* \w Jericho\w* \w with\w* \w his\w* \w disciples\w* \w and\w* \w a\w* \w great\w* \w multitude\w*, \w the\w* \w son\w* \w of\w* \w Timaeus\w*, Bartimaeus, \w a\w* \w blind\w* \w beggar\w*, \w was\w* \w sitting\w* \w by\w* \w the\w* \w road\w*.  
+\v 47 \w When\w* \w he\w* heard \w that\w* \w it\w* \w was\w* \w Jesus\w* \w the\w* \w Nazarene\w*, \w he\w* began \w to\w* \w cry\w* \w out\w* \w and\w* \w say\w*, “\w Jesus\w*, \w you\w* \w son\w* \w of\w* \w David\w*, \w have\w* \w mercy\w* \w on\w* \w me\w*!”  
+\v 48 \w Many\w* \w rebuked\w* \w him\w*, \w that\w* \w he\w* \w should\w* \w be\w* \w quiet\w*, \w but\w* \w he\w* \w cried\w* \w out\w* \w much\w* \w more\w*, “\w You\w* \w son\w* \w of\w* \w David\w*, \w have\w* \w mercy\w* \w on\w* \w me\w*!”   
+\p
+\v 49 \w Jesus\w* \w stood\w* \w still\w* \w and\w* \w said\w*, \wj “\+w Call\+w* \+w him\+w*.”\wj*  
+\p \w They\w* \w called\w* \w the\w* \w blind\w* \w man\w*, \w saying\w* \w to\w* \w him\w*, “Cheer \w up\w*! \w Get\w* \w up\w*. \w He\w* \w is\w* \w calling\w* \w you\w*!”   
+\p
+\v 50 \w He\w*, casting away \w his\w* \w cloak\w*, sprang \w up\w*, \w and\w* \w came\w* \w to\w* \w Jesus\w*.   
+\p
+\v 51 \w Jesus\w* \w asked\w* \w him\w*, \wj “\+w What\+w* \+w do\+w* \+w you\+w* \+w want\+w* \+w me\+w* \+w to\+w* \+w do\+w* \+w for\+w* \+w you\+w*?”\wj*  
+\p \w The\w* \w blind\w* \w man\w* \w said\w* \w to\w* \w him\w*, “\w Rabboni\w*,\f + \fr 10:51 \ft Rabboni is a transliteration of the Aramaic word for “great teacher.”\f* \w that\w* \w I\w* \w may\w* see \w again\w*.”   
+\p
+\v 52 \w Jesus\w* \w said\w* \w to\w* \w him\w*, \wj “\+w Go\+w* \+w your\+w* \+w way\+w*. \+w Your\+w* \+w faith\+w* \+w has\+w* \+w made\+w* \+w you\+w* \+w well\+w*.” \wj* \w Immediately\w* \w he\w* received \w his\w* \w sight\w* \w and\w* followed \w Jesus\w* \w on\w* \w the\w* \w way\w*.   
+\c 11  
+\p
+\v 1 \w When\w* \w they\w* \w came\w* \w near\w* \w to\w* \w Jerusalem\w*, \w to\w* Bethsphage\f + \fr 11:1 \ft TR & NU read “Bethphage” instead of “Bethsphage”\f* \w and\w* Bethany, \w at\w* \w the\w* \w Mount\w* \w of\w* \w Olives\w*, \w he\w* \w sent\w* \w two\w* \w of\w* \w his\w* \w disciples\w*  
+\v 2 \w and\w* \w said\w* \w to\w* \w them\w*, \wj “\+w Go\+w* \+w your\+w* \+w way\+w* \+w into\+w* \+w the\+w* \+w village\+w* \+w that\+w* \+w is\+w* \+w opposite\+w* \+w you\+w*. \+w Immediately\+w* \+w as\+w* \+w you\+w* \+w enter\+w* \+w into\+w* \+w it\+w*, \+w you\+w* \+w will\+w* \+w find\+w* \+w a\+w* \+w young\+w* donkey \+w tied\+w*, \+w on\+w* \+w which\+w* \+w no\+w* \+w one\+w* \+w has\+w* \+w sat\+w*. \+w Untie\+w* \+w him\+w* \+w and\+w* \+w bring\+w* \+w him\+w*. \wj*  
+\v 3 \wj \+w If\+w* \+w anyone\+w* asks \+w you\+w*, ‘\+w Why\+w* \+w are\+w* \+w you\+w* \+w doing\+w* \+w this\+w*?’ \+w say\+w*, ‘\+w The\+w* \+w Lord\+w* \+w needs\+w* \+w him\+w*;’ \+w and\+w* \+w immediately\+w* \+w he\+w* \+w will\+w* send \+w him\+w* \+w back\+w* \+w here\+w*.”\wj*   
+\p
+\v 4 \w They\w* \w went\w* \w away\w*, \w and\w* \w found\w* \w a\w* young donkey \w tied\w* \w at\w* \w the\w* \w door\w* \w outside\w* \w in\w* \w the\w* open street, \w and\w* \w they\w* \w untied\w* \w him\w*.  
+\v 5 \w Some\w* \w of\w* \w those\w* \w who\w* \w stood\w* \w there\w* \w asked\w* \w them\w*, “\w What\w* \w are\w* \w you\w* \w doing\w*, \w untying\w* \w the\w* \w young\w* donkey?”  
+\v 6 \w They\w* \w said\w* \w to\w* \w them\w* \w just\w* \w as\w* \w Jesus\w* \w had\w* \w said\w*, \w and\w* \w they\w* \w let\w* \w them\w* \w go\w*.   
+\p
+\v 7 \w They\w* \w brought\w* \w the\w* young donkey \w to\w* \w Jesus\w* \w and\w* \w threw\w* \w their\w* \w garments\w* \w on\w* \w it\w*, \w and\w* \w Jesus\w* \w sat\w* \w on\w* \w it\w*.  
+\v 8 \w Many\w* \w spread\w* \w their\w* \w garments\w* \w on\w* \w the\w* \w way\w*, \w and\w* \w others\w* \w were\w* \w cutting\w* \w down\w* \w branches\w* \w from\w* \w the\w* trees \w and\w* \w spreading\w* \w them\w* \w on\w* \w the\w* \w road\w*.  
+\v 9 \w Those\w* \w who\w* \w went\w* \w in\w* \w front\w* \w and\w* \w those\w* \w who\w* followed \w cried\w* \w out\w*, “\w Hosanna\w*!\f + \fr 11:9 \ft “Hosanna” means “save us” or “help us, we pray”.\f* \w Blessed\w* \w is\w* \w he\w* \w who\w* \w comes\w* \w in\w* \w the\w* \w name\w* \w of\w* \w the\w* \w Lord\w*!\x + \xo 11:9 \xt Psalms 118:25-26\x*  
+\v 10 \w Blessed\w* \w is\w* \w the\w* kingdom \w of\w* \w our\w* \w father\w* \w David\w* \w that\w* \w is\w* \w coming\w* \w in\w* \w the\w* name \w of\w* \w the\w* \w Lord\w*! \w Hosanna\w* \w in\w* \w the\w* \w highest\w*!”   
+\p
+\v 11 \w Jesus\w* \w entered\w* \w into\w* \w the\w* \w temple\w* \w in\w* \w Jerusalem\w*. \w When\w* \w he\w* \w had\w* \w looked\w* \w around\w* \w at\w* \w everything\w*, \w it\w* \w being\w* \w now\w* \w evening\w*, \w he\w* \w went\w* \w out\w* \w to\w* Bethany \w with\w* \w the\w* \w twelve\w*.   
+\p
+\v 12 \w The\w* \w next\w* \w day\w*, \w when\w* \w they\w* \w had\w* \w come\w* \w out\w* \w from\w* Bethany, \w he\w* \w was\w* \w hungry\w*.  
+\v 13 \w Seeing\w* \w a\w* \w fig\w* \w tree\w* \w afar\w* \w off\w* \w having\w* \w leaves\w*, \w he\w* \w came\w* \w to\w* \w see\w* \w if\w* perhaps \w he\w* \w might\w* \w find\w* \w anything\w* \w on\w* \w it\w*. \w When\w* \w he\w* \w came\w* \w to\w* \w it\w*, \w he\w* \w found\w* \w nothing\w* \w but\w* \w leaves\w*, \w for\w* \w it\w* \w was\w* \w not\w* \w the\w* \w season\w* \w for\w* \w figs\w*.  
+\v 14 \w Jesus\w* \w told\w* \w it\w*, \wj “\+w May\+w* \+w no\+w* \+w one\+w* \+w ever\+w* \+w eat\+w* \+w fruit\+w* \+w from\+w* \+w you\+w* \+w again\+w*!” \wj* \w and\w* \w his\w* \w disciples\w* heard \w it\w*.   
+\p
+\v 15 \w They\w* \w came\w* \w to\w* \w Jerusalem\w*, \w and\w* \w Jesus\w* \w entered\w* \w into\w* \w the\w* \w temple\w* \w and\w* began \w to\w* \w throw\w* \w out\w* \w those\w* \w who\w* \w sold\w* \w and\w* \w those\w* \w who\w* bought \w in\w* \w the\w* \w temple\w*, \w and\w* \w overthrew\w* \w the\w* \w money\w* \w changers\w*’ \w tables\w* \w and\w* \w the\w* \w seats\w* \w of\w* \w those\w* \w who\w* \w sold\w* \w the\w* \w doves\w*.  
+\v 16 \w He\w* \w would\w* \w not\w* allow \w anyone\w* \w to\w* \w carry\w* \w a\w* \w container\w* \w through\w* \w the\w* \w temple\w*.  
+\v 17 \w He\w* \w taught\w*, \w saying\w* \w to\w* \w them\w*, \wj “Isn’\+w t\+w* \+w it\+w* \+w written\+w*, ‘\+w My\+w* \+w house\+w* \+w will\+w* \+w be\+w* \+w called\+w* \+w a\+w* \+w house\+w* \+w of\+w* \+w prayer\+w* \+w for\+w* \+w all\+w* \+w the\+w* \+w nations\+w*’?\wj*\x + \xo 11:17 \xt Isaiah 56:7\x* \wj \+w But\+w* \+w you\+w* \+w have\+w* \+w made\+w* \+w it\+w* \+w a\+w* \+w den\+w* \+w of\+w* \+w robbers\+w*!”\wj*\x + \xo 11:17 \xt Jeremiah 7:11\x*   
+\p
+\v 18 \w The\w* \w chief\w* priests \w and\w* \w the\w* \w scribes\w* heard \w it\w*, \w and\w* \w sought\w* \w how\w* \w they\w* \w might\w* destroy \w him\w*. \w For\w* \w they\w* \w feared\w* \w him\w*, \w because\w* \w all\w* \w the\w* \w multitude\w* \w was\w* \w astonished\w* \w at\w* \w his\w* \w teaching\w*.   
+\p
+\v 19 \w When\w* \w evening\w* \w came\w*, \w he\w* \w went\w* \w out\w* \w of\w* \w the\w* \w city\w*.  
+\v 20 \w As\w* \w they\w* \w passed\w* \w by\w* \w in\w* \w the\w* \w morning\w*, \w they\w* \w saw\w* \w the\w* \w fig\w* \w tree\w* \w withered\w* \w away\w* \w from\w* \w the\w* \w roots\w*.  
+\v 21 \w Peter\w*, remembering, \w said\w* \w to\w* \w him\w*, “\w Rabbi\w*, \w look\w*! \w The\w* \w fig\w* \w tree\w* \w which\w* \w you\w* \w cursed\w* \w has\w* \w withered\w* \w away\w*.”   
+\p
+\v 22 \w Jesus\w* \w answered\w* \w them\w*, \wj “\+w Have\+w* \+w faith\+w* \+w in\+w* \+w God\+w*. \wj*  
+\v 23 \wj \+w For\+w* most \+w certainly\+w* \+w I\+w* \+w tell\+w* \+w you\+w*, \+w whoever\+w* \+w may\+w* \+w tell\+w* \+w this\+w* \+w mountain\+w*, ‘\+w Be\+w* \+w taken\+w* \+w up\+w* \+w and\+w* \+w cast\+w* \+w into\+w* \+w the\+w* \+w sea\+w*,’ \+w and\+w* doesn’\+w t\+w* \+w doubt\+w* \+w in\+w* \+w his\+w* \+w heart\+w*, \+w but\+w* \+w believes\+w* \+w that\+w* \+w what\+w* \+w he\+w* \+w says\+w* \+w is\+w* \+w happening\+w*, \+w he\+w* \+w shall\+w* \+w have\+w* \+w whatever\+w* \+w he\+w* \+w says\+w*. \wj*  
+\v 24 \wj \+w Therefore\+w* \+w I\+w* \+w tell\+w* \+w you\+w*, \+w all\+w* \+w things\+w* \+w whatever\+w* \+w you\+w* \+w pray\+w* \+w and\+w* \+w ask\+w* \+w for\+w*, \+w believe\+w* \+w that\+w* \+w you\+w* \+w have\+w* \+w received\+w* \+w them\+w*, \+w and\+w* \+w you\+w* \+w shall\+w* \+w have\+w* \+w them\+w*. \wj*  
+\v 25 \wj \+w Whenever\+w* \+w you\+w* \+w stand\+w* \+w praying\+w*, forgive, \+w if\+w* \+w you\+w* \+w have\+w* \+w anything\+w* \+w against\+w* \+w anyone\+w*; \+w so\+w* \+w that\+w* \+w your\+w* \+w Father\+w*, \+w who\+w* \+w is\+w* \+w in\+w* \+w heaven\+w*, \+w may\+w* \+w also\+w* forgive \+w you\+w* \+w your\+w* \+w transgressions\+w*. \wj*  
+\v 26 \wj But if you do not forgive, neither will your Father in heaven forgive your transgressions.”\wj*\f + \fr 11:26 \ft NU omits verse 26.\f*   
+\p
+\v 27 \w They\w* \w came\w* \w again\w* \w to\w* \w Jerusalem\w*, \w and\w* \w as\w* \w he\w* \w was\w* \w walking\w* \w in\w* \w the\w* \w temple\w*, \w the\w* \w chief\w* priests, \w the\w* \w scribes\w*, \w and\w* \w the\w* \w elders\w* \w came\w* \w to\w* \w him\w*,  
+\v 28 \w and\w* \w they\w* began \w saying\w* \w to\w* \w him\w*, “\w By\w* \w what\w* \w authority\w* \w do\w* \w you\w* \w do\w* \w these\w* \w things\w*? \w Or\w* \w who\w* \w gave\w* \w you\w* \w this\w* \w authority\w* \w to\w* \w do\w* \w these\w* \w things\w*?”   
+\p
+\v 29 \w Jesus\w* \w said\w* \w to\w* \w them\w*, \wj “\+w I\+w* \+w will\+w* \+w ask\+w* \+w you\+w* \+w one\+w* \+w question\+w*. \+w Answer\+w* \+w me\+w*, \+w and\+w* \+w I\+w* \+w will\+w* \+w tell\+w* \+w you\+w* \+w by\+w* \+w what\+w* \+w authority\+w* \+w I\+w* \+w do\+w* \+w these\+w* \+w things\+w*. \wj*  
+\v 30 \wj \+w The\+w* baptism \+w of\+w* \+w John\+w*—\+w was\+w* \+w it\+w* \+w from\+w* \+w heaven\+w*, \+w or\+w* \+w from\+w* \+w men\+w*? Answer \+w me\+w*.” \wj*   
+\p
+\v 31 \w They\w* \w reasoned\w* \w with\w* \w themselves\w*, \w saying\w*, “\w If\w* \w we\w* \w should\w* \w say\w*, ‘\w From\w* \w heaven\w*;’ \w he\w* \w will\w* \w say\w*, ‘\w Why\w* \w then\w* \w did\w* \w you\w* \w not\w* \w believe\w* \w him\w*?’  
+\v 32 \w If\w* \w we\w* \w should\w* \w say\w*, ‘\w From\w* \w men\w*’”—\w they\w* \w feared\w* \w the\w* \w people\w*, \w for\w* \w all\w* \w held\w* \w John\w* \w to\w* \w really\w* \w be\w* \w a\w* \w prophet\w*.  
+\v 33 \w They\w* \w answered\w* \w Jesus\w*, “\w We\w* don’\w t\w* \w know\w*.”  
+\p \w Jesus\w* \w said\w* \w to\w* \w them\w*, \wj “\+w Neither\+w* \+w will\+w* \+w I\+w* \+w tell\+w* \+w you\+w* \+w by\+w* \+w what\+w* \+w authority\+w* \+w I\+w* \+w do\+w* \+w these\+w* \+w things\+w*.”\wj*   
+\c 12  
+\p
+\v 1 \w He\w* began \w to\w* \w speak\w* \w to\w* \w them\w* \w in\w* \w parables\w*. \wj “\+w A\+w* man \+w planted\+w* \+w a\+w* vineyard, \+w put\+w* \+w a\+w* hedge \+w around\+w* \+w it\+w*, \+w dug\+w* \+w a\+w* \+w pit\+w* \+w for\+w* \+w the\+w* \+w wine\+w* \+w press\+w*, \+w built\+w* \+w a\+w* \+w tower\+w*, \+w rented\+w* \+w it\+w* \+w out\+w* \+w to\+w* \+w a\+w* \+w farmer\+w*, \+w and\+w* \+w went\+w* \+w into\+w* \+w another\+w* country. \wj*  
+\v 2 \wj \+w When\+w* \+w it\+w* \+w was\+w* \+w time\+w*, \+w he\+w* \+w sent\+w* \+w a\+w* \+w servant\+w* \+w to\+w* \+w the\+w* \+w farmer\+w* \+w to\+w* \+w get\+w* \+w from\+w* \+w the\+w* \+w farmer\+w* \+w his\+w* share \+w of\+w* \+w the\+w* \+w fruit\+w* \+w of\+w* \+w the\+w* vineyard. \wj*  
+\v 3 \wj \+w They\+w* \+w took\+w* \+w him\+w*, \+w beat\+w* \+w him\+w*, \+w and\+w* \+w sent\+w* \+w him\+w* away \+w empty\+w*. \wj*  
+\v 4 \wj \+w Again\+w*, \+w he\+w* \+w sent\+w* \+w another\+w* \+w servant\+w* \+w to\+w* \+w them\+w*; \+w and\+w* \+w they\+w* threw stones \+w at\+w* \+w him\+w*, \+w wounded\+w* \+w him\+w* \+w in\+w* \+w the\+w* \+w head\+w*, \+w and\+w* \+w sent\+w* \+w him\+w* away shamefully treated. \wj*  
+\v 5 \wj \+w Again\+w* \+w he\+w* \+w sent\+w* \+w another\+w*, \+w and\+w* \+w they\+w* killed \+w him\+w*, \+w and\+w* \+w many\+w* \+w others\+w*, \+w beating\+w* \+w some\+w*, \+w and\+w* killing \+w some\+w*. \wj*  
+\v 6 \wj \+w Therefore\+w* \+w still\+w* \+w having\+w* \+w one\+w*, \+w his\+w* beloved \+w son\+w*, \+w he\+w* sent \+w him\+w* \+w last\+w* \+w to\+w* \+w them\+w*, \+w saying\+w*, ‘\+w They\+w* \+w will\+w* \+w respect\+w* \+w my\+w* \+w son\+w*.’ \wj*  
+\v 7 \wj \+w But\+w* \+w those\+w* farmers \+w said\+w* \+w among\+w* \+w themselves\+w*, ‘\+w This\+w* \+w is\+w* \+w the\+w* \+w heir\+w*. \+w Come\+w*, \+w let\+w*’s kill \+w him\+w*, \+w and\+w* \+w the\+w* \+w inheritance\+w* \+w will\+w* \+w be\+w* \+w ours\+w*.’ \wj*  
+\v 8 \wj \+w They\+w* \+w took\+w* \+w him\+w*, killed \+w him\+w*, \+w and\+w* \+w cast\+w* \+w him\+w* \+w out\+w* \+w of\+w* \+w the\+w* vineyard. \wj*  
+\v 9 \wj \+w What\+w* \+w therefore\+w* \+w will\+w* \+w the\+w* \+w lord\+w* \+w of\+w* \+w the\+w* vineyard \+w do\+w*? \+w He\+w* \+w will\+w* \+w come\+w* \+w and\+w* destroy \+w the\+w* farmers, \+w and\+w* \+w will\+w* \+w give\+w* \+w the\+w* vineyard \+w to\+w* \+w others\+w*. \wj*  
+\v 10 \wj Haven’\+w t\+w* \+w you\+w* \+w even\+w* read \+w this\+w* \+w Scripture\+w*:\wj*  
+\q1 \wj ‘\+w The\+w* \+w stone\+w* \+w which\+w* \+w the\+w* \+w builders\+w* rejected\wj*  
+\q2 \wj \+w was\+w* \+w made\+w* \+w the\+w* \+w head\+w* \+w of\+w* \+w the\+w* \+w corner\+w*.\wj*   
+\q1
+\v 11 \wj \+w This\+w* \+w was\+w* \+w from\+w* \+w the\+w* \+w Lord\+w*.\wj*  
+\q2 \wj \+w It\+w* \+w is\+w* \+w marvelous\+w* \+w in\+w* \+w our\+w* \+w eyes\+w*’?”\wj*\x + \xo 12:11 \xt Psalms 118:22-23\x*   
+\p
+\v 12 \w They\w* \w tried\w* \w to\w* \w seize\w* \w him\w*, \w but\w* \w they\w* \w feared\w* \w the\w* \w multitude\w*; \w for\w* \w they\w* \w perceived\w* \w that\w* \w he\w* \w spoke\w* \w the\w* \w parable\w* \w against\w* \w them\w*. \w They\w* left \w him\w* \w and\w* \w went\w* away.  
+\v 13 \w They\w* \w sent\w* \w some\w* \w of\w* \w the\w* \w Pharisees\w* \w and\w* \w the\w* \w Herodians\w* \w to\w* \w him\w*, \w that\w* \w they\w* \w might\w* trap \w him\w* \w with\w* \w words\w*.  
+\v 14 \w When\w* \w they\w* \w had\w* \w come\w*, \w they\w* \w asked\w* \w him\w*, “\w Teacher\w*, \w we\w* \w know\w* \w that\w* \w you\w* \w are\w* honest, \w and\w* don’\w t\w* \w defer\w* \w to\w* \w anyone\w*; \w for\w* \w you\w* aren’\w t\w* partial \w to\w* \w anyone\w*, \w but\w* \w truly\w* \w teach\w* \w the\w* \w way\w* \w of\w* \w God\w*. \w Is\w* \w it\w* \w lawful\w* \w to\w* \w pay\w* \w taxes\w* \w to\w* \w Caesar\w*, \w or\w* \w not\w*?  
+\v 15 \w Shall\w* \w we\w* \w give\w*, \w or\w* \w shall\w* \w we\w* \w not\w* \w give\w*?”  
+\p \w But\w* \w he\w*, knowing \w their\w* \w hypocrisy\w*, \w said\w* \w to\w* \w them\w*, \wj “\+w Why\+w* \+w do\+w* \+w you\+w* \+w test\+w* \+w me\+w*? \+w Bring\+w* \+w me\+w* \+w a\+w* \+w denarius\+w*, \+w that\+w* \+w I\+w* \+w may\+w* \+w see\+w* \+w it\+w*.”\wj*   
+\p
+\v 16 \w They\w* \w brought\w* \w it\w*.  
+\p \w He\w* \w said\w* \w to\w* \w them\w*, \wj “\+w Whose\+w* \+w is\+w* \+w this\+w* \+w image\+w* \+w and\+w* \+w inscription\+w*?”\wj*  
+\p \w They\w* \w said\w* \w to\w* \w him\w*, “\w Caesar\w*’s.”   
+\p
+\v 17 \w Jesus\w* \w answered\w* \w them\w*, \wj “\+w Give\+w* \+w to\+w* \+w Caesar\+w* \+w the\+w* \+w things\+w* \+w that\+w* \+w are\+w* \+w Caesar\+w*’s, \+w and\+w* \+w to\+w* \+w God\+w* \+w the\+w* \+w things\+w* \+w that\+w* \+w are\+w* \+w God\+w*’s.”\wj*  
+\p \w They\w* \w marveled\w* greatly \w at\w* \w him\w*.   
+\p
+\v 18 \w Some\w* \w Sadducees\w*, \w who\w* \w say\w* \w that\w* \w there\w* \w is\w* \w no\w* resurrection, \w came\w* \w to\w* \w him\w*. \w They\w* \w asked\w* \w him\w*, \w saying\w*,  
+\v 19 “\w Teacher\w*, \w Moses\w* \w wrote\w* \w to\w* \w us\w*, ‘\w If\w* \w a\w* \w man\w*’s brother dies \w and\w* \w leaves\w* \w a\w* \w wife\w* \w behind\w* \w him\w*, \w and\w* \w leaves\w* \w no\w* \w children\w*, \w that\w* \w his\w* brother \w should\w* \w take\w* \w his\w* \w wife\w* \w and\w* \w raise\w* \w up\w* offspring \w for\w* \w his\w* brother.’  
+\v 20 \w There\w* \w were\w* \w seven\w* brothers. \w The\w* \w first\w* \w took\w* \w a\w* \w wife\w*, \w and\w* dying left \w no\w* offspring.  
+\v 21 \w The\w* \w second\w* \w took\w* \w her\w*, \w and\w* \w died\w*, \w leaving\w* \w no\w* \w children\w* \w behind\w* \w him\w*. \w The\w* \w third\w* \w likewise\w*;  
+\v 22 \w and\w* \w the\w* \w seven\w* \w took\w* \w her\w* \w and\w* left \w no\w* \w children\w*. \w Last\w* \w of\w* \w all\w* \w the\w* \w woman\w* \w also\w* \w died\w*.  
+\v 23 \w In\w* \w the\w* resurrection, \w when\w* \w they\w* rise, \w whose\w* \w wife\w* \w will\w* \w she\w* \w be\w* \w of\w* \w them\w*? \w For\w* \w the\w* \w seven\w* \w had\w* \w her\w* \w as\w* \w a\w* \w wife\w*.”   
+\p
+\v 24 \w Jesus\w* \w answered\w* \w them\w*, \wj “Isn’\+w t\+w* \+w this\+w* \+w because\+w* \+w you\+w* \+w are\+w* \+w mistaken\+w*, \+w not\+w* \+w knowing\+w* \+w the\+w* \+w Scriptures\+w* \+w nor\+w* \+w the\+w* \+w power\+w* \+w of\+w* \+w God\+w*? \wj*  
+\v 25 \wj \+w For\+w* \+w when\+w* \+w they\+w* \+w will\+w* rise \+w from\+w* \+w the\+w* \+w dead\+w*, \+w they\+w* \+w neither\+w* \+w marry\+w* \+w nor\+w* \+w are\+w* \+w given\+w* \+w in\+w* \+w marriage\+w*, \+w but\+w* \+w are\+w* \+w like\+w* angels \+w in\+w* \+w heaven\+w*. \wj*  
+\v 26 \wj \+w But\+w* \+w about\+w* \+w the\+w* \+w dead\+w*, \+w that\+w* \+w they\+w* \+w are\+w* \+w raised\+w*, haven’\+w t\+w* \+w you\+w* read \+w in\+w* \+w the\+w* \+w book\+w* \+w of\+w* \+w Moses\+w* \+w about\+w* \+w the\+w* Bush, \+w how\+w* \+w God\+w* \+w spoke\+w* \+w to\+w* \+w him\+w*, \+w saying\+w*, ‘\+w I\+w* \+w am\+w* \+w the\+w* \+w God\+w* \+w of\+w* Abraham, \+w the\+w* \+w God\+w* \+w of\+w* \+w Isaac\+w*, \+w and\+w* \+w the\+w* \+w God\+w* \+w of\+w* \+w Jacob\+w*’?\wj*\x + \xo 12:26 \xt Exodus 3:6\x*  
+\v 27 \wj \+w He\+w* \+w is\+w* \+w not\+w* \+w the\+w* \+w God\+w* \+w of\+w* \+w the\+w* \+w dead\+w*, \+w but\+w* \+w of\+w* \+w the\+w* \+w living\+w*. \+w You\+w* \+w are\+w* therefore \+w badly\+w* \+w mistaken\+w*.”\wj*   
+\p
+\v 28 \w One\w* \w of\w* \w the\w* \w scribes\w* \w came\w* \w and\w* heard \w them\w* \w questioning\w* \w together\w*, \w and\w* knowing \w that\w* \w he\w* \w had\w* answered \w them\w* \w well\w*, \w asked\w* \w him\w*, “\w Which\w* \w commandment\w* \w is\w* \w the\w* greatest \w of\w* \w all\w*?”   
+\p
+\v 29 \w Jesus\w* answered, \wj “\+w The\+w* greatest \+w is\+w*: ‘Hear, \+w Israel\+w*, \+w the\+w* \+w Lord\+w* \+w our\+w* \+w God\+w*, \+w the\+w* \+w Lord\+w* \+w is\+w* \+w one\+w*. \wj*  
+\v 30 \wj \+w You\+w* \+w shall\+w* love \+w the\+w* \+w Lord\+w* \+w your\+w* \+w God\+w* \+w with\+w* \+w all\+w* \+w your\+w* \+w heart\+w*, \+w with\+w* \+w all\+w* \+w your\+w* \+w soul\+w*, \+w with\+w* \+w all\+w* \+w your\+w* \+w mind\+w*, \+w and\+w* \+w with\+w* \+w all\+w* \+w your\+w* \+w strength\+w*.’\wj*\x + \xo 12:30 \xt Deuteronomy 6:4-5\x* \wj \+w This\+w* \+w is\+w* \+w the\+w* \+w first\+w* commandment. \wj*  
+\v 31 \wj \+w The\+w* \+w second\+w* \+w is\+w* \+w like\+w* \+w this\+w*: ‘\+w You\+w* \+w shall\+w* love \+w your\+w* \+w neighbor\+w* \+w as\+w* \+w yourself\+w*.’\wj*\x + \xo 12:31 \xt Leviticus 19:18\x* \wj \+w There\+w* \+w is\+w* \+w no\+w* \+w other\+w* \+w commandment\+w* \+w greater\+w* \+w than\+w* \+w these\+w*.”\wj*   
+\p
+\v 32 \w The\w* \w scribe\w* \w said\w* \w to\w* \w him\w*, “\w Truly\w*, \w teacher\w*, \w you\w* \w have\w* \w said\w* \w well\w* \w that\w* \w he\w* \w is\w* \w one\w*, \w and\w* \w there\w* \w is\w* \w none\w* \w other\w* \w but\w* \w he\w*;  
+\v 33 \w and\w* \w to\w* love \w him\w* \w with\w* \w all\w* \w the\w* \w heart\w*, \w with\w* \w all\w* \w the\w* \w understanding\w*, \w all\w* \w the\w* soul, \w and\w* \w with\w* \w all\w* \w the\w* \w strength\w*, \w and\w* \w to\w* love \w his\w* \w neighbor\w* \w as\w* \w himself\w*, \w is\w* \w more\w* important \w than\w* \w all\w* \w whole\w* \w burnt\w* \w offerings\w* \w and\w* \w sacrifices\w*.”   
+\p
+\v 34 \w When\w* \w Jesus\w* \w saw\w* \w that\w* \w he\w* \w answered\w* wisely, \w he\w* \w said\w* \w to\w* \w him\w*, \wj “\+w You\+w* \+w are\+w* \+w not\+w* \+w far\+w* \+w from\+w* \+w God\+w*’s Kingdom.”\wj*  
+\p \w No\w* \w one\w* \w dared\w* \w ask\w* \w him\w* \w any\w* \w question\w* \w after\w* \w that\w*.  
+\v 35 \w Jesus\w* \w responded\w*, \w as\w* \w he\w* \w taught\w* \w in\w* \w the\w* \w temple\w*, \wj “\+w How\+w* \+w is\+w* \+w it\+w* \+w that\+w* \+w the\+w* \+w scribes\+w* \+w say\+w* \+w that\+w* \+w the\+w* \+w Christ\+w* \+w is\+w* \+w the\+w* \+w son\+w* \+w of\+w* \+w David\+w*? \wj*  
+\v 36 \wj \+w For\+w* \+w David\+w* himself \+w said\+w* \+w in\+w* \+w the\+w* \+w Holy\+w* \+w Spirit\+w*,\wj*  
+\q1 \wj ‘\+w The\+w* \+w Lord\+w* \+w said\+w* \+w to\+w* \+w my\+w* \+w Lord\+w*,\wj*  
+\q2 \wj “\+w Sit\+w* \+w at\+w* \+w my\+w* \+w right\+w* \+w hand\+w*,\wj*  
+\q2 \wj \+w until\+w* \+w I\+w* \+w make\+w* \+w your\+w* \+w enemies\+w* \+w the\+w* \+w footstool\+w* \+w of\+w* \+w your\+w* \+w feet\+w*.”’\wj*\x + \xo 12:36 \xt Psalms 110:1\x*   
+\p
+\v 37 \wj \+w Therefore\+w* \+w David\+w* himself \+w calls\+w* \+w him\+w* \+w Lord\+w*, \+w so\+w* \+w how\+w* \+w can\+w* \+w he\+w* \+w be\+w* \+w his\+w* \+w son\+w*?” \wj*  
+\p \w The\w* common \w people\w* heard \w him\w* \w gladly\w*.  
+\v 38 \w In\w* \w his\w* \w teaching\w* \w he\w* \w said\w* \w to\w* \w them\w*, \wj “Beware \+w of\+w* \+w the\+w* \+w scribes\+w*, \+w who\+w* \+w like\+w* \+w to\+w* \+w walk\+w* \+w in\+w* \+w long\+w* \+w robes\+w*, \+w and\+w* \+w to\+w* \+w get\+w* greetings \+w in\+w* \+w the\+w* marketplaces, \wj*  
+\v 39 \wj \+w and\+w* \+w to\+w* \+w get\+w* \+w the\+w* best \+w seats\+w* \+w in\+w* \+w the\+w* \+w synagogues\+w* \+w and\+w* \+w the\+w* best \+w places\+w* \+w at\+w* \+w feasts\+w*, \wj*  
+\v 40 \wj \+w those\+w* \+w who\+w* \+w devour\+w* \+w widows\+w*’ \+w houses\+w*, \+w and\+w* \+w for\+w* \+w a\+w* \+w pretense\+w* \+w make\+w* \+w long\+w* \+w prayers\+w*. \+w These\+w* \+w will\+w* \+w receive\+w* greater \+w condemnation\+w*.”\wj*   
+\p
+\v 41 \w Jesus\w* \w sat\w* \w down\w* \w opposite\w* \w the\w* \w treasury\w* \w and\w* \w saw\w* \w how\w* \w the\w* \w multitude\w* \w cast\w* \w money\w* \w into\w* \w the\w* \w treasury\w*. \w Many\w* \w who\w* \w were\w* \w rich\w* \w cast\w* \w in\w* \w much\w*.  
+\v 42 \w A\w* \w poor\w* \w widow\w* \w came\w* \w and\w* \w she\w* \w cast\w* \w in\w* \w two\w* \w small\w* brass \w coins\w*,\f + \fr 12:42 \ft literally, lepta (or widow’s mites). Lepta are very small brass coins worth half a quadrans each, which is a quarter of the copper assarion. Lepta are worth less than 1% of an agricultural worker’s daily wages.\f* \w which\w* equal \w a\w* quadrans coin.\f + \fr 12:42 \ft A quadrans is a coin worth about 1/64 of a denarius. A denarius is about one day’s wages for an agricultural laborer.\f*  
+\v 43 \w He\w* \w called\w* \w his\w* \w disciples\w* \w to\w* \w himself\w* \w and\w* \w said\w* \w to\w* \w them\w*, \wj “\+w Most\+w* \+w certainly\+w* \+w I\+w* \+w tell\+w* \+w you\+w*, \+w this\+w* \+w poor\+w* \+w widow\+w* \+w gave\+w* \+w more\+w* \+w than\+w* \+w all\+w* \+w those\+w* \+w who\+w* \+w are\+w* giving \+w into\+w* \+w the\+w* \+w treasury\+w*, \wj*  
+\v 44 \wj \+w for\+w* \+w they\+w* \+w all\+w* \+w gave\+w* \+w out\+w* \+w of\+w* \+w their\+w* \+w abundance\+w*, \+w but\+w* \+w she\+w*, \+w out\+w* \+w of\+w* \+w her\+w* \+w poverty\+w*, \+w gave\+w* \+w all\+w* \+w that\+w* \+w she\+w* \+w had\+w* \+w to\+w* \+w live\+w* \+w on\+w*.”\wj*   
+\c 13  
+\p
+\v 1 \w As\w* \w he\w* \w went\w* \w out\w* \w of\w* \w the\w* \w temple\w*, \w one\w* \w of\w* \w his\w* \w disciples\w* \w said\w* \w to\w* \w him\w*, “\w Teacher\w*, \w see\w* \w what\w* \w kind\w* \w of\w* \w stones\w* \w and\w* \w what\w* \w kind\w* \w of\w* \w buildings\w*!”   
+\p
+\v 2 \w Jesus\w* \w said\w* \w to\w* \w him\w*, \wj “\+w Do\+w* \+w you\+w* see \+w these\+w* \+w great\+w* \+w buildings\+w*? \+w There\+w* \+w will\+w* \+w not\+w* \+w be\+w* left \+w here\+w* \+w one\+w* \+w stone\+w* \+w on\+w* \+w another\+w*, \+w which\+w* \+w will\+w* \+w not\+w* \+w be\+w* thrown \+w down\+w*.”\wj*   
+\p
+\v 3 \w As\w* \w he\w* \w sat\w* \w on\w* \w the\w* \w Mount\w* \w of\w* \w Olives\w* \w opposite\w* \w the\w* \w temple\w*, \w Peter\w*, \w James\w*, \w John\w*, \w and\w* Andrew \w asked\w* \w him\w* \w privately\w*,  
+\v 4 “\w Tell\w* \w us\w*, \w when\w* \w will\w* \w these\w* \w things\w* \w be\w*? \w What\w* \w is\w* \w the\w* \w sign\w* \w that\w* \w these\w* \w things\w* \w are\w* \w all\w* \w about\w* \w to\w* \w be\w* \w fulfilled\w*?”   
+\p
+\v 5 \w Jesus\w*, \w answering\w*, \w began\w* \w to\w* \w tell\w* \w them\w*, \wj “\+w Be\+w* careful \+w that\+w* \+w no\+w* \+w one\+w* \+w leads\+w* \+w you\+w* \+w astray\+w*. \wj*  
+\v 6 \wj \+w For\+w* \+w many\+w* \+w will\+w* \+w come\+w* \+w in\+w* \+w my\+w* \+w name\+w*, \+w saying\+w*, ‘\+w I\+w* \+w am\+w* \+w he\+w*!’\wj*\f + \fr 13:6 \ft or, “I AM!”\f* \wj \+w and\+w* \+w will\+w* \+w lead\+w* \+w many\+w* \+w astray\+w*.\wj*   
+\p
+\v 7 \wj “\+w When\+w* \+w you\+w* hear \+w of\+w* \+w wars\+w* \+w and\+w* rumors \+w of\+w* \+w wars\+w*, don’\+w t\+w* \+w be\+w* \+w troubled\+w*. \+w For\+w* \+w those\+w* \+w must\+w* \+w happen\+w*, \+w but\+w* \+w the\+w* \+w end\+w* \+w is\+w* \+w not\+w* \+w yet\+w*. \wj*  
+\v 8 \wj \+w For\+w* \+w nation\+w* \+w will\+w* \+w rise\+w* \+w against\+w* \+w nation\+w*, \+w and\+w* kingdom \+w against\+w* kingdom. \+w There\+w* \+w will\+w* \+w be\+w* \+w earthquakes\+w* \+w in\+w* \+w various\+w* \+w places\+w*. \+w There\+w* \+w will\+w* \+w be\+w* \+w famines\+w* \+w and\+w* troubles. \+w These\+w* things \+w are\+w* \+w the\+w* beginning \+w of\+w* \+w birth\+w* \+w pains\+w*. \wj*   
+\p
+\v 9 \wj “\+w But\+w* watch \+w yourselves\+w*, \+w for\+w* \+w they\+w* \+w will\+w* \+w deliver\+w* \+w you\+w* \+w up\+w* \+w to\+w* \+w councils\+w*. \+w You\+w* \+w will\+w* \+w be\+w* \+w beaten\+w* \+w in\+w* \+w synagogues\+w*. \+w You\+w* \+w will\+w* \+w stand\+w* \+w before\+w* \+w rulers\+w* \+w and\+w* kings \+w for\+w* \+w my\+w* \+w sake\+w*, \+w for\+w* \+w a\+w* \+w testimony\+w* \+w to\+w* \+w them\+w*. \wj*  
+\v 10 \wj \+w The\+w* \+w Good\+w* \+w News\+w* \+w must\+w* \+w first\+w* \+w be\+w* \+w preached\+w* \+w to\+w* \+w all\+w* \+w the\+w* \+w nations\+w*. \wj*  
+\v 11 \wj \+w When\+w* \+w they\+w* \+w lead\+w* \+w you\+w* away \+w and\+w* \+w deliver\+w* \+w you\+w* \+w up\+w*, don’\+w t\+w* \+w be\+w* anxious \+w beforehand\+w* \+w or\+w* premeditate \+w what\+w* \+w you\+w* \+w will\+w* \+w say\+w*, \+w but\+w* \+w say\+w* \+w whatever\+w* \+w will\+w* \+w be\+w* \+w given\+w* \+w you\+w* \+w in\+w* \+w that\+w* \+w hour\+w*. \+w For\+w* \+w it\+w* \+w is\+w* \+w not\+w* \+w you\+w* \+w who\+w* \+w speak\+w*, \+w but\+w* \+w the\+w* \+w Holy\+w* \+w Spirit\+w*.\wj*   
+\p
+\v 12 \wj “Brother \+w will\+w* \+w deliver\+w* \+w up\+w* brother \+w to\+w* \+w death\+w*, \+w and\+w* \+w the\+w* \+w father\+w* \+w his\+w* \+w child\+w*. \+w Children\+w* \+w will\+w* \+w rise\+w* \+w up\+w* \+w against\+w* \+w parents\+w* \+w and\+w* \+w cause\+w* \+w them\+w* \+w to\+w* \+w be\+w* \+w put\+w* \+w to\+w* \+w death\+w*. \wj*  
+\v 13 \wj \+w You\+w* \+w will\+w* \+w be\+w* \+w hated\+w* \+w by\+w* \+w all\+w* \+w men\+w* \+w for\+w* \+w my\+w* \+w name\+w*’s \+w sake\+w*, \+w but\+w* \+w he\+w* \+w who\+w* \+w endures\+w* \+w to\+w* \+w the\+w* \+w end\+w* \+w will\+w* \+w be\+w* \+w saved\+w*. \wj*   
+\p
+\v 14 \wj “\+w But\+w* \+w when\+w* \+w you\+w* \+w see\+w* \+w the\+w* abomination \+w of\+w* \+w desolation\+w*,\wj*\x + \xo 13:14 \xt Daniel 9:27; 11:31; 12:11\x* \wj spoken \+w of\+w* \+w by\+w* Daniel \+w the\+w* prophet, \+w standing\+w* \+w where\+w* \+w it\+w* \+w ought\+w* \+w not\+w*”\wj* (\w let\w* \w the\w* reader \w understand\w*), \wj “\+w then\+w* \+w let\+w* \+w those\+w* \+w who\+w* \+w are\+w* \+w in\+w* \+w Judea\+w* \+w flee\+w* \+w to\+w* \+w the\+w* \+w mountains\+w*, \wj*  
+\v 15 \wj \+w and\+w* \+w let\+w* \+w him\+w* \+w who\+w* \+w is\+w* \+w on\+w* \+w the\+w* \+w housetop\+w* \+w not\+w* \+w go\+w* \+w down\+w*, \+w nor\+w* \+w enter\+w* \+w in\+w*, \+w to\+w* \+w take\+w* \+w anything\+w* \+w out\+w* \+w of\+w* \+w his\+w* \+w house\+w*. \wj*  
+\v 16 \wj \+w Let\+w* \+w him\+w* \+w who\+w* \+w is\+w* \+w in\+w* \+w the\+w* field \+w not\+w* \+w return\+w* \+w back\+w* \+w to\+w* \+w take\+w* \+w his\+w* \+w cloak\+w*. \wj*  
+\v 17 \wj \+w But\+w* \+w woe\+w* \+w to\+w* \+w those\+w* \+w who\+w* \+w are\+w* \+w with\+w* \+w child\+w* \+w and\+w* \+w to\+w* \+w those\+w* \+w who\+w* nurse \+w babies\+w* \+w in\+w* \+w those\+w* \+w days\+w*! \wj*  
+\v 18 \wj \+w Pray\+w* \+w that\+w* \+w your\+w* flight won’t \+w be\+w* \+w in\+w* \+w the\+w* \+w winter\+w*. \wj*  
+\v 19 \wj \+w For\+w* \+w in\+w* \+w those\+w* \+w days\+w* \+w there\+w* \+w will\+w* \+w be\+w* oppression, \+w such\+w* \+w as\+w* \+w there\+w* \+w has\+w* \+w not\+w* \+w been\+w* \+w the\+w* \+w like\+w* \+w from\+w* \+w the\+w* beginning \+w of\+w* \+w the\+w* \+w creation\+w* \+w which\+w* \+w God\+w* \+w created\+w* \+w until\+w* \+w now\+w*, \+w and\+w* \+w never\+w* \+w will\+w* \+w be\+w*. \wj*  
+\v 20 \wj \+w Unless\+w* \+w the\+w* \+w Lord\+w* \+w had\+w* \+w shortened\+w* \+w the\+w* \+w days\+w*, \+w no\+w* \+w flesh\+w* \+w would\+w* \+w have\+w* \+w been\+w* \+w saved\+w*; \+w but\+w* \+w for\+w* \+w the\+w* \+w sake\+w* \+w of\+w* \+w the\+w* \+w chosen\+w* ones, \+w whom\+w* \+w he\+w* picked \+w out\+w*, \+w he\+w* \+w shortened\+w* \+w the\+w* \+w days\+w*. \wj*  
+\v 21 \wj \+w Then\+w* \+w if\+w* \+w anyone\+w* tells \+w you\+w*, ‘\+w Look\+w*, \+w here\+w* \+w is\+w* \+w the\+w* \+w Christ\+w*!’ \+w or\+w*, ‘\+w Look\+w*, \+w there\+w*!’ don’\+w t\+w* \+w believe\+w* \+w it\+w*. \wj*  
+\v 22 \wj \+w For\+w* \+w false\+w* \+w christs\+w* \+w and\+w* \+w false\+w* \+w prophets\+w* \+w will\+w* \+w arise\+w* \+w and\+w* \+w will\+w* \+w show\+w* \+w signs\+w* \+w and\+w* \+w wonders\+w*, \+w that\+w* \+w they\+w* \+w may\+w* \+w lead\+w* astray, \+w if\+w* \+w possible\+w*, \+w even\+w* \+w the\+w* \+w chosen\+w* ones. \wj*  
+\v 23 \wj \+w But\+w* \+w you\+w* watch.\wj*  
+\p \wj “Behold, \+w I\+w* \+w have\+w* \+w told\+w* \+w you\+w* \+w all\+w* \+w things\+w* beforehand. \wj*  
+\v 24 \wj \+w But\+w* \+w in\+w* \+w those\+w* \+w days\+w*, \+w after\+w* \+w that\+w* oppression, \+w the\+w* \+w sun\+w* \+w will\+w* \+w be\+w* \+w darkened\+w*, \+w the\+w* \+w moon\+w* \+w will\+w* \+w not\+w* \+w give\+w* \+w its\+w* \+w light\+w*, \wj*  
+\v 25 \wj \+w the\+w* stars \+w will\+w* \+w be\+w* \+w falling\+w* \+w from\+w* \+w the\+w* \+w sky\+w*, \+w and\+w* \+w the\+w* \+w powers\+w* \+w that\+w* \+w are\+w* \+w in\+w* \+w the\+w* \+w heavens\+w* \+w will\+w* \+w be\+w* \+w shaken\+w*.\wj*\x + \xo 13:25 \xt Isaiah 13:10; 34:4\x*  
+\v 26 \wj \+w Then\+w* \+w they\+w* \+w will\+w* \+w see\+w* \+w the\+w* \+w Son\+w* \+w of\+w* \+w Man\+w* \+w coming\+w* \+w in\+w* \+w clouds\+w* \+w with\+w* \+w great\+w* \+w power\+w* \+w and\+w* \+w glory\+w*. \wj*  
+\v 27 \wj \+w Then\+w* \+w he\+w* \+w will\+w* send \+w out\+w* \+w his\+w* angels, \+w and\+w* \+w will\+w* \+w gather\+w* \+w together\+w* \+w his\+w* \+w chosen\+w* ones \+w from\+w* \+w the\+w* \+w four\+w* winds, \+w from\+w* \+w the\+w* ends \+w of\+w* \+w the\+w* \+w earth\+w* \+w to\+w* \+w the\+w* ends \+w of\+w* \+w the\+w* \+w sky\+w*.\wj*   
+\p
+\v 28 \wj “\+w Now\+w* \+w from\+w* \+w the\+w* \+w fig\+w* \+w tree\+w*, \+w learn\+w* \+w this\+w* \+w parable\+w*. \+w When\+w* \+w the\+w* \+w branch\+w* \+w has\+w* \+w now\+w* \+w become\+w* tender \+w and\+w* produces \+w its\+w* \+w leaves\+w*, \+w you\+w* \+w know\+w* \+w that\+w* \+w the\+w* \+w summer\+w* \+w is\+w* \+w near\+w*; \wj*  
+\v 29 \wj \+w even\+w* \+w so\+w* \+w you\+w* \+w also\+w*, \+w when\+w* \+w you\+w* \+w see\+w* \+w these\+w* \+w things\+w* \+w coming\+w* \+w to\+w* \+w pass\+w*, \+w know\+w* \+w that\+w* \+w it\+w* \+w is\+w* \+w near\+w*, \+w at\+w* \+w the\+w* \+w doors\+w*. \wj*  
+\v 30 \wj Most \+w certainly\+w* \+w I\+w* \+w say\+w* \+w to\+w* \+w you\+w*, \+w this\+w* \+w generation\+w*\wj*\f + \fr 13:30 \ft The word translated “generation” (genea) could also be translated “race”, “family”, or “people”.\f* \wj \+w will\+w* \+w not\+w* \+w pass\+w* \+w away\+w* \+w until\+w* \+w all\+w* \+w these\+w* \+w things\+w* \+w happen\+w*. \wj*  
+\v 31 \wj \+w Heaven\+w* \+w and\+w* \+w earth\+w* \+w will\+w* \+w pass\+w* \+w away\+w*, \+w but\+w* \+w my\+w* \+w words\+w* \+w will\+w* \+w not\+w* \+w pass\+w* \+w away\+w*. \wj*   
+\p
+\v 32 \wj “\+w But\+w* \+w of\+w* \+w that\+w* \+w day\+w* \+w or\+w* \+w that\+w* \+w hour\+w* \+w no\+w* \+w one\+w* \+w knows\+w*—\+w not\+w* \+w even\+w* \+w the\+w* angels \+w in\+w* \+w heaven\+w*, \+w nor\+w* \+w the\+w* \+w Son\+w*, \+w but\+w* \+w only\+w* \+w the\+w* \+w Father\+w*. \wj*  
+\v 33 \wj Watch, keep alert, \+w and\+w* pray; \+w for\+w* \+w you\+w* don’\+w t\+w* \+w know\+w* \+w when\+w* \+w the\+w* \+w time\+w* \+w is\+w*. \wj*   
+\p
+\v 34 \wj “\+w It\+w* \+w is\+w* \+w like\+w* \+w a\+w* \+w man\+w* traveling \+w to\+w* \+w another\+w* country, \+w having\+w* left \+w his\+w* \+w house\+w* \+w and\+w* \+w given\+w* \+w authority\+w* \+w to\+w* \+w his\+w* \+w servants\+w*, \+w and\+w* \+w to\+w* \+w each\+w* \+w one\+w* \+w his\+w* \+w work\+w*, \+w and\+w* \+w also\+w* \+w commanded\+w* \+w the\+w* \+w doorkeeper\+w* \+w to\+w* \+w keep\+w* \+w watch\+w*. \wj*  
+\v 35 \wj \+w Watch\+w* \+w therefore\+w*, \+w for\+w* \+w you\+w* don’\+w t\+w* \+w know\+w* \+w when\+w* \+w the\+w* \+w lord\+w* \+w of\+w* \+w the\+w* \+w house\+w* \+w is\+w* \+w coming\+w*—\+w whether\+w* \+w at\+w* \+w evening\+w*, \+w or\+w* \+w at\+w* \+w midnight\+w*, \+w or\+w* \+w when\+w* \+w the\+w* rooster crows, \+w or\+w* \+w in\+w* \+w the\+w* \+w morning\+w*; \wj*  
+\v 36 \wj \+w lest\+w*, \+w coming\+w* \+w suddenly\+w*, \+w he\+w* \+w might\+w* \+w find\+w* \+w you\+w* \+w sleeping\+w*. \wj*  
+\v 37 \wj \+w What\+w* \+w I\+w* \+w tell\+w* \+w you\+w*, \+w I\+w* \+w tell\+w* \+w all\+w*: \+w Watch\+w*!”\wj*   
+\c 14  
+\p
+\v 1 \w It\w* \w was\w* \w now\w* \w two\w* \w days\w* \w before\w* \w the\w* \w Passover\w* \w and\w* \w the\w* Feast \w of\w* Unleavened Bread, \w and\w* \w the\w* \w chief\w* priests \w and\w* \w the\w* \w scribes\w* \w sought\w* \w how\w* \w they\w* \w might\w* \w seize\w* \w him\w* \w by\w* deception \w and\w* kill \w him\w*.  
+\v 2 \w For\w* \w they\w* \w said\w*, “\w Not\w* \w during\w* \w the\w* \w feast\w*, \w because\w* \w there\w* \w might\w* \w be\w* \w a\w* \w riot\w* \w among\w* \w the\w* \w people\w*.”   
+\p
+\v 3 \w While\w* \w he\w* \w was\w* \w at\w* Bethany, \w in\w* \w the\w* \w house\w* \w of\w* \w Simon\w* \w the\w* \w leper\w*, \w as\w* \w he\w* \w sat\w* \w at\w* \w the\w* table, \w a\w* \w woman\w* \w came\w* \w having\w* \w an\w* alabaster jar \w of\w* \w ointment\w* \w of\w* \w pure\w* \w nard\w*—\w very\w* \w costly\w*. \w She\w* \w broke\w* \w the\w* jar \w and\w* \w poured\w* \w it\w* \w over\w* \w his\w* \w head\w*.  
+\v 4 \w But\w* \w there\w* \w were\w* \w some\w* \w who\w* \w were\w* indignant \w among\w* \w themselves\w*, saying, “\w Why\w* \w has\w* \w this\w* \w ointment\w* \w been\w* wasted?  
+\v 5 \w For\w* \w this\w* \w might\w* \w have\w* \w been\w* \w sold\w* \w for\w* \w more\w* \w than\w* \w three\w* \w hundred\w* \w denarii\w*\f + \fr 14:5 \ft 300 denarii was about a year’s wages for an agricultural laborer. \f* \w and\w* \w given\w* \w to\w* \w the\w* \w poor\w*.” \w So\w* \w they\w* grumbled \w against\w* \w her\w*.   
+\p
+\v 6 \w But\w* \w Jesus\w* \w said\w*, \wj “Leave \+w her\+w* \+w alone\+w*. \+w Why\+w* \+w do\+w* \+w you\+w* \+w trouble\+w* \+w her\+w*? \+w She\+w* \+w has\+w* \+w done\+w* \+w a\+w* \+w good\+w* \+w work\+w* \+w for\+w* \+w me\+w*. \wj*  
+\v 7 \wj \+w For\+w* \+w you\+w* \+w always\+w* \+w have\+w* \+w the\+w* \+w poor\+w* \+w with\+w* \+w you\+w*, \+w and\+w* \+w whenever\+w* \+w you\+w* \+w want\+w* \+w to\+w*, \+w you\+w* \+w can\+w* \+w do\+w* \+w them\+w* \+w good\+w*; \+w but\+w* \+w you\+w* \+w will\+w* \+w not\+w* \+w always\+w* \+w have\+w* \+w me\+w*. \wj*  
+\v 8 \wj \+w She\+w* \+w has\+w* \+w done\+w* \+w what\+w* \+w she\+w* \+w could\+w*. \+w She\+w* \+w has\+w* \+w anointed\+w* \+w my\+w* \+w body\+w* \+w beforehand\+w* \+w for\+w* \+w the\+w* \+w burying\+w*. \wj*  
+\v 9 \wj Most \+w certainly\+w* \+w I\+w* \+w tell\+w* \+w you\+w*, \+w wherever\+w* \+w this\+w* \+w Good\+w* \+w News\+w* \+w may\+w* \+w be\+w* \+w preached\+w* \+w throughout\+w* \+w the\+w* \+w whole\+w* \+w world\+w*, \+w that\+w* \+w which\+w* \+w this\+w* \+w woman\+w* \+w has\+w* \+w done\+w* \+w will\+w* \+w also\+w* \+w be\+w* \+w spoken\+w* \+w of\+w* \+w for\+w* \+w a\+w* \+w memorial\+w* \+w of\+w* \+w her\+w*.”\wj*   
+\p
+\v 10 \w Judas\w* \w Iscariot\w*, \w who\w* \w was\w* \w one\w* \w of\w* \w the\w* \w twelve\w*, \w went\w* away \w to\w* \w the\w* \w chief\w* priests, \w that\w* \w he\w* \w might\w* \w deliver\w* \w him\w* \w to\w* \w them\w*.  
+\v 11 \w They\w*, \w when\w* \w they\w* heard \w it\w*, \w were\w* \w glad\w*, \w and\w* \w promised\w* \w to\w* \w give\w* \w him\w* money. \w He\w* \w sought\w* \w how\w* \w he\w* \w might\w* \w conveniently\w* \w deliver\w* \w him\w*.   
+\p
+\v 12 \w On\w* \w the\w* \w first\w* \w day\w* \w of\w* unleavened bread, \w when\w* \w they\w* \w sacrificed\w* \w the\w* \w Passover\w*, \w his\w* \w disciples\w* \w asked\w* \w him\w*, “\w Where\w* \w do\w* \w you\w* \w want\w* \w us\w* \w to\w* \w go\w* \w and\w* \w prepare\w* \w that\w* \w you\w* \w may\w* \w eat\w* \w the\w* \w Passover\w*?”   
+\p
+\v 13 \w He\w* \w sent\w* \w two\w* \w of\w* \w his\w* \w disciples\w* \w and\w* \w said\w* \w to\w* \w them\w*, \wj “\+w Go\+w* \+w into\+w* \+w the\+w* \+w city\+w*, \+w and\+w* \+w there\+w* \+w a\+w* \+w man\+w* carrying \+w a\+w* \+w pitcher\+w* \+w of\+w* \+w water\+w* \+w will\+w* \+w meet\+w* \+w you\+w*. Follow \+w him\+w*, \wj*  
+\v 14 \wj \+w and\+w* \+w wherever\+w* \+w he\+w* \+w enters\+w* \+w in\+w*, \+w tell\+w* \+w the\+w* \+w master\+w* \+w of\+w* \+w the\+w* \+w house\+w*, ‘\+w The\+w* \+w Teacher\+w* \+w says\+w*, “\+w Where\+w* \+w is\+w* \+w the\+w* \+w guest\+w* \+w room\+w*, \+w where\+w* \+w I\+w* \+w may\+w* \+w eat\+w* \+w the\+w* \+w Passover\+w* \+w with\+w* \+w my\+w* \+w disciples\+w*?”’ \wj*  
+\v 15 \wj \+w He\+w* \+w will\+w* himself \+w show\+w* \+w you\+w* \+w a\+w* \+w large\+w* upper room \+w furnished\+w* \+w and\+w* \+w ready\+w*. \+w Get\+w* \+w ready\+w* \+w for\+w* \+w us\+w* \+w there\+w*.”\wj*   
+\p
+\v 16 \w His\w* \w disciples\w* \w went\w* \w out\w*, \w and\w* \w came\w* \w into\w* \w the\w* \w city\w*, \w and\w* \w found\w* \w things\w* \w as\w* \w he\w* \w had\w* \w said\w* \w to\w* \w them\w*, \w and\w* \w they\w* \w prepared\w* \w the\w* \w Passover\w*.   
+\p
+\v 17 \w When\w* \w it\w* \w was\w* \w evening\w* \w he\w* \w came\w* \w with\w* \w the\w* \w twelve\w*.  
+\v 18 \w As\w* \w they\w* \w sat\w* \w and\w* \w were\w* \w eating\w*, \w Jesus\w* \w said\w*, \wj “\+w Most\+w* \+w certainly\+w* \+w I\+w* \+w tell\+w* \+w you\+w*, \+w one\+w* \+w of\+w* \+w you\+w* \+w will\+w* \+w betray\+w* \+w me\+w*—\+w he\+w* \+w who\+w* \+w eats\+w* \+w with\+w* \+w me\+w*.”\wj*   
+\p
+\v 19 \w They\w* began \w to\w* \w be\w* \w sorrowful\w*, \w and\w* \w to\w* \w ask\w* \w him\w* \w one\w* \w by\w* \w one\w*, “\w Surely\w* \w not\w* \w I\w*?” \w And\w* \w another\w* \w said\w*, “\w Surely\w* \w not\w* \w I\w*?”   
+\p
+\v 20 \w He\w* \w answered\w* \w them\w*, \wj “\+w It\+w* \+w is\+w* \+w one\+w* \+w of\+w* \+w the\+w* \+w twelve\+w*, \+w he\+w* \+w who\+w* \+w dips\+w* \+w with\+w* \+w me\+w* \+w in\+w* \+w the\+w* dish. \wj*  
+\v 21 \wj \+w For\+w* \+w the\+w* \+w Son\+w* \+w of\+w* \+w Man\+w* \+w goes\+w* \+w as\+w* \+w it\+w* \+w is\+w* \+w written\+w* \+w about\+w* \+w him\+w*, \+w but\+w* \+w woe\+w* \+w to\+w* \+w that\+w* \+w man\+w* \+w by\+w* \+w whom\+w* \+w the\+w* \+w Son\+w* \+w of\+w* \+w Man\+w* \+w is\+w* \+w betrayed\+w*! \+w It\+w* \+w would\+w* \+w be\+w* \+w better\+w* \+w for\+w* \+w that\+w* \+w man\+w* \+w if\+w* \+w he\+w* \+w had\+w* \+w not\+w* \+w been\+w* \+w born\+w*.”\wj*   
+\p
+\v 22 \w As\w* \w they\w* \w were\w* \w eating\w*, \w Jesus\w* \w took\w* bread, \w and\w* \w when\w* \w he\w* \w had\w* \w blessed\w* \w it\w*, \w he\w* \w broke\w* \w it\w* \w and\w* \w gave\w* \w to\w* \w them\w*, \w and\w* \w said\w*, \wj “\+w Take\+w*, \+w eat\+w*. \+w This\+w* \+w is\+w* \+w my\+w* \+w body\+w*.”\wj*   
+\p
+\v 23 \w He\w* \w took\w* \w the\w* \w cup\w*, \w and\w* \w when\w* \w he\w* \w had\w* \w given\w* \w thanks\w*, \w he\w* \w gave\w* \w to\w* \w them\w*. \w They\w* \w all\w* \w drank\w* \w of\w* \w it\w*.  
+\v 24 \w He\w* \w said\w* \w to\w* \w them\w*, \wj “\+w This\+w* \+w is\+w* \+w my\+w* blood \+w of\+w* \+w the\+w* new \+w covenant\+w*, \+w which\+w* \+w is\+w* \+w poured\+w* \+w out\+w* \+w for\+w* \+w many\+w*. \wj*  
+\v 25 \wj \+w Most\+w* \+w certainly\+w* \+w I\+w* \+w tell\+w* \+w you\+w*, \+w I\+w* \+w will\+w* \+w no\+w* \+w more\+w* \+w drink\+w* \+w of\+w* \+w the\+w* \+w fruit\+w* \+w of\+w* \+w the\+w* vine \+w until\+w* \+w that\+w* \+w day\+w* \+w when\+w* \+w I\+w* \+w drink\+w* \+w it\+w* anew \+w in\+w* \+w God\+w*’s Kingdom.”\wj*  
+\v 26 \w When\w* \w they\w* \w had\w* sung \w a\w* \w hymn\w*, \w they\w* \w went\w* \w out\w* \w to\w* \w the\w* \w Mount\w* \w of\w* \w Olives\w*.   
+\p
+\v 27 \w Jesus\w* \w said\w* \w to\w* \w them\w*, \wj “\+w All\+w* \+w of\+w* \+w you\+w* \+w will\+w* \+w be\+w* \+w made\+w* \+w to\+w* \+w stumble\+w* \+w because\+w* \+w of\+w* \+w me\+w* tonight, \+w for\+w* \+w it\+w* \+w is\+w* \+w written\+w*, ‘\+w I\+w* \+w will\+w* \+w strike\+w* \+w the\+w* \+w shepherd\+w*, \+w and\+w* \+w the\+w* \+w sheep\+w* \+w will\+w* \+w be\+w* \+w scattered\+w*.’\wj*\x + \xo 14:27 \xt Zechariah 13:7\x*  
+\v 28 \wj However, \+w after\+w* \+w I\+w* \+w am\+w* \+w raised\+w* \+w up\+w*, \+w I\+w* \+w will\+w* \+w go\+w* \+w before\+w* \+w you\+w* \+w into\+w* \+w Galilee\+w*.” \wj*   
+\p
+\v 29 \w But\w* \w Peter\w* \w said\w* \w to\w* \w him\w*, “\w Although\w* \w all\w* \w will\w* \w be\w* \w offended\w*, \w yet\w* \w I\w* \w will\w* \w not\w*.”   
+\p
+\v 30 \w Jesus\w* \w said\w* \w to\w* \w him\w*, \wj “Most \+w certainly\+w* \+w I\+w* \+w tell\+w* \+w you\+w* \+w that\+w* \+w you\+w* \+w today\+w*, \+w even\+w* \+w this\+w* \+w night\+w*, \+w before\+w* \+w the\+w* rooster \+w crows\+w* \+w twice\+w*, \+w you\+w* \+w will\+w* \+w deny\+w* \+w me\+w* \+w three\+w* \+w times\+w*.” \wj*   
+\p
+\v 31 \w But\w* \w he\w* \w spoke\w* \w all\w* \w the\w* \w more\w*, “\w If\w* \w I\w* \w must\w* \w die\w* \w with\w* \w you\w*, \w I\w* \w will\w* \w not\w* \w deny\w* \w you\w*.” \w They\w* \w all\w* \w said\w* \w the\w* \w same\w* \w thing\w*.   
+\p
+\v 32 \w They\w* \w came\w* \w to\w* \w a\w* \w place\w* \w which\w* \w was\w* \w named\w* \w Gethsemane\w*. \w He\w* \w said\w* \w to\w* \w his\w* \w disciples\w*, \wj “\+w Sit\+w* \+w here\+w* \+w while\+w* \+w I\+w* \+w pray\+w*.”\wj*  
+\v 33 \w He\w* \w took\w* \w with\w* \w him\w* \w Peter\w*, \w James\w*, \w and\w* \w John\w*, \w and\w* began \w to\w* \w be\w* greatly troubled \w and\w* \w distressed\w*.  
+\v 34 \w He\w* \w said\w* \w to\w* \w them\w*, \wj “\+w My\+w* \+w soul\+w* \+w is\+w* \+w exceedingly\+w* \+w sorrowful\+w*, \+w even\+w* \+w to\+w* \+w death\+w*. \+w Stay\+w* \+w here\+w* \+w and\+w* \+w watch\+w*.”\wj*   
+\p
+\v 35 \w He\w* \w went\w* \w forward\w* \w a\w* \w little\w*, \w and\w* \w fell\w* \w on\w* \w the\w* \w ground\w*, \w and\w* \w prayed\w* \w that\w* \w if\w* \w it\w* \w were\w* \w possible\w*, \w the\w* \w hour\w* \w might\w* \w pass\w* \w away\w* \w from\w* \w him\w*.  
+\v 36 \w He\w* \w said\w*, \wj “Abba,\wj*\f + \fr 14:36 \ft Abba is a Greek spelling for the Aramaic word for “Father” or “Daddy” used in a familiar, respectful, and loving way. \f* \wj \+w Father\+w*, \+w all\+w* \+w things\+w* \+w are\+w* \+w possible\+w* \+w to\+w* \+w you\+w*. \+w Please\+w* \+w remove\+w* \+w this\+w* \+w cup\+w* \+w from\+w* \+w me\+w*. However, \+w not\+w* \+w what\+w* \+w I\+w* \+w desire\+w*, \+w but\+w* \+w what\+w* \+w you\+w* \+w desire\+w*.” \wj*   
+\p
+\v 37 \w He\w* \w came\w* \w and\w* \w found\w* \w them\w* \w sleeping\w*, \w and\w* \w said\w* \w to\w* \w Peter\w*, \wj “\+w Simon\+w*, \+w are\+w* \+w you\+w* \+w sleeping\+w*? Couldn’\+w t\+w* \+w you\+w* \+w watch\+w* \+w one\+w* \+w hour\+w*? \wj*  
+\v 38 \wj \+w Watch\+w* \+w and\+w* \+w pray\+w*, \+w that\+w* \+w you\+w* \+w may\+w* \+w not\+w* \+w enter\+w* \+w into\+w* \+w temptation\+w*. \+w The\+w* \+w spirit\+w* \+w indeed\+w* \+w is\+w* \+w willing\+w*, \+w but\+w* \+w the\+w* \+w flesh\+w* \+w is\+w* weak.”\wj*   
+\p
+\v 39 \w Again\w* \w he\w* \w went\w* away \w and\w* \w prayed\w*, \w saying\w* \w the\w* \w same\w* \w words\w*.  
+\v 40 \w Again\w* \w he\w* \w returned\w* \w and\w* \w found\w* \w them\w* \w sleeping\w*, \w for\w* \w their\w* \w eyes\w* \w were\w* \w very\w* \w heavy\w*; \w and\w* \w they\w* didn’\w t\w* \w know\w* \w what\w* \w to\w* answer \w him\w*.  
+\v 41 \w He\w* \w came\w* \w the\w* \w third\w* \w time\w* \w and\w* \w said\w* \w to\w* \w them\w*, \wj “\+w Sleep\+w* \+w on\+w* \+w now\+w*, \+w and\+w* \+w take\+w* \+w your\+w* rest. \+w It\+w* \+w is\+w* enough. \+w The\+w* \+w hour\+w* \+w has\+w* \+w come\+w*. \+w Behold\+w*, \+w the\+w* \+w Son\+w* \+w of\+w* \+w Man\+w* \+w is\+w* \+w betrayed\+w* \+w into\+w* \+w the\+w* \+w hands\+w* \+w of\+w* sinners. \wj*  
+\v 42 \wj \+w Arise\+w*! Let’s \+w get\+w* going. \+w Behold\+w*, \+w he\+w* \+w who\+w* \+w betrays\+w* \+w me\+w* \+w is\+w* \+w at\+w* \+w hand\+w*.” \wj*   
+\p
+\v 43 \w Immediately\w*, \w while\w* \w he\w* \w was\w* \w still\w* \w speaking\w*, \w Judas\w*, \w one\w* \w of\w* \w the\w* \w twelve\w*, \w came\w*—\w and\w* \w with\w* \w him\w* \w a\w* \w multitude\w* \w with\w* \w swords\w* \w and\w* \w clubs\w*, \w from\w* \w the\w* \w chief\w* priests, \w the\w* \w scribes\w*, \w and\w* \w the\w* \w elders\w*.  
+\v 44 \w Now\w* \w he\w* \w who\w* \w betrayed\w* \w him\w* \w had\w* \w given\w* \w them\w* \w a\w* sign, \w saying\w*, “\w Whomever\w* \w I\w* \w will\w* \w kiss\w*, \w that\w* \w is\w* \w he\w*. \w Seize\w* \w him\w*, \w and\w* \w lead\w* \w him\w* away safely.”  
+\v 45 \w When\w* \w he\w* \w had\w* \w come\w*, \w immediately\w* \w he\w* \w came\w* \w to\w* \w him\w* \w and\w* \w said\w*, “\w Rabbi\w*! \w Rabbi\w*!” \w and\w* \w kissed\w* \w him\w*.  
+\v 46 \w They\w* \w laid\w* \w their\w* \w hands\w* \w on\w* \w him\w* \w and\w* \w seized\w* \w him\w*.  
+\v 47 \w But\w* \w a\w* \w certain\w* \w one\w* \w of\w* \w those\w* \w who\w* \w stood\w* \w by\w* \w drew\w* \w his\w* \w sword\w* \w and\w* \w struck\w* \w the\w* \w servant\w* \w of\w* \w the\w* \w high\w* priest, \w and\w* \w cut\w* off \w his\w* \w ear\w*.   
+\p
+\v 48 \w Jesus\w* \w answered\w* \w them\w*, \wj “\+w Have\+w* \+w you\+w* \+w come\+w* \+w out\+w*, \+w as\+w* \+w against\+w* \+w a\+w* \+w robber\+w*, \+w with\+w* \+w swords\+w* \+w and\+w* \+w clubs\+w* \+w to\+w* seize \+w me\+w*? \wj*  
+\v 49 \wj \+w I\+w* \+w was\+w* \+w daily\+w* \+w with\+w* \+w you\+w* \+w in\+w* \+w the\+w* \+w temple\+w* \+w teaching\+w*, \+w and\+w* \+w you\+w* didn’\+w t\+w* \+w arrest\+w* \+w me\+w*. \+w But\+w* \+w this\+w* \+w is\+w* \+w so\+w* \+w that\+w* \+w the\+w* \+w Scriptures\+w* \+w might\+w* \+w be\+w* \+w fulfilled\+w*.”\wj*   
+\p
+\v 50 \w They\w* \w all\w* left \w him\w*, \w and\w* \w fled\w*.  
+\v 51 \w A\w* \w certain\w* \w young\w* \w man\w* \w followed\w* \w him\w*, \w having\w* \w a\w* \w linen\w* \w cloth\w* thrown \w around\w* \w himself\w* \w over\w* \w his\w* \w naked\w* body. \w The\w* \w young\w* \w men\w* grabbed \w him\w*,  
+\v 52 \w but\w* \w he\w* \w left\w* \w the\w* \w linen\w* \w cloth\w* \w and\w* \w fled\w* \w from\w* \w them\w* \w naked\w*.  
+\v 53 \w They\w* \w led\w* \w Jesus\w* away \w to\w* \w the\w* \w high\w* priest. \w All\w* \w the\w* \w chief\w* priests, \w the\w* \w elders\w*, \w and\w* \w the\w* \w scribes\w* \w came\w* \w together\w* \w with\w* \w him\w*.   
+\p
+\v 54 \w Peter\w* \w had\w* followed \w him\w* \w from\w* \w a\w* \w distance\w*, \w until\w* \w he\w* \w came\w* \w into\w* \w the\w* court \w of\w* \w the\w* \w high\w* priest. \w He\w* \w was\w* \w sitting\w* \w with\w* \w the\w* \w officers\w*, \w and\w* \w warming\w* \w himself\w* \w in\w* \w the\w* \w light\w* \w of\w* \w the\w* \w fire\w*.  
+\v 55 \w Now\w* \w the\w* \w chief\w* priests \w and\w* \w the\w* \w whole\w* \w council\w* \w sought\w* witnesses \w against\w* \w Jesus\w* \w to\w* \w put\w* \w him\w* \w to\w* \w death\w*, \w and\w* \w found\w* \w none\w*.  
+\v 56 \w For\w* \w many\w* \w gave\w* \w false\w* \w testimony\w* \w against\w* \w him\w*, \w and\w* \w their\w* \w testimony\w* didn’\w t\w* \w agree\w* \w with\w* \w each\w* \w other\w*.  
+\v 57 \w Some\w* \w stood\w* \w up\w* \w and\w* \w gave\w* \w false\w* \w testimony\w* \w against\w* \w him\w*, \w saying\w*,  
+\v 58 “\w We\w* heard \w him\w* \w say\w*, ‘\w I\w* \w will\w* \w destroy\w* \w this\w* \w temple\w* \w that\w* \w is\w* \w made\w* \w with\w* \w hands\w*, \w and\w* \w in\w* \w three\w* \w days\w* \w I\w* \w will\w* \w build\w* \w another\w* \w made\w* \w without\w* \w hands\w*.’”  
+\v 59 \w Even\w* \w so\w*, \w their\w* \w testimony\w* didn’\w t\w* \w agree\w*.   
+\p
+\v 60 \w The\w* \w high\w* priest \w stood\w* \w up\w* \w in\w* \w the\w* \w middle\w*, \w and\w* \w asked\w* \w Jesus\w*, “\w Have\w* \w you\w* \w no\w* answer? \w What\w* \w is\w* \w it\w* \w which\w* \w these\w* \w testify\w* \w against\w* \w you\w*?”  
+\v 61 \w But\w* \w he\w* \w stayed\w* \w quiet\w*, \w and\w* \w answered\w* \w nothing\w*. \w Again\w* \w the\w* \w high\w* priest \w asked\w* \w him\w*, “\w Are\w* \w you\w* \w the\w* \w Christ\w*, \w the\w* \w Son\w* \w of\w* \w the\w* \w Blessed\w*?”   
+\p
+\v 62 \w Jesus\w* \w said\w*, \wj “\+w I\+w* \+w am\+w*. \+w You\+w* \+w will\+w* \+w see\+w* \+w the\+w* \+w Son\+w* \+w of\+w* \+w Man\+w* \+w sitting\+w* \+w at\+w* \+w the\+w* \+w right\+w* \+w hand\+w* \+w of\+w* \+w Power\+w*, \+w and\+w* \+w coming\+w* \+w with\+w* \+w the\+w* \+w clouds\+w* \+w of\+w* \+w the\+w* \+w sky\+w*.”\wj*   
+\p
+\v 63 \w The\w* high priest \w tore\w* \w his\w* \w clothes\w* \w and\w* \w said\w*, “\w What\w* \w further\w* \w need\w* \w have\w* \w we\w* \w of\w* \w witnesses\w*?  
+\v 64 \w You\w* \w have\w* heard \w the\w* blasphemy! \w What\w* \w do\w* \w you\w* \w think\w*?” \w They\w* \w all\w* \w condemned\w* \w him\w* \w to\w* \w be\w* worthy \w of\w* \w death\w*.  
+\v 65 \w Some\w* \w began\w* \w to\w* \w spit\w* \w on\w* \w him\w*, \w and\w* \w to\w* \w cover\w* \w his\w* \w face\w*, \w and\w* \w to\w* \w beat\w* \w him\w* \w with\w* \w fists\w*, \w and\w* \w to\w* \w tell\w* \w him\w*, “\w Prophesy\w*!” \w The\w* \w officers\w* \w struck\w* \w him\w* \w with\w* \w the\w* palms \w of\w* \w their\w* \w hands\w*.   
+\p
+\v 66 \w As\w* \w Peter\w* \w was\w* \w in\w* \w the\w* courtyard \w below\w*, \w one\w* \w of\w* \w the\w* \w maids\w* \w of\w* \w the\w* \w high\w* priest \w came\w*,  
+\v 67 \w and\w* \w seeing\w* \w Peter\w* \w warming\w* \w himself\w*, \w she\w* \w looked\w* \w at\w* \w him\w* \w and\w* \w said\w*, “\w You\w* \w were\w* \w also\w* \w with\w* \w the\w* \w Nazarene\w*, \w Jesus\w*!”   
+\p
+\v 68 \w But\w* \w he\w* denied \w it\w*, \w saying\w*, “\w I\w* \w neither\w* \w know\w* \w nor\w* \w understand\w* \w what\w* \w you\w* \w are\w* \w saying\w*.” \w He\w* \w went\w* \w out\w* \w on\w* \w the\w* \w porch\w*, \w and\w* \w the\w* rooster \w crowed\w*.   
+\p
+\v 69 \w The\w* \w maid\w* \w saw\w* \w him\w* \w and\w* began \w again\w* \w to\w* \w tell\w* \w those\w* \w who\w* \w stood\w* \w by\w*, “\w This\w* \w is\w* \w one\w* \w of\w* \w them\w*.”  
+\v 70 \w But\w* \w he\w* \w again\w* denied \w it\w*. \w After\w* \w a\w* \w little\w* \w while\w* \w again\w* \w those\w* \w who\w* \w stood\w* \w by\w* \w said\w* \w to\w* \w Peter\w*, “\w You\w* \w truly\w* \w are\w* \w one\w* \w of\w* \w them\w*, \w for\w* \w you\w* \w are\w* \w a\w* \w Galilean\w*, \w and\w* \w your\w* \w speech\w* shows \w it\w*.”  
+\v 71 \w But\w* \w he\w* \w began\w* \w to\w* curse \w and\w* \w to\w* \w swear\w*, “\w I\w* don’\w t\w* \w know\w* \w this\w* \w man\w* \w of\w* \w whom\w* \w you\w* \w speak\w*!”   
+\p
+\v 72 \w The\w* rooster \w crowed\w* \w the\w* \w second\w* \w time\w*. \w Peter\w* remembered \w the\w* \w words\w* \w that\w* \w Jesus\w* \w said\w* \w to\w* \w him\w*, \wj “\+w Before\+w* \+w the\+w* rooster \+w crows\+w* \+w twice\+w*, \+w you\+w* \+w will\+w* \+w deny\+w* \+w me\+w* \+w three\+w* \+w times\+w*.”\wj* \w When\w* \w he\w* \w thought\w* \w about\w* \w that\w*, \w he\w* \w wept\w*.   
+\c 15  
+\p
+\v 1 \w Immediately\w* \w in\w* \w the\w* \w morning\w* \w the\w* \w chief\w* priests, \w with\w* \w the\w* \w elders\w*, \w scribes\w*, \w and\w* \w the\w* \w whole\w* \w council\w*, \w held\w* \w a\w* \w consultation\w*, \w bound\w* \w Jesus\w*, \w carried\w* \w him\w* \w away\w*, \w and\w* \w delivered\w* \w him\w* \w up\w* \w to\w* \w Pilate\w*.  
+\v 2 \w Pilate\w* \w asked\w* \w him\w*, “\w Are\w* \w you\w* \w the\w* \w King\w* \w of\w* \w the\w* \w Jews\w*?”  
+\p \w He\w* \w answered\w*, \wj “\+w So\+w* \+w you\+w* \+w say\+w*.”\wj*   
+\p
+\v 3 \w The\w* \w chief\w* priests \w accused\w* \w him\w* \w of\w* \w many\w* \w things\w*.  
+\v 4 \w Pilate\w* \w again\w* \w asked\w* \w him\w*, “\w Have\w* \w you\w* \w no\w* answer? \w See\w* \w how\w* \w many\w* \w things\w* \w they\w* testify \w against\w* \w you\w*!”   
+\p
+\v 5 \w But\w* \w Jesus\w* \w made\w* \w no\w* \w further\w* answer, \w so\w* \w that\w* \w Pilate\w* \w marveled\w*.   
+\p
+\v 6 \w Now\w* \w at\w* \w the\w* \w feast\w* \w he\w* used \w to\w* release \w to\w* \w them\w* \w one\w* \w prisoner\w*, \w whomever\w* \w they\w* asked \w of\w* \w him\w*.  
+\v 7 \w There\w* \w was\w* \w one\w* \w called\w* Barabbas, \w bound\w* \w with\w* \w his\w* fellow insurgents, \w men\w* \w who\w* \w in\w* \w the\w* \w insurrection\w* \w had\w* \w committed\w* \w murder\w*.  
+\v 8 \w The\w* \w multitude\w*, \w crying\w* aloud, began \w to\w* ask \w him\w* \w to\w* \w do\w* \w as\w* \w he\w* always \w did\w* \w for\w* \w them\w*.  
+\v 9 \w Pilate\w* \w answered\w* \w them\w*, \w saying\w*, “\w Do\w* \w you\w* \w want\w* \w me\w* \w to\w* release \w to\w* \w you\w* \w the\w* \w King\w* \w of\w* \w the\w* \w Jews\w*?”  
+\v 10 \w For\w* \w he\w* \w perceived\w* \w that\w* \w for\w* \w envy\w* \w the\w* chief priests \w had\w* \w delivered\w* \w him\w* \w up\w*.  
+\v 11 \w But\w* \w the\w* chief priests stirred up \w the\w* \w multitude\w*, \w that\w* \w he\w* \w should\w* release Barabbas \w to\w* \w them\w* \w instead\w*.  
+\v 12 \w Pilate\w* \w again\w* \w asked\w* \w them\w*, “\w What\w* \w then\w* \w should\w* \w I\w* \w do\w* \w to\w* \w him\w* \w whom\w* \w you\w* \w call\w* \w the\w* \w King\w* \w of\w* \w the\w* \w Jews\w*?”   
+\p
+\v 13 \w They\w* \w cried\w* \w out\w* \w again\w*, “\w Crucify\w* \w him\w*!”   
+\p
+\v 14 \w Pilate\w* \w said\w* \w to\w* \w them\w*, “\w Why\w*, \w what\w* \w evil\w* \w has\w* \w he\w* \w done\w*?”  
+\p \w But\w* \w they\w* \w cried\w* \w out\w* \w exceedingly\w*, “\w Crucify\w* \w him\w*!”   
+\p
+\v 15 \w Pilate\w*, \w wishing\w* \w to\w* please \w the\w* \w multitude\w*, released Barabbas \w to\w* \w them\w*, \w and\w* \w handed\w* \w over\w* \w Jesus\w*, \w when\w* \w he\w* \w had\w* \w flogged\w* \w him\w*, \w to\w* \w be\w* \w crucified\w*.   
+\p
+\v 16 \w The\w* \w soldiers\w* led \w him\w* away \w within\w* \w the\w* court, \w which\w* \w is\w* \w the\w* \w Praetorium\w*; \w and\w* \w they\w* \w called\w* \w together\w* \w the\w* \w whole\w* \w cohort\w*.  
+\v 17 \w They\w* clothed \w him\w* \w with\w* \w purple\w*; \w and\w* weaving \w a\w* \w crown\w* \w of\w* thorns, \w they\w* \w put\w* \w it\w* \w on\w* \w him\w*.  
+\v 18 \w They\w* began \w to\w* salute \w him\w*, “\w Hail\w*, \w King\w* \w of\w* \w the\w* \w Jews\w*!”  
+\v 19 \w They\w* \w struck\w* \w his\w* \w head\w* \w with\w* \w a\w* \w reed\w* \w and\w* \w spat\w* \w on\w* \w him\w*, \w and\w* \w bowing\w* \w their\w* \w knees\w*, \w did\w* homage \w to\w* \w him\w*.  
+\v 20 \w When\w* \w they\w* \w had\w* \w mocked\w* \w him\w*, \w they\w* \w took\w* \w the\w* \w purple\w* \w cloak\w* \w off\w* \w him\w*, \w and\w* \w put\w* \w his\w* \w own\w* \w garments\w* \w on\w* \w him\w*. \w They\w* \w led\w* \w him\w* \w out\w* \w to\w* \w crucify\w* \w him\w*.   
+\p
+\v 21 \w They\w* compelled \w one\w* \w passing\w* \w by\w*, \w coming\w* \w from\w* \w the\w* country, \w Simon\w* \w of\w* \w Cyrene\w*, \w the\w* \w father\w* \w of\w* Alexander \w and\w* \w Rufus\w*, \w to\w* \w go\w* \w with\w* \w them\w* \w that\w* \w he\w* \w might\w* \w bear\w* \w his\w* \w cross\w*.  
+\v 22 \w They\w* \w brought\w* \w him\w* \w to\w* \w the\w* \w place\w* \w called\w* \w Golgotha\w*, \w which\w* \w is\w*, \w being\w* \w interpreted\w*, “\w The\w* \w place\w* \w of\w* \w a\w* \w skull\w*.”  
+\v 23 \w They\w* offered \w him\w* \w wine\w* \w mixed\w* \w with\w* \w myrrh\w* \w to\w* \w drink\w*, \w but\w* \w he\w* didn’t \w take\w* \w it\w*.   
+\p
+\v 24 Crucifying \w him\w*, \w they\w* \w parted\w* \w his\w* \w garments\w* \w among\w* \w them\w*, casting \w lots\w* \w on\w* \w them\w*, \w what\w* \w each\w* \w should\w* \w take\w*.  
+\v 25 \w It\w* \w was\w* \w the\w* \w third\w* \w hour\w*\f + \fr 15:25 \ft 9:00 a.m.\f* \w when\w* \w they\w* \w crucified\w* \w him\w*.  
+\v 26 \w The\w* \w superscription\w* \w of\w* \w his\w* accusation \w was\w* \w written\w* \w over\w* \w him\w*: “\w THE\w* \w KING\w* \w OF\w* \w THE\w* \w JEWS\w*.”  
+\v 27 \w With\w* \w him\w* \w they\w* \w crucified\w* \w two\w* \w robbers\w*, \w one\w* \w on\w* \w his\w* \w right\w* \w hand\w*, \w and\w* \w one\w* \w on\w* \w his\w* \w left\w*.  
+\v 28 The Scripture was fulfilled which says, “He was counted with transgressors.”\f + \fr 15:28 \ft NU omits verse 28.\f*   
+\p
+\v 29 \w Those\w* \w who\w* \w passed\w* \w by\w* blasphemed \w him\w*, \w wagging\w* \w their\w* \w heads\w* \w and\w* \w saying\w*, “\w Ha\w*! \w You\w* \w who\w* \w destroy\w* \w the\w* \w temple\w* \w and\w* \w build\w* \w it\w* \w in\w* \w three\w* \w days\w*,  
+\v 30 \w save\w* \w yourself\w*, \w and\w* \w come\w* \w down\w* \w from\w* \w the\w* \w cross\w*!”   
+\p
+\v 31 \w Likewise\w*, \w also\w* \w the\w* \w chief\w* priests \w mocking\w* \w among\w* \w themselves\w* \w with\w* \w the\w* \w scribes\w* \w said\w*, “\w He\w* \w saved\w* \w others\w*. \w He\w* \w can\w*’\w t\w* \w save\w* \w himself\w*.  
+\v 32 \w Let\w* \w the\w* \w Christ\w*, \w the\w* \w King\w* \w of\w* \w Israel\w*, \w now\w* \w come\w* \w down\w* \w from\w* \w the\w* \w cross\w*, \w that\w* \w we\w* \w may\w* \w see\w* \w and\w* \w believe\w* \w him\w*.”\f + \fr 15:32 \ft TR omits “him”\f* \w Those\w* \w who\w* \w were\w* \w crucified\w* \w with\w* \w him\w* \w also\w* insulted \w him\w*.   
+\p
+\v 33 \w When\w* \w the\w* \w sixth\w* \w hour\w*\f + \fr 15:33 \ft or, noon\f* \w had\w* \w come\w*, \w there\w* \w was\w* \w darkness\w* \w over\w* \w the\w* \w whole\w* \w land\w* \w until\w* \w the\w* \w ninth\w* \w hour\w*.\f + \fr 15:33 \ft 3:00 p.m.\f*  
+\v 34 \w At\w* \w the\w* \w ninth\w* \w hour\w* \w Jesus\w* \w cried\w* \w with\w* \w a\w* \w loud\w* \w voice\w*, \w saying\w*, \wj “\+w Eloi\+w*, \+w Eloi\+w*, \+w lama\+w* \+w sabachthani\+w*?”\wj* \w which\w* \w is\w*, \w being\w* \w interpreted\w*, \wj “\+w My\+w* \+w God\+w*, \+w my\+w* \+w God\+w*, \+w why\+w* \+w have\+w* \+w you\+w* \+w forsaken\+w* \+w me\+w*?”\wj* \x + \xo 15:34 \xt Psalms 22:1\x*   
+\p
+\v 35 \w Some\w* \w of\w* \w those\w* \w who\w* \w stood\w* \w by\w*, \w when\w* \w they\w* heard \w it\w*, \w said\w*, “\w Behold\w*, \w he\w* \w is\w* \w calling\w* \w Elijah\w*.”   
+\p
+\v 36 \w One\w* \w ran\w*, \w and\w* \w filling\w* \w a\w* \w sponge\w* \w full\w* \w of\w* \w vinegar\w*, \w put\w* \w it\w* \w on\w* \w a\w* \w reed\w* \w and\w* \w gave\w* \w it\w* \w to\w* \w him\w* \w to\w* \w drink\w*, \w saying\w*, “\w Let\w* \w him\w* \w be\w*. \w Let\w*’s \w see\w* \w whether\w* \w Elijah\w* \w comes\w* \w to\w* \w take\w* \w him\w* \w down\w*.”   
+\p
+\v 37 \w Jesus\w* \w cried\w* \w out\w* \w with\w* \w a\w* \w loud\w* \w voice\w*, \w and\w* \w gave\w* up \w the\w* \w spirit\w*.  
+\v 38 \w The\w* \w veil\w* \w of\w* \w the\w* \w temple\w* \w was\w* \w torn\w* \w in\w* \w two\w* \w from\w* \w the\w* top \w to\w* \w the\w* \w bottom\w*.  
+\v 39 \w When\w* \w the\w* \w centurion\w*, \w who\w* \w stood\w* \w by\w* opposite \w him\w*, \w saw\w* \w that\w* \w he\w* \w cried\w* \w out\w* \w like\w* \w this\w* \w and\w* \w breathed\w* \w his\w* \w last\w*, \w he\w* \w said\w*, “\w Truly\w* \w this\w* \w man\w* \w was\w* \w the\w* \w Son\w* \w of\w* \w God\w*!”   
+\p
+\v 40 \w There\w* \w were\w* \w also\w* \w women\w* \w watching\w* \w from\w* \w afar\w*, \w among\w* \w whom\w* \w were\w* \w both\w* \w Mary\w* \w Magdalene\w* \w and\w* \w Mary\w* \w the\w* \w mother\w* \w of\w* \w James\w* \w the\w* \w less\w* \w and\w* \w of\w* \w Joses\w*, \w and\w* \w Salome\w*;  
+\v 41 \w who\w*, \w when\w* \w he\w* \w was\w* \w in\w* \w Galilee\w*, followed \w him\w* \w and\w* \w served\w* \w him\w*; \w and\w* \w many\w* \w other\w* women \w who\w* \w came\w* \w up\w* \w with\w* \w him\w* \w to\w* \w Jerusalem\w*.   
+\p
+\v 42 \w When\w* \w evening\w* \w had\w* \w now\w* \w come\w*, \w because\w* \w it\w* \w was\w* \w the\w* \w Preparation\w* \w Day\w*, \w that\w* \w is\w*, \w the\w* \w day\w* \w before\w* \w the\w* \w Sabbath\w*,  
+\v 43 \w Joseph\w* \w of\w* Arimathaea, \w a\w* \w prominent\w* \w council\w* \w member\w* \w who\w* \w also\w* himself \w was\w* \w looking\w* \w for\w* \w God\w*’s Kingdom, \w came\w*. \w He\w* \w boldly\w* \w went\w* \w in\w* \w to\w* \w Pilate\w*, \w and\w* asked \w for\w* \w Jesus\w*’ \w body\w*.  
+\v 44 \w Pilate\w* \w was\w* \w surprised\w* \w to\w* hear \w that\w* \w he\w* \w was\w* \w already\w* \w dead\w*; \w and\w* \w summoning\w* \w the\w* \w centurion\w*, \w he\w* \w asked\w* \w him\w* \w whether\w* \w he\w* \w had\w* \w been\w* \w dead\w* \w long\w*.  
+\v 45 \w When\w* \w he\w* \w found\w* \w out\w* \w from\w* \w the\w* \w centurion\w*, \w he\w* \w granted\w* \w the\w* \w body\w* \w to\w* \w Joseph\w*.  
+\v 46 \w He\w* bought \w a\w* \w linen\w* \w cloth\w*, \w and\w* taking \w him\w* \w down\w*, wound \w him\w* \w in\w* \w the\w* \w linen\w* \w cloth\w* \w and\w* \w laid\w* \w him\w* \w in\w* \w a\w* \w tomb\w* \w which\w* \w had\w* \w been\w* \w cut\w* \w out\w* \w of\w* \w a\w* \w rock\w*. \w He\w* \w rolled\w* \w a\w* \w stone\w* \w against\w* \w the\w* \w door\w* \w of\w* \w the\w* \w tomb\w*.  
+\v 47 \w Mary\w* \w Magdalene\w* \w and\w* \w Mary\w* \w the\w* mother \w of\w* \w Joses\w*, \w saw\w* \w where\w* \w he\w* \w was\w* \w laid\w*.   
+\c 16  
+\p
+\v 1 \w When\w* \w the\w* \w Sabbath\w* \w was\w* \w past\w*, \w Mary\w* \w Magdalene\w*, \w and\w* \w Mary\w* \w the\w* mother \w of\w* \w James\w*, \w and\w* \w Salome\w* bought spices, \w that\w* \w they\w* \w might\w* \w come\w* \w and\w* anoint \w him\w*.  
+\v 2 \w Very\w* \w early\w* \w on\w* \w the\w* \w first\w* \w day\w* \w of\w* \w the\w* \w week\w*, \w they\w* \w came\w* \w to\w* \w the\w* \w tomb\w* \w when\w* \w the\w* \w sun\w* \w had\w* \w risen\w*.  
+\v 3 \w They\w* \w were\w* \w saying\w* \w among\w* \w themselves\w*, “\w Who\w* \w will\w* roll away \w the\w* \w stone\w* \w from\w* \w the\w* \w door\w* \w of\w* \w the\w* \w tomb\w* \w for\w* \w us\w*?”  
+\v 4 \w for\w* \w it\w* \w was\w* \w very\w* \w big\w*. \w Looking\w* \w up\w*, \w they\w* \w saw\w* \w that\w* \w the\w* \w stone\w* \w was\w* \w rolled\w* back.   
+\p
+\v 5 \w Entering\w* \w into\w* \w the\w* \w tomb\w*, \w they\w* \w saw\w* \w a\w* \w young\w* \w man\w* \w sitting\w* \w on\w* \w the\w* \w right\w* \w side\w*, \w dressed\w* \w in\w* \w a\w* \w white\w* \w robe\w*; \w and\w* \w they\w* \w were\w* \w amazed\w*.  
+\v 6 \w He\w* \w said\w* \w to\w* \w them\w*, “Don’\w t\w* \w be\w* \w amazed\w*. \w You\w* \w seek\w* \w Jesus\w*, \w the\w* \w Nazarene\w*, \w who\w* \w has\w* \w been\w* \w crucified\w*. \w He\w* \w has\w* \w risen\w*! \w He\w* \w is\w* \w not\w* \w here\w*. \w See\w* \w the\w* \w place\w* \w where\w* \w they\w* \w laid\w* \w him\w*!  
+\v 7 \w But\w* \w go\w*, \w tell\w* \w his\w* \w disciples\w* \w and\w* \w Peter\w*, ‘\w He\w* \w goes\w* \w before\w* \w you\w* \w into\w* \w Galilee\w*. \w There\w* \w you\w* \w will\w* \w see\w* \w him\w*, \w as\w* \w he\w* \w said\w* \w to\w* \w you\w*.’”   
+\p
+\v 8 \w They\w* \w went\w* \w out\w*,\f + \fr 16:8 \ft TR adds “quickly”\f* \w and\w* \w fled\w* \w from\w* \w the\w* \w tomb\w*, \w for\w* \w trembling\w* \w and\w* \w astonishment\w* \w had\w* \w come\w* \w on\w* \w them\w*. \w They\w* \w said\w* \w nothing\w* \w to\w* \w anyone\w*; \w for\w* \w they\w* \w were\w* \w afraid\w*.\f + \fr 16:8 \ft One isolated manuscript omits verses 9-20 but adds this “short ending of Mark” to the end of verse 8: \fqa They told all that had been commanded them briefly to those around Peter. After that, Jesus himself sent them out, from east to west, with the sacred and imperishable proclamation of eternal salvation.\f*   
+\p
+\v 9 \f + \fr 16:9 \ft NU includes the text of verses 9-20, but mentions in a footnote that a few manuscripts omitted it. The translators of the World English Bible regard Mark 16:9-20 as reliable based on an overwhelming majority of textual evidence, including not only the authoritative Greek Majority Text New Testament, but also the TR and many of the manuscripts cited in the NU text.\f*\w Now\w* \w when\w* \w he\w* \w had\w* risen \w early\w* \w on\w* \w the\w* \w first\w* \w day\w* \w of\w* \w the\w* \w week\w*, \w he\w* \w appeared\w* \w first\w* \w to\w* \w Mary\w* \w Magdalene\w*, \w from\w* \w whom\w* \w he\w* \w had\w* \w cast\w* \w out\w* \w seven\w* \w demons\w*.  
+\v 10 \w She\w* \w went\w* \w and\w* told \w those\w* \w who\w* \w had\w* \w been\w* \w with\w* \w him\w*, \w as\w* \w they\w* \w mourned\w* \w and\w* \w wept\w*.  
+\v 11 \w When\w* \w they\w* heard \w that\w* \w he\w* \w was\w* \w alive\w* \w and\w* \w had\w* \w been\w* \w seen\w* \w by\w* \w her\w*, \w they\w* disbelieved.   
+\p
+\v 12 \w After\w* \w these\w* \w things\w* \w he\w* \w was\w* \w revealed\w* \w in\w* \w another\w* \w form\w* \w to\w* \w two\w* \w of\w* \w them\w* \w as\w* \w they\w* \w walked\w*, \w on\w* \w their\w* \w way\w* \w into\w* \w the\w* country.  
+\v 13 \w They\w* \w went\w* away \w and\w* told \w it\w* \w to\w* \w the\w* \w rest\w*. \w They\w* didn’\w t\w* \w believe\w* \w them\w*, \w either\w*.   
+\p
+\v 14 \w Afterward\w* \w he\w* \w was\w* \w revealed\w* \w to\w* \w the\w* \w eleven\w* themselves \w as\w* \w they\w* \w sat\w* \w at\w* \w the\w* table; \w and\w* \w he\w* rebuked \w them\w* \w for\w* \w their\w* unbelief \w and\w* \w hardness\w* \w of\w* \w heart\w*, \w because\w* \w they\w* didn’\w t\w* \w believe\w* \w those\w* \w who\w* \w had\w* \w seen\w* \w him\w* \w after\w* \w he\w* \w had\w* \w risen\w*.  
+\v 15 \w He\w* \w said\w* \w to\w* \w them\w*, \wj “\+w Go\+w* \+w into\+w* \+w all\+w* \+w the\+w* \+w world\+w* \+w and\+w* \+w preach\+w* \+w the\+w* \+w Good\+w* \+w News\+w* \+w to\+w* \+w the\+w* \+w whole\+w* \+w creation\+w*. \wj*  
+\v 16 \wj \+w He\+w* \+w who\+w* \+w believes\+w* \+w and\+w* \+w is\+w* baptized \+w will\+w* \+w be\+w* \+w saved\+w*; \+w but\+w* \+w he\+w* \+w who\+w* disbelieves \+w will\+w* \+w be\+w* \+w condemned\+w*. \wj*  
+\v 17 \wj \+w These\+w* \+w signs\+w* \+w will\+w* \+w accompany\+w* \+w those\+w* \+w who\+w* \+w believe\+w*: \+w in\+w* \+w my\+w* \+w name\+w* \+w they\+w* \+w will\+w* \+w cast\+w* \+w out\+w* \+w demons\+w*; \+w they\+w* \+w will\+w* \+w speak\+w* \+w with\+w* \+w new\+w* \+w languages\+w*; \wj*  
+\v 18 \wj \+w they\+w* \+w will\+w* \+w take\+w* \+w up\+w* \+w serpents\+w*; \+w and\+w* \+w if\+w* \+w they\+w* \+w drink\+w* \+w any\+w* \+w deadly\+w* \+w thing\+w*, \+w it\+w* \+w will\+w* \+w in\+w* \+w no\+w* \+w way\+w* hurt \+w them\+w*; \+w they\+w* \+w will\+w* \+w lay\+w* \+w hands\+w* \+w on\+w* \+w the\+w* sick, \+w and\+w* \+w they\+w* \+w will\+w* \+w recover\+w*.”\wj*   
+\p
+\v 19 \w So\w* \w then\w* \w the\w* \w Lord\w*,\f + \fr 16:19 \ft NU adds “Jesus”\f* \w after\w* \w he\w* \w had\w* \w spoken\w* \w to\w* \w them\w*, \w was\w* received \w up\w* \w into\w* \w heaven\w* \w and\w* \w sat\w* \w down\w* \w at\w* \w the\w* \w right\w* \w hand\w* \w of\w* \w God\w*.  
+\v 20 \w They\w* \w went\w* \w out\w* \w and\w* \w preached\w* \w everywhere\w*, \w the\w* \w Lord\w* \w working\w* \w with\w* \w them\w* \w and\w* confirming \w the\w* \w word\w* \w by\w* \w the\w* \w signs\w* \w that\w* \w followed\w*. Amen.   

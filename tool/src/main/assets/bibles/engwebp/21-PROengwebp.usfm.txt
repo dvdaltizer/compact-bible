@@ -1,0 +1,2906 @@
+\id PRO World English Bible (WEB) 
+\ide UTF-8
+\h Proverbs 
+\toc1 The Proverbs 
+\toc2 Proverbs 
+\toc3 Pro 
+\mt1 The Proverbs  
+\c 1  
+\p
+\v 1 \w The\w* \w proverbs\w* \w of\w* \w Solomon\w*, \w the\w* \w son\w* \w of\w* \w David\w*, \w king\w* \w of\w* \w Israel\w*:   
+\q1
+\v 2 \w to\w* \w know\w* \w wisdom\w* \w and\w* \w instruction\w*;  
+\q2 \w to\w* \w discern\w* \w the\w* words \w of\w* understanding;   
+\q1
+\v 3 \w to\w* \w receive\w* \w instruction\w* \w in\w* \w wise\w* dealing,  
+\q2 \w in\w* \w righteousness\w*, \w justice\w*, \w and\w* \w equity\w*;   
+\q1
+\v 4 \w to\w* \w give\w* \w prudence\w* \w to\w* \w the\w* \w simple\w*,  
+\q2 \w knowledge\w* \w and\w* \w discretion\w* \w to\w* \w the\w* \w young\w* \w man\w*—   
+\q1
+\v 5 \w that\w* \w the\w* \w wise\w* \w man\w* \w may\w* \w hear\w*, \w and\w* \w increase\w* \w in\w* \w learning\w*;  
+\q2 \w that\w* \w the\w* \w man\w* \w of\w* \w understanding\w* \w may\w* \w attain\w* \w to\w* \w sound\w* \w counsel\w*;   
+\q1
+\v 6 \w to\w* understand \w a\w* \w proverb\w* \w and\w* \w parables\w*,  
+\q2 \w the\w* \w words\w* \w and\w* \w riddles\w* \w of\w* \w the\w* \w wise\w*.   
+\b  
+\q1
+\v 7 \w The\w* \w fear\w* \w of\w* \w the\w* \w LORD\w*\f + \fr 1:7 \ft When rendered in ALL CAPITAL LETTERS, “LORD” or “GOD” is the translation of God’s Proper Name (Hebrew “\+wh יהוה\+wh*”, usually pronounced Yahweh).\f* \w is\w* \w the\w* \w beginning\w* \w of\w* \w knowledge\w*,  
+\q2 \w but\w* \w the\w* foolish despise \w wisdom\w* \w and\w* \w instruction\w*.   
+\q1
+\v 8 \w My\w* \w son\w*, \w listen\w* \w to\w* \w your\w* \w father\w*’s \w instruction\w*,  
+\q2 \w and\w* don’t \w forsake\w* \w your\w* mother’s \w teaching\w*;   
+\q1
+\v 9 \w for\w* \w they\w* \w will\w* \w be\w* \w a\w* \w garland\w* \w to\w* \w grace\w* \w your\w* \w head\w*,  
+\q2 \w and\w* \w chains\w* \w around\w* \w your\w* \w neck\w*.   
+\q1
+\v 10 My \w son\w*, \w if\w* \w sinners\w* \w entice\w* you,  
+\q2 don’t consent.   
+\q1
+\v 11 If \w they\w* say, “\w Come\w* \w with\w* us.  
+\q2 \w Let\w*’s lie \w in\w* wait \w for\w* \w blood\w*.  
+\q2 \w Let\w*’s \w lurk\w* \w secretly\w* \w for\w* \w the\w* \w innocent\w* \w without\w* \w cause\w*.   
+\q1
+\v 12 \w Let\w*’s \w swallow\w* \w them\w* \w up\w* \w alive\w* \w like\w* \w Sheol\w*,\f + \fr 1:12 \ft Sheol is the place of the dead.\f*  
+\q2 \w and\w* \w whole\w*, \w like\w* those \w who\w* \w go\w* \w down\w* \w into\w* \w the\w* \w pit\w*.   
+\q1
+\v 13 \w We\w*’ll \w find\w* \w all\w* \w valuable\w* \w wealth\w*.  
+\q2 \w We\w*’ll \w fill\w* \w our\w* \w houses\w* \w with\w* \w plunder\w*.   
+\q1
+\v 14 \w You\w* shall \w cast\w* \w your\w* \w lot\w* \w among\w* \w us\w*.  
+\q2 \w We\w*’ll \w all\w* \w have\w* \w one\w* \w purse\w*”—   
+\q1
+\v 15 \w my\w* \w son\w*, don’t \w walk\w* \w on\w* \w the\w* \w path\w* \w with\w* \w them\w*.  
+\q2 \w Keep\w* \w your\w* \w foot\w* \w from\w* \w their\w* \w path\w*,   
+\q1
+\v 16 \w for\w* \w their\w* \w feet\w* \w run\w* \w to\w* \w evil\w*.  
+\q2 \w They\w* \w hurry\w* \w to\w* \w shed\w* \w blood\w*.   
+\q1
+\v 17 \w For\w* \w the\w* \w net\w* \w is\w* \w spread\w* \w in\w* \w vain\w* \w in\w* \w the\w* \w sight\w* \w of\w* \w any\w* \w bird\w*;   
+\q1
+\v 18 \w but\w* \w these\w* \w lay\w* \w in\w* wait \w for\w* \w their\w* \w own\w* \w blood\w*.  
+\q2 \w They\w* \w lurk\w* \w secretly\w* \w for\w* \w their\w* \w own\w* \w lives\w*.   
+\q1
+\v 19 \w So\w* \w are\w* \w the\w* ways \w of\w* \w everyone\w* \w who\w* \w is\w* \w greedy\w* \w for\w* \w gain\w*.  
+\q2 \w It\w* \w takes\w* \w away\w* \w the\w* \w life\w* \w of\w* \w its\w* \w owners\w*.   
+\b  
+\q1
+\v 20 \w Wisdom\w* \w calls\w* \w aloud\w* \w in\w* \w the\w* \w street\w*.  
+\q2 She \w utters\w* \w her\w* \w voice\w* \w in\w* \w the\w* \w public\w* \w squares\w*.   
+\q1
+\v 21 \w She\w* \w calls\w* \w at\w* \w the\w* \w head\w* \w of\w* \w noisy\w* places.  
+\q2 \w At\w* \w the\w* \w entrance\w* \w of\w* \w the\w* \w city\w* \w gates\w*, \w she\w* utters \w her\w* words:   
+\q1
+\v 22 “\w How\w* \w long\w*, \w you\w* \w simple\w* \w ones\w*, \w will\w* \w you\w* love \w simplicity\w*?  
+\q2 \w How\w* \w long\w* \w will\w* \w mockers\w* \w delight\w* \w themselves\w* \w in\w* mockery,  
+\q2 \w and\w* \w fools\w* \w hate\w* \w knowledge\w*?   
+\q1
+\v 23 \w Turn\w* \w at\w* \w my\w* \w reproof\w*.  
+\q2 \w Behold\w*,\f + \fr 1:23 \ft “Behold”, from “\+wh הִנֵּה\+wh*”, means look at, take notice, observe, see, or gaze at. It is often used as an interjection.\f* \w I\w* \w will\w* \w pour\w* \w out\w* \w my\w* \w spirit\w* \w on\w* \w you\w*.  
+\q2 \w I\w* \w will\w* \w make\w* \w known\w* \w my\w* \w words\w* \w to\w* \w you\w*.   
+\q1
+\v 24 \w Because\w* \w I\w* \w have\w* \w called\w*, \w and\w* \w you\w* \w have\w* \w refused\w*;  
+\q2 \w I\w* \w have\w* \w stretched\w* \w out\w* \w my\w* \w hand\w*, \w and\w* no \w one\w* \w has\w* \w paid\w* \w attention\w*;   
+\q1
+\v 25 \w but\w* \w you\w* \w have\w* ignored \w all\w* \w my\w* \w counsel\w*,  
+\q2 \w and\w* wanted \w none\w* \w of\w* \w my\w* \w reproof\w*;   
+\q1
+\v 26 \w I\w* \w also\w* \w will\w* \w laugh\w* \w at\w* \w your\w* \w disaster\w*.  
+\q2 \w I\w* \w will\w* \w mock\w* \w when\w* calamity overtakes \w you\w*,   
+\q1
+\v 27 \w when\w* calamity overtakes \w you\w* \w like\w* \w a\w* \w storm\w*,  
+\q2 \w when\w* \w your\w* \w disaster\w* comes \w on\w* \w like\w* \w a\w* \w whirlwind\w*,  
+\q2 \w when\w* \w distress\w* \w and\w* \w anguish\w* come \w on\w* \w you\w*.   
+\q1
+\v 28 \w Then\w* \w they\w* \w will\w* \w call\w* \w on\w* \w me\w*, \w but\w* \w I\w* \w will\w* \w not\w* \w answer\w*.  
+\q2 \w They\w* \w will\w* \w seek\w* \w me\w* \w diligently\w*, \w but\w* \w they\w* \w will\w* \w not\w* \w find\w* \w me\w*,   
+\q1
+\v 29 \w because\w* \w they\w* \w hated\w* \w knowledge\w*,  
+\q2 \w and\w* didn’t choose \w the\w* \w fear\w* \w of\w* \w the\w* \w LORD\w*.   
+\q1
+\v 30 \w They\w* wanted \w none\w* \w of\w* \w my\w* \w counsel\w*.  
+\q2 \w They\w* \w despised\w* \w all\w* \w my\w* \w reproof\w*.   
+\q1
+\v 31 \w Therefore\w* \w they\w* \w will\w* eat \w of\w* \w the\w* \w fruit\w* \w of\w* \w their\w* own \w way\w*,  
+\q2 \w and\w* \w be\w* \w filled\w* \w with\w* \w their\w* own schemes.   
+\q1
+\v 32 \w For\w* \w the\w* \w backsliding\w* \w of\w* \w the\w* \w simple\w* \w will\w* \w kill\w* \w them\w*.  
+\q2 \w The\w* careless \w ease\w* \w of\w* \w fools\w* \w will\w* \w destroy\w* \w them\w*.   
+\q1
+\v 33 \w But\w* whoever \w listens\w* \w to\w* \w me\w* \w will\w* \w dwell\w* securely,  
+\q2 \w and\w* \w will\w* \w be\w* \w at\w* \w ease\w*, without \w fear\w* \w of\w* \w harm\w*.”   
+\c 2  
+\q1
+\v 1 \w My\w* \w son\w*, \w if\w* \w you\w* \w will\w* \w receive\w* \w my\w* words,  
+\q2 \w and\w* \w store\w* \w up\w* \w my\w* \w commandments\w* within \w you\w*,   
+\q1
+\v 2 so as \w to\w* \w turn\w* \w your\w* ear \w to\w* \w wisdom\w*,  
+\q2 \w and\w* \w apply\w* \w your\w* \w heart\w* \w to\w* \w understanding\w*;   
+\q1
+\v 3 \w yes\w*, \w if\w* \w you\w* \w call\w* \w out\w* \w for\w* \w discernment\w*,  
+\q2 \w and\w* \w lift\w* \w up\w* \w your\w* \w voice\w* \w for\w* \w understanding\w*;   
+\q1
+\v 4 if \w you\w* \w seek\w* her \w as\w* \w silver\w*,  
+\q2 \w and\w* \w search\w* \w for\w* her \w as\w* \w for\w* \w hidden\w* \w treasures\w*;   
+\q1
+\v 5 \w then\w* \w you\w* \w will\w* understand \w the\w* \w fear\w* \w of\w* \w the\w* \w LORD\w*,  
+\q2 \w and\w* \w find\w* \w the\w* \w knowledge\w* \w of\w* \w God\w*.\f + \fr 2:5 \ft The Hebrew word rendered “God” is “\+wh אֱלֹהִ֑ים\+wh*” (Elohim).\f*   
+\q1
+\v 6 \w For\w* \w the\w* \w LORD\w* \w gives\w* \w wisdom\w*.  
+\q2 \w Out\w* \w of\w* \w his\w* \w mouth\w* \w comes\w* \w knowledge\w* \w and\w* \w understanding\w*.   
+\q1
+\v 7 \w He\w* lays \w up\w* \w sound\w* \w wisdom\w* for \w the\w* \w upright\w*.  
+\q2 \w He\w* \w is\w* \w a\w* \w shield\w* \w to\w* \w those\w* \w who\w* \w walk\w* \w in\w* \w integrity\w*,   
+\q1
+\v 8 \w that\w* he may \w guard\w* \w the\w* \w paths\w* \w of\w* \w justice\w*,  
+\q2 \w and\w* \w preserve\w* \w the\w* \w way\w* \w of\w* \w his\w* \w saints\w*.   
+\q1
+\v 9 \w Then\w* \w you\w* \w will\w* understand \w righteousness\w* \w and\w* \w justice\w*,  
+\q2 \w equity\w* \w and\w* \w every\w* \w good\w* \w path\w*.   
+\q1
+\v 10 \w For\w* \w wisdom\w* \w will\w* enter \w into\w* \w your\w* \w heart\w*.  
+\q2 \w Knowledge\w* \w will\w* \w be\w* \w pleasant\w* \w to\w* \w your\w* \w soul\w*.   
+\q1
+\v 11 \w Discretion\w* \w will\w* \w watch\w* \w over\w* \w you\w*.  
+\q2 \w Understanding\w* \w will\w* \w keep\w* \w you\w*,   
+\q1
+\v 12 \w to\w* \w deliver\w* \w you\w* \w from\w* \w the\w* \w way\w* \w of\w* \w evil\w*,  
+\q2 \w from\w* \w the\w* \w men\w* who \w speak\w* \w perverse\w* \w things\w*,   
+\q1
+\v 13 who \w forsake\w* \w the\w* \w paths\w* \w of\w* \w uprightness\w*,  
+\q2 \w to\w* \w walk\w* \w in\w* \w the\w* \w ways\w* \w of\w* \w darkness\w*,   
+\q1
+\v 14 \w who\w* \w rejoice\w* \w to\w* \w do\w* \w evil\w*,  
+\q2 \w and\w* \w delight\w* \w in\w* \w the\w* perverseness \w of\w* \w evil\w*,   
+\q1
+\v 15 \w who\w* \w are\w* \w crooked\w* \w in\w* their \w ways\w*,  
+\q2 \w and\w* wayward \w in\w* their \w paths\w*,   
+\q1
+\v 16 \w to\w* \w deliver\w* \w you\w* \w from\w* \w the\w* \w strange\w* \w woman\w*,  
+\q2 even \w from\w* \w the\w* \w foreigner\w* \w who\w* \w flatters\w* with \w her\w* words,   
+\q1
+\v 17 \w who\w* \w forsakes\w* \w the\w* friend \w of\w* \w her\w* \w youth\w*,  
+\q2 \w and\w* \w forgets\w* \w the\w* \w covenant\w* \w of\w* \w her\w* God;   
+\q1
+\v 18 \w for\w* \w her\w* \w house\w* leads \w down\w* \w to\w* \w death\w*,  
+\q2 \w her\w* \w paths\w* \w to\w* \w the\w* \w departed\w* \w spirits\w*.   
+\q1
+\v 19 \w None\w* \w who\w* \w go\w* \w to\w* \w her\w* \w return\w* \w again\w*,  
+\q2 \w neither\w* \w do\w* \w they\w* \w attain\w* \w to\w* \w the\w* paths \w of\w* \w life\w*.   
+\q1
+\v 20 \w Therefore\w* \w walk\w* \w in\w* \w the\w* \w way\w* \w of\w* \w good\w* \w men\w*,  
+\q2 \w and\w* \w keep\w* \w the\w* \w paths\w* \w of\w* \w the\w* \w righteous\w*.   
+\q1
+\v 21 \w For\w* \w the\w* \w upright\w* \w will\w* \w dwell\w* \w in\w* \w the\w* land.  
+\q2 \w The\w* \w perfect\w* \w will\w* \w remain\w* \w in\w* \w it\w*.   
+\q1
+\v 22 \w But\w* \w the\w* \w wicked\w* \w will\w* \w be\w* \w cut\w* \w off\w* \w from\w* \w the\w* land.  
+\q2 \w The\w* treacherous \w will\w* \w be\w* rooted \w out\w* \w of\w* \w it\w*.   
+\c 3  
+\q1
+\v 1 \w My\w* \w son\w*, don’t \w forget\w* \w my\w* \w teaching\w*,  
+\q2 \w but\w* let \w your\w* \w heart\w* \w keep\w* \w my\w* \w commandments\w*,   
+\q1
+\v 2 \w for\w* \w they\w* \w will\w* \w add\w* \w to\w* \w you\w* \w length\w* \w of\w* \w days\w*,  
+\q2 \w years\w* \w of\w* \w life\w*, \w and\w* \w peace\w*.   
+\q1
+\v 3 Don’t \w let\w* \w kindness\w* \w and\w* truth \w forsake\w* \w you\w*.  
+\q2 \w Bind\w* \w them\w* \w around\w* \w your\w* \w neck\w*.  
+\q2 \w Write\w* \w them\w* \w on\w* \w the\w* \w tablet\w* \w of\w* \w your\w* \w heart\w*.   
+\q1
+\v 4 \w So\w* \w you\w* \w will\w* \w find\w* \w favor\w*,  
+\q2 \w and\w* \w good\w* \w understanding\w* \w in\w* \w the\w* \w sight\w* \w of\w* God \w and\w* \w man\w*.   
+\q1
+\v 5 \w Trust\w* \w in\w* \w the\w* \w LORD\w* \w with\w* \w all\w* \w your\w* \w heart\w*,  
+\q2 \w and\w* don’t \w lean\w* \w on\w* \w your\w* own \w understanding\w*.   
+\q1
+\v 6 \w In\w* \w all\w* \w your\w* \w ways\w* \w acknowledge\w* \w him\w*,  
+\q2 \w and\w* \w he\w* \w will\w* \w make\w* \w your\w* \w paths\w* \w straight\w*.   
+\q1
+\v 7 Don’t \w be\w* \w wise\w* \w in\w* \w your\w* \w own\w* \w eyes\w*.  
+\q2 \w Fear\w* \w the\w* \w LORD\w*, \w and\w* \w depart\w* \w from\w* \w evil\w*.   
+\q1
+\v 8 \w It\w* \w will\w* \w be\w* \w health\w* \w to\w* \w your\w* \w body\w*,  
+\q2 \w and\w* nourishment \w to\w* \w your\w* \w bones\w*.   
+\q1
+\v 9 \w Honor\w* \w the\w* \w LORD\w* \w with\w* \w your\w* \w substance\w*,  
+\q2 \w with\w* \w the\w* \w first\w* \w fruits\w* \w of\w* \w all\w* \w your\w* \w increase\w*;   
+\q1
+\v 10 so \w your\w* barns \w will\w* be \w filled\w* \w with\w* \w plenty\w*,  
+\q2 \w and\w* \w your\w* \w vats\w* \w will\w* \w overflow\w* \w with\w* \w new\w* \w wine\w*.   
+\q1
+\v 11 \w My\w* \w son\w*, don’t \w despise\w* \w the\w* \w LORD\w*’s \w discipline\w*,  
+\q2 neither \w be\w* \w weary\w* \w of\w* \w his\w* \w correction\w*;   
+\q1
+\v 12 \w for\w* \w whom\w* \w the\w* \w LORD\w* loves, \w he\w* \w corrects\w*,  
+\q2 \w even\w* \w as\w* \w a\w* \w father\w* \w reproves\w* \w the\w* \w son\w* \w in\w* \w whom\w* \w he\w* \w delights\w*.   
+\b  
+\q1
+\v 13 Happy \w is\w* \w the\w* \w man\w* \w who\w* \w finds\w* \w wisdom\w*,  
+\q2 \w the\w* \w man\w* \w who\w* gets \w understanding\w*.   
+\q1
+\v 14 \w For\w* \w her\w* \w good\w* \w profit\w* \w is\w* \w better\w* \w than\w* getting \w silver\w*,  
+\q2 \w and\w* \w her\w* return \w is\w* \w better\w* \w than\w* \w fine\w* \w gold\w*.   
+\q1
+\v 15 \w She\w* \w is\w* \w more\w* \w precious\w* \w than\w* \w rubies\w*.  
+\q2 \w None\w* \w of\w* \w the\w* \w things\w* \w you\w* \w can\w* \w desire\w* \w are\w* \w to\w* \w be\w* \w compared\w* \w to\w* \w her\w*.   
+\q1
+\v 16 \w Length\w* \w of\w* \w days\w* \w is\w* \w in\w* \w her\w* \w right\w* \w hand\w*.  
+\q2 \w In\w* \w her\w* \w left\w* \w hand\w* \w are\w* \w riches\w* \w and\w* \w honor\w*.   
+\q1
+\v 17 \w Her\w* \w ways\w* \w are\w* \w ways\w* \w of\w* \w pleasantness\w*.  
+\q2 \w All\w* \w her\w* \w paths\w* \w are\w* \w peace\w*.   
+\q1
+\v 18 \w She\w* \w is\w* \w a\w* \w tree\w* \w of\w* \w life\w* \w to\w* \w those\w* \w who\w* lay \w hold\w* \w of\w* \w her\w*.  
+\q2 Happy \w is\w* everyone \w who\w* retains \w her\w*.   
+\q1
+\v 19 \w By\w* \w wisdom\w* \w the\w* \w LORD\w* \w founded\w* \w the\w* \w earth\w*.  
+\q2 \w By\w* \w understanding\w*, \w he\w* \w established\w* \w the\w* \w heavens\w*.   
+\q1
+\v 20 \w By\w* \w his\w* \w knowledge\w*, \w the\w* \w depths\w* \w were\w* \w broken\w* \w up\w*,  
+\q2 \w and\w* \w the\w* \w skies\w* \w drop\w* \w down\w* \w the\w* \w dew\w*.   
+\q1
+\v 21 \w My\w* \w son\w*, \w let\w* \w them\w* \w not\w* \w depart\w* \w from\w* \w your\w* \w eyes\w*.  
+\q2 \w Keep\w* \w sound\w* \w wisdom\w* \w and\w* \w discretion\w*,   
+\q1
+\v 22 \w so\w* \w they\w* \w will\w* \w be\w* \w life\w* \w to\w* \w your\w* \w soul\w*,  
+\q2 \w and\w* \w grace\w* \w for\w* \w your\w* \w neck\w*.   
+\q1
+\v 23 \w Then\w* \w you\w* \w shall\w* \w walk\w* \w in\w* \w your\w* \w way\w* securely.  
+\q2 \w Your\w* \w foot\w* won’t \w stumble\w*.   
+\q1
+\v 24 \w When\w* \w you\w* \w lie\w* \w down\w*, \w you\w* \w will\w* \w not\w* \w be\w* \w afraid\w*.  
+\q2 Yes, \w you\w* \w will\w* \w lie\w* \w down\w*, \w and\w* \w your\w* \w sleep\w* \w will\w* \w be\w* \w sweet\w*.   
+\q1
+\v 25 Don’t \w be\w* \w afraid\w* \w of\w* \w sudden\w* \w fear\w*,  
+\q2 neither \w of\w* \w the\w* \w desolation\w* \w of\w* \w the\w* \w wicked\w*, \w when\w* \w it\w* comes;   
+\q1
+\v 26 \w for\w* \w the\w* \w LORD\w* \w will\w* \w be\w* \w your\w* \w confidence\w*,  
+\q2 \w and\w* \w will\w* \w keep\w* \w your\w* \w foot\w* \w from\w* \w being\w* \w taken\w*.   
+\b  
+\q1
+\v 27 Don’t \w withhold\w* \w good\w* \w from\w* \w those\w* \w to\w* whom \w it\w* \w is\w* \w due\w*,  
+\q2 \w when\w* \w it\w* \w is\w* \w in\w* \w the\w* \w power\w* \w of\w* \w your\w* \w hand\w* \w to\w* \w do\w* \w it\w*.   
+\q1
+\v 28 Don’t \w say\w* \w to\w* \w your\w* \w neighbor\w*, “\w Go\w*, \w and\w* \w come\w* \w again\w*;  
+\q2 \w tomorrow\w* \w I\w* \w will\w* \w give\w* \w it\w* \w to\w* \w you\w*,”  
+\q2 \w when\w* \w you\w* \w have\w* \w it\w* \w by\w* \w you\w*.   
+\q1
+\v 29 Don’t \w devise\w* \w evil\w* \w against\w* \w your\w* \w neighbor\w*,  
+\q2 since \w he\w* \w dwells\w* securely \w by\w* \w you\w*.   
+\q1
+\v 30 Don’t \w strive\w* \w with\w* \w a\w* \w man\w* \w without\w* \w cause\w*,  
+\q2 if \w he\w* \w has\w* \w done\w* \w you\w* \w no\w* \w harm\w*.   
+\q1
+\v 31 Don’t \w envy\w* \w the\w* \w man\w* \w of\w* \w violence\w*.  
+\q2 Choose \w none\w* \w of\w* \w his\w* \w ways\w*.   
+\q1
+\v 32 \w For\w* \w the\w* \w perverse\w* \w is\w* \w an\w* \w abomination\w* \w to\w* \w the\w* \w LORD\w*,  
+\q2 \w but\w* \w his\w* \w friendship\w* \w is\w* \w with\w* \w the\w* \w upright\w*.   
+\q1
+\v 33 \w The\w* \w LORD\w*’s \w curse\w* \w is\w* \w in\w* \w the\w* \w house\w* \w of\w* \w the\w* \w wicked\w*,  
+\q2 \w but\w* \w he\w* \w blesses\w* \w the\w* \w habitation\w* \w of\w* \w the\w* \w righteous\w*.   
+\q1
+\v 34 \w Surely\w* \w he\w* mocks \w the\w* \w mockers\w*,  
+\q2 \w but\w* \w he\w* \w gives\w* \w grace\w* \w to\w* \w the\w* \w humble\w*.   
+\q1
+\v 35 \w The\w* \w wise\w* \w will\w* \w inherit\w* \w glory\w*,  
+\q2 but \w shame\w* \w will\w* \w be\w* \w the\w* \w promotion\w* \w of\w* \w fools\w*.   
+\c 4  
+\q1
+\v 1 \w Listen\w*, \w sons\w*, \w to\w* \w a\w* \w father\w*’s \w instruction\w*.  
+\q2 \w Pay\w* \w attention\w* \w and\w* \w know\w* \w understanding\w*;   
+\q1
+\v 2 \w for\w* \w I\w* \w give\w* \w you\w* \w sound\w* \w learning\w*.  
+\q2 Don’t \w forsake\w* \w my\w* \w law\w*.   
+\q1
+\v 3 \w For\w* \w I\w* \w was\w* \w a\w* \w son\w* \w to\w* \w my\w* \w father\w*,  
+\q2 \w tender\w* \w and\w* \w an\w* \w only\w* \w child\w* \w in\w* \w the\w* \w sight\w* \w of\w* \w my\w* mother.   
+\q1
+\v 4 \w He\w* \w taught\w* \w me\w*, \w and\w* \w said\w* \w to\w* \w me\w*:  
+\q2 “Let \w your\w* \w heart\w* \w retain\w* \w my\w* \w words\w*.  
+\q2 \w Keep\w* \w my\w* \w commandments\w*, \w and\w* \w live\w*.   
+\q1
+\v 5 \w Get\w* \w wisdom\w*.  
+\q2 \w Get\w* understanding.  
+\q2 Don’t \w forget\w*, \w and\w* don’t deviate \w from\w* \w the\w* \w words\w* \w of\w* \w my\w* \w mouth\w*.   
+\q1
+\v 6 Don’t \w forsake\w* \w her\w*, \w and\w* she \w will\w* \w preserve\w* \w you\w*.  
+\q2 Love \w her\w*, \w and\w* she \w will\w* \w keep\w* \w you\w*.   
+\q1
+\v 7 \w Wisdom\w* \w is\w* supreme.  
+\q2 \w Get\w* \w wisdom\w*.  
+\q2 Yes, though \w it\w* costs \w all\w* \w your\w* \w possessions\w*, \w get\w* understanding.   
+\q1
+\v 8 \w Esteem\w* \w her\w*, \w and\w* \w she\w* \w will\w* \w exalt\w* \w you\w*.  
+\q2 \w She\w* \w will\w* bring \w you\w* \w to\w* \w honor\w* \w when\w* \w you\w* \w embrace\w* \w her\w*.   
+\q1
+\v 9 She \w will\w* \w give\w* \w to\w* \w your\w* \w head\w* \w a\w* \w garland\w* \w of\w* \w grace\w*.  
+\q2 She \w will\w* \w deliver\w* \w a\w* \w crown\w* \w of\w* \w splendor\w* \w to\w* \w you\w*.”   
+\b  
+\q1
+\v 10 \w Listen\w*, \w my\w* \w son\w*, \w and\w* \w receive\w* \w my\w* sayings.  
+\q2 \w The\w* \w years\w* \w of\w* \w your\w* \w life\w* \w will\w* \w be\w* \w many\w*.   
+\q1
+\v 11 \w I\w* have \w taught\w* \w you\w* \w in\w* \w the\w* \w way\w* \w of\w* \w wisdom\w*.  
+\q2 \w I\w* have \w led\w* \w you\w* \w in\w* straight \w paths\w*.   
+\q1
+\v 12 When \w you\w* \w go\w*, \w your\w* \w steps\w* \w will\w* \w not\w* \w be\w* hampered.  
+\q2 When \w you\w* \w run\w*, \w you\w* \w will\w* \w not\w* \w stumble\w*.   
+\q1
+\v 13 \w Take\w* \w firm\w* \w hold\w* \w of\w* \w instruction\w*.  
+\q2 Don’t \w let\w* \w her\w* \w go\w*.  
+\q2 \w Keep\w* \w her\w*, \w for\w* \w she\w* \w is\w* \w your\w* \w life\w*.   
+\q1
+\v 14 Don’t enter into \w the\w* \w path\w* \w of\w* \w the\w* \w wicked\w*.  
+\q2 Don’t \w walk\w* \w in\w* \w the\w* \w way\w* \w of\w* \w evil\w* \w men\w*.   
+\q1
+\v 15 \w Avoid\w* \w it\w*, \w and\w* don’t \w pass\w* \w by\w* \w it\w*.  
+\q2 \w Turn\w* \w from\w* \w it\w*, \w and\w* \w pass\w* \w on\w*.   
+\q1
+\v 16 \w For\w* \w they\w* don’t \w sleep\w* \w unless\w* \w they\w* \w do\w* \w evil\w*.  
+\q2 \w Their\w* \w sleep\w* \w is\w* \w taken\w* \w away\w*, \w unless\w* \w they\w* \w make\w* someone \w fall\w*.   
+\q1
+\v 17 \w For\w* \w they\w* \w eat\w* \w the\w* \w bread\w* \w of\w* \w wickedness\w*  
+\q2 \w and\w* \w drink\w* \w the\w* \w wine\w* \w of\w* \w violence\w*.   
+\q1
+\v 18 \w But\w* \w the\w* path \w of\w* \w the\w* \w righteous\w* \w is\w* \w like\w* \w the\w* dawning \w light\w*  
+\q2 \w that\w* shines \w more\w* \w and\w* \w more\w* \w until\w* \w the\w* \w perfect\w* \w day\w*.   
+\q1
+\v 19 \w The\w* \w way\w* \w of\w* \w the\w* \w wicked\w* \w is\w* \w like\w* darkness.  
+\q2 \w They\w* don’t \w know\w* \w what\w* \w they\w* \w stumble\w* \w over\w*.   
+\b  
+\q1
+\v 20 \w My\w* \w son\w*, \w attend\w* \w to\w* \w my\w* \w words\w*.  
+\q2 \w Turn\w* \w your\w* ear \w to\w* \w my\w* \w sayings\w*.   
+\q1
+\v 21 \w Let\w* \w them\w* \w not\w* \w depart\w* \w from\w* \w your\w* \w eyes\w*.  
+\q2 \w Keep\w* \w them\w* \w in\w* \w the\w* \w center\w* \w of\w* \w your\w* \w heart\w*.   
+\q1
+\v 22 \w For\w* \w they\w* \w are\w* \w life\w* \w to\w* \w those\w* \w who\w* \w find\w* \w them\w*,  
+\q2 \w and\w* \w health\w* \w to\w* \w their\w* \w whole\w* \w body\w*.   
+\q1
+\v 23 \w Keep\w* \w your\w* \w heart\w* \w with\w* \w all\w* \w diligence\w*,  
+\q2 \w for\w* \w out\w* \w of\w* \w it\w* \w is\w* \w the\w* wellspring \w of\w* \w life\w*.   
+\q1
+\v 24 \w Put\w* \w away\w* \w from\w* yourself \w a\w* \w perverse\w* \w mouth\w*.  
+\q2 \w Put\w* corrupt \w lips\w* \w far\w* \w from\w* \w you\w*.   
+\q1
+\v 25 \w Let\w* \w your\w* \w eyes\w* \w look\w* \w straight\w* \w ahead\w*.  
+\q2 Fix \w your\w* \w gaze\w* \w directly\w* \w before\w* \w you\w*.   
+\q1
+\v 26 \w Make\w* \w the\w* \w path\w* \w of\w* \w your\w* \w feet\w* \w level\w*.  
+\q2 Let \w all\w* \w of\w* \w your\w* \w ways\w* \w be\w* \w established\w*.   
+\q1
+\v 27 Don’t \w turn\w* \w to\w* \w the\w* \w right\w* \w hand\w* \w nor\w* \w to\w* \w the\w* \w left\w*.  
+\q2 \w Remove\w* \w your\w* \w foot\w* \w from\w* \w evil\w*.   
+\c 5  
+\q1
+\v 1 \w My\w* \w son\w*, \w pay\w* \w attention\w* \w to\w* \w my\w* \w wisdom\w*.  
+\q2 \w Turn\w* \w your\w* ear \w to\w* \w my\w* \w understanding\w*,   
+\q1
+\v 2 \w that\w* \w you\w* \w may\w* maintain \w discretion\w*,  
+\q2 \w that\w* \w your\w* \w lips\w* \w may\w* \w preserve\w* \w knowledge\w*.   
+\q1
+\v 3 \w For\w* \w the\w* \w lips\w* \w of\w* \w an\w* \w adulteress\w* \w drip\w* \w honey\w*.  
+\q2 \w Her\w* \w mouth\w* \w is\w* \w smoother\w* \w than\w* \w oil\w*,   
+\q1
+\v 4 but \w in\w* \w the\w* \w end\w* she \w is\w* \w as\w* \w bitter\w* \w as\w* \w wormwood\w*,  
+\q2 \w and\w* \w as\w* \w sharp\w* \w as\w* \w a\w* \w two-edged\w* \w sword\w*.   
+\q1
+\v 5 \w Her\w* \w feet\w* \w go\w* \w down\w* \w to\w* \w death\w*.  
+\q2 \w Her\w* \w steps\w* lead straight \w to\w* \w Sheol\w*.\f + \fr 5:5 \ft Sheol is the place of the dead. \f*   
+\q1
+\v 6 \w She\w* gives \w no\w* \w thought\w* \w to\w* \w the\w* \w way\w* \w of\w* \w life\w*.  
+\q2 \w Her\w* \w ways\w* \w are\w* crooked, \w and\w* \w she\w* doesn’t \w know\w* \w it\w*.   
+\b  
+\q1
+\v 7 \w Now\w* \w therefore\w*, \w my\w* \w sons\w*, \w listen\w* \w to\w* \w me\w*.  
+\q2 Don’t \w depart\w* \w from\w* \w the\w* \w words\w* \w of\w* \w my\w* \w mouth\w*.   
+\q1
+\v 8 \w Remove\w* \w your\w* \w way\w* \w far\w* \w from\w* \w her\w*.  
+\q2 Don’t \w come\w* \w near\w* \w the\w* \w door\w* \w of\w* \w her\w* \w house\w*,   
+\q1
+\v 9 \w lest\w* \w you\w* \w give\w* \w your\w* \w honor\w* \w to\w* others,  
+\q2 \w and\w* \w your\w* \w years\w* \w to\w* \w the\w* cruel \w one\w*;   
+\q1
+\v 10 \w lest\w* \w strangers\w* feast \w on\w* \w your\w* \w wealth\w*,  
+\q2 \w and\w* \w your\w* \w labors\w* enrich \w another\w* \w man\w*’s \w house\w*.   
+\q1
+\v 11 \w You\w* \w will\w* \w groan\w* at \w your\w* latter \w end\w*,  
+\q2 \w when\w* \w your\w* \w flesh\w* \w and\w* \w your\w* \w body\w* \w are\w* \w consumed\w*,   
+\q1
+\v 12 \w and\w* say, “How \w I\w* \w have\w* \w hated\w* \w instruction\w*,  
+\q2 \w and\w* \w my\w* \w heart\w* \w despised\w* \w reproof\w*.   
+\q1
+\v 13 \w I\w* haven’t \w obeyed\w* \w the\w* \w voice\w* \w of\w* \w my\w* \w teachers\w*,  
+\q2 \w nor\w* \w turned\w* \w my\w* \w ear\w* \w to\w* \w those\w* \w who\w* \w instructed\w* \w me\w*!   
+\q1
+\v 14 \w I\w* \w have\w* \w come\w* \w to\w* \w the\w* brink \w of\w* \w utter\w* \w ruin\w*,  
+\q2 \w among\w* \w the\w* \w gathered\w* \w assembly\w*.”   
+\b  
+\q1
+\v 15 \w Drink\w* \w water\w* \w out\w* \w of\w* \w your\w* own cistern,  
+\q2 running \w water\w* \w out\w* \w of\w* \w your\w* own well.   
+\q1
+\v 16 Should your \w springs\w* \w overflow\w* \w in\w* \w the\w* \w streets\w*,  
+\q2 \w streams\w* \w of\w* \w water\w* \w in\w* \w the\w* public \w squares\w*?   
+\q1
+\v 17 \w Let\w* \w them\w* \w be\w* \w for\w* yourself alone,  
+\q2 \w not\w* \w for\w* \w strangers\w* \w with\w* \w you\w*.   
+\q1
+\v 18 \w Let\w* \w your\w* \w spring\w* \w be\w* \w blessed\w*.  
+\q2 \w Rejoice\w* \w in\w* \w the\w* wife \w of\w* \w your\w* \w youth\w*.   
+\q1
+\v 19 \w A\w* loving \w doe\w* \w and\w* \w a\w* \w graceful\w* \w deer\w*—  
+\q2 \w let\w* \w her\w* \w breasts\w* \w satisfy\w* \w you\w* \w at\w* \w all\w* \w times\w*.  
+\q2 \w Be\w* captivated \w always\w* \w with\w* \w her\w* love.   
+\q1
+\v 20 \w For\w* \w why\w* \w should\w* \w you\w*, \w my\w* \w son\w*, \w be\w* captivated \w with\w* an \w adulteress\w*?  
+\q2 \w Why\w* \w embrace\w* \w the\w* \w bosom\w* \w of\w* \w another\w*?   
+\q1
+\v 21 \w For\w* \w the\w* \w ways\w* \w of\w* \w man\w* \w are\w* \w before\w* \w the\w* \w LORD\w*’s \w eyes\w*.  
+\q2 \w He\w* examines \w all\w* \w his\w* \w paths\w*.   
+\q1
+\v 22 \w The\w* \w evil\w* deeds \w of\w* \w the\w* \w wicked\w* ensnare him.  
+\q2 \w The\w* \w cords\w* \w of\w* \w his\w* \w sin\w* \w hold\w* him firmly.   
+\q1
+\v 23 \w He\w* \w will\w* \w die\w* \w for\w* lack \w of\w* \w instruction\w*.  
+\q2 \w In\w* \w the\w* \w greatness\w* \w of\w* \w his\w* folly, \w he\w* \w will\w* \w go\w* \w astray\w*.   
+\c 6  
+\q1
+\v 1 My \w son\w*, \w if\w* \w you\w* \w have\w* \w become\w* \w collateral\w* \w for\w* \w your\w* \w neighbor\w*,  
+\q2 \w if\w* \w you\w* \w have\w* struck \w your\w* \w hands\w* \w in\w* \w pledge\w* \w for\w* \w a\w* \w stranger\w*,   
+\q1
+\v 2 \w you\w* \w are\w* trapped \w by\w* \w the\w* \w words\w* \w of\w* your \w mouth\w*;  
+\q2 \w you\w* \w are\w* \w ensnared\w* \w with\w* \w the\w* \w words\w* \w of\w* your \w mouth\w*.   
+\q1
+\v 3 \w Do\w* \w this\w* \w now\w*, \w my\w* \w son\w*, \w and\w* \w deliver\w* \w yourself\w*,  
+\q2 \w since\w* \w you\w* \w have\w* \w come\w* \w into\w* \w the\w* \w hand\w* \w of\w* \w your\w* \w neighbor\w*.  
+\q1 \w Go\w*, \w humble\w* \w yourself\w*.  
+\q2 Press \w your\w* plea \w with\w* \w your\w* \w neighbor\w*.   
+\q1
+\v 4 \w Give\w* \w no\w* \w sleep\w* \w to\w* \w your\w* \w eyes\w*,  
+\q2 nor \w slumber\w* \w to\w* \w your\w* \w eyelids\w*.   
+\q1
+\v 5 Free \w yourself\w*, like \w a\w* \w gazelle\w* \w from\w* \w the\w* \w hand\w* \w of\w* \w the\w* hunter,  
+\q2 like \w a\w* \w bird\w* \w from\w* \w the\w* snare \w of\w* \w the\w* \w fowler\w*.   
+\b  
+\q1
+\v 6 \w Go\w* \w to\w* \w the\w* \w ant\w*, \w you\w* \w sluggard\w*.  
+\q2 \w Consider\w* \w her\w* \w ways\w*, \w and\w* \w be\w* \w wise\w*;   
+\q1
+\v 7 which having no \w chief\w*, \w overseer\w*, \w or\w* \w ruler\w*,   
+\q2
+\v 8 \w provides\w* \w her\w* \w bread\w* \w in\w* \w the\w* \w summer\w*,  
+\q2 \w and\w* gathers \w her\w* \w food\w* \w in\w* \w the\w* \w harvest\w*.   
+\q1
+\v 9 \w How\w* \w long\w* \w will\w* \w you\w* \w sleep\w*, \w sluggard\w*?  
+\q2 \w When\w* \w will\w* \w you\w* \w arise\w* \w out\w* \w of\w* \w your\w* \w sleep\w*?   
+\q1
+\v 10 \w A\w* \w little\w* \w sleep\w*, \w a\w* \w little\w* \w slumber\w*,  
+\q2 \w a\w* \w little\w* \w folding\w* \w of\w* \w the\w* \w hands\w* \w to\w* \w sleep\w*—   
+\q1
+\v 11 \w so\w* your \w poverty\w* \w will\w* \w come\w* \w as\w* \w a\w* \w robber\w*,  
+\q2 \w and\w* your scarcity \w as\w* an \w armed\w* man.   
+\b  
+\q1
+\v 12 \w A\w* \w worthless\w* \w person\w*, \w a\w* man \w of\w* iniquity,  
+\q2 \w is\w* \w he\w* \w who\w* \w walks\w* \w with\w* \w a\w* \w perverse\w* \w mouth\w*,   
+\q1
+\v 13 who \w winks\w* \w with\w* \w his\w* \w eyes\w*, who \w signals\w* \w with\w* \w his\w* \w feet\w*,  
+\q2 who motions \w with\w* \w his\w* fingers,   
+\q1
+\v 14 \w in\w* \w whose\w* \w heart\w* \w is\w* perverseness,  
+\q2 \w who\w* \w devises\w* \w evil\w* \w continually\w*,  
+\q2 \w who\w* \w always\w* sows \w discord\w*.   
+\q1
+\v 15 \w Therefore\w* \w his\w* calamity will come \w suddenly\w*.  
+\q2 \w He\w* will \w be\w* \w broken\w* \w suddenly\w*, \w and\w* \w that\w* \w without\w* \w remedy\w*.   
+\b  
+\q1
+\v 16 \w There\w* \w are\w* \w six\w* \w things\w* \w which\w* \w the\w* \w LORD\w* \w hates\w*;  
+\q2 yes, \w seven\w* \w which\w* \w are\w* \w an\w* \w abomination\w* \w to\w* \w him\w*:   
+\q1
+\v 17 arrogant \w eyes\w*, \w a\w* \w lying\w* \w tongue\w*,  
+\q2 \w hands\w* \w that\w* \w shed\w* \w innocent\w* \w blood\w*,   
+\q1
+\v 18 \w a\w* \w heart\w* \w that\w* \w devises\w* \w wicked\w* \w schemes\w*,  
+\q2 \w feet\w* \w that\w* \w are\w* \w swift\w* \w in\w* \w running\w* \w to\w* \w mischief\w*,   
+\q1
+\v 19 \w a\w* \w false\w* \w witness\w* \w who\w* \w utters\w* \w lies\w*,  
+\q2 \w and\w* \w he\w* \w who\w* sows \w discord\w* \w among\w* brothers.   
+\b  
+\q1
+\v 20 \w My\w* \w son\w*, \w keep\w* \w your\w* \w father\w*’s \w commandment\w*,  
+\q2 \w and\w* don’t \w forsake\w* \w your\w* mother’s \w teaching\w*.   
+\q1
+\v 21 \w Bind\w* \w them\w* \w continually\w* \w on\w* \w your\w* \w heart\w*.  
+\q2 \w Tie\w* \w them\w* \w around\w* \w your\w* \w neck\w*.   
+\q1
+\v 22 \w When\w* \w you\w* \w walk\w*, \w it\w* \w will\w* \w lead\w* \w you\w*.  
+\q2 \w When\w* \w you\w* \w sleep\w*, \w it\w* \w will\w* \w watch\w* \w over\w* \w you\w*.  
+\q2 \w When\w* \w you\w* \w awake\w*, \w it\w* \w will\w* \w talk\w* \w with\w* \w you\w*.   
+\q1
+\v 23 \w For\w* \w the\w* \w commandment\w* \w is\w* \w a\w* \w lamp\w*,  
+\q2 \w and\w* \w the\w* \w law\w* \w is\w* \w light\w*.  
+\q2 \w Reproofs\w* \w of\w* \w instruction\w* \w are\w* \w the\w* \w way\w* \w of\w* \w life\w*,   
+\q1
+\v 24 \w to\w* \w keep\w* \w you\w* \w from\w* \w the\w* immoral \w woman\w*,  
+\q2 \w from\w* \w the\w* \w flattery\w* \w of\w* \w the\w* wayward wife’s \w tongue\w*.   
+\q1
+\v 25 Don’t \w lust\w* after \w her\w* \w beauty\w* \w in\w* \w your\w* \w heart\w*,  
+\q2 neither \w let\w* \w her\w* captivate \w you\w* \w with\w* \w her\w* \w eyelids\w*.   
+\q1
+\v 26 \w For\w* \w a\w* \w prostitute\w* reduces \w you\w* \w to\w* \w a\w* \w piece\w* \w of\w* \w bread\w*.  
+\q2 \w The\w* adulteress \w hunts\w* \w for\w* \w your\w* \w precious\w* \w life\w*.   
+\q1
+\v 27 \w Can\w* \w a\w* man \w scoop\w* fire into \w his\w* \w lap\w*,  
+\q2 \w and\w* \w his\w* clothes \w not\w* \w be\w* \w burned\w*?   
+\q1
+\v 28 \w Or\w* \w can\w* \w one\w* \w walk\w* \w on\w* \w hot\w* \w coals\w*,  
+\q2 \w and\w* \w his\w* \w feet\w* \w not\w* \w be\w* \w scorched\w*?   
+\q1
+\v 29 \w So\w* \w is\w* \w he\w* \w who\w* goes \w in\w* \w to\w* \w his\w* \w neighbor\w*’s wife.  
+\q2 \w Whoever\w* \w touches\w* \w her\w* \w will\w* \w not\w* \w be\w* \w unpunished\w*.   
+\q1
+\v 30 \w Men\w* don’t despise \w a\w* \w thief\w*  
+\q2 \w if\w* \w he\w* \w steals\w* \w to\w* \w satisfy\w* \w himself\w* \w when\w* \w he\w* \w is\w* \w hungry\w*,   
+\q1
+\v 31 \w but\w* if \w he\w* \w is\w* \w found\w*, \w he\w* \w shall\w* \w restore\w* \w seven\w* \w times\w*.  
+\q2 \w He\w* \w shall\w* \w give\w* \w all\w* \w the\w* \w wealth\w* \w of\w* \w his\w* \w house\w*.   
+\q1
+\v 32 \w He\w* \w who\w* \w commits\w* \w adultery\w* \w with\w* \w a\w* woman \w is\w* \w void\w* \w of\w* \w understanding\w*.  
+\q2 \w He\w* \w who\w* \w does\w* \w it\w* \w destroys\w* \w his\w* \w own\w* \w soul\w*.   
+\q1
+\v 33 \w He\w* \w will\w* \w get\w* \w wounds\w* \w and\w* \w dishonor\w*.  
+\q2 \w His\w* \w reproach\w* \w will\w* \w not\w* \w be\w* \w wiped\w* \w away\w*.   
+\q1
+\v 34 \w For\w* \w jealousy\w* arouses \w the\w* \w fury\w* \w of\w* \w the\w* husband.  
+\q2 \w He\w* won’t \w spare\w* \w in\w* \w the\w* \w day\w* \w of\w* \w vengeance\w*.   
+\q1
+\v 35 \w He\w* won’t \w regard\w* \w any\w* \w ransom\w*,  
+\q2 \w neither\w* \w will\w* \w he\w* rest content, \w though\w* \w you\w* \w give\w* \w many\w* \w gifts\w*.   
+\c 7  
+\q1
+\v 1 \w My\w* \w son\w*, \w keep\w* \w my\w* words.  
+\q2 \w Lay\w* \w up\w* \w my\w* \w commandments\w* within \w you\w*.   
+\q1
+\v 2 \w Keep\w* \w my\w* \w commandments\w* \w and\w* \w live\w*!  
+\q2 \w Guard\w* \w my\w* \w teaching\w* \w as\w* \w the\w* apple \w of\w* \w your\w* \w eye\w*.   
+\q1
+\v 3 \w Bind\w* \w them\w* \w on\w* \w your\w* fingers.  
+\q2 \w Write\w* \w them\w* \w on\w* \w the\w* \w tablet\w* \w of\w* \w your\w* \w heart\w*.   
+\q1
+\v 4 Tell \w wisdom\w*, “\w You\w* are \w my\w* sister.”  
+\q2 \w Call\w* understanding \w your\w* relative,   
+\q1
+\v 5 that they may \w keep\w* \w you\w* \w from\w* \w the\w* \w strange\w* \w woman\w*,  
+\q2 \w from\w* \w the\w* \w foreigner\w* \w who\w* \w flatters\w* with \w her\w* words.   
+\q1
+\v 6 \w For\w* \w at\w* \w the\w* \w window\w* \w of\w* \w my\w* \w house\w*,  
+\q2 \w I\w* \w looked\w* \w out\w* \w through\w* \w my\w* lattice.   
+\q1
+\v 7 \w I\w* \w saw\w* \w among\w* \w the\w* \w simple\w* \w ones\w*.  
+\q2 \w I\w* discerned \w among\w* \w the\w* \w youths\w* \w a\w* \w young\w* \w man\w* \w void\w* \w of\w* \w understanding\w*,   
+\q1
+\v 8 \w passing\w* \w through\w* \w the\w* \w street\w* near \w her\w* \w corner\w*,  
+\q2 \w he\w* \w went\w* \w the\w* \w way\w* \w to\w* \w her\w* \w house\w*,   
+\q1
+\v 9 \w in\w* \w the\w* \w twilight\w*, \w in\w* \w the\w* \w evening\w* \w of\w* \w the\w* \w day\w*,  
+\q2 \w in\w* \w the\w* middle \w of\w* \w the\w* \w night\w* \w and\w* \w in\w* \w the\w* darkness.   
+\q1
+\v 10 \w Behold\w*, \w there\w* \w a\w* woman \w met\w* \w him\w* \w with\w* \w the\w* \w attire\w* \w of\w* \w a\w* \w prostitute\w*,  
+\q2 \w and\w* \w with\w* crafty intent.   
+\q1
+\v 11 \w She\w* \w is\w* \w loud\w* \w and\w* defiant.  
+\q2 \w Her\w* \w feet\w* don’t \w stay\w* \w in\w* \w her\w* \w house\w*.   
+\q1
+\v 12 \w Now\w* she \w is\w* \w in\w* \w the\w* \w streets\w*, \w now\w* \w in\w* \w the\w* \w squares\w*,  
+\q2 \w and\w* lurking \w at\w* \w every\w* \w corner\w*.   
+\q1
+\v 13 \w So\w* \w she\w* \w caught\w* \w him\w*, \w and\w* \w kissed\w* \w him\w*.  
+\q2 \w With\w* \w an\w* \w impudent\w* \w face\w* \w she\w* said \w to\w* \w him\w*:   
+\q1
+\v 14 “\w Sacrifices\w* \w of\w* \w peace\w* \w offerings\w* \w are\w* \w with\w* \w me\w*.  
+\q2 \w Today\w* \w I\w* \w have\w* \w paid\w* \w my\w* \w vows\w*.   
+\q1
+\v 15 \w Therefore\w* \w I\w* \w came\w* \w out\w* \w to\w* \w meet\w* \w you\w*,  
+\q2 \w to\w* \w diligently\w* \w seek\w* \w your\w* \w face\w*,  
+\q2 \w and\w* \w I\w* \w have\w* \w found\w* \w you\w*.   
+\q1
+\v 16 \w I\w* \w have\w* \w spread\w* \w my\w* \w couch\w* \w with\w* carpets \w of\w* \w tapestry\w*,  
+\q2 \w with\w* striped cloths \w of\w* the yarn \w of\w* \w Egypt\w*.   
+\q1
+\v 17 \w I\w* have \w perfumed\w* \w my\w* \w bed\w* \w with\w* \w myrrh\w*, aloes, \w and\w* \w cinnamon\w*.   
+\q1
+\v 18 \w Come\w*, \w let\w*’s \w take\w* \w our\w* \w fill\w* \w of\w* loving \w until\w* \w the\w* \w morning\w*.  
+\q2 \w Let\w*’s \w solace\w* ourselves \w with\w* loving.   
+\q1
+\v 19 \w For\w* \w my\w* husband isn’t \w at\w* \w home\w*.  
+\q2 \w He\w* \w has\w* \w gone\w* \w on\w* \w a\w* \w long\w* \w journey\w*.   
+\q1
+\v 20 \w He\w* \w has\w* \w taken\w* \w a\w* \w bag\w* \w of\w* \w money\w* \w with\w* \w him\w*.  
+\q2 \w He\w* \w will\w* come \w home\w* \w at\w* \w the\w* \w full\w* \w moon\w*.”   
+\q1
+\v 21 \w With\w* persuasive \w words\w*, \w she\w* \w led\w* \w him\w* \w astray\w*.  
+\q2 \w With\w* \w the\w* \w flattering\w* \w of\w* \w her\w* \w lips\w*, \w she\w* \w seduced\w* \w him\w*.   
+\q1
+\v 22 \w He\w* \w followed\w* \w her\w* \w immediately\w*,  
+\q2 \w as\w* an \w ox\w* \w goes\w* \w to\w* \w the\w* \w slaughter\w*,  
+\q2 \w as\w* \w a\w* fool stepping \w into\w* \w a\w* noose.   
+\q1
+\v 23 \w Until\w* \w an\w* \w arrow\w* strikes \w through\w* \w his\w* \w liver\w*,  
+\q2 \w as\w* \w a\w* \w bird\w* hurries \w to\w* \w the\w* \w snare\w*,  
+\q2 \w and\w* doesn’t \w know\w* \w that\w* \w it\w* \w will\w* cost \w his\w* \w life\w*.   
+\b  
+\q1
+\v 24 \w Now\w* \w therefore\w*, \w sons\w*, \w listen\w* \w to\w* \w me\w*.  
+\q2 \w Pay\w* \w attention\w* \w to\w* \w the\w* \w words\w* \w of\w* \w my\w* \w mouth\w*.   
+\q1
+\v 25 Don’t let \w your\w* \w heart\w* \w turn\w* \w to\w* \w her\w* \w ways\w*.  
+\q2 Don’t \w go\w* \w astray\w* \w in\w* \w her\w* \w paths\w*,   
+\q1
+\v 26 \w for\w* \w she\w* \w has\w* thrown \w down\w* \w many\w* \w wounded\w*.  
+\q2 \w Yes\w*, \w all\w* \w her\w* \w slain\w* \w are\w* \w a\w* \w mighty\w* army.   
+\q1
+\v 27 \w Her\w* \w house\w* \w is\w* \w the\w* \w way\w* \w to\w* \w Sheol\w*,\f + \fr 7:27 \ft Sheol is the place of the dead. \f*  
+\q2 \w going\w* \w down\w* \w to\w* \w the\w* \w rooms\w* \w of\w* \w death\w*.   
+\c 8  
+\q1
+\v 1 Doesn’t \w wisdom\w* \w cry\w* \w out\w*?  
+\q2 Doesn’t \w understanding\w* \w raise\w* \w her\w* \w voice\w*?   
+\q1
+\v 2 \w On\w* \w the\w* \w top\w* \w of\w* \w high\w* \w places\w* \w by\w* \w the\w* \w way\w*,  
+\q2 \w where\w* \w the\w* \w paths\w* meet, \w she\w* \w stands\w*.   
+\q1
+\v 3 \w Beside\w* \w the\w* \w gates\w*, \w at\w* \w the\w* \w entry\w* \w of\w* \w the\w* \w city\w*,  
+\q2 \w at\w* \w the\w* \w entry\w* \w doors\w*, she \w cries\w* \w aloud\w*:   
+\q1
+\v 4 “\w I\w* \w call\w* \w to\w* \w you\w* \w men\w*!  
+\q2 \w I\w* send \w my\w* \w voice\w* \w to\w* \w the\w* \w sons\w* \w of\w* mankind.   
+\q1
+\v 5 \w You\w* \w simple\w*, understand \w prudence\w*!  
+\q2 \w You\w* \w fools\w*, \w be\w* \w of\w* an \w understanding\w* \w heart\w*!   
+\q1
+\v 6 \w Hear\w*, \w for\w* \w I\w* \w will\w* \w speak\w* excellent \w things\w*.  
+\q2 \w The\w* \w opening\w* \w of\w* \w my\w* \w lips\w* \w is\w* \w for\w* \w right\w* \w things\w*.   
+\q1
+\v 7 \w For\w* \w my\w* \w mouth\w* \w speaks\w* truth.  
+\q2 \w Wickedness\w* \w is\w* \w an\w* \w abomination\w* \w to\w* \w my\w* \w lips\w*.   
+\q1
+\v 8 \w All\w* \w the\w* \w words\w* \w of\w* \w my\w* \w mouth\w* \w are\w* \w in\w* \w righteousness\w*.  
+\q2 \w There\w* \w is\w* \w nothing\w* \w crooked\w* \w or\w* \w perverse\w* \w in\w* them.   
+\q1
+\v 9 \w They\w* \w are\w* \w all\w* \w plain\w* \w to\w* \w him\w* \w who\w* understands,  
+\q2 \w right\w* \w to\w* \w those\w* \w who\w* \w find\w* \w knowledge\w*.   
+\q1
+\v 10 \w Receive\w* \w my\w* \w instruction\w* rather than \w silver\w*,  
+\q2 \w knowledge\w* rather than choice \w gold\w*.   
+\q1
+\v 11 \w For\w* \w wisdom\w* \w is\w* \w better\w* \w than\w* \w rubies\w*.  
+\q2 \w All\w* \w the\w* \w things\w* \w that\w* \w may\w* \w be\w* \w desired\w* \w can\w*’t \w be\w* \w compared\w* \w to\w* \w it\w*.   
+\b  
+\q1
+\v 12 “\w I\w*, \w wisdom\w*, \w have\w* made \w prudence\w* \w my\w* \w dwelling\w*.  
+\q2 \w Find\w* \w out\w* \w knowledge\w* \w and\w* \w discretion\w*.   
+\q1
+\v 13 \w The\w* \w fear\w* \w of\w* \w the\w* \w LORD\w* \w is\w* \w to\w* \w hate\w* \w evil\w*.  
+\q2 \w I\w* \w hate\w* \w pride\w*, \w arrogance\w*, \w the\w* \w evil\w* \w way\w*, \w and\w* \w the\w* \w perverse\w* \w mouth\w*.   
+\q1
+\v 14 \w Counsel\w* \w and\w* \w sound\w* knowledge \w are\w* mine.  
+\q2 I have understanding \w and\w* \w power\w*.   
+\q1
+\v 15 \w By\w* \w me\w* \w kings\w* \w reign\w*,  
+\q2 \w and\w* \w princes\w* \w decree\w* \w justice\w*.   
+\q1
+\v 16 \w By\w* \w me\w* \w princes\w* \w rule\w*,  
+\q2 \w nobles\w*, \w and\w* \w all\w* \w the\w* \w righteous\w* \w rulers\w* \w of\w* \w the\w* earth.   
+\q1
+\v 17 \w I\w* love those \w who\w* love \w me\w*.  
+\q2 Those \w who\w* \w seek\w* \w me\w* \w diligently\w* will \w find\w* \w me\w*.   
+\q1
+\v 18 With me are \w riches\w*, \w honor\w*,  
+\q2 \w enduring\w* \w wealth\w*, \w and\w* prosperity.   
+\q1
+\v 19 My \w fruit\w* \w is\w* \w better\w* \w than\w* \w gold\w*, yes, \w than\w* \w fine\w* \w gold\w*,  
+\q2 my \w yield\w* \w than\w* \w choice\w* \w silver\w*.   
+\q1
+\v 20 \w I\w* \w walk\w* \w in\w* \w the\w* \w way\w* \w of\w* \w righteousness\w*,  
+\q2 \w in\w* \w the\w* \w middle\w* \w of\w* \w the\w* \w paths\w* \w of\w* \w justice\w*,   
+\q1
+\v 21 \w that\w* I \w may\w* \w give\w* \w wealth\w* \w to\w* those \w who\w* love me.  
+\q2 I \w fill\w* \w their\w* treasuries.   
+\b  
+\q1
+\v 22 “\w The\w* \w LORD\w* \w possessed\w* \w me\w* \w in\w* \w the\w* \w beginning\w* \w of\w* \w his\w* work,  
+\q2 \w before\w* \w his\w* \w deeds\w* \w of\w* \w old\w*.   
+\q1
+\v 23 I \w was\w* \w set\w* \w up\w* \w from\w* \w everlasting\w*, \w from\w* \w the\w* \w beginning\w*,  
+\q2 \w before\w* \w the\w* earth existed.   
+\q1
+\v 24 When there \w were\w* no \w depths\w*, \w I\w* \w was\w* \w born\w*,  
+\q2 when there \w were\w* no \w springs\w* \w abounding\w* \w with\w* \w water\w*.   
+\q1
+\v 25 \w Before\w* \w the\w* \w mountains\w* \w were\w* \w settled\w* \w in\w* place,  
+\q2 \w before\w* \w the\w* \w hills\w*, \w I\w* \w was\w* \w born\w*;   
+\q1
+\v 26 \w while\w* \w as\w* \w yet\w* \w he\w* \w had\w* \w not\w* \w made\w* \w the\w* \w earth\w*, \w nor\w* \w the\w* \w fields\w*,  
+\q2 \w nor\w* \w the\w* \w beginning\w* \w of\w* \w the\w* \w dust\w* \w of\w* \w the\w* \w world\w*.   
+\q1
+\v 27 \w When\w* \w he\w* \w established\w* \w the\w* \w heavens\w*, \w I\w* \w was\w* \w there\w*.  
+\q2 \w When\w* \w he\w* \w set\w* \w a\w* \w circle\w* \w on\w* \w the\w* \w surface\w* \w of\w* \w the\w* \w deep\w*,   
+\q1
+\v 28 when he established \w the\w* \w clouds\w* \w above\w*,  
+\q2 when \w the\w* \w springs\w* \w of\w* \w the\w* \w deep\w* \w became\w* \w strong\w*,   
+\q1
+\v 29 \w when\w* \w he\w* \w gave\w* \w to\w* \w the\w* \w sea\w* \w its\w* \w boundary\w*,  
+\q2 \w that\w* \w the\w* \w waters\w* should \w not\w* violate \w his\w* \w commandment\w*,  
+\q2 \w when\w* \w he\w* \w marked\w* \w out\w* \w the\w* \w foundations\w* \w of\w* \w the\w* earth,   
+\q1
+\v 30 \w then\w* \w I\w* \w was\w* \w the\w* craftsman \w by\w* \w his\w* side.  
+\q2 \w I\w* \w was\w* \w a\w* \w delight\w* \w day\w* \w by\w* \w day\w*,  
+\q2 \w always\w* \w rejoicing\w* \w before\w* \w him\w*,   
+\q1
+\v 31 \w rejoicing\w* \w in\w* \w his\w* whole \w world\w*.  
+\q2 My \w delight\w* \w was\w* \w with\w* \w the\w* \w sons\w* \w of\w* \w men\w*.   
+\b  
+\q1
+\v 32 “\w Now\w* \w therefore\w*, \w my\w* \w sons\w*, \w listen\w* \w to\w* \w me\w*,  
+\q2 \w for\w* blessed \w are\w* \w those\w* \w who\w* \w keep\w* \w my\w* \w ways\w*.   
+\q1
+\v 33 \w Hear\w* \w instruction\w*, \w and\w* be \w wise\w*.  
+\q2 Don’t \w refuse\w* it.   
+\q1
+\v 34 Blessed \w is\w* \w the\w* man \w who\w* \w hears\w* \w me\w*,  
+\q2 \w watching\w* \w daily\w* \w at\w* \w my\w* \w gates\w*,  
+\q2 \w waiting\w* \w at\w* \w my\w* \w door\w* \w posts\w*.   
+\q1
+\v 35 \w For\w* whoever \w finds\w* \w me\w* \w finds\w* \w life\w*,  
+\q2 \w and\w* \w will\w* \w obtain\w* \w favor\w* \w from\w* \w the\w* \w LORD\w*.   
+\q1
+\v 36 \w But\w* \w he\w* \w who\w* \w sins\w* \w against\w* \w me\w* wrongs \w his\w* \w own\w* \w soul\w*.  
+\q2 \w All\w* \w those\w* \w who\w* \w hate\w* \w me\w* love \w death\w*.”   
+\c 9  
+\q1
+\v 1 \w Wisdom\w* \w has\w* \w built\w* \w her\w* \w house\w*.  
+\q2 She \w has\w* carved \w out\w* \w her\w* \w seven\w* \w pillars\w*.   
+\q1
+\v 2 She has \w prepared\w* \w her\w* meat.  
+\q2 She has \w mixed\w* \w her\w* \w wine\w*.  
+\q2 She has also \w set\w* \w her\w* \w table\w*.   
+\q1
+\v 3 \w She\w* has \w sent\w* \w out\w* \w her\w* \w maidens\w*.  
+\q2 \w She\w* \w cries\w* \w from\w* \w the\w* highest \w places\w* \w of\w* \w the\w* \w city\w*:   
+\q1
+\v 4 “\w Whoever\w* \w is\w* \w simple\w*, let him \w turn\w* \w in\w* \w here\w*!”  
+\q2 As \w for\w* him \w who\w* \w is\w* \w void\w* \w of\w* \w understanding\w*, \w she\w* says \w to\w* him,   
+\q1
+\v 5 “\w Come\w*, \w eat\w* some \w of\w* \w my\w* \w bread\w*,  
+\q2 \w Drink\w* some \w of\w* \w the\w* \w wine\w* \w which\w* \w I\w* \w have\w* \w mixed\w*!   
+\q1
+\v 6 \w Leave\w* \w your\w* \w simple\w* \w ways\w*, \w and\w* \w live\w*.  
+\q2 \w Walk\w* \w in\w* \w the\w* \w way\w* \w of\w* understanding.”   
+\b  
+\q1
+\v 7 \w One\w* \w who\w* \w corrects\w* \w a\w* \w mocker\w* invites insult.  
+\q2 \w One\w* \w who\w* \w reproves\w* \w a\w* \w wicked\w* \w man\w* invites abuse.   
+\q1
+\v 8 Don’t \w reprove\w* \w a\w* scoffer, \w lest\w* he \w hate\w* \w you\w*.  
+\q2 \w Reprove\w* \w a\w* \w wise\w* \w person\w*, \w and\w* he \w will\w* love \w you\w*.   
+\q1
+\v 9 \w Instruct\w* \w a\w* \w wise\w* \w person\w*, \w and\w* \w he\w* \w will\w* \w be\w* \w still\w* \w wiser\w*.  
+\q2 \w Teach\w* \w a\w* \w righteous\w* \w person\w*, \w and\w* \w he\w* \w will\w* \w increase\w* \w in\w* \w learning\w*.   
+\q1
+\v 10 \w The\w* \w fear\w* \w of\w* \w the\w* \w LORD\w* \w is\w* \w the\w* \w beginning\w* \w of\w* \w wisdom\w*.  
+\q2 \w The\w* \w knowledge\w* \w of\w* \w the\w* \w Holy\w* \w One\w* \w is\w* understanding.   
+\q1
+\v 11 \w For\w* \w by\w* \w me\w* \w your\w* \w days\w* \w will\w* \w be\w* \w multiplied\w*.  
+\q2 \w The\w* \w years\w* \w of\w* \w your\w* \w life\w* \w will\w* \w be\w* \w increased\w*.   
+\q1
+\v 12 If \w you\w* are \w wise\w*, \w you\w* are \w wise\w* \w for\w* \w yourself\w*.  
+\q2 If \w you\w* \w mock\w*, \w you\w* alone will \w bear\w* \w it\w*.   
+\b  
+\q1
+\v 13 \w The\w* \w foolish\w* woman \w is\w* \w loud\w*,  
+\q2 undisciplined, \w and\w* \w knows\w* \w nothing\w*.   
+\q1
+\v 14 \w She\w* \w sits\w* \w at\w* \w the\w* \w door\w* \w of\w* \w her\w* \w house\w*,  
+\q2 \w on\w* \w a\w* \w seat\w* \w in\w* \w the\w* \w high\w* \w places\w* \w of\w* \w the\w* \w city\w*,   
+\q1
+\v 15 \w to\w* \w call\w* \w to\w* those \w who\w* \w pass\w* \w by\w*,  
+\q2 \w who\w* \w go\w* \w straight\w* \w on\w* \w their\w* \w ways\w*,   
+\q1
+\v 16 “\w Whoever\w* \w is\w* \w simple\w*, let him \w turn\w* \w in\w* \w here\w*.”  
+\q2 As \w for\w* him \w who\w* \w is\w* \w void\w* \w of\w* \w understanding\w*, \w she\w* says \w to\w* him,   
+\q1
+\v 17 “\w Stolen\w* \w water\w* \w is\w* \w sweet\w*.  
+\q2 \w Food\w* eaten \w in\w* \w secret\w* \w is\w* \w pleasant\w*.”   
+\q1
+\v 18 \w But\w* \w he\w* doesn’t \w know\w* \w that\w* \w the\w* \w departed\w* \w spirits\w* \w are\w* \w there\w*,  
+\q2 \w that\w* \w her\w* \w guests\w* \w are\w* \w in\w* \w the\w* \w depths\w* \w of\w* \w Sheol\w*.\f + \fr 9:18 \ft Sheol is the place of the dead.\f*   
+\c 10  
+\p
+\v 1 \w The\w* \w proverbs\w* \w of\w* \w Solomon\w*.  
+\q1 \w A\w* \w wise\w* \w son\w* \w makes\w* \w a\w* \w glad\w* \w father\w*;  
+\q2 \w but\w* \w a\w* \w foolish\w* \w son\w* brings \w grief\w* \w to\w* \w his\w* mother.   
+\q1
+\v 2 Treasures \w of\w* \w wickedness\w* \w profit\w* \w nothing\w*,  
+\q2 \w but\w* \w righteousness\w* \w delivers\w* \w from\w* \w death\w*.   
+\q1
+\v 3 \w The\w* \w LORD\w* \w will\w* \w not\w* allow \w the\w* \w soul\w* \w of\w* \w the\w* \w righteous\w* \w to\w* \w go\w* \w hungry\w*,  
+\q2 \w but\w* \w he\w* thrusts \w away\w* \w the\w* \w desire\w* \w of\w* \w the\w* \w wicked\w*.   
+\q1
+\v 4 \w He\w* \w becomes\w* \w poor\w* \w who\w* \w works\w* \w with\w* \w a\w* \w lazy\w* \w hand\w*,  
+\q2 \w but\w* \w the\w* \w hand\w* \w of\w* \w the\w* \w diligent\w* brings \w wealth\w*.   
+\q1
+\v 5 \w He\w* \w who\w* gathers \w in\w* \w summer\w* \w is\w* \w a\w* \w wise\w* \w son\w*,  
+\q2 \w but\w* \w he\w* \w who\w* \w sleeps\w* during \w the\w* \w harvest\w* \w is\w* \w a\w* \w son\w* \w who\w* causes shame.   
+\q1
+\v 6 \w Blessings\w* \w are\w* \w on\w* \w the\w* \w head\w* \w of\w* \w the\w* \w righteous\w*,  
+\q2 \w but\w* \w violence\w* \w covers\w* \w the\w* \w mouth\w* \w of\w* \w the\w* \w wicked\w*.   
+\q1
+\v 7 \w The\w* \w memory\w* \w of\w* \w the\w* \w righteous\w* \w is\w* \w blessed\w*,  
+\q2 \w but\w* \w the\w* \w name\w* \w of\w* \w the\w* \w wicked\w* \w will\w* \w rot\w*.   
+\q1
+\v 8 \w The\w* \w wise\w* \w in\w* \w heart\w* \w accept\w* \w commandments\w*,  
+\q2 \w but\w* \w a\w* chattering fool \w will\w* \w fall\w*.   
+\q1
+\v 9 \w He\w* \w who\w* \w walks\w* blamelessly \w walks\w* \w surely\w*,  
+\q2 \w but\w* \w he\w* \w who\w* \w perverts\w* \w his\w* \w ways\w* \w will\w* \w be\w* \w found\w* \w out\w*.   
+\q1
+\v 10 One who \w winks\w* \w with\w* \w the\w* \w eye\w* \w causes\w* \w sorrow\w*,  
+\q2 \w but\w* \w a\w* chattering fool \w will\w* \w fall\w*.   
+\q1
+\v 11 \w The\w* \w mouth\w* \w of\w* \w the\w* \w righteous\w* \w is\w* \w a\w* \w spring\w* \w of\w* \w life\w*,  
+\q2 \w but\w* \w violence\w* \w covers\w* \w the\w* \w mouth\w* \w of\w* \w the\w* \w wicked\w*.   
+\q1
+\v 12 \w Hatred\w* \w stirs\w* \w up\w* \w strife\w*,  
+\q2 \w but\w* \w love\w* \w covers\w* \w all\w* wrongs.   
+\q1
+\v 13 \w Wisdom\w* \w is\w* \w found\w* \w on\w* \w the\w* \w lips\w* \w of\w* \w him\w* \w who\w* \w has\w* \w discernment\w*,  
+\q2 \w but\w* \w a\w* \w rod\w* \w is\w* \w for\w* \w the\w* \w back\w* \w of\w* \w him\w* \w who\w* \w is\w* \w void\w* \w of\w* \w understanding\w*.   
+\q1
+\v 14 \w Wise\w* \w men\w* lay \w up\w* \w knowledge\w*,  
+\q2 but \w the\w* \w mouth\w* \w of\w* \w the\w* foolish \w is\w* \w near\w* \w ruin\w*.   
+\q1
+\v 15 \w The\w* \w rich\w* \w man\w*’s \w wealth\w* \w is\w* \w his\w* \w strong\w* \w city\w*.  
+\q2 \w The\w* \w destruction\w* \w of\w* \w the\w* \w poor\w* \w is\w* their \w poverty\w*.   
+\q1
+\v 16 \w The\w* \w labor\w* \w of\w* \w the\w* \w righteous\w* \w leads\w* \w to\w* \w life\w*.  
+\q2 \w The\w* \w increase\w* \w of\w* \w the\w* \w wicked\w* \w leads\w* \w to\w* \w sin\w*.   
+\q1
+\v 17 \w He\w* \w is\w* \w in\w* \w the\w* \w way\w* \w of\w* \w life\w* \w who\w* \w heeds\w* \w correction\w*,  
+\q2 \w but\w* \w he\w* \w who\w* \w forsakes\w* \w reproof\w* \w leads\w* others \w astray\w*.   
+\q1
+\v 18 \w He\w* \w who\w* hides \w hatred\w* \w has\w* \w lying\w* \w lips\w*.  
+\q2 \w He\w* \w who\w* \w utters\w* \w a\w* \w slander\w* \w is\w* \w a\w* \w fool\w*.   
+\q1
+\v 19 \w In\w* \w the\w* \w multitude\w* \w of\w* \w words\w* \w there\w* \w is\w* \w no\w* lack \w of\w* disobedience,  
+\q2 \w but\w* \w he\w* \w who\w* \w restrains\w* \w his\w* \w lips\w* \w does\w* \w wisely\w*.   
+\q1
+\v 20 \w The\w* \w tongue\w* \w of\w* \w the\w* \w righteous\w* \w is\w* \w like\w* choice \w silver\w*.  
+\q2 \w The\w* \w heart\w* \w of\w* \w the\w* \w wicked\w* \w is\w* \w of\w* \w little\w* \w worth\w*.   
+\q1
+\v 21 \w The\w* \w lips\w* \w of\w* \w the\w* \w righteous\w* \w feed\w* \w many\w*,  
+\q2 \w but\w* \w the\w* foolish \w die\w* \w for\w* \w lack\w* \w of\w* \w understanding\w*.   
+\q1
+\v 22 \w The\w* \w LORD\w*’s \w blessing\w* brings \w wealth\w*,  
+\q2 \w and\w* \w he\w* \w adds\w* \w no\w* trouble \w to\w* \w it\w*.   
+\q1
+\v 23 \w It\w* \w is\w* \w a\w* \w fool\w*’s pleasure \w to\w* \w do\w* \w wickedness\w*,  
+\q2 but \w wisdom\w* \w is\w* \w a\w* \w man\w* \w of\w* \w understanding\w*’s pleasure.   
+\q1
+\v 24 \w What\w* \w the\w* \w wicked\w* \w fear\w* \w will\w* overtake \w them\w*,  
+\q2 \w but\w* \w the\w* \w desire\w* \w of\w* \w the\w* \w righteous\w* \w will\w* \w be\w* \w granted\w*.   
+\q1
+\v 25 \w When\w* \w the\w* \w whirlwind\w* \w passes\w*, \w the\w* \w wicked\w* \w is\w* \w no\w* \w more\w*;  
+\q2 \w but\w* \w the\w* \w righteous\w* stand firm \w forever\w*.   
+\q1
+\v 26 \w As\w* \w vinegar\w* \w to\w* \w the\w* \w teeth\w*, \w and\w* \w as\w* \w smoke\w* \w to\w* \w the\w* \w eyes\w*,  
+\q2 \w so\w* \w is\w* \w the\w* \w sluggard\w* \w to\w* those who \w send\w* \w him\w*.   
+\q1
+\v 27 \w The\w* \w fear\w* \w of\w* \w the\w* \w LORD\w* \w prolongs\w* \w days\w*,  
+\q2 \w but\w* \w the\w* \w years\w* \w of\w* \w the\w* \w wicked\w* \w shall\w* \w be\w* \w shortened\w*.   
+\q1
+\v 28 \w The\w* prospect \w of\w* \w the\w* \w righteous\w* \w is\w* \w joy\w*,  
+\q2 \w but\w* \w the\w* \w hope\w* \w of\w* \w the\w* \w wicked\w* \w will\w* perish.   
+\q1
+\v 29 \w The\w* \w way\w* \w of\w* \w the\w* \w LORD\w* \w is\w* \w a\w* \w stronghold\w* \w to\w* \w the\w* \w upright\w*,  
+\q2 \w but\w* \w it\w* \w is\w* \w a\w* \w destruction\w* \w to\w* \w the\w* \w workers\w* \w of\w* iniquity.   
+\q1
+\v 30 \w The\w* \w righteous\w* \w will\w* \w never\w* \w be\w* \w removed\w*,  
+\q2 \w but\w* \w the\w* \w wicked\w* \w will\w* \w not\w* \w dwell\w* \w in\w* \w the\w* land.   
+\q1
+\v 31 \w The\w* \w mouth\w* \w of\w* \w the\w* \w righteous\w* produces \w wisdom\w*,  
+\q2 \w but\w* \w the\w* \w perverse\w* \w tongue\w* \w will\w* \w be\w* \w cut\w* \w off\w*.   
+\q1
+\v 32 \w The\w* \w lips\w* \w of\w* \w the\w* \w righteous\w* \w know\w* \w what\w* \w is\w* \w acceptable\w*,  
+\q2 \w but\w* \w the\w* \w mouth\w* \w of\w* \w the\w* \w wicked\w* \w is\w* \w perverse\w*.   
+\c 11  
+\q1
+\v 1 \w A\w* \w false\w* \w balance\w* \w is\w* \w an\w* \w abomination\w* \w to\w* \w the\w* \w LORD\w*,  
+\q2 \w but\w* accurate weights \w are\w* \w his\w* \w delight\w*.   
+\q1
+\v 2 When \w pride\w* \w comes\w*, then \w comes\w* \w shame\w*,  
+\q2 but with \w humility\w* \w comes\w* \w wisdom\w*.   
+\q1
+\v 3 \w The\w* \w integrity\w* \w of\w* \w the\w* \w upright\w* \w shall\w* \w guide\w* \w them\w*,  
+\q2 but \w the\w* \w perverseness\w* \w of\w* \w the\w* treacherous \w shall\w* \w destroy\w* \w them\w*.   
+\q1
+\v 4 \w Riches\w* don’t \w profit\w* \w in\w* \w the\w* \w day\w* \w of\w* \w wrath\w*,  
+\q2 \w but\w* \w righteousness\w* \w delivers\w* \w from\w* \w death\w*.   
+\q1
+\v 5 \w The\w* \w righteousness\w* \w of\w* \w the\w* \w blameless\w* \w will\w* \w direct\w* \w his\w* \w way\w*,  
+\q2 \w but\w* \w the\w* \w wicked\w* \w shall\w* \w fall\w* \w by\w* \w his\w* own \w wickedness\w*.   
+\q1
+\v 6 \w The\w* \w righteousness\w* \w of\w* \w the\w* \w upright\w* \w shall\w* \w deliver\w* \w them\w*,  
+\q2 but \w the\w* unfaithful \w will\w* \w be\w* trapped \w by\w* evil desires.   
+\q1
+\v 7 When \w a\w* \w wicked\w* \w man\w* \w dies\w*, \w hope\w* perishes,  
+\q2 \w and\w* \w expectation\w* \w of\w* power comes \w to\w* nothing.   
+\q1
+\v 8 \w A\w* \w righteous\w* person \w is\w* \w delivered\w* \w out\w* \w of\w* \w trouble\w*,  
+\q2 \w and\w* \w the\w* \w wicked\w* takes \w his\w* \w place\w*.   
+\q1
+\v 9 \w With\w* \w his\w* \w mouth\w* \w the\w* \w godless\w* \w man\w* \w destroys\w* \w his\w* \w neighbor\w*,  
+\q2 \w but\w* \w the\w* \w righteous\w* \w will\w* \w be\w* \w delivered\w* through \w knowledge\w*.   
+\q1
+\v 10 When it goes \w well\w* \w with\w* \w the\w* \w righteous\w*, \w the\w* \w city\w* \w rejoices\w*.  
+\q2 When \w the\w* \w wicked\w* perish, there \w is\w* \w shouting\w*.   
+\q1
+\v 11 \w By\w* \w the\w* \w blessing\w* \w of\w* \w the\w* \w upright\w*, \w the\w* \w city\w* \w is\w* \w exalted\w*,  
+\q2 \w but\w* \w it\w* \w is\w* \w overthrown\w* \w by\w* \w the\w* \w mouth\w* \w of\w* \w the\w* \w wicked\w*.   
+\q1
+\v 12 \w One\w* \w who\w* despises \w his\w* \w neighbor\w* \w is\w* \w void\w* \w of\w* \w wisdom\w*,  
+\q2 \w but\w* \w a\w* \w man\w* \w of\w* \w understanding\w* holds \w his\w* \w peace\w*.   
+\q1
+\v 13 \w One\w* \w who\w* brings gossip betrays \w a\w* confidence,  
+\q2 but \w one\w* \w who\w* \w is\w* \w of\w* \w a\w* trustworthy \w spirit\w* \w is\w* \w one\w* \w who\w* keeps \w a\w* \w secret\w*.   
+\q1
+\v 14 Where \w there\w* \w is\w* no \w wise\w* \w guidance\w*, \w the\w* \w nation\w* \w falls\w*,  
+\q2 \w but\w* \w in\w* \w the\w* \w multitude\w* \w of\w* \w counselors\w* \w there\w* \w is\w* \w victory\w*.   
+\q1
+\v 15 \w He\w* \w who\w* \w is\w* \w collateral\w* \w for\w* \w a\w* \w stranger\w* \w will\w* \w suffer\w* \w for\w* \w it\w*,  
+\q2 \w but\w* \w he\w* \w who\w* refuses \w pledges\w* \w of\w* \w collateral\w* \w is\w* secure.   
+\q1
+\v 16 \w A\w* \w gracious\w* woman obtains \w honor\w*,  
+\q2 but \w violent\w* \w men\w* \w obtain\w* \w riches\w*.   
+\q1
+\v 17 \w The\w* \w merciful\w* \w man\w* \w does\w* \w good\w* \w to\w* his \w own\w* \w soul\w*,  
+\q2 but \w he\w* \w who\w* \w is\w* cruel \w troubles\w* his \w own\w* \w flesh\w*.   
+\q1
+\v 18 \w Wicked\w* \w people\w* earn \w deceitful\w* \w wages\w*,  
+\q2 \w but\w* \w one\w* \w who\w* \w sows\w* \w righteousness\w* reaps \w a\w* sure \w reward\w*.   
+\q1
+\v 19 \w He\w* \w who\w* \w is\w* truly \w righteous\w* gets \w life\w*.  
+\q2 \w He\w* \w who\w* \w pursues\w* \w evil\w* gets \w death\w*.   
+\q1
+\v 20 Those \w who\w* \w are\w* \w perverse\w* \w in\w* \w heart\w* \w are\w* \w an\w* \w abomination\w* \w to\w* \w the\w* \w LORD\w*,  
+\q2 \w but\w* those whose \w ways\w* \w are\w* \w blameless\w* \w are\w* \w his\w* \w delight\w*.   
+\q1
+\v 21 Most \w certainly\w*, \w the\w* \w evil\w* \w man\w* \w will\w* \w not\w* \w be\w* \w unpunished\w*,  
+\q2 \w but\w* \w the\w* \w offspring\w*\f + \fr 11:21 \ft or, seed\f* \w of\w* \w the\w* \w righteous\w* \w will\w* \w be\w* \w delivered\w*.   
+\q1
+\v 22 Like \w a\w* \w gold\w* \w ring\w* \w in\w* \w a\w* \w pig\w*’s snout,  
+\q2 \w is\w* \w a\w* \w beautiful\w* woman \w who\w* \w lacks\w* \w discretion\w*.   
+\q1
+\v 23 \w The\w* \w desire\w* \w of\w* \w the\w* \w righteous\w* \w is\w* only \w good\w*.  
+\q2 \w The\w* \w expectation\w* \w of\w* \w the\w* \w wicked\w* \w is\w* \w wrath\w*.   
+\q1
+\v 24 \w There\w* \w is\w* one \w who\w* \w scatters\w*, \w and\w* \w increases\w* \w yet\w* \w more\w*.  
+\q2 \w There\w* \w is\w* one \w who\w* \w withholds\w* \w more\w* \w than\w* \w is\w* appropriate, \w but\w* gains \w poverty\w*.   
+\q1
+\v 25 \w The\w* \w liberal\w* \w soul\w* \w shall\w* \w be\w* \w made\w* \w fat\w*.  
+\q2 \w He\w* \w who\w* \w waters\w* \w shall\w* \w be\w* \w watered\w* \w also\w* \w himself\w*.   
+\q1
+\v 26 \w People\w* \w curse\w* someone who \w withholds\w* \w grain\w*,  
+\q2 but \w blessing\w* \w will\w* \w be\w* \w on\w* \w the\w* \w head\w* \w of\w* him who \w sells\w* \w it\w*.   
+\q1
+\v 27 He \w who\w* \w diligently\w* \w seeks\w* \w good\w* \w seeks\w* \w favor\w*,  
+\q2 \w but\w* he \w who\w* \w searches\w* \w after\w* \w evil\w*, \w it\w* \w shall\w* come \w to\w* \w him\w*.   
+\q1
+\v 28 \w He\w* \w who\w* trusts \w in\w* \w his\w* \w riches\w* \w will\w* \w fall\w*,  
+\q2 \w but\w* \w the\w* \w righteous\w* \w shall\w* \w flourish\w* \w as\w* \w the\w* green \w leaf\w*.   
+\q1
+\v 29 \w He\w* \w who\w* \w troubles\w* \w his\w* \w own\w* \w house\w* \w shall\w* \w inherit\w* \w the\w* \w wind\w*.  
+\q2 \w The\w* foolish \w shall\w* \w be\w* \w servant\w* \w to\w* \w the\w* \w wise\w* \w of\w* \w heart\w*.   
+\q1
+\v 30 \w The\w* \w fruit\w* \w of\w* \w the\w* \w righteous\w* \w is\w* \w a\w* \w tree\w* \w of\w* \w life\w*.  
+\q2 \w He\w* \w who\w* \w is\w* \w wise\w* \w wins\w* \w souls\w*.   
+\q1
+\v 31 \w Behold\w*, \w the\w* \w righteous\w* \w shall\w* \w be\w* \w repaid\w* on \w the\w* earth,  
+\q2 \w how\w* much \w more\w* \w the\w* \w wicked\w* \w and\w* \w the\w* \w sinner\w*!   
+\c 12  
+\q1
+\v 1 Whoever loves \w correction\w* loves \w knowledge\w*,  
+\q2 but he \w who\w* \w hates\w* \w reproof\w* \w is\w* \w stupid\w*.   
+\q1
+\v 2 \w A\w* \w good\w* \w man\w* \w shall\w* \w obtain\w* \w favor\w* \w from\w* \w the\w* \w LORD\w*,  
+\q2 \w but\w* \w he\w* \w will\w* \w condemn\w* \w a\w* \w man\w* \w of\w* \w wicked\w* \w plans\w*.   
+\q1
+\v 3 \w A\w* \w man\w* \w shall\w* \w not\w* \w be\w* \w established\w* \w by\w* \w wickedness\w*,  
+\q2 \w but\w* \w the\w* \w root\w* \w of\w* \w the\w* \w righteous\w* \w shall\w* \w not\w* \w be\w* \w moved\w*.   
+\q1
+\v 4 \w A\w* \w worthy\w* woman \w is\w* the \w crown\w* \w of\w* her \w husband\w*,  
+\q2 but \w a\w* disgraceful wife \w is\w* as \w rottenness\w* \w in\w* his \w bones\w*.   
+\q1
+\v 5 \w The\w* \w thoughts\w* \w of\w* \w the\w* \w righteous\w* \w are\w* \w just\w*,  
+\q2 \w but\w* \w the\w* \w advice\w* \w of\w* \w the\w* \w wicked\w* \w is\w* \w deceitful\w*.   
+\q1
+\v 6 \w The\w* \w words\w* \w of\w* \w the\w* \w wicked\w* \w are\w* \w about\w* \w lying\w* \w in\w* wait \w for\w* \w blood\w*,  
+\q2 \w but\w* \w the\w* \w speech\w* \w of\w* \w the\w* \w upright\w* \w rescues\w* \w them\w*.   
+\q1
+\v 7 \w The\w* \w wicked\w* \w are\w* \w overthrown\w*, \w and\w* \w are\w* \w no\w* \w more\w*,  
+\q2 \w but\w* \w the\w* \w house\w* \w of\w* \w the\w* \w righteous\w* \w shall\w* \w stand\w*.   
+\q1
+\v 8 \w A\w* \w man\w* \w shall\w* \w be\w* \w commended\w* \w according\w* \w to\w* \w his\w* \w wisdom\w*,  
+\q2 \w but\w* \w he\w* who \w has\w* \w a\w* warped \w mind\w* \w shall\w* \w be\w* despised.   
+\q1
+\v 9 \w Better\w* \w is\w* he \w who\w* \w is\w* little known, \w and\w* \w has\w* \w a\w* \w servant\w*,  
+\q2 \w than\w* he \w who\w* \w honors\w* \w himself\w* \w and\w* \w lacks\w* \w bread\w*.   
+\q1
+\v 10 \w A\w* \w righteous\w* \w man\w* respects \w the\w* \w life\w* \w of\w* \w his\w* animal,  
+\q2 \w but\w* \w the\w* tender \w mercies\w* \w of\w* \w the\w* \w wicked\w* \w are\w* \w cruel\w*.   
+\q1
+\v 11 \w He\w* \w who\w* \w tills\w* \w his\w* land \w shall\w* \w have\w* \w plenty\w* \w of\w* \w bread\w*,  
+\q2 \w but\w* \w he\w* \w who\w* \w chases\w* fantasies \w is\w* \w void\w* \w of\w* \w understanding\w*.   
+\q1
+\v 12 \w The\w* \w wicked\w* \w desires\w* \w the\w* plunder \w of\w* \w evil\w* \w men\w*,  
+\q2 \w but\w* \w the\w* \w root\w* \w of\w* \w the\w* \w righteous\w* flourishes.   
+\q1
+\v 13 \w An\w* \w evil\w* \w man\w* \w is\w* trapped \w by\w* sinfulness \w of\w* \w lips\w*,  
+\q2 \w but\w* \w the\w* \w righteous\w* \w shall\w* \w come\w* \w out\w* \w of\w* \w trouble\w*.   
+\q1
+\v 14 \w A\w* \w man\w* \w shall\w* \w be\w* \w satisfied\w* \w with\w* \w good\w* \w by\w* \w the\w* \w fruit\w* \w of\w* \w his\w* \w mouth\w*.  
+\q2 \w The\w* \w work\w* \w of\w* \w a\w* \w man\w*’s \w hands\w* \w shall\w* \w be\w* \w rewarded\w* \w to\w* \w him\w*.   
+\q1
+\v 15 \w The\w* \w way\w* \w of\w* \w a\w* fool \w is\w* \w right\w* \w in\w* \w his\w* \w own\w* \w eyes\w*,  
+\q2 \w but\w* he \w who\w* \w is\w* \w wise\w* \w listens\w* \w to\w* \w counsel\w*.   
+\q1
+\v 16 \w A\w* fool shows \w his\w* \w annoyance\w* \w the\w* same \w day\w*,  
+\q2 \w but\w* one \w who\w* overlooks an insult \w is\w* \w prudent\w*.   
+\q1
+\v 17 He \w who\w* \w is\w* truthful testifies \w honestly\w*,  
+\q2 but \w a\w* \w false\w* \w witness\w* \w lies\w*.   
+\q1
+\v 18 \w There\w* \w is\w* \w one\w* \w who\w* \w speaks\w* rashly like \w the\w* piercing \w of\w* \w a\w* \w sword\w*,  
+\q2 but \w the\w* \w tongue\w* \w of\w* \w the\w* \w wise\w* heals.   
+\q1
+\v 19 Truth’s \w lips\w* \w will\w* \w be\w* \w established\w* \w forever\w*,  
+\q2 \w but\w* \w a\w* \w lying\w* \w tongue\w* \w is\w* \w only\w* \w momentary\w*.   
+\q1
+\v 20 \w Deceit\w* \w is\w* \w in\w* \w the\w* \w heart\w* \w of\w* those \w who\w* \w plot\w* \w evil\w*,  
+\q2 \w but\w* \w joy\w* comes \w to\w* \w the\w* promoters \w of\w* \w peace\w*.   
+\q1
+\v 21 \w No\w* \w mischief\w* \w shall\w* happen \w to\w* \w the\w* \w righteous\w*,  
+\q2 \w but\w* \w the\w* \w wicked\w* \w shall\w* \w be\w* \w filled\w* \w with\w* \w evil\w*.   
+\q1
+\v 22 \w Lying\w* \w lips\w* \w are\w* \w an\w* \w abomination\w* \w to\w* \w the\w* \w LORD\w*,  
+\q2 \w but\w* \w those\w* \w who\w* \w do\w* \w the\w* truth \w are\w* \w his\w* \w delight\w*.   
+\q1
+\v 23 \w A\w* \w prudent\w* \w man\w* keeps \w his\w* \w knowledge\w*,  
+\q2 \w but\w* \w the\w* \w hearts\w* \w of\w* \w fools\w* \w proclaim\w* foolishness.   
+\q1
+\v 24 \w The\w* \w hands\w* \w of\w* \w the\w* \w diligent\w* ones \w shall\w* \w rule\w*,  
+\q2 \w but\w* laziness ends \w in\w* slave \w labor\w*.   
+\q1
+\v 25 \w Anxiety\w* \w in\w* \w a\w* \w man\w*’s \w heart\w* \w weighs\w* \w it\w* \w down\w*,  
+\q2 \w but\w* \w a\w* \w kind\w* \w word\w* \w makes\w* \w it\w* \w glad\w*.   
+\q1
+\v 26 \w A\w* \w righteous\w* person \w is\w* cautious \w in\w* friendship,  
+\q2 \w but\w* \w the\w* \w way\w* \w of\w* \w the\w* \w wicked\w* \w leads\w* \w them\w* \w astray\w*.   
+\q1
+\v 27 \w The\w* \w slothful\w* \w man\w* doesn’t \w roast\w* \w his\w* \w game\w*,  
+\q2 \w but\w* \w the\w* possessions \w of\w* \w diligent\w* men \w are\w* prized.   
+\q1
+\v 28 \w In\w* \w the\w* \w way\w* \w of\w* \w righteousness\w* \w is\w* \w life\w*;  
+\q2 \w in\w* its \w path\w* there \w is\w* no \w death\w*.   
+\c 13  
+\q1
+\v 1 \w A\w* \w wise\w* \w son\w* \w listens\w* \w to\w* \w his\w* \w father\w*’s \w instruction\w*,  
+\q2 \w but\w* \w a\w* scoffer doesn’t \w listen\w* \w to\w* \w rebuke\w*.   
+\q1
+\v 2 By \w the\w* \w fruit\w* \w of\w* \w his\w* \w lips\w*, \w a\w* \w man\w* enjoys \w good\w* \w things\w*,  
+\q2 but \w the\w* unfaithful crave \w violence\w*.   
+\q1
+\v 3 \w He\w* \w who\w* \w guards\w* \w his\w* \w mouth\w* \w guards\w* \w his\w* \w soul\w*.  
+\q2 \w One\w* \w who\w* \w opens\w* \w wide\w* \w his\w* \w lips\w* comes \w to\w* \w ruin\w*.   
+\q1
+\v 4 \w The\w* \w soul\w* \w of\w* \w the\w* \w sluggard\w* desires, \w and\w* \w has\w* nothing,  
+\q2 but \w the\w* \w desire\w* \w of\w* \w the\w* \w diligent\w* \w shall\w* \w be\w* fully satisfied.   
+\q1
+\v 5 \w A\w* \w righteous\w* \w man\w* \w hates\w* \w lies\w*,  
+\q2 \w but\w* \w a\w* \w wicked\w* \w man\w* brings \w shame\w* \w and\w* \w disgrace\w*.   
+\q1
+\v 6 \w Righteousness\w* \w guards\w* \w the\w* \w way\w* \w of\w* \w integrity\w*,  
+\q2 \w but\w* \w wickedness\w* \w overthrows\w* \w the\w* \w sinner\w*.   
+\q1
+\v 7 \w There\w* \w are\w* \w some\w* \w who\w* pretend \w to\w* \w be\w* \w rich\w*, \w yet\w* \w have\w* \w nothing\w*.  
+\q2 \w There\w* \w are\w* \w some\w* \w who\w* pretend \w to\w* \w be\w* \w poor\w*, \w yet\w* \w have\w* \w great\w* \w wealth\w*.   
+\q1
+\v 8 \w The\w* \w ransom\w* \w of\w* \w a\w* \w man\w*’s \w life\w* \w is\w* \w his\w* \w riches\w*,  
+\q2 \w but\w* \w the\w* \w poor\w* \w hear\w* \w no\w* threats.   
+\q1
+\v 9 \w The\w* \w light\w* \w of\w* \w the\w* \w righteous\w* shines brightly,  
+\q2 \w but\w* \w the\w* \w lamp\w* \w of\w* \w the\w* \w wicked\w* \w is\w* snuffed \w out\w*.   
+\q1
+\v 10 \w Pride\w* \w only\w* breeds quarrels,  
+\q2 \w but\w* \w wisdom\w* \w is\w* \w with\w* people who \w take\w* \w advice\w*.   
+\q1
+\v 11 \w Wealth\w* gained dishonestly \w dwindles\w* away,  
+\q2 \w but\w* \w he\w* who \w gathers\w* \w by\w* \w hand\w* \w makes\w* \w it\w* \w grow\w*.   
+\q1
+\v 12 \w Hope\w* \w deferred\w* \w makes\w* \w the\w* \w heart\w* \w sick\w*,  
+\q2 \w but\w* when longing \w is\w* fulfilled, \w it\w* \w is\w* \w a\w* \w tree\w* \w of\w* \w life\w*.   
+\q1
+\v 13 Whoever despises \w instruction\w* \w will\w* \w pay\w* \w for\w* \w it\w*,  
+\q2 \w but\w* \w he\w* \w who\w* respects \w a\w* \w command\w* \w will\w* \w be\w* \w rewarded\w*.   
+\q1
+\v 14 \w The\w* \w teaching\w* \w of\w* \w the\w* \w wise\w* \w is\w* \w a\w* \w spring\w* \w of\w* \w life\w*,  
+\q2 \w to\w* \w turn\w* \w from\w* \w the\w* \w snares\w* \w of\w* \w death\w*.   
+\q1
+\v 15 \w Good\w* \w understanding\w* \w wins\w* \w favor\w*,  
+\q2 \w but\w* \w the\w* \w way\w* \w of\w* \w the\w* unfaithful \w is\w* hard.   
+\q1
+\v 16 \w Every\w* \w prudent\w* \w man\w* \w acts\w* \w from\w* \w knowledge\w*,  
+\q2 \w but\w* \w a\w* \w fool\w* exposes folly.   
+\q1
+\v 17 \w A\w* \w wicked\w* \w messenger\w* \w falls\w* \w into\w* \w trouble\w*,  
+\q2 \w but\w* \w a\w* trustworthy \w envoy\w* gains \w healing\w*.   
+\q1
+\v 18 \w Poverty\w* \w and\w* \w shame\w* come \w to\w* \w him\w* \w who\w* refuses \w discipline\w*,  
+\q2 \w but\w* he \w who\w* \w heeds\w* \w correction\w* \w shall\w* be \w honored\w*.   
+\q1
+\v 19 Longing \w fulfilled\w* \w is\w* \w sweet\w* \w to\w* \w the\w* \w soul\w*,  
+\q2 \w but\w* \w fools\w* detest \w turning\w* \w from\w* \w evil\w*.   
+\q1
+\v 20 One \w who\w* \w walks\w* \w with\w* \w wise\w* \w men\w* grows \w wise\w*,  
+\q2 \w but\w* \w a\w* \w companion\w* \w of\w* \w fools\w* suffers \w harm\w*.   
+\q1
+\v 21 \w Misfortune\w* \w pursues\w* \w sinners\w*,  
+\q2 \w but\w* \w prosperity\w* \w rewards\w* \w the\w* \w righteous\w*.   
+\q1
+\v 22 \w A\w* \w good\w* \w man\w* \w leaves\w* \w an\w* \w inheritance\w* \w to\w* \w his\w* \w children\w*’s \w children\w*,  
+\q2 \w but\w* \w the\w* \w wealth\w* \w of\w* \w the\w* \w sinner\w* \w is\w* \w stored\w* \w for\w* \w the\w* \w righteous\w*.   
+\q1
+\v 23 \w An\w* \w abundance\w* \w of\w* food \w is\w* \w in\w* \w poor\w* \w people\w*’s fields,  
+\q2 \w but\w* \w injustice\w* sweeps \w it\w* \w away\w*.   
+\q1
+\v 24 \w One\w* \w who\w* spares \w the\w* \w rod\w* \w hates\w* \w his\w* \w son\w*,  
+\q2 but \w one\w* \w who\w* loves \w him\w* \w is\w* careful \w to\w* \w discipline\w* \w him\w*.   
+\q1
+\v 25 \w The\w* \w righteous\w* \w one\w* eats \w to\w* \w the\w* \w satisfying\w* \w of\w* \w his\w* \w soul\w*,  
+\q2 \w but\w* \w the\w* belly \w of\w* \w the\w* \w wicked\w* goes hungry.   
+\c 14  
+\q1
+\v 1 Every \w wise\w* \w woman\w* \w builds\w* \w her\w* \w house\w*,  
+\q2 but \w the\w* foolish \w one\w* \w tears\w* \w it\w* \w down\w* \w with\w* \w her\w* \w own\w* \w hands\w*.   
+\q1
+\v 2 \w He\w* \w who\w* \w walks\w* \w in\w* \w his\w* \w uprightness\w* \w fears\w* \w the\w* \w LORD\w*,  
+\q2 \w but\w* \w he\w* \w who\w* \w is\w* \w perverse\w* \w in\w* \w his\w* \w ways\w* despises \w him\w*.   
+\q1
+\v 3 \w The\w* fool’s \w talk\w* brings \w a\w* \w rod\w* \w to\w* \w his\w* \w back\w*,  
+\q2 \w but\w* \w the\w* \w lips\w* \w of\w* \w the\w* \w wise\w* \w protect\w* \w them\w*.   
+\q1
+\v 4 Where no \w oxen\w* \w are\w*, \w the\w* crib \w is\w* \w clean\w*,  
+\q2 but \w much\w* \w increase\w* \w is\w* \w by\w* \w the\w* \w strength\w* \w of\w* \w the\w* \w ox\w*.   
+\q1
+\v 5 \w A\w* truthful \w witness\w* \w will\w* \w not\w* \w lie\w*,  
+\q2 \w but\w* \w a\w* \w false\w* \w witness\w* pours \w out\w* \w lies\w*.   
+\q1
+\v 6 \w A\w* scoffer \w seeks\w* \w wisdom\w*, \w and\w* doesn’t \w find\w* \w it\w*,  
+\q2 \w but\w* \w knowledge\w* \w comes\w* easily \w to\w* \w a\w* discerning \w person\w*.   
+\q1
+\v 7 Stay \w away\w* \w from\w* \w a\w* \w foolish\w* \w man\w*,  
+\q2 \w for\w* \w you\w* won’t \w find\w* \w knowledge\w* \w on\w* \w his\w* \w lips\w*.   
+\q1
+\v 8 \w The\w* \w wisdom\w* \w of\w* \w the\w* \w prudent\w* \w is\w* \w to\w* think \w about\w* his \w way\w*,  
+\q2 \w but\w* \w the\w* folly \w of\w* \w fools\w* \w is\w* \w deceit\w*.   
+\q1
+\v 9 Fools \w mock\w* \w at\w* making atonement for sins,  
+\q2 but \w among\w* \w the\w* \w upright\w* \w there\w* \w is\w* \w good\w* \w will\w*.   
+\q1
+\v 10 \w The\w* \w heart\w* \w knows\w* \w its\w* \w own\w* \w bitterness\w* \w and\w* \w joy\w*;  
+\q2 \w he\w* \w will\w* \w not\w* \w share\w* these \w with\w* \w a\w* \w stranger\w*.   
+\q1
+\v 11 \w The\w* \w house\w* \w of\w* \w the\w* \w wicked\w* \w will\w* \w be\w* \w overthrown\w*,  
+\q2 \w but\w* \w the\w* tent \w of\w* \w the\w* \w upright\w* \w will\w* \w flourish\w*.   
+\q1
+\v 12 \w There\w* \w is\w* \w a\w* \w way\w* \w which\w* seems \w right\w* \w to\w* \w a\w* \w man\w*,  
+\q2 \w but\w* \w in\w* \w the\w* end \w it\w* leads \w to\w* \w death\w*.   
+\q1
+\v 13 \w Even\w* \w in\w* \w laughter\w* \w the\w* \w heart\w* \w may\w* \w be\w* \w sorrowful\w*,  
+\q2 \w and\w* \w mirth\w* \w may\w* end \w in\w* \w heaviness\w*.   
+\q1
+\v 14 \w The\w* unfaithful \w will\w* \w be\w* repaid \w for\w* \w his\w* own \w ways\w*;  
+\q2 likewise \w a\w* \w good\w* \w man\w* \w will\w* \w be\w* rewarded \w for\w* \w his\w* \w ways\w*.   
+\q1
+\v 15 \w A\w* \w simple\w* \w man\w* believes \w everything\w*,  
+\q2 \w but\w* \w the\w* \w prudent\w* \w man\w* \w carefully\w* considers \w his\w* \w ways\w*.   
+\q1
+\v 16 \w A\w* \w wise\w* \w man\w* \w fears\w* \w and\w* shuns \w evil\w*,  
+\q2 \w but\w* \w the\w* \w fool\w* \w is\w* hot headed \w and\w* reckless.   
+\q1
+\v 17 \w He\w* \w who\w* \w is\w* quick \w to\w* \w become\w* angry \w will\w* \w commit\w* folly,  
+\q2 \w and\w* \w a\w* crafty \w man\w* \w is\w* \w hated\w*.   
+\q1
+\v 18 \w The\w* \w simple\w* \w inherit\w* \w folly\w*,  
+\q2 but \w the\w* \w prudent\w* \w are\w* \w crowned\w* \w with\w* \w knowledge\w*.   
+\q1
+\v 19 \w The\w* \w evil\w* \w bow\w* \w down\w* \w before\w* \w the\w* \w good\w*,  
+\q2 \w and\w* \w the\w* \w wicked\w* \w at\w* \w the\w* \w gates\w* \w of\w* \w the\w* \w righteous\w*.   
+\q1
+\v 20 \w The\w* \w poor\w* \w person\w* \w is\w* shunned \w even\w* \w by\w* \w his\w* own \w neighbor\w*,  
+\q2 \w but\w* \w the\w* \w rich\w* \w person\w* \w has\w* \w many\w* \w friends\w*.   
+\q1
+\v 21 \w He\w* \w who\w* despises \w his\w* \w neighbor\w* \w sins\w*,  
+\q2 but \w he\w* \w who\w* has \w pity\w* \w on\w* \w the\w* \w poor\w* \w is\w* blessed.   
+\q1
+\v 22 Don’t \w they\w* \w go\w* \w astray\w* \w who\w* \w plot\w* \w evil\w*?  
+\q2 \w But\w* \w love\w* \w and\w* \w faithfulness\w* belong \w to\w* those \w who\w* plan \w good\w*.   
+\q1
+\v 23 \w In\w* \w all\w* hard \w work\w* \w there\w* \w is\w* \w profit\w*,  
+\q2 \w but\w* \w the\w* \w talk\w* \w of\w* \w the\w* \w lips\w* leads \w only\w* \w to\w* \w poverty\w*.   
+\q1
+\v 24 The \w crown\w* \w of\w* the \w wise\w* \w is\w* their \w riches\w*,  
+\q2 but the folly \w of\w* \w fools\w* \w crowns\w* them with folly.   
+\q1
+\v 25 \w A\w* truthful \w witness\w* \w saves\w* \w souls\w*,  
+\q2 but \w a\w* \w false\w* \w witness\w* \w is\w* \w deceitful\w*.   
+\q1
+\v 26 \w In\w* \w the\w* \w fear\w* \w of\w* \w the\w* \w LORD\w* \w is\w* \w a\w* \w secure\w* fortress,  
+\q2 \w and\w* \w he\w* \w will\w* \w be\w* \w a\w* \w refuge\w* \w for\w* \w his\w* \w children\w*.   
+\q1
+\v 27 \w The\w* \w fear\w* \w of\w* \w the\w* \w LORD\w* \w is\w* \w a\w* \w fountain\w* \w of\w* \w life\w*,  
+\q2 \w turning\w* \w people\w* \w from\w* \w the\w* \w snares\w* \w of\w* \w death\w*.   
+\q1
+\v 28 \w In\w* \w the\w* \w multitude\w* \w of\w* \w people\w* \w is\w* \w the\w* \w king\w*’s \w glory\w*,  
+\q2 \w but\w* \w in\w* \w the\w* lack \w of\w* \w people\w* \w is\w* \w the\w* \w destruction\w* \w of\w* \w the\w* \w prince\w*.   
+\q1
+\v 29 \w He\w* \w who\w* \w is\w* slow \w to\w* \w anger\w* \w has\w* \w great\w* \w understanding\w*,  
+\q2 \w but\w* \w he\w* \w who\w* \w has\w* \w a\w* quick \w temper\w* displays folly.   
+\q1
+\v 30 \w The\w* \w life\w* \w of\w* \w the\w* \w body\w* \w is\w* \w a\w* \w heart\w* at peace,  
+\q2 \w but\w* \w envy\w* rots \w the\w* \w bones\w*.   
+\q1
+\v 31 \w He\w* \w who\w* \w oppresses\w* \w the\w* \w poor\w* \w shows\w* contempt \w for\w* \w his\w* \w Maker\w*,  
+\q2 \w but\w* \w he\w* \w who\w* \w is\w* kind \w to\w* \w the\w* \w needy\w* \w honors\w* \w him\w*.   
+\q1
+\v 32 \w The\w* \w wicked\w* \w is\w* brought \w down\w* \w in\w* his \w calamity\w*,  
+\q2 \w but\w* \w in\w* \w death\w*, \w the\w* \w righteous\w* \w has\w* \w a\w* \w refuge\w*.   
+\q1
+\v 33 \w Wisdom\w* \w rests\w* \w in\w* \w the\w* \w heart\w* \w of\w* one \w who\w* \w has\w* \w understanding\w*,  
+\q2 \w and\w* \w is\w* even \w made\w* \w known\w* \w in\w* \w the\w* \w inward\w* \w part\w* \w of\w* \w fools\w*.   
+\q1
+\v 34 \w Righteousness\w* \w exalts\w* \w a\w* \w nation\w*,  
+\q2 but \w sin\w* \w is\w* \w a\w* \w disgrace\w* \w to\w* any \w people\w*.   
+\q1
+\v 35 \w The\w* \w king\w*’s \w favor\w* \w is\w* toward \w a\w* \w servant\w* \w who\w* deals \w wisely\w*,  
+\q2 \w but\w* \w his\w* \w wrath\w* \w is\w* toward \w one\w* \w who\w* causes shame.   
+\c 15  
+\q1
+\v 1 \w A\w* \w gentle\w* \w answer\w* \w turns\w* \w away\w* \w wrath\w*,  
+\q2 \w but\w* \w a\w* \w harsh\w* \w word\w* \w stirs\w* \w up\w* \w anger\w*.   
+\q1
+\v 2 \w The\w* \w tongue\w* \w of\w* \w the\w* \w wise\w* commends \w knowledge\w*,  
+\q2 but \w the\w* \w mouths\w* \w of\w* \w fools\w* gush \w out\w* folly.   
+\q1
+\v 3 \w The\w* \w LORD\w*’s \w eyes\w* \w are\w* \w everywhere\w*,  
+\q2 keeping \w watch\w* \w on\w* \w the\w* \w evil\w* \w and\w* \w the\w* \w good\w*.   
+\q1
+\v 4 \w A\w* gentle \w tongue\w* \w is\w* \w a\w* \w tree\w* \w of\w* \w life\w*,  
+\q2 but deceit \w in\w* \w it\w* \w crushes\w* \w the\w* \w spirit\w*.   
+\q1
+\v 5 \w A\w* fool despises \w his\w* father’s \w correction\w*,  
+\q2 but he \w who\w* \w heeds\w* \w reproof\w* shows prudence.   
+\q1
+\v 6 \w In\w* \w the\w* \w house\w* \w of\w* \w the\w* \w righteous\w* \w is\w* \w much\w* \w treasure\w*,  
+\q2 \w but\w* \w the\w* \w income\w* \w of\w* \w the\w* \w wicked\w* \w brings\w* \w trouble\w*.   
+\q1
+\v 7 \w The\w* \w lips\w* \w of\w* \w the\w* \w wise\w* \w spread\w* \w knowledge\w*;  
+\q2 \w not\w* \w so\w* \w with\w* \w the\w* \w heart\w* \w of\w* \w fools\w*.   
+\q1
+\v 8 \w The\w* \w sacrifice\w* \w made\w* \w by\w* \w the\w* \w wicked\w* \w is\w* \w an\w* \w abomination\w* \w to\w* \w the\w* \w LORD\w*,  
+\q2 \w but\w* \w the\w* \w prayer\w* \w of\w* \w the\w* \w upright\w* \w is\w* \w his\w* \w delight\w*.   
+\q1
+\v 9 \w The\w* \w way\w* \w of\w* \w the\w* \w wicked\w* \w is\w* \w an\w* \w abomination\w* \w to\w* \w the\w* \w LORD\w*,  
+\q2 \w but\w* \w he\w* loves \w him\w* \w who\w* \w follows\w* \w after\w* \w righteousness\w*.   
+\q1
+\v 10 \w There\w* \w is\w* stern \w discipline\w* \w for\w* one \w who\w* \w forsakes\w* \w the\w* way.  
+\q2 \w Whoever\w* \w hates\w* \w reproof\w* \w shall\w* \w die\w*.   
+\q1
+\v 11 \w Sheol\w*\f + \fr 15:11 \ft Sheol is the place of the dead.\f* \w and\w* Abaddon \w are\w* \w before\w* \w the\w* \w LORD\w*—  
+\q2 \w how\w* much \w more\w* \w then\w* \w the\w* \w hearts\w* \w of\w* \w the\w* \w children\w* \w of\w* \w men\w*!   
+\q1
+\v 12 \w A\w* scoffer doesn’t love \w to\w* \w be\w* \w reproved\w*;  
+\q2 \w he\w* \w will\w* \w not\w* \w go\w* \w to\w* \w the\w* \w wise\w*.   
+\q1
+\v 13 \w A\w* \w glad\w* \w heart\w* \w makes\w* \w a\w* \w cheerful\w* \w face\w*,  
+\q2 \w but\w* \w an\w* aching \w heart\w* breaks \w the\w* \w spirit\w*.   
+\q1
+\v 14 \w The\w* \w heart\w* \w of\w* one \w who\w* \w has\w* \w understanding\w* \w seeks\w* \w knowledge\w*,  
+\q2 \w but\w* \w the\w* mouths \w of\w* \w fools\w* \w feed\w* \w on\w* folly.   
+\q1
+\v 15 \w All\w* \w the\w* \w days\w* \w of\w* \w the\w* \w afflicted\w* \w are\w* \w wretched\w*,  
+\q2 \w but\w* \w one\w* \w who\w* \w has\w* \w a\w* \w cheerful\w* \w heart\w* enjoys \w a\w* \w continual\w* \w feast\w*.   
+\q1
+\v 16 \w Better\w* \w is\w* \w little\w*, \w with\w* \w the\w* \w fear\w* \w of\w* \w the\w* \w LORD\w*,  
+\q2 \w than\w* \w great\w* treasure \w with\w* \w trouble\w*.   
+\q1
+\v 17 \w Better\w* \w is\w* \w a\w* dinner \w of\w* \w herbs\w*, \w where\w* love \w is\w*,  
+\q2 \w than\w* \w a\w* fattened calf \w with\w* \w hatred\w*.   
+\q1
+\v 18 \w A\w* \w wrathful\w* man \w stirs\w* \w up\w* \w contention\w*,  
+\q2 but one who \w is\w* slow \w to\w* \w anger\w* appeases \w strife\w*.   
+\q1
+\v 19 \w The\w* \w way\w* \w of\w* \w the\w* \w sluggard\w* \w is\w* \w like\w* \w a\w* thorn patch,  
+\q2 \w but\w* \w the\w* \w path\w* \w of\w* \w the\w* \w upright\w* \w is\w* \w a\w* \w highway\w*.   
+\q1
+\v 20 \w A\w* \w wise\w* \w son\w* \w makes\w* \w a\w* \w father\w* \w glad\w*,  
+\q2 \w but\w* \w a\w* \w foolish\w* \w man\w* despises \w his\w* mother.   
+\q1
+\v 21 Folly \w is\w* \w joy\w* \w to\w* one \w who\w* \w is\w* \w void\w* \w of\w* \w wisdom\w*,  
+\q2 \w but\w* \w a\w* \w man\w* \w of\w* \w understanding\w* keeps \w his\w* \w way\w* \w straight\w*.   
+\q1
+\v 22 Where \w there\w* \w is\w* \w no\w* \w counsel\w*, \w plans\w* \w fail\w*;  
+\q2 but \w in\w* \w a\w* \w multitude\w* \w of\w* \w counselors\w* \w they\w* \w are\w* \w established\w*.   
+\q1
+\v 23 \w Joy\w* comes \w to\w* \w a\w* \w man\w* \w with\w* \w the\w* \w reply\w* \w of\w* \w his\w* \w mouth\w*.  
+\q2 \w How\w* \w good\w* \w is\w* \w a\w* \w word\w* \w at\w* \w the\w* \w right\w* \w time\w*!   
+\q1
+\v 24 \w The\w* path \w of\w* \w life\w* \w leads\w* \w upward\w* \w for\w* \w the\w* \w wise\w*,  
+\q2 \w to\w* \w keep\w* \w him\w* \w from\w* going \w downward\w* \w to\w* \w Sheol\w*.\f + \fr 15:24 \ft Sheol is the place of the dead.\f*   
+\q1
+\v 25 \w The\w* \w LORD\w* \w will\w* uproot \w the\w* \w house\w* \w of\w* \w the\w* \w proud\w*,  
+\q2 \w but\w* \w he\w* \w will\w* keep \w the\w* widow’s \w borders\w* intact.   
+\q1
+\v 26 \w The\w* \w LORD\w* detests \w the\w* \w thoughts\w* \w of\w* \w the\w* \w wicked\w*,  
+\q2 \w but\w* \w the\w* \w thoughts\w* \w of\w* \w the\w* \w pure\w* \w are\w* pleasing.   
+\q1
+\v 27 \w He\w* \w who\w* \w is\w* \w greedy\w* \w for\w* \w gain\w* \w troubles\w* \w his\w* own \w house\w*,  
+\q2 but \w he\w* \w who\w* \w hates\w* \w bribes\w* \w will\w* \w live\w*.   
+\q1
+\v 28 \w The\w* \w heart\w* \w of\w* \w the\w* \w righteous\w* weighs \w answers\w*,  
+\q2 \w but\w* \w the\w* \w mouth\w* \w of\w* \w the\w* \w wicked\w* gushes \w out\w* \w evil\w*.   
+\q1
+\v 29 \w The\w* \w LORD\w* \w is\w* \w far\w* \w from\w* \w the\w* \w wicked\w*,  
+\q2 \w but\w* \w he\w* \w hears\w* \w the\w* \w prayer\w* \w of\w* \w the\w* \w righteous\w*.   
+\q1
+\v 30 \w The\w* \w light\w* \w of\w* \w the\w* \w eyes\w* \w rejoices\w* \w the\w* \w heart\w*.  
+\q2 \w Good\w* \w news\w* gives health \w to\w* \w the\w* \w bones\w*.   
+\q1
+\v 31 \w The\w* \w ear\w* \w that\w* \w listens\w* \w to\w* \w reproof\w* \w lives\w*,  
+\q2 \w and\w* \w will\w* \w be\w* \w at\w* home \w among\w* \w the\w* \w wise\w*.   
+\q1
+\v 32 \w He\w* \w who\w* refuses \w correction\w* \w despises\w* \w his\w* \w own\w* \w soul\w*,  
+\q2 \w but\w* \w he\w* \w who\w* \w listens\w* \w to\w* \w reproof\w* \w gets\w* \w understanding\w*.   
+\q1
+\v 33 \w The\w* \w fear\w* \w of\w* \w the\w* \w LORD\w* teaches \w wisdom\w*.  
+\q2 \w Before\w* \w honor\w* \w is\w* \w humility\w*.   
+\c 16  
+\q1
+\v 1 \w The\w* \w plans\w* \w of\w* \w the\w* \w heart\w* belong \w to\w* \w man\w*,  
+\q2 \w but\w* \w the\w* \w answer\w* \w of\w* \w the\w* \w tongue\w* \w is\w* \w from\w* \w the\w* \w LORD\w*.   
+\q1
+\v 2 \w All\w* \w the\w* \w ways\w* \w of\w* \w a\w* \w man\w* \w are\w* \w clean\w* \w in\w* \w his\w* \w own\w* \w eyes\w*,  
+\q2 \w but\w* \w the\w* \w LORD\w* \w weighs\w* \w the\w* \w motives\w*.   
+\q1
+\v 3 \w Commit\w* \w your\w* \w deeds\w* \w to\w* \w the\w* \w LORD\w*,  
+\q2 \w and\w* \w your\w* \w plans\w* \w shall\w* succeed.   
+\q1
+\v 4 \w The\w* \w LORD\w* \w has\w* \w made\w* \w everything\w* \w for\w* \w its\w* own end—  
+\q2 \w yes\w*, \w even\w* \w the\w* \w wicked\w* \w for\w* \w the\w* \w day\w* \w of\w* \w evil\w*.   
+\q1
+\v 5 \w Everyone\w* \w who\w* \w is\w* \w proud\w* \w in\w* \w heart\w* \w is\w* \w an\w* \w abomination\w* \w to\w* \w the\w* \w LORD\w*;  
+\q2 \w they\w* \w shall\w* \w certainly\w* \w not\w* \w be\w* \w unpunished\w*.   
+\q1
+\v 6 \w By\w* \w mercy\w* \w and\w* truth \w iniquity\w* \w is\w* \w atoned\w* \w for\w*.  
+\q2 \w By\w* \w the\w* \w fear\w* \w of\w* \w the\w* \w LORD\w* \w men\w* \w depart\w* \w from\w* \w evil\w*.   
+\q1
+\v 7 \w When\w* \w a\w* man’s \w ways\w* \w please\w* \w the\w* \w LORD\w*,  
+\q2 \w he\w* \w makes\w* \w even\w* \w his\w* enemies \w to\w* \w be\w* \w at\w* \w peace\w* \w with\w* \w him\w*.   
+\q1
+\v 8 \w Better\w* \w is\w* \w a\w* \w little\w* \w with\w* \w righteousness\w*,  
+\q2 \w than\w* \w great\w* \w revenues\w* \w with\w* \w injustice\w*.   
+\q1
+\v 9 \w A\w* \w man\w*’s \w heart\w* \w plans\w* \w his\w* \w course\w*,  
+\q2 \w but\w* \w the\w* \w LORD\w* \w directs\w* \w his\w* \w steps\w*.   
+\q1
+\v 10 Inspired \w judgments\w* \w are\w* \w on\w* \w the\w* \w lips\w* \w of\w* \w the\w* \w king\w*.  
+\q2 \w He\w* \w shall\w* \w not\w* betray \w his\w* \w mouth\w*.   
+\q1
+\v 11 \w Honest\w* \w balances\w* \w and\w* \w scales\w* \w are\w* \w the\w* \w LORD\w*’s;  
+\q2 \w all\w* \w the\w* weights \w in\w* \w the\w* \w bag\w* \w are\w* \w his\w* \w work\w*.   
+\q1
+\v 12 \w It\w* \w is\w* \w an\w* \w abomination\w* \w for\w* \w kings\w* \w to\w* \w do\w* wrong,  
+\q2 \w for\w* \w the\w* \w throne\w* \w is\w* \w established\w* \w by\w* \w righteousness\w*.   
+\q1
+\v 13 \w Righteous\w* \w lips\w* \w are\w* \w the\w* \w delight\w* \w of\w* \w kings\w*.  
+\q2 \w They\w* value \w one\w* \w who\w* \w speaks\w* \w the\w* truth.   
+\q1
+\v 14 \w The\w* \w king\w*’s \w wrath\w* \w is\w* \w a\w* \w messenger\w* \w of\w* \w death\w*,  
+\q2 \w but\w* \w a\w* \w wise\w* \w man\w* \w will\w* \w pacify\w* \w it\w*.   
+\q1
+\v 15 \w In\w* \w the\w* light \w of\w* \w the\w* \w king\w*’s \w face\w* \w is\w* \w life\w*.  
+\q2 \w His\w* \w favor\w* \w is\w* \w like\w* \w a\w* \w cloud\w* \w of\w* \w the\w* \w spring\w* \w rain\w*.   
+\q1
+\v 16 \w How\w* \w much\w* \w better\w* \w it\w* \w is\w* \w to\w* \w get\w* \w wisdom\w* \w than\w* \w gold\w*!  
+\q2 Yes, \w to\w* \w get\w* understanding \w is\w* \w to\w* \w be\w* chosen rather \w than\w* \w silver\w*.   
+\q1
+\v 17 \w The\w* \w highway\w* \w of\w* \w the\w* \w upright\w* \w is\w* \w to\w* \w depart\w* \w from\w* \w evil\w*.  
+\q2 \w He\w* \w who\w* \w keeps\w* \w his\w* \w way\w* \w preserves\w* \w his\w* \w soul\w*.   
+\q1
+\v 18 \w Pride\w* \w goes\w* \w before\w* \w destruction\w*,  
+\q2 \w and\w* \w an\w* arrogant \w spirit\w* \w before\w* \w a\w* \w fall\w*.   
+\q1
+\v 19 \w It\w* \w is\w* \w better\w* \w to\w* \w be\w* \w of\w* \w a\w* \w lowly\w* \w spirit\w* \w with\w* \w the\w* \w poor\w*,  
+\q2 \w than\w* \w to\w* \w divide\w* \w the\w* \w plunder\w* \w with\w* \w the\w* \w proud\w*.   
+\q1
+\v 20 \w He\w* \w who\w* heeds \w the\w* \w Word\w* \w finds\w* \w prosperity\w*.  
+\q2 \w Whoever\w* trusts \w in\w* \w the\w* \w LORD\w* \w is\w* blessed.   
+\q1
+\v 21 \w The\w* \w wise\w* \w in\w* \w heart\w* \w shall\w* \w be\w* \w called\w* prudent.  
+\q2 Pleasantness \w of\w* \w the\w* \w lips\w* promotes \w instruction\w*.   
+\q1
+\v 22 \w Understanding\w* \w is\w* \w a\w* \w fountain\w* \w of\w* \w life\w* \w to\w* \w one\w* \w who\w* \w has\w* it,  
+\q2 but \w the\w* \w punishment\w* \w of\w* fools \w is\w* their folly.   
+\q1
+\v 23 \w The\w* \w heart\w* \w of\w* \w the\w* \w wise\w* \w instructs\w* \w his\w* \w mouth\w*,  
+\q2 \w and\w* \w adds\w* \w learning\w* \w to\w* \w his\w* \w lips\w*.   
+\q1
+\v 24 \w Pleasant\w* words \w are\w* \w a\w* \w honeycomb\w*,  
+\q2 \w sweet\w* \w to\w* the \w soul\w*, \w and\w* \w health\w* \w to\w* the \w bones\w*.   
+\q1
+\v 25 \w There\w* \w is\w* \w a\w* \w way\w* \w which\w* seems \w right\w* \w to\w* \w a\w* \w man\w*,  
+\q2 \w but\w* \w in\w* \w the\w* end \w it\w* leads \w to\w* \w death\w*.   
+\q1
+\v 26 \w The\w* \w appetite\w* \w of\w* \w the\w* \w laboring\w* \w man\w* \w labors\w* \w for\w* \w him\w*,  
+\q2 \w for\w* \w his\w* \w mouth\w* urges \w him\w* \w on\w*.   
+\q1
+\v 27 \w A\w* \w worthless\w* \w man\w* devises \w mischief\w*.  
+\q2 \w His\w* \w speech\w* \w is\w* \w like\w* \w a\w* scorching fire.   
+\q1
+\v 28 \w A\w* \w perverse\w* man stirs \w up\w* \w strife\w*.  
+\q2 \w A\w* whisperer \w separates\w* close \w friends\w*.   
+\q1
+\v 29 \w A\w* \w man\w* \w of\w* \w violence\w* \w entices\w* \w his\w* \w neighbor\w*,  
+\q2 \w and\w* leads \w him\w* \w in\w* \w a\w* \w way\w* \w that\w* \w is\w* \w not\w* \w good\w*.   
+\q1
+\v 30 One who \w winks\w* \w his\w* \w eyes\w* \w to\w* \w plot\w* perversities,  
+\q2 one who \w compresses\w* \w his\w* \w lips\w*, \w is\w* bent \w on\w* \w evil\w*.   
+\q1
+\v 31 \w Gray\w* \w hair\w* \w is\w* \w a\w* \w crown\w* \w of\w* \w glory\w*.  
+\q2 \w It\w* \w is\w* attained \w by\w* \w a\w* life \w of\w* \w righteousness\w*.   
+\q1
+\v 32 \w One\w* \w who\w* \w is\w* slow \w to\w* \w anger\w* \w is\w* \w better\w* \w than\w* \w the\w* \w mighty\w*;  
+\q2 \w one\w* \w who\w* \w rules\w* \w his\w* \w spirit\w*, \w than\w* \w he\w* \w who\w* \w takes\w* \w a\w* \w city\w*.   
+\q1
+\v 33 \w The\w* \w lot\w* \w is\w* \w cast\w* \w into\w* \w the\w* \w lap\w*,  
+\q2 \w but\w* \w its\w* \w every\w* \w decision\w* \w is\w* \w from\w* \w the\w* \w LORD\w*.   
+\c 17  
+\q1
+\v 1 \w Better\w* \w is\w* \w a\w* \w dry\w* \w morsel\w* \w with\w* \w quietness\w*,  
+\q2 \w than\w* \w a\w* \w house\w* \w full\w* \w of\w* \w feasting\w* \w with\w* \w strife\w*.   
+\q1
+\v 2 \w A\w* \w servant\w* \w who\w* deals \w wisely\w* \w will\w* \w rule\w* \w over\w* \w a\w* \w son\w* \w who\w* causes shame,  
+\q2 \w and\w* \w shall\w* \w have\w* \w a\w* \w part\w* \w in\w* \w the\w* \w inheritance\w* \w among\w* \w the\w* \w brothers\w*.   
+\q1
+\v 3 \w The\w* \w refining\w* \w pot\w* \w is\w* \w for\w* \w silver\w*, \w and\w* \w the\w* \w furnace\w* \w for\w* \w gold\w*,  
+\q2 \w but\w* \w the\w* \w LORD\w* tests \w the\w* \w hearts\w*.   
+\q1
+\v 4 \w An\w* \w evildoer\w* heeds \w wicked\w* \w lips\w*.  
+\q2 \w A\w* \w liar\w* gives ear \w to\w* \w a\w* \w mischievous\w* \w tongue\w*.   
+\q1
+\v 5 Whoever \w mocks\w* \w the\w* \w poor\w* \w reproaches\w* \w his\w* \w Maker\w*.  
+\q2 \w He\w* \w who\w* \w is\w* \w glad\w* \w at\w* calamity \w shall\w* \w not\w* \w be\w* \w unpunished\w*.   
+\q1
+\v 6 \w Children\w*’s \w children\w* \w are\w* \w the\w* \w crown\w* \w of\w* \w old\w* \w men\w*;  
+\q2 \w the\w* \w glory\w* \w of\w* \w children\w* \w is\w* their parents.   
+\q1
+\v 7 \w Excellent\w* \w speech\w* isn’t \w fitting\w* \w for\w* \w a\w* \w fool\w*,  
+\q2 much \w less\w* \w do\w* \w lying\w* \w lips\w* fit \w a\w* \w prince\w*.   
+\q1
+\v 8 \w A\w* \w bribe\w* \w is\w* \w a\w* \w precious\w* stone \w in\w* \w the\w* \w eyes\w* \w of\w* \w him\w* \w who\w* \w gives\w* \w it\w*;  
+\q2 \w wherever\w* \w he\w* \w turns\w*, \w he\w* \w prospers\w*.   
+\q1
+\v 9 \w He\w* who \w covers\w* \w an\w* offense promotes love;  
+\q2 \w but\w* \w he\w* who \w repeats\w* \w a\w* \w matter\w* \w separates\w* best \w friends\w*.   
+\q1
+\v 10 \w A\w* \w rebuke\w* enters \w deeper\w* into \w one\w* \w who\w* has understanding  
+\q2 than \w a\w* \w hundred\w* lashes into \w a\w* \w fool\w*.   
+\q1
+\v 11 \w An\w* \w evil\w* \w man\w* \w seeks\w* \w only\w* \w rebellion\w*;  
+\q2 \w therefore\w* \w a\w* cruel \w messenger\w* \w shall\w* \w be\w* \w sent\w* \w against\w* \w him\w*.   
+\q1
+\v 12 Let \w a\w* \w bear\w* \w robbed\w* of \w her\w* \w cubs\w* \w meet\w* \w a\w* \w man\w*,  
+\q2 rather than \w a\w* \w fool\w* \w in\w* his folly.   
+\q1
+\v 13 Whoever rewards \w evil\w* \w for\w* \w good\w*,  
+\q2 \w evil\w* \w shall\w* \w not\w* \w depart\w* \w from\w* \w his\w* \w house\w*.   
+\q1
+\v 14 \w The\w* \w beginning\w* \w of\w* \w strife\w* \w is\w* \w like\w* breaching \w a\w* dam,  
+\q2 therefore \w stop\w* \w contention\w* \w before\w* quarreling \w breaks\w* \w out\w*.   
+\q1
+\v 15 \w He\w* \w who\w* \w justifies\w* \w the\w* \w wicked\w*, \w and\w* \w he\w* \w who\w* \w condemns\w* \w the\w* \w righteous\w*,  
+\q2 \w both\w* \w of\w* \w them\w* \w alike\w* \w are\w* \w an\w* \w abomination\w* \w to\w* \w the\w* \w LORD\w*.   
+\q1
+\v 16 \w Why\w* \w is\w* \w there\w* money \w in\w* \w the\w* \w hand\w* \w of\w* \w a\w* \w fool\w* \w to\w* \w buy\w* \w wisdom\w*,  
+\q2 \w since\w* \w he\w* \w has\w* no \w understanding\w*?   
+\q1
+\v 17 \w A\w* \w friend\w* loves \w at\w* \w all\w* \w times\w*;  
+\q2 \w and\w* \w a\w* \w brother\w* \w is\w* \w born\w* \w for\w* \w adversity\w*.   
+\q1
+\v 18 \w A\w* \w man\w* \w void\w* \w of\w* \w understanding\w* \w strikes\w* \w hands\w*,  
+\q2 \w and\w* \w becomes\w* \w collateral\w* \w in\w* \w the\w* \w presence\w* \w of\w* \w his\w* \w neighbor\w*.   
+\q1
+\v 19 He who loves disobedience loves \w strife\w*.  
+\q2 \w One\w* who builds \w a\w* \w high\w* \w gate\w* \w seeks\w* \w destruction\w*.   
+\q1
+\v 20 \w One\w* \w who\w* \w has\w* \w a\w* \w perverse\w* \w heart\w* doesn’t \w find\w* \w prosperity\w*,  
+\q2 \w and\w* \w one\w* \w who\w* \w has\w* \w a\w* deceitful \w tongue\w* \w falls\w* \w into\w* \w trouble\w*.   
+\q1
+\v 21 \w He\w* \w who\w* becomes \w the\w* \w father\w* \w of\w* \w a\w* \w fool\w* grieves.  
+\q2 \w The\w* \w father\w* \w of\w* \w a\w* \w fool\w* \w has\w* \w no\w* \w joy\w*.   
+\q1
+\v 22 \w A\w* \w cheerful\w* \w heart\w* \w makes\w* \w good\w* \w medicine\w*,  
+\q2 \w but\w* \w a\w* crushed \w spirit\w* \w dries\w* \w up\w* \w the\w* \w bones\w*.   
+\q1
+\v 23 \w A\w* \w wicked\w* \w man\w* \w receives\w* \w a\w* \w bribe\w* \w in\w* secret,  
+\q2 \w to\w* \w pervert\w* \w the\w* ways \w of\w* \w justice\w*.   
+\q1
+\v 24 \w Wisdom\w* \w is\w* \w before\w* \w the\w* \w face\w* \w of\w* \w one\w* \w who\w* \w has\w* \w understanding\w*,  
+\q2 but \w the\w* \w eyes\w* \w of\w* \w a\w* \w fool\w* wander \w to\w* \w the\w* \w ends\w* \w of\w* \w the\w* earth.   
+\q1
+\v 25 \w A\w* \w foolish\w* \w son\w* \w brings\w* \w grief\w* \w to\w* \w his\w* \w father\w*,  
+\q2 \w and\w* \w bitterness\w* \w to\w* \w her\w* \w who\w* \w bore\w* \w him\w*.   
+\q1
+\v 26 \w Also\w* \w to\w* \w punish\w* \w the\w* \w righteous\w* \w is\w* \w not\w* \w good\w*,  
+\q2 \w nor\w* \w to\w* \w flog\w* officials \w for\w* \w their\w* \w integrity\w*.   
+\q1
+\v 27 \w He\w* \w who\w* spares \w his\w* words \w has\w* \w knowledge\w*.  
+\q2 \w He\w* \w who\w* \w is\w* even tempered \w is\w* \w a\w* \w man\w* \w of\w* \w understanding\w*.   
+\q1
+\v 28 \w Even\w* \w a\w* fool, \w when\w* \w he\w* \w keeps\w* \w silent\w*, \w is\w* \w counted\w* \w wise\w*.  
+\q2 \w When\w* \w he\w* shuts \w his\w* \w lips\w*, \w he\w* \w is\w* \w thought\w* \w to\w* \w be\w* discerning.   
+\c 18  
+\q1
+\v 1 \w A\w* \w man\w* \w who\w* isolates \w himself\w* pursues selfishness,  
+\q2 \w and\w* defies \w all\w* \w sound\w* judgment.   
+\q1
+\v 2 \w A\w* \w fool\w* \w has\w* \w no\w* \w delight\w* \w in\w* \w understanding\w*,  
+\q2 \w but\w* \w only\w* \w in\w* \w revealing\w* \w his\w* own \w opinion\w*.   
+\q1
+\v 3 \w When\w* wickedness \w comes\w*, \w contempt\w* \w also\w* \w comes\w*,  
+\q2 \w and\w* \w with\w* \w shame\w* \w comes\w* \w disgrace\w*.   
+\q1
+\v 4 \w The\w* \w words\w* \w of\w* \w a\w* \w man\w*’s \w mouth\w* \w are\w* \w like\w* \w deep\w* \w waters\w*.  
+\q2 \w The\w* \w fountain\w* \w of\w* \w wisdom\w* \w is\w* \w like\w* \w a\w* \w flowing\w* \w brook\w*.   
+\q1
+\v 5 \w To\w* \w be\w* \w partial\w* \w to\w* \w the\w* \w faces\w* \w of\w* \w the\w* \w wicked\w* \w is\w* \w not\w* \w good\w*,  
+\q2 \w nor\w* \w to\w* \w deprive\w* \w the\w* \w innocent\w* \w of\w* \w justice\w*.   
+\q1
+\v 6 \w A\w* \w fool\w*’s \w lips\w* come into \w strife\w*,  
+\q2 \w and\w* \w his\w* \w mouth\w* \w invites\w* beatings.   
+\q1
+\v 7 \w A\w* \w fool\w*’s \w mouth\w* \w is\w* \w his\w* \w destruction\w*,  
+\q2 \w and\w* \w his\w* \w lips\w* \w are\w* \w a\w* \w snare\w* \w to\w* \w his\w* \w soul\w*.   
+\q1
+\v 8 \w The\w* \w words\w* \w of\w* \w a\w* \w gossip\w* \w are\w* \w like\w* \w dainty\w* \w morsels\w*:  
+\q2 \w they\w* \w go\w* \w down\w* \w into\w* \w a\w* person’s \w innermost\w* \w parts\w*.   
+\q1
+\v 9 \w One\w* \w who\w* \w is\w* \w slack\w* \w in\w* \w his\w* \w work\w*  
+\q2 \w is\w* brother \w to\w* \w him\w* \w who\w* \w is\w* \w a\w* \w master\w* \w of\w* \w destruction\w*.   
+\q1
+\v 10 \w The\w* \w LORD\w*’s \w name\w* \w is\w* \w a\w* \w strong\w* \w tower\w*:  
+\q2 \w the\w* \w righteous\w* \w run\w* \w to\w* \w him\w*, \w and\w* \w are\w* \w safe\w*.   
+\q1
+\v 11 \w The\w* \w rich\w* \w man\w*’s \w wealth\w* is \w his\w* \w strong\w* \w city\w*,  
+\q2 \w like\w* an unscalable \w wall\w* \w in\w* \w his\w* own \w imagination\w*.   
+\q1
+\v 12 \w Before\w* \w destruction\w* \w the\w* \w heart\w* \w of\w* \w man\w* \w is\w* \w proud\w*,  
+\q2 \w but\w* \w before\w* \w honor\w* \w is\w* \w humility\w*.   
+\q1
+\v 13 \w He\w* \w who\w* \w answers\w* \w before\w* \w he\w* \w hears\w*,  
+\q2 \w that\w* \w is\w* folly \w and\w* \w shame\w* \w to\w* \w him\w*.   
+\q1
+\v 14 \w A\w* \w man\w*’s \w spirit\w* \w will\w* \w sustain\w* \w him\w* \w in\w* \w sickness\w*,  
+\q2 but \w a\w* crushed \w spirit\w*, \w who\w* \w can\w* \w bear\w*?   
+\q1
+\v 15 \w The\w* \w heart\w* \w of\w* \w the\w* discerning \w gets\w* \w knowledge\w*.  
+\q2 \w The\w* ear \w of\w* \w the\w* \w wise\w* \w seeks\w* \w knowledge\w*.   
+\q1
+\v 16 \w A\w* \w man\w*’s \w gift\w* \w makes\w* \w room\w* \w for\w* \w him\w*,  
+\q2 \w and\w* \w brings\w* \w him\w* \w before\w* \w great\w* \w men\w*.   
+\q1
+\v 17 He \w who\w* \w pleads\w* \w his\w* \w cause\w* \w first\w* \w seems\w* \w right\w*—  
+\q2 until \w another\w* comes \w and\w* questions him.   
+\q1
+\v 18 \w The\w* \w lot\w* settles \w disputes\w*,  
+\q2 \w and\w* keeps \w strong\w* \w ones\w* \w apart\w*.   
+\q1
+\v 19 \w A\w* brother \w offended\w* \w is\w* more difficult than \w a\w* fortified \w city\w*.  
+\q2 Disputes \w are\w* like \w the\w* \w bars\w* \w of\w* \w a\w* \w fortress\w*.   
+\q1
+\v 20 \w A\w* man’s stomach \w is\w* \w filled\w* \w with\w* \w the\w* \w fruit\w* \w of\w* \w his\w* \w mouth\w*.  
+\q2 \w With\w* \w the\w* \w harvest\w* \w of\w* \w his\w* \w lips\w* \w he\w* \w is\w* \w satisfied\w*.   
+\q1
+\v 21 \w Death\w* \w and\w* \w life\w* \w are\w* \w in\w* \w the\w* \w power\w* \w of\w* \w the\w* \w tongue\w*;  
+\q2 those \w who\w* love it \w will\w* eat \w its\w* \w fruit\w*.   
+\q1
+\v 22 Whoever \w finds\w* \w a\w* wife \w finds\w* \w a\w* \w good\w* \w thing\w*,  
+\q2 \w and\w* \w obtains\w* \w favor\w* \w of\w* \w the\w* \w LORD\w*.   
+\q1
+\v 23 \w The\w* \w poor\w* plead \w for\w* mercy,  
+\q2 \w but\w* \w the\w* \w rich\w* \w answer\w* \w harshly\w*.   
+\q1
+\v 24 \w A\w* man \w of\w* many \w companions\w* \w may\w* \w be\w* ruined,  
+\q2 \w but\w* \w there\w* \w is\w* \w a\w* \w friend\w* \w who\w* \w sticks\w* \w closer\w* than \w a\w* \w brother\w*.   
+\c 19  
+\q1
+\v 1 \w Better\w* \w is\w* \w the\w* \w poor\w* \w who\w* \w walks\w* \w in\w* \w his\w* \w integrity\w*  
+\q2 \w than\w* \w he\w* \w who\w* \w is\w* \w perverse\w* \w in\w* \w his\w* \w lips\w* \w and\w* \w is\w* \w a\w* \w fool\w*.   
+\q1
+\v 2 \w It\w* isn’t \w good\w* \w to\w* \w have\w* zeal \w without\w* \w knowledge\w*,  
+\q2 \w nor\w* \w to\w* \w be\w* hasty \w with\w* \w one\w*’s \w feet\w* \w and\w* \w miss\w* \w the\w* way.   
+\q1
+\v 3 \w The\w* foolishness \w of\w* \w man\w* \w subverts\w* \w his\w* \w way\w*;  
+\q2 \w his\w* \w heart\w* \w rages\w* \w against\w* \w the\w* \w LORD\w*.   
+\q1
+\v 4 \w Wealth\w* \w adds\w* \w many\w* \w friends\w*,  
+\q2 \w but\w* \w the\w* \w poor\w* \w is\w* \w separated\w* \w from\w* \w his\w* \w friend\w*.   
+\q1
+\v 5 \w A\w* \w false\w* \w witness\w* \w shall\w* \w not\w* \w be\w* \w unpunished\w*.  
+\q2 \w He\w* \w who\w* pours \w out\w* \w lies\w* \w shall\w* \w not\w* \w go\w* \w free\w*.   
+\q1
+\v 6 \w Many\w* \w will\w* \w entreat\w* \w the\w* \w favor\w* \w of\w* \w a\w* ruler,  
+\q2 \w and\w* \w everyone\w* \w is\w* \w a\w* \w friend\w* \w to\w* \w a\w* \w man\w* \w who\w* gives \w gifts\w*.   
+\q1
+\v 7 \w All\w* \w the\w* relatives \w of\w* \w the\w* \w poor\w* \w shun\w* \w him\w*;  
+\q2 \w how\w* \w much\w* \w more\w* \w do\w* \w his\w* \w friends\w* \w avoid\w* \w him\w*!  
+\q2 \w He\w* \w pursues\w* \w them\w* \w with\w* pleas, \w but\w* \w they\w* \w are\w* \w gone\w*.   
+\q1
+\v 8 \w He\w* \w who\w* \w gets\w* \w wisdom\w* loves \w his\w* \w own\w* \w soul\w*.  
+\q2 \w He\w* \w who\w* \w keeps\w* \w understanding\w* \w shall\w* \w find\w* \w good\w*.   
+\q1
+\v 9 \w A\w* \w false\w* \w witness\w* \w shall\w* \w not\w* \w be\w* \w unpunished\w*.  
+\q2 \w He\w* \w who\w* \w utters\w* \w lies\w* \w shall\w* perish.   
+\q1
+\v 10 \w Delicate\w* living \w is\w* \w not\w* \w appropriate\w* \w for\w* \w a\w* \w fool\w*,  
+\q2 much \w less\w* \w for\w* \w a\w* \w servant\w* \w to\w* \w have\w* \w rule\w* \w over\w* \w princes\w*.   
+\q1
+\v 11 \w The\w* \w discretion\w* \w of\w* \w a\w* \w man\w* makes \w him\w* slow \w to\w* \w anger\w*.  
+\q2 \w It\w* \w is\w* \w his\w* \w glory\w* \w to\w* \w overlook\w* \w an\w* offense.   
+\q1
+\v 12 \w The\w* \w king\w*’s \w wrath\w* \w is\w* \w like\w* \w the\w* \w roaring\w* \w of\w* \w a\w* \w lion\w*,  
+\q2 \w but\w* \w his\w* \w favor\w* \w is\w* \w like\w* \w dew\w* \w on\w* \w the\w* \w grass\w*.   
+\q1
+\v 13 \w A\w* \w foolish\w* \w son\w* \w is\w* \w the\w* \w calamity\w* \w of\w* \w his\w* \w father\w*.  
+\q2 \w A\w* wife’s quarrels \w are\w* \w a\w* \w continual\w* \w dripping\w*.   
+\q1
+\v 14 \w House\w* \w and\w* \w riches\w* \w are\w* \w an\w* \w inheritance\w* \w from\w* fathers,  
+\q2 \w but\w* \w a\w* \w prudent\w* wife \w is\w* \w from\w* \w the\w* \w LORD\w*.   
+\q1
+\v 15 \w Slothfulness\w* \w casts\w* \w into\w* \w a\w* \w deep\w* \w sleep\w*.  
+\q2 \w The\w* \w idle\w* \w soul\w* \w shall\w* \w suffer\w* \w hunger\w*.   
+\q1
+\v 16 \w He\w* \w who\w* \w keeps\w* \w the\w* \w commandment\w* \w keeps\w* \w his\w* \w soul\w*,  
+\q2 \w but\w* \w he\w* \w who\w* \w is\w* contemptuous \w in\w* \w his\w* \w ways\w* \w shall\w* \w die\w*.   
+\q1
+\v 17 \w He\w* \w who\w* \w has\w* \w pity\w* \w on\w* \w the\w* \w poor\w* \w lends\w* \w to\w* \w the\w* \w LORD\w*;  
+\q2 \w he\w* \w will\w* \w reward\w* \w him\w*.   
+\q1
+\v 18 \w Discipline\w* \w your\w* \w son\w*, \w for\w* \w there\w* \w is\w* \w hope\w*;  
+\q2 don’t \w be\w* \w a\w* willing party \w to\w* \w his\w* \w death\w*.   
+\q1
+\v 19 \w A\w* \w hot-tempered\w* \w man\w* \w must\w* pay \w the\w* \w penalty\w*,  
+\q2 \w for\w* \w if\w* \w you\w* \w rescue\w* \w him\w*, \w you\w* \w must\w* \w do\w* \w it\w* \w again\w*.   
+\q1
+\v 20 \w Listen\w* \w to\w* \w counsel\w* \w and\w* \w receive\w* \w instruction\w*,  
+\q2 \w that\w* \w you\w* \w may\w* be \w wise\w* \w in\w* \w your\w* latter \w end\w*.   
+\q1
+\v 21 \w There\w* \w are\w* \w many\w* \w plans\w* \w in\w* \w a\w* \w man\w*’s \w heart\w*,  
+\q2 \w but\w* \w the\w* \w LORD\w*’s \w counsel\w* \w will\w* prevail.   
+\q1
+\v 22 \w That\w* \w which\w* makes \w a\w* \w man\w* \w to\w* \w be\w* \w desired\w* \w is\w* \w his\w* \w kindness\w*.  
+\q2 \w A\w* \w poor\w* \w man\w* \w is\w* \w better\w* \w than\w* \w a\w* \w liar\w*.   
+\q1
+\v 23 \w The\w* \w fear\w* \w of\w* \w the\w* \w LORD\w* \w leads\w* \w to\w* \w life\w*, \w then\w* contentment;  
+\q2 \w he\w* rests \w and\w* \w will\w* \w not\w* \w be\w* touched \w by\w* \w trouble\w*.   
+\q1
+\v 24 \w The\w* \w sluggard\w* \w buries\w* \w his\w* \w hand\w* \w in\w* \w the\w* \w dish\w*;  
+\q2 \w he\w* \w will\w* \w not\w* \w so\w* \w much\w* \w as\w* \w bring\w* \w it\w* \w to\w* \w his\w* \w mouth\w* \w again\w*.   
+\q1
+\v 25 \w Flog\w* \w a\w* scoffer, \w and\w* \w the\w* \w simple\w* \w will\w* learn prudence;  
+\q2 \w rebuke\w* one \w who\w* has understanding, \w and\w* \w he\w* \w will\w* gain \w knowledge\w*.   
+\q1
+\v 26 \w He\w* \w who\w* robs \w his\w* \w father\w* \w and\w* \w drives\w* \w away\w* \w his\w* mother  
+\q2 \w is\w* \w a\w* \w son\w* \w who\w* causes \w shame\w* \w and\w* brings \w reproach\w*.   
+\q1
+\v 27 \w If\w* \w you\w* \w stop\w* \w listening\w* \w to\w* \w instruction\w*, \w my\w* \w son\w*,  
+\q2 \w you\w* \w will\w* \w stray\w* \w from\w* \w the\w* words \w of\w* \w knowledge\w*.   
+\q1
+\v 28 \w A\w* corrupt \w witness\w* mocks \w justice\w*,  
+\q2 \w and\w* \w the\w* \w mouth\w* \w of\w* \w the\w* \w wicked\w* gulps \w down\w* iniquity.   
+\q1
+\v 29 Penalties \w are\w* \w prepared\w* \w for\w* scoffers,  
+\q2 \w and\w* beatings \w for\w* \w the\w* backs \w of\w* \w fools\w*.   
+\b  
+\c 20  
+\q1
+\v 1 \w Wine\w* \w is\w* \w a\w* \w mocker\w* \w and\w* \w beer\w* \w is\w* \w a\w* \w brawler\w*.  
+\q2 \w Whoever\w* \w is\w* led \w astray\w* \w by\w* them \w is\w* \w not\w* \w wise\w*.   
+\q1
+\v 2 \w The\w* terror \w of\w* \w a\w* \w king\w* \w is\w* \w like\w* \w the\w* \w roaring\w* \w of\w* \w a\w* \w lion\w*.  
+\q2 \w He\w* \w who\w* \w provokes\w* \w him\w* \w to\w* \w anger\w* \w forfeits\w* \w his\w* \w own\w* \w life\w*.   
+\q1
+\v 3 \w It\w* \w is\w* an \w honor\w* \w for\w* \w a\w* \w man\w* \w to\w* keep aloof \w from\w* \w strife\w*,  
+\q2 \w but\w* \w every\w* fool \w will\w* \w be\w* quarreling.   
+\q1
+\v 4 \w The\w* \w sluggard\w* \w will\w* \w not\w* \w plow\w* \w by\w* reason \w of\w* \w the\w* \w winter\w*;  
+\q2 therefore \w he\w* \w shall\w* \w beg\w* \w in\w* \w harvest\w*, \w and\w* \w have\w* \w nothing\w*.   
+\q1
+\v 5 \w Counsel\w* \w in\w* \w the\w* \w heart\w* \w of\w* \w man\w* \w is\w* \w like\w* \w deep\w* \w water\w*,  
+\q2 \w but\w* \w a\w* \w man\w* \w of\w* \w understanding\w* \w will\w* \w draw\w* \w it\w* \w out\w*.   
+\q1
+\v 6 \w Many\w* \w men\w* claim \w to\w* \w be\w* \w men\w* \w of\w* unfailing \w love\w*,  
+\q2 but \w who\w* \w can\w* \w find\w* \w a\w* \w faithful\w* man?   
+\q1
+\v 7 \w A\w* \w righteous\w* \w man\w* \w walks\w* \w in\w* \w integrity\w*.  
+\q2 Blessed \w are\w* \w his\w* \w children\w* \w after\w* \w him\w*.   
+\q1
+\v 8 \w A\w* \w king\w* \w who\w* \w sits\w* \w on\w* \w the\w* \w throne\w* \w of\w* \w judgment\w*  
+\q2 scatters \w away\w* \w all\w* \w evil\w* \w with\w* \w his\w* \w eyes\w*.   
+\q1
+\v 9 \w Who\w* \w can\w* say, “\w I\w* \w have\w* made \w my\w* \w heart\w* \w pure\w*.  
+\q2 \w I\w* am \w clean\w* \w and\w* without \w sin\w*”?   
+\q1
+\v 10 Differing weights \w and\w* differing measures,  
+\q2 \w both\w* \w of\w* \w them\w* \w alike\w* \w are\w* \w an\w* \w abomination\w* \w to\w* \w the\w* \w LORD\w*.   
+\q1
+\v 11 \w Even\w* \w a\w* \w child\w* makes \w himself\w* \w known\w* \w by\w* \w his\w* \w doings\w*,  
+\q2 \w whether\w* \w his\w* \w work\w* \w is\w* \w pure\w*, \w and\w* \w whether\w* \w it\w* \w is\w* \w right\w*.   
+\q1
+\v 12 \w The\w* \w hearing\w* \w ear\w*, \w and\w* \w the\w* \w seeing\w* \w eye\w*,  
+\q2 \w the\w* \w LORD\w* \w has\w* \w made\w* \w even\w* \w both\w* \w of\w* \w them\w*.   
+\q1
+\v 13 Don’t love \w sleep\w*, \w lest\w* \w you\w* \w come\w* \w to\w* \w poverty\w*.  
+\q2 \w Open\w* \w your\w* \w eyes\w*, \w and\w* \w you\w* \w shall\w* \w be\w* \w satisfied\w* \w with\w* \w bread\w*.   
+\q1
+\v 14 “\w It\w*’s no good, \w it\w*’s no good,” says \w the\w* \w buyer\w*;  
+\q2 \w but\w* \w when\w* \w he\w* \w is\w* gone \w his\w* way, then \w he\w* \w boasts\w*.   
+\q1
+\v 15 \w There\w* \w is\w* \w gold\w* \w and\w* \w abundance\w* \w of\w* \w rubies\w*,  
+\q2 \w but\w* \w the\w* \w lips\w* \w of\w* \w knowledge\w* \w are\w* \w a\w* rare \w jewel\w*.   
+\q1
+\v 16 \w Take\w* \w the\w* garment \w of\w* \w one\w* \w who\w* \w puts\w* \w up\w* \w collateral\w* \w for\w* \w a\w* \w stranger\w*;  
+\q2 \w and\w* \w hold\w* \w him\w* \w in\w* \w pledge\w* \w for\w* \w a\w* wayward \w woman\w*.   
+\q1
+\v 17 Fraudulent \w food\w* \w is\w* \w sweet\w* \w to\w* \w a\w* man,  
+\q2 but afterwards \w his\w* \w mouth\w* \w is\w* \w filled\w* \w with\w* \w gravel\w*.   
+\q1
+\v 18 \w Plans\w* \w are\w* \w established\w* \w by\w* \w advice\w*;  
+\q2 \w by\w* \w wise\w* \w guidance\w* \w you\w* \w wage\w* \w war\w*!   
+\q1
+\v 19 \w He\w* \w who\w* \w goes\w* \w about\w* \w as\w* \w a\w* tale-bearer \w reveals\w* \w secrets\w*;  
+\q2 therefore don’t keep \w company\w* \w with\w* \w him\w* \w who\w* \w opens\w* wide \w his\w* \w lips\w*.   
+\q1
+\v 20 Whoever \w curses\w* \w his\w* father \w or\w* \w his\w* mother,  
+\q2 \w his\w* \w lamp\w* \w shall\w* \w be\w* \w put\w* \w out\w* \w in\w* blackness \w of\w* \w darkness\w*.   
+\q1
+\v 21 \w An\w* \w inheritance\w* quickly gained \w at\w* \w the\w* \w beginning\w*  
+\q2 won’t \w be\w* \w blessed\w* \w in\w* \w the\w* end.   
+\q1
+\v 22 Don’t say, “\w I\w* \w will\w* \w pay\w* \w back\w* \w evil\w*.”  
+\q2 \w Wait\w* \w for\w* \w the\w* \w LORD\w*, \w and\w* \w he\w* \w will\w* \w save\w* \w you\w*.   
+\q1
+\v 23 \w The\w* \w LORD\w* detests \w differing\w* weights,  
+\q2 \w and\w* \w dishonest\w* \w scales\w* \w are\w* \w not\w* \w pleasing\w*.   
+\q1
+\v 24 \w A\w* \w man\w*’s \w steps\w* \w are\w* \w from\w* \w the\w* \w LORD\w*;  
+\q2 \w how\w* \w then\w* \w can\w* \w man\w* understand \w his\w* \w way\w*?   
+\q1
+\v 25 It is \w a\w* \w snare\w* \w to\w* \w a\w* man \w to\w* \w make\w* \w a\w* rash dedication,  
+\q2 then later \w to\w* consider his \w vows\w*.   
+\q1
+\v 26 \w A\w* \w wise\w* \w king\w* \w winnows\w* \w out\w* \w the\w* \w wicked\w*,  
+\q2 \w and\w* \w drives\w* \w the\w* threshing wheel \w over\w* \w them\w*.   
+\q1
+\v 27 \w The\w* \w spirit\w* \w of\w* \w man\w* \w is\w* \w the\w* \w LORD\w*’s \w lamp\w*,  
+\q2 \w searching\w* \w all\w* \w his\w* \w innermost\w* \w parts\w*.   
+\q1
+\v 28 \w Love\w* \w and\w* \w faithfulness\w* \w keep\w* \w the\w* \w king\w* safe.  
+\q2 \w His\w* \w throne\w* \w is\w* sustained \w by\w* \w love\w*.   
+\q1
+\v 29 \w The\w* \w glory\w* \w of\w* young \w men\w* \w is\w* their \w strength\w*.  
+\q2 \w The\w* \w splendor\w* \w of\w* \w old\w* \w men\w* \w is\w* their \w gray\w* \w hair\w*.   
+\q1
+\v 30 \w Wounding\w* \w blows\w* \w cleanse\w* \w away\w* \w evil\w*,  
+\q2 \w and\w* \w beatings\w* purge \w the\w* \w innermost\w* \w parts\w*.   
+\b  
+\c 21  
+\q1
+\v 1 \w The\w* \w king\w*’s \w heart\w* \w is\w* \w in\w* \w the\w* \w LORD\w*’s \w hand\w* \w like\w* \w the\w* watercourses.  
+\q2 \w He\w* \w turns\w* \w it\w* \w wherever\w* \w he\w* \w desires\w*.   
+\q1
+\v 2 \w Every\w* \w way\w* \w of\w* \w a\w* \w man\w* \w is\w* \w right\w* \w in\w* \w his\w* \w own\w* \w eyes\w*,  
+\q2 \w but\w* \w the\w* \w LORD\w* \w weighs\w* \w the\w* \w hearts\w*.   
+\q1
+\v 3 \w To\w* \w do\w* \w righteousness\w* \w and\w* \w justice\w*  
+\q2 \w is\w* \w more\w* acceptable \w to\w* \w the\w* \w LORD\w* \w than\w* \w sacrifice\w*.   
+\q1
+\v 4 \w A\w* \w high\w* \w look\w* \w and\w* \w a\w* \w proud\w* \w heart\w*,  
+\q2 \w the\w* \w lamp\w* \w of\w* \w the\w* \w wicked\w*, \w is\w* \w sin\w*.   
+\q1
+\v 5 \w The\w* \w plans\w* \w of\w* \w the\w* \w diligent\w* surely lead \w to\w* \w profit\w*;  
+\q2 \w and\w* \w everyone\w* \w who\w* \w is\w* hasty surely rushes \w to\w* \w poverty\w*.   
+\q1
+\v 6 \w Getting\w* treasures \w by\w* \w a\w* \w lying\w* \w tongue\w*  
+\q2 \w is\w* \w a\w* \w fleeting\w* \w vapor\w* \w for\w* those who \w seek\w* \w death\w*.   
+\q1
+\v 7 \w The\w* \w violence\w* \w of\w* \w the\w* \w wicked\w* \w will\w* drive \w them\w* \w away\w*,  
+\q2 \w because\w* \w they\w* \w refuse\w* \w to\w* \w do\w* \w what\w* \w is\w* \w right\w*.   
+\q1
+\v 8 \w The\w* \w way\w* \w of\w* \w the\w* \w guilty\w* \w is\w* devious,  
+\q2 \w but\w* \w the\w* \w conduct\w* \w of\w* \w the\w* innocent \w is\w* \w upright\w*.   
+\q1
+\v 9 \w It\w* \w is\w* \w better\w* \w to\w* \w dwell\w* \w in\w* \w the\w* \w corner\w* \w of\w* \w the\w* \w housetop\w*  
+\q2 \w than\w* \w to\w* share \w a\w* \w house\w* \w with\w* \w a\w* \w contentious\w* \w woman\w*.   
+\q1
+\v 10 \w The\w* \w soul\w* \w of\w* \w the\w* \w wicked\w* desires \w evil\w*;  
+\q2 \w his\w* \w neighbor\w* \w finds\w* \w no\w* \w mercy\w* \w in\w* \w his\w* \w eyes\w*.   
+\q1
+\v 11 \w When\w* \w the\w* \w mocker\w* \w is\w* \w punished\w*, \w the\w* \w simple\w* gains \w wisdom\w*.  
+\q2 \w When\w* \w the\w* \w wise\w* \w is\w* \w instructed\w*, \w he\w* \w receives\w* \w knowledge\w*.   
+\q1
+\v 12 \w The\w* \w Righteous\w* \w One\w* \w considers\w* \w the\w* \w house\w* \w of\w* \w the\w* \w wicked\w*,  
+\q2 \w and\w* brings \w the\w* \w wicked\w* \w to\w* \w ruin\w*.   
+\q1
+\v 13 Whoever stops \w his\w* ears \w at\w* \w the\w* \w cry\w* \w of\w* \w the\w* \w poor\w*,  
+\q2 \w he\w* \w will\w* \w also\w* \w cry\w* \w out\w*, \w but\w* \w shall\w* \w not\w* \w be\w* \w heard\w*.   
+\q1
+\v 14 \w A\w* \w gift\w* \w in\w* \w secret\w* pacifies \w anger\w*,  
+\q2 \w and\w* \w a\w* \w bribe\w* \w in\w* the cloak, \w strong\w* \w wrath\w*.   
+\q1
+\v 15 \w It\w* \w is\w* \w joy\w* \w to\w* \w the\w* \w righteous\w* \w to\w* \w do\w* \w justice\w*;  
+\q2 \w but\w* \w it\w* \w is\w* \w a\w* \w destruction\w* \w to\w* \w the\w* \w workers\w* \w of\w* iniquity.   
+\q1
+\v 16 \w The\w* \w man\w* \w who\w* \w wanders\w* out \w of\w* \w the\w* \w way\w* \w of\w* \w understanding\w*  
+\q2 \w shall\w* \w rest\w* \w in\w* \w the\w* \w assembly\w* \w of\w* \w the\w* \w departed\w* \w spirits\w*.   
+\q1
+\v 17 \w He\w* \w who\w* loves \w pleasure\w* \w will\w* \w be\w* \w a\w* \w poor\w* man.  
+\q2 \w He\w* \w who\w* loves \w wine\w* \w and\w* \w oil\w* won’t \w be\w* \w rich\w*.   
+\q1
+\v 18 \w The\w* \w wicked\w* \w is\w* \w a\w* \w ransom\w* \w for\w* \w the\w* \w righteous\w*,  
+\q2 \w the\w* treacherous \w for\w* \w the\w* \w upright\w*.   
+\q1
+\v 19 \w It\w* \w is\w* \w better\w* \w to\w* \w dwell\w* \w in\w* \w a\w* \w desert\w* land,  
+\q2 \w than\w* \w with\w* \w a\w* \w contentious\w* \w and\w* fretful woman.   
+\q1
+\v 20 There \w is\w* \w precious\w* treasure \w and\w* \w oil\w* \w in\w* \w the\w* \w dwelling\w* \w of\w* \w the\w* \w wise\w*,  
+\q2 \w but\w* \w a\w* \w foolish\w* \w man\w* \w swallows\w* it \w up\w*.   
+\q1
+\v 21 \w He\w* \w who\w* \w follows\w* \w after\w* \w righteousness\w* \w and\w* \w kindness\w*  
+\q2 \w finds\w* \w life\w*, \w righteousness\w*, \w and\w* \w honor\w*.   
+\q1
+\v 22 \w A\w* \w wise\w* \w man\w* \w scales\w* \w the\w* \w city\w* \w of\w* \w the\w* \w mighty\w*,  
+\q2 \w and\w* \w brings\w* \w down\w* \w the\w* \w strength\w* \w of\w* \w its\w* \w confidence\w*.   
+\q1
+\v 23 \w Whoever\w* \w guards\w* \w his\w* \w mouth\w* \w and\w* \w his\w* \w tongue\w*  
+\q2 \w keeps\w* \w his\w* \w soul\w* \w from\w* \w troubles\w*.   
+\q1
+\v 24 \w The\w* \w proud\w* \w and\w* \w arrogant\w* man—“Scoffer” \w is\w* \w his\w* \w name\w*—  
+\q2 \w he\w* \w works\w* \w in\w* \w the\w* \w arrogance\w* \w of\w* \w pride\w*.   
+\q1
+\v 25 \w The\w* \w desire\w* \w of\w* \w the\w* \w sluggard\w* \w kills\w* \w him\w*,  
+\q2 \w for\w* \w his\w* \w hands\w* \w refuse\w* \w to\w* \w labor\w*.   
+\q1
+\v 26 \w There\w* \w are\w* \w those\w* \w who\w* covet \w greedily\w* \w all\w* \w day\w* \w long\w*;  
+\q2 \w but\w* \w the\w* \w righteous\w* \w give\w* \w and\w* don’t \w withhold\w*.   
+\q1
+\v 27 \w The\w* \w sacrifice\w* \w of\w* \w the\w* \w wicked\w* \w is\w* \w an\w* \w abomination\w*—  
+\q2 \w how\w* much \w more\w*, \w when\w* \w he\w* brings \w it\w* \w with\w* \w a\w* \w wicked\w* \w mind\w*!   
+\q1
+\v 28 \w A\w* \w false\w* \w witness\w* \w will\w* perish.  
+\q2 \w A\w* man \w who\w* \w listens\w* \w speaks\w* \w to\w* eternity.   
+\q1
+\v 29 \w A\w* \w wicked\w* \w man\w* hardens \w his\w* \w face\w*;  
+\q2 \w but\w* \w as\w* \w for\w* \w the\w* \w upright\w*, \w he\w* \w establishes\w* \w his\w* \w ways\w*.   
+\q1
+\v 30 \w There\w* \w is\w* no \w wisdom\w* \w nor\w* \w understanding\w*  
+\q2 \w nor\w* \w counsel\w* \w against\w* \w the\w* \w LORD\w*.   
+\q1
+\v 31 \w The\w* \w horse\w* \w is\w* \w prepared\w* \w for\w* \w the\w* \w day\w* \w of\w* \w battle\w*;  
+\q2 \w but\w* \w victory\w* \w is\w* \w with\w* \w the\w* \w LORD\w*.   
+\b  
+\c 22  
+\q1
+\v 1 \w A\w* \w good\w* \w name\w* \w is\w* \w more\w* desirable \w than\w* \w great\w* \w riches\w*,  
+\q2 \w and\w* \w loving\w* \w favor\w* \w is\w* \w better\w* \w than\w* \w silver\w* \w and\w* \w gold\w*.   
+\q1
+\v 2 \w The\w* \w rich\w* \w and\w* \w the\w* \w poor\w* \w have\w* \w this\w* \w in\w* \w common\w*:  
+\q2 \w The\w* \w LORD\w* \w is\w* \w the\w* \w maker\w* \w of\w* \w them\w* \w all\w*.   
+\q1
+\v 3 \w A\w* \w prudent\w* \w man\w* \w sees\w* \w danger\w* \w and\w* \w hides\w* himself;  
+\q2 \w but\w* \w the\w* \w simple\w* \w pass\w* \w on\w*, \w and\w* suffer \w for\w* \w it\w*.   
+\q1
+\v 4 \w The\w* result \w of\w* \w humility\w* \w and\w* \w the\w* \w fear\w* \w of\w* \w the\w* \w LORD\w*  
+\q2 \w is\w* \w wealth\w*, \w honor\w*, \w and\w* \w life\w*.   
+\q1
+\v 5 \w Thorns\w* \w and\w* \w snares\w* \w are\w* \w in\w* \w the\w* \w path\w* \w of\w* \w the\w* wicked;  
+\q2 \w whoever\w* \w guards\w* \w his\w* \w soul\w* stays \w far\w* \w from\w* \w them\w*.   
+\q1
+\v 6 \w Train\w* \w up\w* \w a\w* \w child\w* \w in\w* \w the\w* \w way\w* \w he\w* \w should\w* \w go\w*,  
+\q2 \w and\w* \w when\w* \w he\w* \w is\w* \w old\w* \w he\w* \w will\w* \w not\w* \w depart\w* \w from\w* \w it\w*.   
+\q1
+\v 7 \w The\w* \w rich\w* \w rule\w* \w over\w* \w the\w* \w poor\w*.  
+\q2 \w The\w* \w borrower\w* \w is\w* \w servant\w* \w to\w* \w the\w* \w lender\w*.   
+\q1
+\v 8 He who \w sows\w* \w wickedness\w* reaps trouble,  
+\q2 \w and\w* \w the\w* \w rod\w* \w of\w* \w his\w* \w fury\w* \w will\w* be \w destroyed\w*.   
+\q1
+\v 9 \w He\w* \w who\w* \w has\w* \w a\w* \w generous\w* \w eye\w* \w will\w* \w be\w* \w blessed\w*,  
+\q2 \w for\w* \w he\w* shares \w his\w* \w food\w* \w with\w* \w the\w* \w poor\w*.   
+\q1
+\v 10 \w Drive\w* \w out\w* \w the\w* \w mocker\w*, \w and\w* \w strife\w* \w will\w* \w go\w* \w out\w*;  
+\q2 yes, quarrels \w and\w* insults \w will\w* \w stop\w*.   
+\q1
+\v 11 \w He\w* \w who\w* loves \w purity\w* \w of\w* \w heart\w* \w and\w* speaks gracefully  
+\q2 \w is\w* \w the\w* \w king\w*’s \w friend\w*.   
+\q1
+\v 12 \w The\w* \w LORD\w*’s \w eyes\w* \w watch\w* \w over\w* \w knowledge\w*,  
+\q2 \w but\w* \w he\w* frustrates \w the\w* \w words\w* \w of\w* \w the\w* unfaithful.   
+\q1
+\v 13 \w The\w* \w sluggard\w* says, “\w There\w* \w is\w* \w a\w* lion \w outside\w*!  
+\q2 \w I\w* will be \w killed\w* \w in\w* \w the\w* \w streets\w*!”   
+\q1
+\v 14 \w The\w* \w mouth\w* \w of\w* \w an\w* \w adulteress\w* \w is\w* \w a\w* \w deep\w* \w pit\w*.  
+\q2 \w He\w* \w who\w* \w is\w* under \w the\w* \w LORD\w*’s wrath \w will\w* \w fall\w* \w into\w* \w it\w*.   
+\q1
+\v 15 Folly \w is\w* \w bound\w* \w up\w* \w in\w* \w the\w* \w heart\w* \w of\w* \w a\w* \w child\w*;  
+\q2 \w the\w* \w rod\w* \w of\w* \w discipline\w* drives \w it\w* \w far\w* \w from\w* \w him\w*.   
+\q1
+\v 16 \w Whoever\w* \w oppresses\w* \w the\w* \w poor\w* \w for\w* \w his\w* own \w increase\w* \w and\w* \w whoever\w* \w gives\w* \w to\w* \w the\w* \w rich\w*,  
+\q2 both come \w to\w* \w poverty\w*.   
+\b  
+\q1
+\v 17 \w Turn\w* \w your\w* \w ear\w*, \w and\w* \w listen\w* \w to\w* \w the\w* \w words\w* \w of\w* \w the\w* \w wise\w*.  
+\q2 \w Apply\w* \w your\w* \w heart\w* \w to\w* \w my\w* teaching.   
+\q1
+\v 18 \w For\w* \w it\w* \w is\w* \w a\w* \w pleasant\w* \w thing\w* \w if\w* \w you\w* \w keep\w* \w them\w* \w within\w* \w you\w*,  
+\q2 \w if\w* \w all\w* \w of\w* \w them\w* \w are\w* \w ready\w* \w on\w* \w your\w* \w lips\w*.   
+\q1
+\v 19 \w I\w* \w teach\w* \w you\w* \w today\w*, \w even\w* \w you\w*,  
+\q2 \w so\w* \w that\w* \w your\w* \w trust\w* \w may\w* \w be\w* \w in\w* \w the\w* \w LORD\w*.   
+\q1
+\v 20 Haven’t \w I\w* \w written\w* \w to\w* \w you\w* thirty \w excellent\w* \w things\w*  
+\q2 \w of\w* counsel \w and\w* \w knowledge\w*,   
+\q1
+\v 21 \w To\w* \w teach\w* \w you\w* \w truth\w*, reliable words,  
+\q2 \w to\w* \w give\w* sound \w answers\w* \w to\w* \w the\w* ones \w who\w* \w sent\w* \w you\w*?   
+\b  
+\q1
+\v 22 Don’t \w exploit\w* \w the\w* \w poor\w* \w because\w* \w he\w* \w is\w* \w poor\w*;  
+\q2 \w and\w* don’t \w crush\w* \w the\w* \w needy\w* \w in\w* \w court\w*;   
+\q1
+\v 23 \w for\w* \w the\w* \w LORD\w* \w will\w* \w plead\w* \w their\w* \w case\w*,  
+\q2 \w and\w* plunder \w the\w* \w life\w* \w of\w* \w those\w* \w who\w* plunder \w them\w*.   
+\b  
+\q1
+\v 24 Don’t befriend \w a\w* \w hot-tempered\w* \w man\w*.  
+\q2 Don’t \w associate\w* \w with\w* \w one\w* \w who\w* harbors \w anger\w*,   
+\q1
+\v 25 \w lest\w* \w you\w* learn \w his\w* ways  
+\q2 \w and\w* ensnare \w your\w* \w soul\w*.   
+\b  
+\q1
+\v 26 Don’t \w you\w* \w be\w* \w one\w* \w of\w* \w those\w* who \w strike\w* \w hands\w*,  
+\q2 \w of\w* \w those\w* who \w are\w* \w collateral\w* \w for\w* \w debts\w*.   
+\q1
+\v 27 If \w you\w* don’t \w have\w* means \w to\w* \w pay\w*,  
+\q2 \w why\w* \w should\w* \w he\w* \w take\w* \w away\w* \w your\w* \w bed\w* \w from\w* \w under\w* \w you\w*?   
+\b  
+\q1
+\v 28 Don’t \w move\w* \w the\w* \w ancient\w* \w boundary\w* stone  
+\q2 \w which\w* \w your\w* fathers have \w set\w* \w up\w*.   
+\b  
+\q1
+\v 29 Do \w you\w* \w see\w* \w a\w* \w man\w* \w skilled\w* \w in\w* \w his\w* \w work\w*?  
+\q2 \w He\w* \w will\w* \w serve\w* \w kings\w*.  
+\q2 \w He\w* won’t \w serve\w* \w obscure\w* \w men\w*.   
+\b  
+\c 23  
+\q1
+\v 1 \w When\w* \w you\w* \w sit\w* \w to\w* \w eat\w* \w with\w* \w a\w* \w ruler\w*,  
+\q2 consider diligently \w what\w* \w is\w* \w before\w* \w you\w*;   
+\q1
+\v 2 \w put\w* \w a\w* \w knife\w* \w to\w* \w your\w* \w throat\w*  
+\q2 \w if\w* \w you\w* \w are\w* \w a\w* \w man\w* \w given\w* \w to\w* \w appetite\w*.   
+\q1
+\v 3 Don’t \w be\w* desirous \w of\w* \w his\w* \w dainties\w*,  
+\q2 since \w they\w* are \w deceitful\w* \w food\w*.   
+\q1
+\v 4 Don’t \w weary\w* yourself \w to\w* be \w rich\w*.  
+\q2 \w In\w* your wisdom, show restraint.   
+\q1
+\v 5 \w Why\w* \w do\w* \w you\w* \w set\w* \w your\w* \w eyes\w* \w on\w* \w that\w* \w which\w* \w is\w* \w not\w*?  
+\q2 \w For\w* \w it\w* \w certainly\w* sprouts \w wings\w* \w like\w* \w an\w* \w eagle\w* \w and\w* \w flies\w* \w in\w* \w the\w* \w sky\w*.   
+\q1
+\v 6 Don’t \w eat\w* \w the\w* \w food\w* \w of\w* \w him\w* who \w has\w* \w a\w* stingy \w eye\w*,  
+\q2 \w and\w* don’t crave \w his\w* \w delicacies\w*,   
+\q2
+\v 7 \w for\w* \w as\w* \w he\w* \w thinks\w* about \w the\w* cost, \w so\w* \w he\w* \w is\w*.  
+\q2 “Eat \w and\w* \w drink\w*!” \w he\w* \w says\w* \w to\w* \w you\w*,  
+\q2 \w but\w* \w his\w* \w heart\w* \w is\w* \w not\w* \w with\w* \w you\w*.   
+\q1
+\v 8 \w You\w* \w will\w* \w vomit\w* \w up\w* \w the\w* \w morsel\w* \w which\w* \w you\w* \w have\w* eaten  
+\q2 \w and\w* \w waste\w* \w your\w* \w pleasant\w* \w words\w*.   
+\b  
+\q1
+\v 9 Don’t \w speak\w* \w in\w* \w the\w* ears \w of\w* \w a\w* \w fool\w*,  
+\q2 \w for\w* \w he\w* \w will\w* despise \w the\w* \w wisdom\w* \w of\w* \w your\w* \w words\w*.   
+\b  
+\q1
+\v 10 Don’t \w move\w* \w the\w* \w ancient\w* \w boundary\w* stone.  
+\q2 Don’t \w encroach\w* \w on\w* \w the\w* \w fields\w* \w of\w* \w the\w* \w fatherless\w*,   
+\q1
+\v 11 \w for\w* \w their\w* Defender \w is\w* \w strong\w*.  
+\q2 \w He\w* \w will\w* \w plead\w* \w their\w* \w case\w* \w against\w* \w you\w*.   
+\b  
+\q1
+\v 12 Apply your \w heart\w* \w to\w* \w instruction\w*,  
+\q2 \w and\w* your ears \w to\w* \w the\w* words \w of\w* \w knowledge\w*.   
+\q1
+\v 13 Don’t \w withhold\w* \w correction\w* \w from\w* \w a\w* \w child\w*.  
+\q2 \w If\w* \w you\w* \w punish\w* \w him\w* \w with\w* \w the\w* \w rod\w*, \w he\w* \w will\w* \w not\w* \w die\w*.   
+\q1
+\v 14 \w Punish\w* \w him\w* \w with\w* \w the\w* \w rod\w*,  
+\q2 \w and\w* \w save\w* \w his\w* \w soul\w* \w from\w* \w Sheol\w*.\f + \fr 23:14 \ft Sheol is the place of the dead.\f*   
+\b  
+\q1
+\v 15 \w My\w* \w son\w*, \w if\w* \w your\w* \w heart\w* \w is\w* \w wise\w*,  
+\q2 \w then\w* \w my\w* \w heart\w* \w will\w* \w be\w* \w glad\w*, \w even\w* \w mine\w*.   
+\q1
+\v 16 Yes, \w my\w* \w heart\w* \w will\w* \w rejoice\w*  
+\q2 \w when\w* \w your\w* \w lips\w* \w speak\w* \w what\w* \w is\w* \w right\w*.   
+\q1
+\v 17 Don’t let \w your\w* \w heart\w* \w envy\w* \w sinners\w*,  
+\q2 \w but\w* \w rather\w* \w fear\w* \w the\w* \w LORD\w* \w all\w* \w day\w* \w long\w*.   
+\q1
+\v 18 \w Indeed\w* \w surely\w* \w there\w* \w is\w* \w a\w* future \w hope\w*,  
+\q2 \w and\w* \w your\w* \w hope\w* \w will\w* \w not\w* \w be\w* \w cut\w* \w off\w*.   
+\q1
+\v 19 \w Listen\w*, \w my\w* \w son\w*, \w and\w* \w be\w* \w wise\w*,  
+\q2 \w and\w* \w keep\w* \w your\w* \w heart\w* \w on\w* \w the\w* right \w path\w*!   
+\q1
+\v 20 Don’t \w be\w* among ones drinking \w too\w* much \w wine\w*,  
+\q2 \w or\w* \w those\w* who gorge themselves \w on\w* \w meat\w*;   
+\q1
+\v 21 \w for\w* \w the\w* \w drunkard\w* \w and\w* \w the\w* \w glutton\w* \w shall\w* \w become\w* \w poor\w*;  
+\q2 \w and\w* \w drowsiness\w* \w clothes\w* \w them\w* \w in\w* \w rags\w*.   
+\q1
+\v 22 \w Listen\w* \w to\w* \w your\w* \w father\w* \w who\w* \w gave\w* \w you\w* life,  
+\q2 \w and\w* don’t despise \w your\w* mother \w when\w* \w she\w* \w is\w* \w old\w*.   
+\q1
+\v 23 \w Buy\w* \w the\w* truth, \w and\w* don’t \w sell\w* \w it\w*.  
+\q2 \w Get\w* \w wisdom\w*, \w discipline\w*, \w and\w* understanding.   
+\q1
+\v 24 \w The\w* \w father\w* \w of\w* \w the\w* \w righteous\w* \w has\w* great \w joy\w*.  
+\q2 \w Whoever\w* \w fathers\w* \w a\w* \w wise\w* \w child\w* delights \w in\w* \w him\w*.   
+\q1
+\v 25 \w Let\w* \w your\w* \w father\w* \w and\w* \w your\w* mother be \w glad\w*!  
+\q2 \w Let\w* \w her\w* \w who\w* \w bore\w* \w you\w* \w rejoice\w*!   
+\q1
+\v 26 \w My\w* \w son\w*, \w give\w* \w me\w* \w your\w* \w heart\w*;  
+\q2 \w and\w* \w let\w* \w your\w* \w eyes\w* keep \w in\w* \w my\w* \w ways\w*.   
+\q1
+\v 27 \w For\w* \w a\w* \w prostitute\w* \w is\w* \w a\w* \w deep\w* \w pit\w*;  
+\q2 \w and\w* \w a\w* wayward wife \w is\w* \w a\w* \w narrow\w* well.   
+\q1
+\v 28 Yes, \w she\w* lies \w in\w* wait like \w a\w* \w robber\w*,  
+\q2 \w and\w* \w increases\w* \w the\w* unfaithful among men.   
+\b  
+\q1
+\v 29 \w Who\w* \w has\w* woe?  
+\q2 \w Who\w* \w has\w* sorrow?  
+\q2 \w Who\w* \w has\w* \w strife\w*?  
+\q2 \w Who\w* \w has\w* complaints?  
+\q2 \w Who\w* \w has\w* needless \w bruises\w*?  
+\q2 \w Who\w* \w has\w* bloodshot \w eyes\w*?   
+\q1
+\v 30 \w Those\w* who stay \w long\w* \w at\w* \w the\w* \w wine\w*;  
+\q2 \w those\w* who go \w to\w* \w seek\w* \w out\w* \w mixed\w* \w wine\w*.   
+\q1
+\v 31 Don’t \w look\w* \w at\w* \w the\w* \w wine\w* \w when\w* \w it\w* \w is\w* red,  
+\q2 \w when\w* \w it\w* \w sparkles\w* \w in\w* \w the\w* cup,  
+\q2 \w when\w* \w it\w* \w goes\w* \w down\w* \w smoothly\w*.   
+\q1
+\v 32 In \w the\w* end, it \w bites\w* like \w a\w* \w snake\w*,  
+\q2 \w and\w* poisons like \w a\w* \w viper\w*.   
+\q1
+\v 33 \w Your\w* \w eyes\w* \w will\w* \w see\w* \w strange\w* \w things\w*,  
+\q2 \w and\w* \w your\w* \w mind\w* \w will\w* imagine confusing \w things\w*.   
+\q1
+\v 34 Yes, \w you\w* \w will\w* \w be\w* \w as\w* \w he\w* who \w lies\w* \w down\w* \w in\w* \w the\w* \w middle\w* \w of\w* \w the\w* \w sea\w*,  
+\q2 \w or\w* \w as\w* \w he\w* who \w lies\w* \w on\w* \w top\w* \w of\w* \w the\w* rigging:   
+\q1
+\v 35 “\w They\w* \w hit\w* \w me\w*, \w and\w* \w I\w* \w was\w* \w not\w* hurt!  
+\q2 \w They\w* \w beat\w* \w me\w*, \w and\w* \w I\w* don’t \w feel\w* \w it\w*!  
+\q2 \w When\w* \w will\w* \w I\w* \w wake\w* up? \w I\w* \w can\w* \w do\w* \w it\w* \w again\w*.  
+\q2 \w I\w* \w will\w* \w look\w* \w for\w* \w more\w*.”   
+\b  
+\c 24  
+\q1
+\v 1 Don’t \w be\w* \w envious\w* \w of\w* \w evil\w* \w men\w*,  
+\q2 neither desire \w to\w* \w be\w* \w with\w* \w them\w*;   
+\q1
+\v 2 \w for\w* \w their\w* \w hearts\w* plot \w violence\w*  
+\q2 \w and\w* \w their\w* \w lips\w* \w talk\w* \w about\w* \w mischief\w*.   
+\q1
+\v 3 Through \w wisdom\w* \w a\w* \w house\w* \w is\w* \w built\w*;  
+\q2 \w by\w* \w understanding\w* \w it\w* \w is\w* \w established\w*;   
+\q1
+\v 4 \w by\w* \w knowledge\w* \w the\w* \w rooms\w* \w are\w* \w filled\w*  
+\q2 \w with\w* \w all\w* \w rare\w* \w and\w* beautiful treasure.   
+\q1
+\v 5 \w A\w* \w wise\w* \w man\w* \w has\w* great \w power\w*.  
+\q2 \w A\w* knowledgeable \w man\w* increases \w strength\w*,   
+\q1
+\v 6 \w for\w* \w by\w* \w wise\w* \w guidance\w* \w you\w* \w wage\w* \w your\w* \w war\w*,  
+\q2 \w and\w* \w victory\w* \w is\w* \w in\w* \w many\w* advisors.   
+\q1
+\v 7 \w Wisdom\w* \w is\w* \w too\w* \w high\w* \w for\w* \w a\w* fool.  
+\q2 \w He\w* doesn’t \w open\w* \w his\w* \w mouth\w* \w in\w* \w the\w* \w gate\w*.   
+\q1
+\v 8 One \w who\w* \w plots\w* \w to\w* \w do\w* \w evil\w*  
+\q2 \w will\w* be \w called\w* \w a\w* \w schemer\w*.   
+\q1
+\v 9 \w The\w* \w schemes\w* \w of\w* folly \w are\w* \w sin\w*.  
+\q2 \w The\w* \w mocker\w* \w is\w* detested by men.   
+\q1
+\v 10 If \w you\w* falter \w in\w* \w the\w* \w time\w* \w of\w* \w trouble\w*,  
+\q2 \w your\w* \w strength\w* \w is\w* \w small\w*.   
+\q1
+\v 11 \w Rescue\w* those who \w are\w* being led \w away\w* \w to\w* \w death\w*!  
+\q2 Indeed, \w hold\w* \w back\w* those who \w are\w* \w staggering\w* \w to\w* \w the\w* \w slaughter\w*!   
+\q1
+\v 12 \w If\w* \w you\w* \w say\w*, “\w Behold\w*, \w we\w* didn’t \w know\w* \w this\w*,”  
+\q2 doesn’t \w he\w* \w who\w* \w weighs\w* \w the\w* \w hearts\w* \w consider\w* \w it\w*?  
+\q1 \w He\w* \w who\w* \w keeps\w* \w your\w* \w soul\w*, doesn’t \w he\w* \w know\w* \w it\w*?  
+\q2 \w Shall\w* \w he\w* \w not\w* \w give\w* \w to\w* \w every\w* \w man\w* according \w to\w* \w his\w* \w work\w*?   
+\q1
+\v 13 \w My\w* \w son\w*, eat \w honey\w*, \w for\w* \w it\w* \w is\w* \w good\w*,  
+\q2 \w the\w* droppings \w of\w* \w the\w* \w honeycomb\w*, \w which\w* \w are\w* \w sweet\w* \w to\w* \w your\w* \w taste\w*;   
+\q1
+\v 14 \w so\w* \w you\w* \w shall\w* \w know\w* \w wisdom\w* \w to\w* \w be\w* \w to\w* \w your\w* \w soul\w*.  
+\q2 \w If\w* \w you\w* \w have\w* \w found\w* \w it\w*, \w then\w* \w there\w* \w will\w* \w be\w* \w a\w* reward:  
+\q2 \w Your\w* \w hope\w* \w will\w* \w not\w* \w be\w* \w cut\w* \w off\w*.   
+\q1
+\v 15 Don’t \w lay\w* \w in\w* wait, \w wicked\w* \w man\w*, against \w the\w* \w habitation\w* \w of\w* \w the\w* \w righteous\w*.  
+\q2 Don’t \w destroy\w* \w his\w* \w resting\w* \w place\w*;   
+\q1
+\v 16 \w for\w* \w a\w* \w righteous\w* \w man\w* \w falls\w* \w seven\w* \w times\w* \w and\w* \w rises\w* \w up\w* \w again\w*,  
+\q2 \w but\w* \w the\w* \w wicked\w* \w are\w* \w overthrown\w* \w by\w* \w calamity\w*.   
+\q1
+\v 17 Don’t \w rejoice\w* \w when\w* \w your\w* enemy \w falls\w*.  
+\q2 Don’t \w let\w* \w your\w* \w heart\w* \w be\w* \w glad\w* \w when\w* \w he\w* \w is\w* \w overthrown\w*,   
+\q1
+\v 18 \w lest\w* \w the\w* \w LORD\w* \w see\w* \w it\w*, \w and\w* \w it\w* \w displease\w* \w him\w*,  
+\q2 \w and\w* \w he\w* \w turn\w* \w away\w* \w his\w* wrath \w from\w* \w him\w*.   
+\q1
+\v 19 Don’t \w fret\w* yourself because \w of\w* \w evildoers\w*,  
+\q2 neither \w be\w* \w envious\w* \w of\w* \w the\w* \w wicked\w*;   
+\q1
+\v 20 \w for\w* \w there\w* \w will\w* \w be\w* \w no\w* reward \w to\w* \w the\w* \w evil\w* \w man\w*.  
+\q2 \w The\w* \w lamp\w* \w of\w* \w the\w* \w wicked\w* \w will\w* \w be\w* snuffed \w out\w*.   
+\q1
+\v 21 \w My\w* \w son\w*, \w fear\w* \w the\w* \w LORD\w* \w and\w* \w the\w* \w king\w*.  
+\q2 Don’t \w join\w* \w those\w* \w who\w* \w are\w* rebellious,   
+\q1
+\v 22 \w for\w* \w their\w* \w calamity\w* \w will\w* \w rise\w* \w suddenly\w*.  
+\q2 \w Who\w* \w knows\w* \w what\w* \w destruction\w* \w may\w* \w come\w* \w from\w* \w them\w* \w both\w*?   
+\b  
+\p
+\v 23 \w These\w* \w also\w* \w are\w* sayings \w of\w* \w the\w* \w wise\w*:  
+\b  
+\q1 \w To\w* \w show\w* \w partiality\w* \w in\w* \w judgment\w* \w is\w* \w not\w* \w good\w*.   
+\q1
+\v 24 \w He\w* \w who\w* says \w to\w* \w the\w* \w wicked\w*, “\w You\w* \w are\w* \w righteous\w*,”  
+\q2 \w peoples\w* \w will\w* \w curse\w* him, \w and\w* \w nations\w* \w will\w* \w abhor\w* him—   
+\q1
+\v 25 \w but\w* \w it\w* \w will\w* go \w well\w* \w with\w* \w those\w* \w who\w* convict \w the\w* guilty,  
+\q2 \w and\w* \w a\w* rich \w blessing\w* \w will\w* come \w on\w* \w them\w*.   
+\q1
+\v 26 \w An\w* honest \w answer\w*  
+\q2 \w is\w* \w like\w* \w a\w* \w kiss\w* \w on\w* \w the\w* \w lips\w*.   
+\q1
+\v 27 \w Prepare\w* \w your\w* \w work\w* \w outside\w*,  
+\q2 \w and\w* \w get\w* \w your\w* \w fields\w* \w ready\w*.  
+\q2 Afterwards, \w build\w* \w your\w* \w house\w*.   
+\q1
+\v 28 Don’t \w be\w* \w a\w* \w witness\w* \w against\w* \w your\w* \w neighbor\w* \w without\w* \w cause\w*.  
+\q2 Don’t \w deceive\w* \w with\w* \w your\w* \w lips\w*.   
+\q1
+\v 29 Don’t \w say\w*, “\w I\w* \w will\w* \w do\w* \w to\w* \w him\w* \w as\w* \w he\w* \w has\w* \w done\w* \w to\w* \w me\w*;  
+\q2 \w I\w* \w will\w* \w repay\w* \w the\w* man according \w to\w* \w his\w* \w work\w*.”   
+\q1
+\v 30 \w I\w* \w went\w* \w by\w* \w the\w* \w field\w* \w of\w* \w the\w* \w sluggard\w*,  
+\q2 \w by\w* \w the\w* \w vineyard\w* \w of\w* \w the\w* \w man\w* \w void\w* \w of\w* \w understanding\w*.   
+\q1
+\v 31 \w Behold\w*, \w it\w* \w was\w* \w all\w* grown \w over\w* \w with\w* \w thorns\w*.  
+\q2 \w Its\w* \w surface\w* \w was\w* \w covered\w* \w with\w* \w nettles\w*,  
+\q2 \w and\w* \w its\w* stone \w wall\w* \w was\w* \w broken\w* \w down\w*.   
+\q1
+\v 32 \w Then\w* \w I\w* \w saw\w*, \w and\w* \w considered\w* \w well\w*.  
+\q2 \w I\w* \w saw\w*, \w and\w* \w received\w* \w instruction\w*:   
+\q1
+\v 33 \w a\w* \w little\w* \w sleep\w*, \w a\w* \w little\w* \w slumber\w*,  
+\q2 \w a\w* \w little\w* \w folding\w* \w of\w* \w the\w* \w hands\w* \w to\w* \w sleep\w*,   
+\q1
+\v 34 \w so\w* your \w poverty\w* \w will\w* \w come\w* \w as\w* \w a\w* \w robber\w*  
+\q2 \w and\w* your \w want\w* \w as\w* an \w armed\w* man.   
+\c 25  
+\p
+\v 1 \w These\w* \w also\w* \w are\w* \w proverbs\w* \w of\w* \w Solomon\w*, \w which\w* \w the\w* men \w of\w* \w Hezekiah\w* \w king\w* \w of\w* \w Judah\w* \w copied\w* \w out\w*.   
+\q1
+\v 2 It \w is\w* \w the\w* \w glory\w* \w of\w* God \w to\w* \w conceal\w* \w a\w* \w thing\w*,  
+\q2 \w but\w* \w the\w* \w glory\w* \w of\w* \w kings\w* \w is\w* \w to\w* \w search\w* \w out\w* \w a\w* \w matter\w*.   
+\q1
+\v 3 \w As\w* \w the\w* \w heavens\w* \w for\w* \w height\w*, \w and\w* \w the\w* \w earth\w* \w for\w* \w depth\w*,  
+\q2 so \w the\w* \w hearts\w* \w of\w* \w kings\w* \w are\w* \w unsearchable\w*.   
+\q1
+\v 4 \w Take\w* \w away\w* \w the\w* \w dross\w* \w from\w* \w the\w* \w silver\w*,  
+\q2 \w and\w* material \w comes\w* \w out\w* \w for\w* \w the\w* \w refiner\w*.   
+\q1
+\v 5 \w Take\w* \w away\w* \w the\w* \w wicked\w* \w from\w* \w the\w* \w king\w*’s \w presence\w*,  
+\q2 \w and\w* \w his\w* \w throne\w* \w will\w* \w be\w* \w established\w* \w in\w* \w righteousness\w*.   
+\q1
+\v 6 Don’t exalt yourself \w in\w* \w the\w* \w presence\w* \w of\w* \w the\w* \w king\w*,  
+\q2 \w or\w* \w claim\w* \w a\w* \w place\w* among \w great\w* \w men\w*;   
+\q1
+\v 7 \w for\w* \w it\w* \w is\w* \w better\w* \w that\w* \w it\w* \w be\w* said \w to\w* \w you\w*, “\w Come\w* \w up\w* \w here\w*,”  
+\q2 \w than\w* \w that\w* \w you\w* \w should\w* \w be\w* \w put\w* \w lower\w* \w in\w* \w the\w* \w presence\w* \w of\w* \w the\w* \w prince\w*,  
+\q2 \w whom\w* \w your\w* \w eyes\w* \w have\w* \w seen\w*.   
+\q1
+\v 8 Don’t \w be\w* hasty \w in\w* \w bringing\w* charges \w to\w* \w court\w*.  
+\q2 \w What\w* \w will\w* \w you\w* \w do\w* \w in\w* \w the\w* \w end\w* \w when\w* \w your\w* \w neighbor\w* shames \w you\w*?   
+\q1
+\v 9 \w Debate\w* \w your\w* \w case\w* \w with\w* \w your\w* \w neighbor\w*,  
+\q2 \w and\w* don’t \w betray\w* \w the\w* confidence \w of\w* \w another\w*,   
+\q2
+\v 10 \w lest\w* \w one\w* \w who\w* \w hears\w* \w it\w* \w put\w* \w you\w* \w to\w* \w shame\w*,  
+\q2 \w and\w* \w your\w* \w bad\w* reputation \w never\w* depart.   
+\b  
+\q1
+\v 11 \w A\w* \w word\w* fitly \w spoken\w*  
+\q2 \w is\w* \w like\w* \w apples\w* \w of\w* \w gold\w* \w in\w* \w settings\w* \w of\w* \w silver\w*.   
+\q1
+\v 12 \w As\w* \w an\w* \w earring\w* \w of\w* \w gold\w*, \w and\w* \w an\w* \w ornament\w* \w of\w* \w fine\w* \w gold\w*,  
+\q2 \w so\w* \w is\w* \w a\w* \w wise\w* \w reprover\w* \w to\w* \w an\w* \w obedient\w* \w ear\w*.   
+\q1
+\v 13 \w As\w* \w the\w* \w cold\w* \w of\w* \w snow\w* \w in\w* \w the\w* \w time\w* \w of\w* \w harvest\w*,  
+\q2 \w so\w* \w is\w* \w a\w* faithful \w messenger\w* \w to\w* \w those\w* \w who\w* \w send\w* \w him\w*;  
+\q2 \w for\w* \w he\w* \w refreshes\w* \w the\w* \w soul\w* \w of\w* \w his\w* masters.   
+\q1
+\v 14 \w As\w* \w clouds\w* \w and\w* \w wind\w* \w without\w* \w rain\w*,  
+\q2 \w so\w* \w is\w* \w he\w* who \w boasts\w* \w of\w* \w gifts\w* deceptively.   
+\q1
+\v 15 By patience \w a\w* \w ruler\w* \w is\w* \w persuaded\w*.  
+\q2 \w A\w* \w soft\w* \w tongue\w* \w breaks\w* \w the\w* \w bone\w*.   
+\q1
+\v 16 \w Have\w* \w you\w* \w found\w* \w honey\w*?  
+\q2 Eat \w as\w* \w much\w* \w as\w* \w is\w* \w sufficient\w* \w for\w* \w you\w*,  
+\q2 \w lest\w* \w you\w* eat too \w much\w*, \w and\w* \w vomit\w* \w it\w*.   
+\q1
+\v 17 Let \w your\w* \w foot\w* \w be\w* seldom \w in\w* \w your\w* \w neighbor\w*’s \w house\w*,  
+\q2 \w lest\w* \w he\w* \w be\w* \w weary\w* \w of\w* \w you\w*, \w and\w* \w hate\w* \w you\w*.   
+\q1
+\v 18 \w A\w* \w man\w* \w who\w* gives \w false\w* \w testimony\w* \w against\w* \w his\w* \w neighbor\w*  
+\q2 \w is\w* like \w a\w* \w club\w*, \w a\w* \w sword\w*, \w or\w* \w a\w* \w sharp\w* \w arrow\w*.   
+\q1
+\v 19 \w Confidence\w* \w in\w* someone unfaithful \w in\w* \w time\w* \w of\w* \w trouble\w*  
+\q2 \w is\w* \w like\w* \w a\w* bad \w tooth\w* \w or\w* \w a\w* lame \w foot\w*.   
+\q1
+\v 20 \w As\w* one \w who\w* \w takes\w* \w away\w* \w a\w* garment \w in\w* \w cold\w* \w weather\w*,  
+\q2 \w or\w* \w vinegar\w* \w on\w* \w soda\w*,  
+\q2 \w so\w* \w is\w* one \w who\w* \w sings\w* \w songs\w* \w to\w* \w a\w* \w heavy\w* \w heart\w*.   
+\q1
+\v 21 If \w your\w* \w enemy\w* \w is\w* \w hungry\w*, \w give\w* \w him\w* \w food\w* \w to\w* \w eat\w*.  
+\q2 If \w he\w* \w is\w* \w thirsty\w*, \w give\w* \w him\w* \w water\w* \w to\w* \w drink\w*;   
+\q1
+\v 22 \w for\w* \w you\w* \w will\w* \w heap\w* \w coals\w* \w of\w* \w fire\w* \w on\w* \w his\w* \w head\w*,  
+\q2 \w and\w* \w the\w* \w LORD\w* \w will\w* \w reward\w* \w you\w*.   
+\q1
+\v 23 \w The\w* \w north\w* \w wind\w* produces \w rain\w*;  
+\q2 \w so\w* \w a\w* \w backbiting\w* \w tongue\w* \w brings\w* \w an\w* \w angry\w* \w face\w*.   
+\q1
+\v 24 \w It\w* \w is\w* \w better\w* \w to\w* \w dwell\w* \w in\w* \w the\w* \w corner\w* \w of\w* \w the\w* \w housetop\w*  
+\q2 \w than\w* \w to\w* share \w a\w* \w house\w* \w with\w* \w a\w* \w contentious\w* \w woman\w*.   
+\q1
+\v 25 \w Like\w* \w cold\w* \w water\w* \w to\w* \w a\w* \w thirsty\w* \w soul\w*,  
+\q2 \w so\w* \w is\w* \w good\w* \w news\w* \w from\w* \w a\w* \w far\w* country.   
+\q1
+\v 26 \w Like\w* \w a\w* muddied \w spring\w* \w and\w* \w a\w* \w polluted\w* \w well\w*,  
+\q2 \w so\w* \w is\w* \w a\w* \w righteous\w* \w man\w* \w who\w* \w gives\w* \w way\w* \w before\w* \w the\w* \w wicked\w*.   
+\q1
+\v 27 \w It\w* \w is\w* \w not\w* \w good\w* \w to\w* eat \w much\w* \w honey\w*,  
+\q2 \w nor\w* \w is\w* \w it\w* \w honorable\w* \w to\w* \w seek\w* \w one\w*’s own \w honor\w*.   
+\q1
+\v 28 \w Like\w* \w a\w* \w city\w* \w that\w* \w is\w* \w broken\w* \w down\w* \w and\w* \w without\w* \w walls\w*  
+\q2 \w is\w* \w a\w* man whose \w spirit\w* \w is\w* \w without\w* restraint.   
+\c 26  
+\q1
+\v 1 \w Like\w* \w snow\w* \w in\w* \w summer\w*, \w and\w* \w as\w* \w rain\w* \w in\w* \w harvest\w*,  
+\q2 \w so\w* \w honor\w* \w is\w* \w not\w* \w fitting\w* \w for\w* \w a\w* \w fool\w*.   
+\q1
+\v 2 \w Like\w* \w a\w* fluttering \w sparrow\w*,  
+\q2 \w like\w* \w a\w* darting \w swallow\w*,  
+\q2 \w so\w* \w the\w* undeserved \w curse\w* doesn’t come \w to\w* rest.   
+\q1
+\v 3 \w A\w* \w whip\w* \w is\w* \w for\w* \w the\w* \w horse\w*,  
+\q2 \w a\w* \w bridle\w* \w for\w* \w the\w* \w donkey\w*,  
+\q2 \w and\w* \w a\w* \w rod\w* \w for\w* \w the\w* \w back\w* \w of\w* \w fools\w*!   
+\q1
+\v 4 Don’t \w answer\w* \w a\w* \w fool\w* according \w to\w* \w his\w* folly,  
+\q2 \w lest\w* \w you\w* \w also\w* \w be\w* \w like\w* \w him\w*.   
+\q1
+\v 5 \w Answer\w* \w a\w* \w fool\w* according \w to\w* \w his\w* folly,  
+\q2 \w lest\w* he \w be\w* \w wise\w* \w in\w* \w his\w* \w own\w* \w eyes\w*.   
+\q1
+\v 6 \w One\w* \w who\w* \w sends\w* \w a\w* \w message\w* \w by\w* \w the\w* \w hand\w* \w of\w* \w a\w* \w fool\w*  
+\q2 \w is\w* \w cutting\w* \w off\w* \w feet\w* \w and\w* \w drinking\w* \w violence\w*.   
+\q1
+\v 7 \w Like\w* \w the\w* \w legs\w* \w of\w* \w the\w* \w lame\w* \w that\w* \w hang\w* loose,  
+\q2 \w so\w* \w is\w* \w a\w* \w parable\w* \w in\w* \w the\w* \w mouth\w* \w of\w* \w fools\w*.   
+\q1
+\v 8 \w As\w* \w one\w* \w who\w* \w binds\w* \w a\w* stone \w in\w* \w a\w* \w sling\w*,  
+\q2 \w so\w* \w is\w* \w he\w* \w who\w* \w gives\w* \w honor\w* \w to\w* \w a\w* \w fool\w*.   
+\q1
+\v 9 \w Like\w* \w a\w* \w thorn\w* \w bush\w* \w that\w* \w goes\w* \w into\w* \w the\w* \w hand\w* \w of\w* \w a\w* \w drunkard\w*,  
+\q2 \w so\w* \w is\w* \w a\w* \w parable\w* \w in\w* \w the\w* \w mouth\w* \w of\w* \w fools\w*.   
+\q1
+\v 10 \w As\w* \w an\w* archer \w who\w* \w wounds\w* \w all\w*,  
+\q2 \w so\w* \w is\w* \w he\w* \w who\w* \w hires\w* \w a\w* \w fool\w*  
+\q2 \w or\w* \w he\w* \w who\w* \w hires\w* \w those\w* \w who\w* \w pass\w* \w by\w*.   
+\q1
+\v 11 \w As\w* \w a\w* \w dog\w* \w that\w* \w returns\w* \w to\w* \w his\w* \w vomit\w*,  
+\q2 \w so\w* \w is\w* \w a\w* \w fool\w* \w who\w* \w repeats\w* \w his\w* folly.   
+\q1
+\v 12 \w Do\w* \w you\w* \w see\w* \w a\w* \w man\w* \w wise\w* \w in\w* \w his\w* \w own\w* \w eyes\w*?  
+\q2 \w There\w* \w is\w* \w more\w* \w hope\w* \w for\w* \w a\w* \w fool\w* \w than\w* \w for\w* \w him\w*.   
+\q1
+\v 13 \w The\w* \w sluggard\w* says, “There \w is\w* \w a\w* \w lion\w* \w in\w* \w the\w* \w road\w*!  
+\q2 \w A\w* fierce \w lion\w* roams \w the\w* \w streets\w*!”   
+\q1
+\v 14 \w As\w* \w the\w* \w door\w* \w turns\w* \w on\w* \w its\w* \w hinges\w*,  
+\q2 \w so\w* does \w the\w* \w sluggard\w* \w on\w* \w his\w* \w bed\w*.   
+\q1
+\v 15 \w The\w* \w sluggard\w* \w buries\w* \w his\w* \w hand\w* \w in\w* \w the\w* \w dish\w*.  
+\q2 \w He\w* \w is\w* too \w lazy\w* \w to\w* \w bring\w* \w it\w* \w back\w* \w to\w* \w his\w* \w mouth\w*.   
+\q1
+\v 16 \w The\w* \w sluggard\w* \w is\w* \w wiser\w* \w in\w* \w his\w* \w own\w* \w eyes\w*  
+\q2 \w than\w* \w seven\w* \w men\w* \w who\w* \w answer\w* \w with\w* \w discretion\w*.   
+\q1
+\v 17 \w Like\w* \w one\w* \w who\w* grabs \w a\w* \w dog\w*’s ears  
+\q2 \w is\w* \w one\w* \w who\w* \w passes\w* \w by\w* \w and\w* \w meddles\w* \w in\w* \w a\w* \w quarrel\w* \w not\w* \w his\w* \w own\w*.   
+\q1
+\v 18 Like \w a\w* madman who shoots torches, \w arrows\w*, \w and\w* \w death\w*,   
+\q2
+\v 19 \w is\w* \w the\w* man \w who\w* \w deceives\w* \w his\w* \w neighbor\w* \w and\w* says, “Am \w I\w* \w not\w* \w joking\w*?”   
+\q1
+\v 20 \w For\w* lack \w of\w* \w wood\w* \w a\w* fire \w goes\w* \w out\w*.  
+\q2 Without \w gossip\w*, \w a\w* quarrel dies \w down\w*.   
+\q1
+\v 21 As \w coals\w* are \w to\w* \w hot\w* \w embers\w*,  
+\q2 \w and\w* \w wood\w* \w to\w* \w fire\w*,  
+\q2 so \w is\w* \w a\w* \w contentious\w* man \w to\w* kindling \w strife\w*.   
+\q1
+\v 22 \w The\w* \w words\w* \w of\w* \w a\w* \w whisperer\w* \w are\w* \w as\w* \w dainty\w* \w morsels\w*,  
+\q2 \w they\w* \w go\w* \w down\w* \w into\w* \w the\w* \w innermost\w* \w parts\w*.   
+\q1
+\v 23 \w Like\w* \w silver\w* \w dross\w* \w on\w* \w an\w* \w earthen\w* \w vessel\w*  
+\q2 \w are\w* \w the\w* \w lips\w* \w of\w* \w a\w* \w fervent\w* one \w with\w* \w an\w* \w evil\w* \w heart\w*.   
+\q1
+\v 24 \w A\w* malicious man disguises \w himself\w* \w with\w* \w his\w* \w lips\w*,  
+\q2 \w but\w* \w he\w* harbors evil \w in\w* \w his\w* \w heart\w*.   
+\q1
+\v 25 \w When\w* \w his\w* speech \w is\w* charming, don’t believe \w him\w*,  
+\q2 \w for\w* there \w are\w* \w seven\w* \w abominations\w* \w in\w* \w his\w* \w heart\w*.   
+\q1
+\v 26 \w His\w* malice \w may\w* \w be\w* concealed \w by\w* deception,  
+\q2 \w but\w* \w his\w* \w wickedness\w* \w will\w* \w be\w* \w exposed\w* \w in\w* \w the\w* \w assembly\w*.   
+\q1
+\v 27 Whoever \w digs\w* \w a\w* \w pit\w* \w shall\w* \w fall\w* \w into\w* \w it\w*.  
+\q2 Whoever \w rolls\w* \w a\w* stone, \w it\w* \w will\w* \w come\w* \w back\w* \w on\w* \w him\w*.   
+\q1
+\v 28 \w A\w* \w lying\w* \w tongue\w* \w hates\w* \w those\w* \w it\w* hurts;  
+\q2 \w and\w* \w a\w* \w flattering\w* \w mouth\w* \w works\w* \w ruin\w*.   
+\c 27  
+\q1
+\v 1 Don’t \w boast\w* \w about\w* \w tomorrow\w*;  
+\q2 \w for\w* \w you\w* don’t \w know\w* \w what\w* \w a\w* \w day\w* \w may\w* \w bring\w*.   
+\q1
+\v 2 \w Let\w* \w another\w* \w man\w* \w praise\w* \w you\w*,  
+\q2 \w and\w* \w not\w* \w your\w* own \w mouth\w*;  
+\q2 \w a\w* \w stranger\w*, \w and\w* \w not\w* \w your\w* own \w lips\w*.   
+\q1
+\v 3 \w A\w* stone \w is\w* \w heavy\w*,  
+\q2 \w and\w* \w sand\w* \w is\w* \w a\w* burden;  
+\q2 but \w a\w* fool’s \w provocation\w* \w is\w* \w heavier\w* than \w both\w*.   
+\q1
+\v 4 \w Wrath\w* \w is\w* cruel,  
+\q2 \w and\w* \w anger\w* \w is\w* overwhelming;  
+\q2 but \w who\w* \w is\w* able \w to\w* \w stand\w* \w before\w* \w jealousy\w*?   
+\q1
+\v 5 \w Better\w* \w is\w* \w open\w* \w rebuke\w*  
+\q2 \w than\w* \w hidden\w* love.   
+\q1
+\v 6 \w The\w* \w wounds\w* \w of\w* \w a\w* friend are faithful,  
+\q2 although \w the\w* \w kisses\w* \w of\w* an \w enemy\w* are profuse.   
+\q1
+\v 7 \w A\w* \w full\w* \w soul\w* loathes \w a\w* \w honeycomb\w*;  
+\q2 \w but\w* \w to\w* \w a\w* \w hungry\w* \w soul\w*, \w every\w* \w bitter\w* \w thing\w* \w is\w* \w sweet\w*.   
+\q1
+\v 8 \w As\w* \w a\w* \w bird\w* \w that\w* \w wanders\w* \w from\w* \w her\w* \w nest\w*,  
+\q2 \w so\w* \w is\w* \w a\w* man who \w wanders\w* \w from\w* \w his\w* \w home\w*.   
+\q1
+\v 9 \w Perfume\w* \w and\w* \w incense\w* bring \w joy\w* \w to\w* \w the\w* \w heart\w*;  
+\q2 so \w does\w* earnest \w counsel\w* \w from\w* \w a\w* \w man\w*’s \w friend\w*.   
+\q1
+\v 10 Don’t \w forsake\w* \w your\w* \w friend\w* \w and\w* \w your\w* father’s \w friend\w*.  
+\q2 Don’t \w go\w* \w to\w* \w your\w* \w brother\w*’s \w house\w* \w in\w* \w the\w* \w day\w* \w of\w* \w your\w* \w disaster\w*.  
+\q2 \w A\w* \w neighbor\w* \w who\w* \w is\w* \w near\w* \w is\w* \w better\w* \w than\w* \w a\w* \w distant\w* \w brother\w*.   
+\q1
+\v 11 \w Be\w* \w wise\w*, \w my\w* \w son\w*,  
+\q2 \w and\w* \w bring\w* \w joy\w* \w to\w* \w my\w* \w heart\w*,  
+\q2 \w then\w* \w I\w* \w can\w* \w answer\w* \w my\w* tormentor.   
+\q1
+\v 12 \w A\w* \w prudent\w* \w man\w* \w sees\w* \w danger\w* \w and\w* takes refuge;  
+\q2 \w but\w* \w the\w* \w simple\w* \w pass\w* \w on\w*, \w and\w* suffer \w for\w* \w it\w*.   
+\q1
+\v 13 \w Take\w* \w his\w* garment \w when\w* \w he\w* \w puts\w* \w up\w* \w collateral\w* \w for\w* \w a\w* \w stranger\w*.  
+\q2 \w Hold\w* \w it\w* \w for\w* \w a\w* wayward \w woman\w*!   
+\q1
+\v 14 \w He\w* who \w blesses\w* \w his\w* \w neighbor\w* \w with\w* \w a\w* \w loud\w* \w voice\w* \w early\w* \w in\w* \w the\w* \w morning\w*,  
+\q2 \w it\w* \w will\w* \w be\w* taken \w as\w* \w a\w* \w curse\w* \w by\w* \w him\w*.   
+\q1
+\v 15 \w A\w* \w continual\w* \w dropping\w* \w on\w* \w a\w* \w rainy\w* \w day\w*  
+\q2 \w and\w* \w a\w* \w contentious\w* wife \w are\w* \w alike\w*:   
+\q1
+\v 16 restraining \w her\w* \w is\w* \w like\w* restraining \w the\w* \w wind\w*,  
+\q2 \w or\w* \w like\w* grasping \w oil\w* \w in\w* \w his\w* \w right\w* \w hand\w*.   
+\b  
+\q1
+\v 17 \w Iron\w* \w sharpens\w* \w iron\w*;  
+\q2 \w so\w* \w a\w* \w man\w* \w sharpens\w* \w his\w* \w friend\w*’s \w countenance\w*.   
+\q1
+\v 18 \w Whoever\w* \w tends\w* \w the\w* \w fig\w* \w tree\w* \w shall\w* eat \w its\w* \w fruit\w*.  
+\q2 He \w who\w* looks \w after\w* \w his\w* master \w shall\w* be \w honored\w*.   
+\q1
+\v 19 \w Like\w* \w water\w* reflects \w a\w* \w face\w*,  
+\q2 \w so\w* \w a\w* \w man\w*’s \w heart\w* reflects \w the\w* \w man\w*.   
+\q1
+\v 20 \w Sheol\w*\f + \fr 27:20 \ft Sheol is the place of the dead.\f* \w and\w* Abaddon \w are\w* \w never\w* \w satisfied\w*;  
+\q2 \w and\w* \w a\w* man’s \w eyes\w* \w are\w* \w never\w* \w satisfied\w*.   
+\q1
+\v 21 \w The\w* \w crucible\w* \w is\w* \w for\w* \w silver\w*,  
+\q2 \w and\w* \w the\w* \w furnace\w* \w for\w* \w gold\w*;  
+\q2 but man \w is\w* refined \w by\w* \w his\w* \w praise\w*.   
+\q1
+\v 22 Though \w you\w* grind \w a\w* fool \w in\w* \w a\w* \w mortar\w* \w with\w* \w a\w* \w pestle\w* \w along\w* \w with\w* \w grain\w*,  
+\q2 \w yet\w* \w his\w* foolishness \w will\w* \w not\w* \w be\w* \w removed\w* \w from\w* \w him\w*.   
+\b  
+\q1
+\v 23 \w Know\w* \w well\w* \w the\w* \w state\w* \w of\w* \w your\w* \w flocks\w*,  
+\q2 \w and\w* \w pay\w* \w attention\w* \w to\w* \w your\w* \w herds\w*,   
+\q1
+\v 24 \w for\w* \w riches\w* \w are\w* \w not\w* \w forever\w*,  
+\q2 \w nor\w* \w does\w* \w the\w* \w crown\w* \w endure\w* \w to\w* \w all\w* \w generations\w*.   
+\q1
+\v 25 \w The\w* \w hay\w* \w is\w* \w removed\w*, \w and\w* \w the\w* \w new\w* \w growth\w* \w appears\w*,  
+\q2 \w the\w* grasses \w of\w* \w the\w* \w hills\w* \w are\w* gathered \w in\w*.   
+\q1
+\v 26 \w The\w* \w lambs\w* are \w for\w* your \w clothing\w*,  
+\q2 \w and\w* \w the\w* \w goats\w* are \w the\w* \w price\w* \w of\w* \w a\w* \w field\w*.   
+\q1
+\v 27 There \w will\w* \w be\w* \w plenty\w* \w of\w* \w goats\w*’ \w milk\w* \w for\w* \w your\w* \w food\w*,  
+\q2 \w for\w* \w your\w* \w family\w*’s \w food\w*,  
+\q2 \w and\w* \w for\w* \w the\w* nourishment \w of\w* \w your\w* servant \w girls\w*.   
+\c 28  
+\q1
+\v 1 \w The\w* \w wicked\w* \w flee\w* \w when\w* \w no\w* \w one\w* \w pursues\w*;  
+\q2 \w but\w* \w the\w* \w righteous\w* \w are\w* \w as\w* bold \w as\w* \w a\w* \w lion\w*.   
+\q1
+\v 2 \w In\w* \w rebellion\w*, \w a\w* land \w has\w* \w many\w* \w rulers\w*,  
+\q2 \w but\w* order \w is\w* maintained by \w a\w* \w man\w* \w of\w* understanding \w and\w* \w knowledge\w*.   
+\q1
+\v 3 \w A\w* \w needy\w* \w man\w* \w who\w* \w oppresses\w* \w the\w* \w poor\w*  
+\q2 \w is\w* like \w a\w* \w driving\w* \w rain\w* \w which\w* leaves no crops.   
+\q1
+\v 4 Those \w who\w* \w forsake\w* \w the\w* \w law\w* \w praise\w* \w the\w* \w wicked\w*;  
+\q2 \w but\w* those \w who\w* \w keep\w* \w the\w* \w law\w* \w contend\w* \w with\w* \w them\w*.   
+\q1
+\v 5 \w Evil\w* \w men\w* don’t understand \w justice\w*;  
+\q2 \w but\w* \w those\w* \w who\w* \w seek\w* \w the\w* \w LORD\w* understand \w it\w* fully.   
+\q1
+\v 6 \w Better\w* \w is\w* \w the\w* \w poor\w* \w who\w* \w walks\w* \w in\w* \w his\w* \w integrity\w*  
+\q2 \w than\w* \w he\w* \w who\w* \w is\w* \w perverse\w* \w in\w* \w his\w* \w ways\w*, \w and\w* \w he\w* \w is\w* \w rich\w*.   
+\q1
+\v 7 Whoever \w keeps\w* \w the\w* \w law\w* \w is\w* \w a\w* wise \w son\w*;  
+\q2 but \w he\w* \w who\w* \w is\w* \w a\w* \w companion\w* \w of\w* \w gluttons\w* shames \w his\w* \w father\w*.   
+\q1
+\v 8 \w He\w* \w who\w* \w increases\w* \w his\w* \w wealth\w* \w by\w* excessive \w interest\w*  
+\q2 \w gathers\w* \w it\w* \w for\w* one \w who\w* has \w pity\w* \w on\w* \w the\w* \w poor\w*.   
+\q1
+\v 9 \w He\w* \w who\w* \w turns\w* \w away\w* \w his\w* \w ear\w* \w from\w* \w hearing\w* \w the\w* \w law\w*,  
+\q2 \w even\w* \w his\w* \w prayer\w* \w is\w* \w an\w* \w abomination\w*.   
+\q1
+\v 10 Whoever causes \w the\w* \w upright\w* \w to\w* \w go\w* \w astray\w* \w in\w* \w an\w* \w evil\w* \w way\w*,  
+\q2 \w he\w* \w will\w* \w fall\w* \w into\w* \w his\w* \w own\w* trap;  
+\q2 \w but\w* \w the\w* \w blameless\w* \w will\w* \w inherit\w* \w good\w*.   
+\q1
+\v 11 \w The\w* \w rich\w* \w man\w* \w is\w* \w wise\w* \w in\w* \w his\w* \w own\w* \w eyes\w*;  
+\q2 but \w the\w* \w poor\w* \w who\w* \w has\w* understanding \w sees\w* \w through\w* \w him\w*.   
+\q1
+\v 12 \w When\w* \w the\w* \w righteous\w* \w triumph\w*, \w there\w* \w is\w* \w great\w* \w glory\w*;  
+\q2 \w but\w* \w when\w* \w the\w* \w wicked\w* \w rise\w*, \w men\w* \w hide\w* themselves.   
+\q1
+\v 13 \w He\w* \w who\w* \w conceals\w* \w his\w* \w sins\w* doesn’t \w prosper\w*,  
+\q2 \w but\w* whoever \w confesses\w* \w and\w* renounces \w them\w* \w finds\w* \w mercy\w*.   
+\q1
+\v 14 Blessed \w is\w* \w the\w* \w man\w* who \w always\w* \w fears\w*;  
+\q2 \w but\w* one who \w hardens\w* \w his\w* \w heart\w* \w falls\w* \w into\w* \w trouble\w*.   
+\q1
+\v 15 \w As\w* \w a\w* \w roaring\w* lion \w or\w* \w a\w* charging \w bear\w*,  
+\q2 \w so\w* \w is\w* \w a\w* \w wicked\w* \w ruler\w* \w over\w* \w helpless\w* \w people\w*.   
+\q1
+\v 16 \w A\w* tyrannical \w ruler\w* \w lacks\w* judgment.  
+\q2 \w One\w* \w who\w* \w hates\w* ill-gotten \w gain\w* \w will\w* \w have\w* \w long\w* \w days\w*.   
+\q1
+\v 17 \w A\w* \w man\w* \w who\w* \w is\w* tormented \w by\w* \w blood\w* \w guilt\w* \w will\w* \w be\w* \w a\w* \w fugitive\w* \w until\w* \w death\w*.  
+\q2 No \w one\w* \w will\w* \w support\w* \w him\w*.   
+\q1
+\v 18 Whoever \w walks\w* \w blamelessly\w* \w is\w* kept \w safe\w*;  
+\q2 \w but\w* one \w with\w* \w perverse\w* \w ways\w* \w will\w* \w fall\w* suddenly.   
+\q1
+\v 19 One who \w works\w* \w his\w* land \w will\w* \w have\w* \w an\w* \w abundance\w* \w of\w* \w food\w*;  
+\q2 \w but\w* one who \w chases\w* fantasies \w will\w* \w have\w* \w his\w* \w fill\w* \w of\w* \w poverty\w*.   
+\q1
+\v 20 \w A\w* faithful man \w is\w* \w rich\w* \w with\w* \w blessings\w*;  
+\q2 \w but\w* \w one\w* \w who\w* \w is\w* eager \w to\w* \w be\w* \w rich\w* \w will\w* \w not\w* \w go\w* \w unpunished\w*.   
+\q1
+\v 21 \w To\w* \w show\w* \w partiality\w* \w is\w* \w not\w* \w good\w*,  
+\q2 \w yet\w* \w a\w* \w man\w* \w will\w* do wrong \w for\w* \w a\w* \w piece\w* \w of\w* \w bread\w*.   
+\q1
+\v 22 \w A\w* stingy \w man\w* hurries \w after\w* \w riches\w*,  
+\q2 \w and\w* doesn’t \w know\w* \w that\w* \w poverty\w* waits \w for\w* \w him\w*.   
+\q1
+\v 23 \w One\w* \w who\w* \w rebukes\w* \w a\w* man \w will\w* afterward \w find\w* \w more\w* \w favor\w*  
+\q2 \w than\w* \w one\w* \w who\w* \w flatters\w* \w with\w* \w the\w* \w tongue\w*.   
+\q1
+\v 24 Whoever \w robs\w* \w his\w* father or \w his\w* mother \w and\w* says, “\w It\w*’s not wrong,”  
+\q2 \w is\w* \w a\w* partner \w with\w* \w a\w* \w destroyer\w*.   
+\q1
+\v 25 \w One\w* \w who\w* \w is\w* \w greedy\w* \w stirs\w* \w up\w* \w strife\w*;  
+\q2 \w but\w* \w one\w* \w who\w* trusts \w in\w* \w the\w* \w LORD\w* \w will\w* \w prosper\w*.   
+\q1
+\v 26 \w One\w* \w who\w* trusts \w in\w* \w himself\w* \w is\w* \w a\w* \w fool\w*;  
+\q2 \w but\w* \w one\w* \w who\w* \w walks\w* \w in\w* \w wisdom\w* \w is\w* kept safe.   
+\q1
+\v 27 \w One\w* \w who\w* \w gives\w* \w to\w* \w the\w* \w poor\w* \w has\w* \w no\w* \w lack\w*;  
+\q2 \w but\w* \w one\w* \w who\w* closes \w his\w* \w eyes\w* \w will\w* \w have\w* \w many\w* \w curses\w*.   
+\q1
+\v 28 \w When\w* \w the\w* \w wicked\w* \w rise\w*, \w men\w* \w hide\w* \w themselves\w*;  
+\q2 \w but\w* \w when\w* they perish, \w the\w* \w righteous\w* thrive.   
+\c 29  
+\q1
+\v 1 He who \w is\w* often rebuked \w and\w* stiffens \w his\w* \w neck\w*  
+\q2 \w will\w* \w be\w* \w destroyed\w* \w suddenly\w*, \w with\w* no \w remedy\w*.   
+\q1
+\v 2 \w When\w* \w the\w* \w righteous\w* thrive, \w the\w* \w people\w* \w rejoice\w*;  
+\q2 \w but\w* \w when\w* \w the\w* \w wicked\w* \w rule\w*, \w the\w* \w people\w* groan.   
+\q1
+\v 3 Whoever loves \w wisdom\w* brings \w joy\w* \w to\w* \w his\w* father;  
+\q2 \w but\w* \w a\w* \w companion\w* \w of\w* \w prostitutes\w* squanders \w his\w* \w wealth\w*.   
+\q1
+\v 4 \w The\w* \w king\w* \w by\w* \w justice\w* makes \w the\w* land stable,  
+\q2 \w but\w* \w he\w* \w who\w* \w takes\w* \w bribes\w* \w tears\w* \w it\w* \w down\w*.   
+\q1
+\v 5 \w A\w* \w man\w* \w who\w* \w flatters\w* \w his\w* \w neighbor\w*  
+\q2 \w spreads\w* \w a\w* \w net\w* \w for\w* \w his\w* \w feet\w*.   
+\q1
+\v 6 \w An\w* \w evil\w* \w man\w* \w is\w* \w snared\w* \w by\w* \w his\w* \w sin\w*,  
+\q2 \w but\w* \w the\w* \w righteous\w* \w can\w* \w sing\w* \w and\w* \w be\w* \w glad\w*.   
+\q1
+\v 7 \w The\w* \w righteous\w* care \w about\w* \w justice\w* \w for\w* \w the\w* \w poor\w*.  
+\q2 \w The\w* \w wicked\w* aren’t \w concerned\w* \w about\w* \w knowledge\w*.   
+\q1
+\v 8 Mockers stir \w up\w* \w a\w* \w city\w*,  
+\q2 \w but\w* \w wise\w* \w men\w* \w turn\w* \w away\w* anger.   
+\q1
+\v 9 If \w a\w* \w wise\w* \w man\w* \w goes\w* \w to\w* court \w with\w* \w a\w* foolish \w man\w*,  
+\q2 \w the\w* fool \w rages\w* \w or\w* scoffs, \w and\w* there \w is\w* no \w peace\w*.   
+\q1
+\v 10 \w The\w* bloodthirsty \w hate\w* \w a\w* \w man\w* \w of\w* \w integrity\w*;  
+\q2 \w and\w* \w they\w* \w seek\w* \w the\w* \w life\w* \w of\w* \w the\w* \w upright\w*.   
+\q1
+\v 11 \w A\w* \w fool\w* vents \w all\w* \w of\w* \w his\w* \w anger\w*,  
+\q2 \w but\w* \w a\w* \w wise\w* \w man\w* \w brings\w* himself \w under\w* control.   
+\q1
+\v 12 If \w a\w* \w ruler\w* \w listens\w* \w to\w* \w lies\w*,  
+\q2 \w all\w* \w of\w* \w his\w* officials \w are\w* \w wicked\w*.   
+\q1
+\v 13 \w The\w* \w poor\w* \w man\w* \w and\w* \w the\w* oppressor \w have\w* \w this\w* \w in\w* \w common\w*:  
+\q2 \w The\w* \w LORD\w* gives \w sight\w* \w to\w* \w the\w* \w eyes\w* \w of\w* \w both\w*.   
+\q1
+\v 14 \w The\w* \w king\w* \w who\w* fairly \w judges\w* \w the\w* \w poor\w*,  
+\q2 \w his\w* \w throne\w* \w shall\w* \w be\w* \w established\w* \w forever\w*.   
+\q1
+\v 15 \w The\w* \w rod\w* \w of\w* \w correction\w* \w gives\w* \w wisdom\w*,  
+\q2 but \w a\w* \w child\w* \w left\w* \w to\w* himself \w causes\w* shame \w to\w* \w his\w* mother.   
+\q1
+\v 16 \w When\w* \w the\w* \w wicked\w* \w increase\w*, \w sin\w* \w increases\w*;  
+\q2 \w but\w* \w the\w* \w righteous\w* \w will\w* \w see\w* \w their\w* downfall.   
+\q1
+\v 17 \w Correct\w* \w your\w* \w son\w*, \w and\w* \w he\w* \w will\w* \w give\w* \w you\w* \w peace\w*;  
+\q2 yes, \w he\w* \w will\w* \w bring\w* \w delight\w* \w to\w* \w your\w* \w soul\w*.   
+\q1
+\v 18 Where there \w is\w* no revelation, \w the\w* \w people\w* cast off \w restraint\w*;  
+\q2 \w but\w* one \w who\w* \w keeps\w* \w the\w* \w law\w* \w is\w* blessed.   
+\q1
+\v 19 \w A\w* \w servant\w* \w can\w*’t \w be\w* \w corrected\w* \w by\w* \w words\w*.  
+\q2 \w Though\w* \w he\w* understands, \w yet\w* \w he\w* \w will\w* \w not\w* respond.   
+\q1
+\v 20 \w Do\w* \w you\w* \w see\w* \w a\w* \w man\w* \w who\w* \w is\w* hasty \w in\w* \w his\w* \w words\w*?  
+\q2 \w There\w* \w is\w* \w more\w* \w hope\w* \w for\w* \w a\w* \w fool\w* \w than\w* \w for\w* \w him\w*.   
+\q1
+\v 21 He \w who\w* \w pampers\w* \w his\w* \w servant\w* \w from\w* \w youth\w*  
+\q2 \w will\w* \w have\w* \w him\w* \w become\w* \w a\w* \w son\w* \w in\w* \w the\w* end.   
+\q1
+\v 22 \w An\w* \w angry\w* \w man\w* \w stirs\w* \w up\w* \w strife\w*,  
+\q2 \w and\w* \w a\w* \w wrathful\w* \w man\w* \w abounds\w* \w in\w* \w sin\w*.   
+\q1
+\v 23 \w A\w* \w man\w*’s \w pride\w* \w brings\w* \w him\w* \w low\w*,  
+\q2 \w but\w* one \w of\w* \w lowly\w* \w spirit\w* \w gains\w* \w honor\w*.   
+\q1
+\v 24 Whoever \w is\w* \w an\w* accomplice \w of\w* \w a\w* \w thief\w* \w is\w* \w an\w* \w enemy\w* \w of\w* \w his\w* \w own\w* \w soul\w*.  
+\q2 \w He\w* takes \w an\w* oath, \w but\w* dares \w not\w* testify.   
+\q1
+\v 25 \w The\w* \w fear\w* \w of\w* man proves \w to\w* \w be\w* \w a\w* \w snare\w*,  
+\q2 \w but\w* whoever \w puts\w* \w his\w* trust \w in\w* \w the\w* \w LORD\w* \w is\w* \w kept\w* \w safe\w*.   
+\q1
+\v 26 \w Many\w* \w seek\w* \w the\w* \w ruler\w*’s \w favor\w*,  
+\q2 \w but\w* \w a\w* \w man\w*’s \w justice\w* \w comes\w* \w from\w* \w the\w* \w LORD\w*.   
+\q1
+\v 27 \w A\w* dishonest \w man\w* detests \w the\w* \w righteous\w*,  
+\q2 \w and\w* \w the\w* \w upright\w* \w in\w* \w their\w* \w ways\w* detest \w the\w* \w wicked\w*.   
+\c 30  
+\p
+\v 1 \w The\w* \w words\w* \w of\w* Agur \w the\w* \w son\w* \w of\w* \w Jakeh\w*, \w the\w* revelation:  
+\q1 \w the\w* \w man\w* \w says\w* \w to\w* Ithiel,  
+\q2 \w to\w* Ithiel \w and\w* Ucal:   
+\q1
+\v 2 “\w Surely\w* \w I\w* am \w the\w* most \w ignorant\w* man,  
+\q2 \w and\w* don’t \w have\w* \w a\w* man’s understanding.   
+\q1
+\v 3 \w I\w* \w have\w* \w not\w* \w learned\w* \w wisdom\w*,  
+\q2 \w neither\w* do \w I\w* \w have\w* \w the\w* \w knowledge\w* \w of\w* \w the\w* \w Holy\w* \w One\w*.   
+\q1
+\v 4 \w Who\w* \w has\w* \w ascended\w* \w up\w* \w into\w* \w heaven\w*, \w and\w* \w descended\w*?  
+\q2 \w Who\w* \w has\w* \w gathered\w* \w the\w* \w wind\w* \w in\w* \w his\w* \w fists\w*?  
+\q2 \w Who\w* \w has\w* \w bound\w* \w the\w* \w waters\w* \w in\w* \w his\w* \w garment\w*?  
+\q2 \w Who\w* \w has\w* \w established\w* \w all\w* \w the\w* ends \w of\w* \w the\w* \w earth\w*?  
+\q2 \w What\w* \w is\w* \w his\w* \w name\w*, \w and\w* \w what\w* \w is\w* \w his\w* \w son\w*’s \w name\w*, \w if\w* \w you\w* \w know\w*?   
+\b  
+\q1
+\v 5 “\w Every\w* word \w of\w* God \w is\w* flawless.  
+\q2 \w He\w* \w is\w* \w a\w* \w shield\w* \w to\w* \w those\w* \w who\w* \w take\w* \w refuge\w* \w in\w* \w him\w*.   
+\q1
+\v 6 Don’t \w you\w* \w add\w* \w to\w* \w his\w* \w words\w*,  
+\q2 \w lest\w* \w he\w* \w reprove\w* \w you\w*, \w and\w* \w you\w* \w be\w* found \w a\w* \w liar\w*.   
+\b  
+\q1
+\v 7 “\w Two\w* \w things\w* \w I\w* \w have\w* \w asked\w* \w of\w* \w you\w*.  
+\q2 Don’t \w deny\w* \w me\w* \w before\w* \w I\w* \w die\w*.   
+\q1
+\v 8 \w Remove\w* \w far\w* \w from\w* \w me\w* \w falsehood\w* \w and\w* \w lies\w*.  
+\q2 \w Give\w* \w me\w* \w neither\w* \w poverty\w* \w nor\w* \w riches\w*.  
+\q2 \w Feed\w* \w me\w* \w with\w* \w the\w* \w food\w* \w that\w* \w is\w* needful \w for\w* \w me\w*,   
+\q1
+\v 9 \w lest\w* \w I\w* \w be\w* \w full\w*, \w deny\w* \w you\w*, \w and\w* say, ‘\w Who\w* \w is\w* \w the\w* \w LORD\w*?’  
+\q2 \w or\w* \w lest\w* \w I\w* \w be\w* \w poor\w*, \w and\w* \w steal\w*,  
+\q2 \w and\w* \w so\w* dishonor \w the\w* \w name\w* \w of\w* \w my\w* \w God\w*.   
+\b  
+\q1
+\v 10 “Don’t \w slander\w* \w a\w* \w servant\w* \w to\w* \w his\w* master,  
+\q2 \w lest\w* \w he\w* \w curse\w* \w you\w*, \w and\w* \w you\w* \w be\w* held guilty.   
+\b  
+\q1
+\v 11 There \w is\w* \w a\w* \w generation\w* \w that\w* \w curses\w* \w their\w* father,  
+\q2 \w and\w* doesn’t \w bless\w* \w their\w* mother.   
+\q1
+\v 12 There \w is\w* \w a\w* \w generation\w* \w that\w* \w is\w* \w pure\w* \w in\w* \w their\w* \w own\w* \w eyes\w*,  
+\q2 \w yet\w* \w are\w* \w not\w* \w washed\w* \w from\w* \w their\w* \w filthiness\w*.   
+\q1
+\v 13 There \w is\w* \w a\w* \w generation\w*, oh \w how\w* \w lofty\w* \w are\w* \w their\w* \w eyes\w*!  
+\q2 \w Their\w* \w eyelids\w* \w are\w* \w lifted\w* \w up\w*.   
+\q1
+\v 14 There \w is\w* \w a\w* \w generation\w* whose \w teeth\w* \w are\w* like \w swords\w*,  
+\q2 \w and\w* \w their\w* \w jaws\w* like \w knives\w*,  
+\q2 \w to\w* devour \w the\w* \w poor\w* \w from\w* \w the\w* earth, \w and\w* \w the\w* \w needy\w* \w from\w* \w among\w* men.   
+\b  
+\q1
+\v 15 “\w The\w* \w leech\w* \w has\w* \w two\w* \w daughters\w*:  
+\q2 ‘\w Give\w*, \w give\w*.’  
+\b  
+\q1 “There \w are\w* \w three\w* \w things\w* \w that\w* \w are\w* \w never\w* \w satisfied\w*;  
+\q2 \w four\w* \w that\w* don’t say, ‘\w Enough\w*!’:   
+\q2
+\v 16 \w Sheol\w*,\f + \fr 30:16 \ft Sheol is the place of the dead.\f*  
+\q2 \w the\w* \w barren\w* \w womb\w*,  
+\q2 \w the\w* earth \w that\w* \w is\w* \w not\w* \w satisfied\w* \w with\w* \w water\w*,  
+\q2 \w and\w* \w the\w* fire \w that\w* doesn’t say, ‘\w Enough\w*!’   
+\b  
+\q1
+\v 17 “\w The\w* \w eye\w* \w that\w* \w mocks\w* \w at\w* \w his\w* \w father\w*,  
+\q2 \w and\w* scorns \w obedience\w* \w to\w* \w his\w* mother,  
+\q2 \w the\w* \w ravens\w* \w of\w* \w the\w* \w valley\w* \w shall\w* \w pick\w* \w it\w* \w out\w*,  
+\q2 \w the\w* \w young\w* \w eagles\w* \w shall\w* eat \w it\w*.   
+\b  
+\q1
+\v 18 “\w There\w* \w are\w* \w three\w* \w things\w* \w which\w* \w are\w* \w too\w* \w amazing\w* \w for\w* \w me\w*,  
+\q2 \w four\w* \w which\w* \w I\w* don’t \w understand\w*:   
+\q2
+\v 19 \w The\w* \w way\w* \w of\w* \w an\w* \w eagle\w* \w in\w* \w the\w* \w air\w*,  
+\q2 \w the\w* \w way\w* \w of\w* \w a\w* \w serpent\w* \w on\w* \w a\w* \w rock\w*,  
+\q2 \w the\w* \w way\w* \w of\w* \w a\w* ship \w in\w* \w the\w* \w middle\w* \w of\w* \w the\w* \w sea\w*,  
+\q2 \w and\w* \w the\w* \w way\w* \w of\w* \w a\w* \w man\w* \w with\w* \w a\w* \w maiden\w*.   
+\b  
+\q1
+\v 20 “\w So\w* \w is\w* \w the\w* \w way\w* \w of\w* an \w adulterous\w* woman:  
+\q2 \w She\w* eats \w and\w* \w wipes\w* \w her\w* \w mouth\w*,  
+\q2 \w and\w* \w says\w*, ‘\w I\w* \w have\w* \w done\w* \w nothing\w* \w wrong\w*.’   
+\b  
+\q1
+\v 21 “\w For\w* \w three\w* \w things\w* \w the\w* earth \w trembles\w*,  
+\q2 \w and\w* \w under\w* \w four\w*, \w it\w* \w can\w*’t \w bear\w* \w up\w*:   
+\q2
+\v 22 \w For\w* \w a\w* \w servant\w* \w when\w* \w he\w* \w is\w* \w king\w*,  
+\q2 \w a\w* \w fool\w* \w when\w* \w he\w* \w is\w* \w filled\w* \w with\w* \w food\w*,   
+\q2
+\v 23 \w for\w* \w an\w* \w unloved\w* \w woman\w* \w when\w* \w she\w* \w is\w* \w married\w*,  
+\q2 \w and\w* \w a\w* \w servant\w* \w who\w* \w is\w* \w heir\w* \w to\w* \w her\w* \w mistress\w*.   
+\b  
+\q1
+\v 24 “\w There\w* \w are\w* four \w things\w* \w which\w* \w are\w* \w little\w* on \w the\w* earth,  
+\q2 \w but\w* \w they\w* \w are\w* \w exceedingly\w* \w wise\w*:   
+\q2
+\v 25 \w The\w* \w ants\w* \w are\w* \w not\w* \w a\w* \w strong\w* \w people\w*,  
+\q2 \w yet\w* \w they\w* \w provide\w* \w their\w* \w food\w* \w in\w* \w the\w* \w summer\w*.   
+\q2
+\v 26 \w The\w* hyraxes \w are\w* \w but\w* \w a\w* \w feeble\w* \w folk\w*,  
+\q2 \w yet\w* \w make\w* \w they\w* \w their\w* \w houses\w* \w in\w* \w the\w* \w rocks\w*.   
+\q2
+\v 27 \w The\w* locusts \w have\w* \w no\w* \w king\w*,  
+\q2 \w yet\w* \w they\w* advance \w in\w* \w ranks\w*.   
+\q2
+\v 28 \w You\w* can \w catch\w* \w a\w* \w lizard\w* \w with\w* \w your\w* \w hands\w*,  
+\q2 yet \w it\w* \w is\w* \w in\w* \w kings\w*’ \w palaces\w*.   
+\b  
+\q1
+\v 29 “\w There\w* \w are\w* \w three\w* \w things\w* \w which\w* \w are\w* \w stately\w* \w in\w* \w their\w* \w march\w*,  
+\q2 \w four\w* \w which\w* \w are\w* \w stately\w* \w in\w* \w going\w*:   
+\q2
+\v 30 \w The\w* \w lion\w*, \w which\w* \w is\w* \w mightiest\w* \w among\w* animals,  
+\q2 \w and\w* doesn’t \w turn\w* \w away\w* \w for\w* \w any\w*;   
+\q2
+\v 31 \w the\w* \w greyhound\w*;  
+\q2 \w the\w* \w male\w* \w goat\w*;  
+\q2 \w and\w* \w the\w* \w king\w* \w against\w* whom there \w is\w* no rising \w up\w*.   
+\b  
+\q1
+\v 32 “If \w you\w* \w have\w* \w done\w* \w foolishly\w* \w in\w* lifting \w up\w* \w yourself\w*,  
+\q2 \w or\w* if \w you\w* \w have\w* \w thought\w* \w evil\w*,  
+\q1 \w put\w* \w your\w* \w hand\w* \w over\w* \w your\w* \w mouth\w*.   
+\q2
+\v 33 \w For\w* \w as\w* \w the\w* \w churning\w* \w of\w* \w milk\w* \w produces\w* \w butter\w*,  
+\q2 \w and\w* \w the\w* \w wringing\w* \w of\w* \w the\w* nose \w produces\w* \w blood\w*,  
+\q2 \w so\w* \w the\w* \w forcing\w* \w of\w* wrath \w produces\w* \w strife\w*.”   
+\c 31  
+\p
+\v 1 \w The\w* \w words\w* \w of\w* \w King\w* \w Lemuel\w*—\w the\w* revelation \w which\w* \w his\w* mother \w taught\w* \w him\w*:   
+\b  
+\q1
+\v 2 “Oh, \w my\w* \w son\w*!  
+\q2 Oh, \w son\w* \w of\w* \w my\w* womb!  
+\q2 Oh, \w son\w* \w of\w* \w my\w* \w vows\w*!   
+\q1
+\v 3 Don’t \w give\w* \w your\w* \w strength\w* \w to\w* women,  
+\q2 nor \w your\w* \w ways\w* \w to\w* \w that\w* \w which\w* \w destroys\w* \w kings\w*.   
+\q1
+\v 4 \w It\w* \w is\w* \w not\w* \w for\w* \w kings\w*, \w Lemuel\w*,  
+\q2 \w it\w* \w is\w* \w not\w* \w for\w* \w kings\w* \w to\w* \w drink\w* \w wine\w*,  
+\q2 nor \w for\w* \w princes\w* \w to\w* say, ‘Where \w is\w* \w strong\w* \w drink\w*?’   
+\q1
+\v 5 \w lest\w* \w they\w* \w drink\w*, \w and\w* \w forget\w* \w the\w* \w law\w*,  
+\q2 \w and\w* \w pervert\w* \w the\w* \w justice\w* due \w to\w* \w anyone\w* \w who\w* \w is\w* \w afflicted\w*.   
+\q1
+\v 6 \w Give\w* \w strong\w* \w drink\w* \w to\w* \w him\w* \w who\w* \w is\w* ready \w to\w* perish,  
+\q2 \w and\w* \w wine\w* \w to\w* \w the\w* \w bitter\w* \w in\w* \w soul\w*.   
+\q1
+\v 7 \w Let\w* \w him\w* \w drink\w*, \w and\w* \w forget\w* \w his\w* \w poverty\w*,  
+\q2 \w and\w* \w remember\w* \w his\w* \w misery\w* \w no\w* \w more\w*.   
+\q1
+\v 8 \w Open\w* \w your\w* \w mouth\w* \w for\w* \w the\w* mute,  
+\q2 \w in\w* \w the\w* \w cause\w* \w of\w* \w all\w* \w who\w* \w are\w* left desolate.   
+\q1
+\v 9 \w Open\w* \w your\w* \w mouth\w*, \w judge\w* \w righteously\w*,  
+\q2 \w and\w* serve \w justice\w* \w to\w* \w the\w* \w poor\w* \w and\w* \w needy\w*.”   
+\b  
+\q1
+\v 10 \f + \fr 31:10 \ft Proverbs 31:10-31 form an acrostic, with each verse starting with each letter of the Hebrew alphabet, in order.\f*\w Who\w* \w can\w* \w find\w* \w a\w* \w worthy\w* woman?  
+\q2 \w For\w* \w her\w* value \w is\w* \w far\w* \w above\w* \w rubies\w*.   
+\q1
+\v 11 \w The\w* \w heart\w* \w of\w* \w her\w* \w husband\w* trusts \w in\w* \w her\w*.  
+\q2 \w He\w* \w shall\w* \w have\w* \w no\w* \w lack\w* \w of\w* \w gain\w*.   
+\q1
+\v 12 \w She\w* \w does\w* \w him\w* \w good\w*, \w and\w* \w not\w* \w harm\w*,  
+\q2 \w all\w* \w the\w* \w days\w* \w of\w* \w her\w* \w life\w*.   
+\q1
+\v 13 \w She\w* \w seeks\w* \w wool\w* \w and\w* \w flax\w*,  
+\q2 \w and\w* \w works\w* eagerly \w with\w* \w her\w* \w hands\w*.   
+\q1
+\v 14 She \w is\w* \w like\w* \w the\w* \w merchant\w* ships.  
+\q2 She brings \w her\w* \w bread\w* \w from\w* \w afar\w*.   
+\q1
+\v 15 \w She\w* \w rises\w* \w also\w* \w while\w* \w it\w* \w is\w* \w yet\w* \w night\w*,  
+\q2 \w gives\w* \w food\w* \w to\w* \w her\w* \w household\w*,  
+\q2 \w and\w* \w portions\w* \w for\w* \w her\w* servant \w girls\w*.   
+\q1
+\v 16 \w She\w* \w considers\w* \w a\w* \w field\w*, \w and\w* \w buys\w* \w it\w*.  
+\q2 \w With\w* \w the\w* \w fruit\w* \w of\w* \w her\w* \w hands\w*, \w she\w* \w plants\w* \w a\w* \w vineyard\w*.   
+\q1
+\v 17 She \w arms\w* \w her\w* \w waist\w* \w with\w* \w strength\w*,  
+\q2 \w and\w* makes \w her\w* \w arms\w* \w strong\w*.   
+\q1
+\v 18 \w She\w* perceives \w that\w* \w her\w* \w merchandise\w* \w is\w* profitable.  
+\q2 \w Her\w* \w lamp\w* doesn’t \w go\w* \w out\w* \w by\w* \w night\w*.   
+\q1
+\v 19 \w She\w* lays \w her\w* \w hands\w* \w to\w* \w the\w* \w distaff\w*,  
+\q2 \w and\w* \w her\w* \w hands\w* \w hold\w* \w the\w* \w spindle\w*.   
+\q1
+\v 20 \w She\w* opens \w her\w* \w arms\w* \w to\w* \w the\w* \w poor\w*;  
+\q2 yes, \w she\w* \w extends\w* \w her\w* \w hands\w* \w to\w* \w the\w* \w needy\w*.   
+\q1
+\v 21 \w She\w* \w is\w* \w not\w* \w afraid\w* \w of\w* \w the\w* \w snow\w* \w for\w* \w her\w* \w household\w*,  
+\q2 \w for\w* \w all\w* \w her\w* \w household\w* \w are\w* \w clothed\w* \w with\w* \w scarlet\w*.   
+\q1
+\v 22 She \w makes\w* \w for\w* herself carpets \w of\w* \w tapestry\w*.  
+\q2 \w Her\w* \w clothing\w* \w is\w* \w fine\w* \w linen\w* \w and\w* purple.   
+\q1
+\v 23 \w Her\w* \w husband\w* \w is\w* respected \w in\w* \w the\w* \w gates\w*,  
+\q2 \w when\w* \w he\w* \w sits\w* \w among\w* \w the\w* \w elders\w* \w of\w* \w the\w* land.   
+\q1
+\v 24 She \w makes\w* \w linen\w* \w garments\w* \w and\w* \w sells\w* \w them\w*,  
+\q2 \w and\w* \w delivers\w* sashes \w to\w* \w the\w* \w merchant\w*.   
+\q1
+\v 25 \w Strength\w* \w and\w* \w dignity\w* \w are\w* \w her\w* \w clothing\w*.  
+\q2 She \w laughs\w* \w at\w* \w the\w* \w time\w* \w to\w* come.   
+\q1
+\v 26 \w She\w* \w opens\w* \w her\w* \w mouth\w* \w with\w* \w wisdom\w*.  
+\q2 Kind \w instruction\w* \w is\w* \w on\w* \w her\w* \w tongue\w*.   
+\q1
+\v 27 \w She\w* \w looks\w* \w well\w* \w to\w* \w the\w* \w ways\w* \w of\w* her \w household\w*,  
+\q2 \w and\w* doesn’t \w eat\w* \w the\w* \w bread\w* \w of\w* \w idleness\w*.   
+\q1
+\v 28 \w Her\w* \w children\w* \w rise\w* \w up\w* \w and\w* call \w her\w* blessed.  
+\q2 \w Her\w* \w husband\w* \w also\w* \w praises\w* \w her\w*:   
+\q1
+\v 29 “\w Many\w* \w women\w* \w do\w* noble \w things\w*,  
+\q2 \w but\w* \w you\w* \w excel\w* \w them\w* \w all\w*.”   
+\q1
+\v 30 \w Charm\w* \w is\w* \w deceitful\w*, \w and\w* \w beauty\w* \w is\w* \w vain\w*;  
+\q2 \w but\w* \w a\w* woman \w who\w* \w fears\w* \w the\w* \w LORD\w*, \w she\w* \w shall\w* \w be\w* \w praised\w*.   
+\q1
+\v 31 \w Give\w* \w her\w* \w of\w* \w the\w* \w fruit\w* \w of\w* \w her\w* \w hands\w*!  
+\q2 \w Let\w* \w her\w* \w works\w* \w praise\w* \w her\w* \w in\w* \w the\w* \w gates\w*!   

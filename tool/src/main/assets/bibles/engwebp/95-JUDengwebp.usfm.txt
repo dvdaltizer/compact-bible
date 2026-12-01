@@ -1,0 +1,39 @@
+\id JUD 65-JUD-web.sfm World English Bible (WEB) 
+\ide UTF-8
+\h Jude 
+\toc1 The Letter from Jude 
+\toc2 Jude 
+\toc3 Jud 
+\mt1 The Letter from Jude  
+\c 1  
+\p
+\v 1 \w Jude\w*,\f + \fr 1:1 \ft or, Judah\f* \w a\w* \w servant\w* \w of\w* \w Jesus\w* \w Christ\w*,\f + \fr 1:1 \ft “Christ” means “Anointed One”.\f* \w and\w* brother \w of\w* \w James\w*, \w to\w* \w those\w* \w who\w* \w are\w* \w called\w*, sanctified \w by\w* \w God\w* \w the\w* \w Father\w*, \w and\w* \w kept\w* \w for\w* \w Jesus\w* \w Christ\w*:  
+\v 2 \w May\w* \w mercy\w*, \w peace\w*, \w and\w* love \w be\w* \w multiplied\w* \w to\w* \w you\w*.   
+\p
+\v 3 Beloved, \w while\w* \w I\w* \w was\w* \w very\w* \w eager\w* \w to\w* \w write\w* \w to\w* \w you\w* \w about\w* \w our\w* \w common\w* \w salvation\w*, \w I\w* \w was\w* constrained \w to\w* \w write\w* \w to\w* \w you\w* \w exhorting\w* \w you\w* \w to\w* \w contend\w* \w earnestly\w* \w for\w* \w the\w* \w faith\w* \w which\w* \w was\w* once \w for\w* \w all\w* \w delivered\w* \w to\w* \w the\w* saints.  
+\v 4 \w For\w* \w there\w* \w are\w* \w certain\w* \w men\w* \w who\w* \w crept\w* \w in\w* secretly, \w even\w* \w those\w* \w who\w* \w were\w* \w long\w* \w ago\w* \w written\w* \w about\w* \w for\w* \w this\w* \w condemnation\w*: ungodly \w men\w*, \w turning\w* \w the\w* \w grace\w* \w of\w* \w our\w* \w God\w* \w into\w* indecency, \w and\w* denying \w our\w* \w only\w* \w Master\w*, \w God\w*, \w and\w* \w Lord\w*, \w Jesus\w* \w Christ\w*.   
+\p
+\v 5 \w Now\w* \w I\w* \w desire\w* \w to\w* \w remind\w* \w you\w*, \w though\w* \w you\w* already \w know\w* \w this\w*, \w that\w* \w the\w* \w Lord\w*, \w having\w* \w saved\w* \w a\w* \w people\w* \w out\w* \w of\w* \w the\w* \w land\w* \w of\w* Egypt, \w afterward\w* destroyed \w those\w* \w who\w* didn’\w t\w* \w believe\w*.  
+\v 6 Angels \w who\w* didn’\w t\w* \w keep\w* \w their\w* \w first\w* domain, \w but\w* deserted \w their\w* \w own\w* \w dwelling\w* place, \w he\w* \w has\w* \w kept\w* \w in\w* everlasting \w bonds\w* \w under\w* \w darkness\w* \w for\w* \w the\w* \w judgment\w* \w of\w* \w the\w* \w great\w* \w day\w*.  
+\v 7 \w Even\w* \w as\w* \w Sodom\w* \w and\w* \w Gomorrah\w* \w and\w* \w the\w* \w cities\w* \w around\w* \w them\w*, \w having\w* \w in\w* \w the\w* \w same\w* \w way\w* \w as\w* \w these\w* given \w themselves\w* \w over\w* \w to\w* sexual \w immorality\w* \w and\w* gone \w after\w* \w strange\w* \w flesh\w*, \w are\w* shown \w as\w* \w an\w* \w example\w*, \w suffering\w* \w the\w* \w punishment\w* \w of\w* eternal \w fire\w*.  
+\v 8 \w Yet\w* \w in\w* \w the\w* \w same\w* \w way\w*, \w these\w* \w also\w* \w in\w* \w their\w* \w dreaming\w* \w defile\w* \w the\w* \w flesh\w*, despise \w authority\w*, \w and\w* slander celestial beings.  
+\v 9 \w But\w* \w Michael\w*, \w the\w* archangel, \w when\w* \w contending\w* \w with\w* \w the\w* \w devil\w* \w and\w* \w arguing\w* \w about\w* \w the\w* \w body\w* \w of\w* \w Moses\w*, \w dared\w* \w not\w* \w bring\w* \w against\w* \w him\w* \w an\w* abusive \w condemnation\w*, \w but\w* \w said\w*, “\w May\w* \w the\w* \w Lord\w* \w rebuke\w* \w you\w*!”  
+\v 10 \w But\w* \w these\w* \w speak\w* evil \w of\w* \w whatever\w* \w things\w* \w they\w* don’\w t\w* \w know\w*. \w They\w* \w are\w* \w destroyed\w* \w in\w* \w these\w* \w things\w* \w that\w* \w they\w* \w understand\w* \w naturally\w*, \w like\w* \w the\w* \w creatures\w* \w without\w* reason.  
+\v 11 \w Woe\w* \w to\w* \w them\w*! \w For\w* \w they\w* \w went\w* \w in\w* \w the\w* \w way\w* \w of\w* \w Cain\w*, \w and\w* \w ran\w* riotously \w in\w* \w the\w* \w error\w* \w of\w* Balaam \w for\w* \w hire\w*, \w and\w* perished \w in\w* \w Korah\w*’s rebellion.  
+\v 12 \w These\w* \w are\w* \w hidden\w* rocky \w reefs\w* \w in\w* \w your\w* love feasts \w when\w* \w they\w* \w feast\w* \w with\w* \w you\w*, shepherds \w who\w* \w without\w* fear \w feed\w* \w themselves\w*; \w clouds\w* \w without\w* water, \w carried\w* \w along\w* \w by\w* winds; \w autumn\w* \w trees\w* \w without\w* fruit, \w twice\w* dead, plucked \w up\w* \w by\w* \w the\w* \w roots\w*;  
+\v 13 wild \w waves\w* \w of\w* \w the\w* \w sea\w*, foaming \w out\w* \w their\w* \w own\w* shame; \w wandering\w* stars, \w for\w* \w whom\w* \w the\w* \w blackness\w* \w of\w* \w darkness\w* \w has\w* been \w reserved\w* \w forever\w*.  
+\v 14 \w About\w* \w these\w* \w also\w* \w Enoch\w*, \w the\w* \w seventh\w* \w from\w* Adam, \w prophesied\w*, \w saying\w*, “\w Behold\w*,\f + \fr 1:14 \ft “Behold”, from “ἰδοὺ”, means look at, take notice, observe, see, or gaze at. It is often used as an interjection.\f* \w the\w* \w Lord\w* \w came\w* \w with\w* \w ten\w* \w thousands\w* \w of\w* \w his\w* holy ones,  
+\v 15 \w to\w* \w execute\w* \w judgment\w* \w on\w* \w all\w*, \w and\w* \w to\w* \w convict\w* \w all\w* \w the\w* ungodly \w of\w* \w all\w* \w their\w* \w works\w* \w of\w* ungodliness \w which\w* \w they\w* \w have\w* \w done\w* \w in\w* \w an\w* ungodly \w way\w*, \w and\w* \w of\w* \w all\w* \w the\w* \w hard\w* \w things\w* \w which\w* ungodly sinners \w have\w* \w spoken\w* \w against\w* \w him\w*.”  
+\v 16 \w These\w* \w are\w* \w murmurers\w* \w and\w* \w complainers\w*, \w walking\w* \w after\w* \w their\w* \w lusts\w*—\w and\w* \w their\w* \w mouth\w* \w speaks\w* proud \w things\w*—showing respect \w of\w* \w persons\w* \w to\w* gain \w advantage\w*.   
+\p
+\v 17 \w But\w* \w you\w*, beloved, \w remember\w* \w the\w* \w words\w* \w which\w* \w have\w* \w been\w* spoken \w before\w* \w by\w* \w the\w* apostles \w of\w* \w our\w* \w Lord\w* \w Jesus\w* \w Christ\w*.  
+\v 18 \w They\w* \w said\w* \w to\w* \w you\w*, “\w In\w* \w the\w* \w last\w* \w time\w* \w there\w* \w will\w* \w be\w* \w mockers\w*, \w walking\w* \w after\w* \w their\w* \w own\w* ungodly \w lusts\w*.”  
+\v 19 \w These\w* \w are\w* \w those\w* \w who\w* \w cause\w* divisions \w and\w* \w are\w* \w sensual\w*, \w not\w* \w having\w* \w the\w* \w Spirit\w*.   
+\p
+\v 20 \w But\w* \w you\w*, beloved, keep \w building\w* \w up\w* \w yourselves\w* \w on\w* \w your\w* most \w holy\w* \w faith\w*, \w praying\w* \w in\w* \w the\w* \w Holy\w* \w Spirit\w*.  
+\v 21 \w Keep\w* \w yourselves\w* \w in\w* \w God\w*’\w s\w* love, \w looking\w* \w for\w* \w the\w* \w mercy\w* \w of\w* \w our\w* \w Lord\w* \w Jesus\w* \w Christ\w* \w to\w* eternal \w life\w*.  
+\v 22 \w On\w* \w some\w* \w have\w* compassion, \w making\w* \w a\w* \w distinction\w*,  
+\v 23 \w and\w* \w some\w* \w save\w*, snatching \w them\w* \w out\w* \w of\w* \w the\w* \w fire\w* \w with\w* \w fear\w*, \w hating\w* \w even\w* \w the\w* clothing \w stained\w* \w by\w* \w the\w* \w flesh\w*.   
+\p
+\v 24 \w Now\w* \w to\w* \w him\w* \w who\w* \w is\w* \w able\w* \w to\w* \w keep\w* \w them\w*\f + \fr 1:24 \ft TR and NU read “you”\f* \w from\w* stumbling, \w and\w* \w to\w* \w present\w* \w you\w* faultless \w before\w* \w the\w* \w presence\w* \w of\w* \w his\w* \w glory\w* \w in\w* \w great\w* joy,  
+\v 25 \w to\w* \w God\w* \w our\w* \w Savior\w*, \w who\w* \w alone\w* \w is\w* wise, \w be\w* \w glory\w* \w and\w* \w majesty\w*, \w dominion\w* \w and\w* \w power\w*, \w both\w* \w now\w* \w and\w* \w forever\w*. Amen.   

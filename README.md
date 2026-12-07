@@ -5,7 +5,7 @@ by Slow Pixels. It began as CompactBible for the Mudita Kompakt; the Bible itsel
 across unchanged, and every screen was made again from Light's own kit.
 
 <p>
-  <img src="assets/home.png" alt="Home: a pen drawing of the sun rising over hills, the day's verse under it, the morning reading with a small sun beside it, and Search, Read and the books along the foot" height="320">
+  <img src="assets/home.png" alt="Home: a pen drawing of the sun rising over hills, the day's verse under it, the morning reading with a small sun beside it, today's reading-plan day, and Search, Read and the books along the foot" height="320">
   <img src="assets/reader.png" alt="Psalm 23: the book's name in spaced capitals, a large thin chapter number, the heading and the poetry indented; along the foot the speaker, BSB and the books" height="320">
   <img src="assets/listen.png" alt="Psalm 23 read aloud: a thin bar beside the verse being read, and the speaker along the foot showing its sound waves" height="320">
 </p>

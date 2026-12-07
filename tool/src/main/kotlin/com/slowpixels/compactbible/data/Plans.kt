@@ -22,6 +22,9 @@ class Plan(val id: String, val name: String, val about: String, val days: Int, p
 
     fun day(n: Int): List<Reading> = schedule.getOrElse(n - 1) { emptyList() }
 
+    /** Day [n]'s chapters in the order they're read: "Genesis 1–2, Matthew 1" is Genesis 1, Genesis 2, Matthew 1. */
+    fun chapters(n: Int): List<Pair<String, Int>> = day(n).flatMap { r -> (r.from..r.to).map { r.book to it } }
+
     companion object {
         private val all = Canon.protestant.map { it.code }
         private val ot = all.take(39)

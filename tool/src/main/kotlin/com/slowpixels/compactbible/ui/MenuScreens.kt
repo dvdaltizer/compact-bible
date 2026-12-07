@@ -49,15 +49,17 @@ class MenuScreen(sealed: SealedLightActivity) : Page(sealed) {
         val saved by Hub.saved.all.collectAsState()
         val active by Hub.plans.active.collectAsState()
         val audio by Listen.state.collectAsState()
-        val evening = remember { Hub.daily.isEvening() }
+        // In three groups, by what they're for: what's yours, how it reads, and the tool itself. The day's reading
+        // isn't here: Home has it.
         ListPage("Menu", back = { goBack() }) {
             if (audio.active) Item("Listening", "${Canon.single(Canon.name(audio.book), audio.book)} ${audio.chapter}") { open(::ListenScreen) }
-            Item(if (evening) "Evening reading" else "Morning reading") { open(::DevotionalScreen) }
             Item("Plans", active.mapNotNull { p -> Plan.byId(p.id)?.let { p.next(it) } }.firstOrNull()?.let { "Day $it" }) { open(::PlansScreen) }
             Item("Saved", saved.size.takeIf { it > 0 }?.toString()) { open(::SavedScreen) }
+            Gap()
             Item("Translation", Hub.abbr(s.translation)) { open(::TranslationsScreen) }
-            Item("Text", "${s.textSize}") { open(::TextScreen) }
+            Item("Text", "${s.font.label}, ${s.textSize}") { open(::TextScreen) }
             Item("Volume keys", s.pageKeys.label) { open(::VolumeKeysScreen) }
+            Gap()
             Item("Help") { open(::HelpScreen) }
             Item("About") { open(::AboutScreen) }
         }
@@ -121,21 +123,20 @@ class VolumeKeysScreen(sealed: SealedLightActivity) : Page(sealed) {
  * wants them, read online (the ESV and NIV, CSB, NKJV… with a free code of their own); the other
  * English ones free to download from eBible.org (2–4 MB); then other languages.
  */
+/**
+ * Which translation to read: the ones ready, to choose from. Adding more (online with a code, or a download) is a page
+ * of its own, so this one stays short.
+ */
 class TranslationsScreen(sealed: SealedLightActivity) : Page(sealed) {
-    private var error by mutableStateOf("")
-
     @Composable
     override fun ColumnScope.Body() {
         val s by Hub.settings.values.collectAsState()
         val installed by Hub.bibles.installed.collectAsState()
-        val busy by Hub.bibles.busy.collectAsState()
         val online by Hub.bibles.online.collectAsState()
+        val fetching by Hub.bibles.keeping.collectAsState()
         val catalog = Hub.bibles.catalog
         ListPage("Translation", back = { goBack() }) {
-            if (error.isNotEmpty()) Note(error)
-            Heading("Ready to read")
             val ready = catalog.filter { it.id in installed } + online.mapNotNull { Hub.bibles.translation(it.id) }
-            val fetching by Hub.bibles.keeping.collectAsState()
             val keptNow = remember(installed, fetching) { ready.mapNotNull { t -> Hub.bibles.kept(t.id)?.let { t.id to it } }.toMap() }
             for (t in ready) Choice(t.name, t.id == s.translation, when {
                 t.online == null -> "${t.abbr} · ${t.language}"
@@ -146,7 +147,28 @@ class TranslationsScreen(sealed: SealedLightActivity) : Page(sealed) {
                 Hub.settings.update { it.copy(translation = t.id) }
                 goBack()
             }
-            Heading("Add more if you want")
+            Gap()
+            Item("Add a translation", detail = "The NIV, ESV and more, or free to download") { open(::AddTranslationScreen) }
+            LightText("The speaker marks those read aloud in their own words; the others are read aloud in the BSB. " +
+                "Hold a translation for its details.", LightTextVariant.Fine,
+                Modifier.padding(vertical = 1f.gridUnitsAsDp()), lighten = true)
+        }
+    }
+}
+
+/** More translations: the popular ones read online with a free code of the reader's own, then those free to download. */
+class AddTranslationScreen(sealed: SealedLightActivity) : Page(sealed) {
+    private var error by mutableStateOf("")
+
+    @Composable
+    override fun ColumnScope.Body() {
+        val installed by Hub.bibles.installed.collectAsState()
+        val busy by Hub.bibles.busy.collectAsState()
+        val online by Hub.bibles.online.collectAsState()
+        val catalog = Hub.bibles.catalog
+        ListPage("Add a translation", back = { goBack() }) {
+            if (error.isNotEmpty()) Note(error)
+            Heading("Read online")
             LightText("Popular translations, free to read over the internet. Each needs a free code from its publisher.",
                 LightTextVariant.Fine, Modifier.padding(bottom = 0.25f.gridUnitsAsDp()), lighten = true)
             // The ESV stays listed once added, as the way to its code.
@@ -155,12 +177,9 @@ class TranslationsScreen(sealed: SealedLightActivity) : Page(sealed) {
             Item("NIV, CSB, NLT and more", if (picked > 0) "$picked ADDED" else "ADD", "Up to three · Needs a free code from api.bible") { open(::ApiBibleScreen) }
             val english = catalog.filter { it.language == "English" && it.id !in installed }
             if (english.isNotEmpty()) Heading("Free to download")
-            for (t in english) Item(t.name, busy[t.id] ?: "GET", "${t.abbr} · ${t.contents}", caps = true) { get(t, busy) }
+            for (t in english) Item(t.name, busy[t.id] ?: "GET", "${t.abbr} · ${t.contents}") { get(t, busy) }
             Heading("Other languages")
             Item("Languages", catalog.count { it.language != "English" }.toString()) { open(::LanguagesScreen) }
-            LightText("The speaker marks those read aloud in their own words; the others are read aloud in the BSB. " +
-                "Hold a translation you have for its details.", LightTextVariant.Fine,
-                Modifier.padding(vertical = 1f.gridUnitsAsDp()), lighten = true)
         }
     }
 
@@ -224,10 +243,10 @@ class TranslationInfoScreen(sealed: SealedLightActivity, private val id: String)
         // Counted on the phone when the page opens, and again whenever fetching starts, gets further or stops.
         val kept = remember(id, fetching[id]) { Hub.bibles.kept(id) }
         val online = remember(id) { Hub.bibles.bible(id) as? OnlineBible }
-        ListPage(t.abbr, back = { goBack() }, bottom = if (id != s.translation) listOf(LightBarButton.Text("REMOVE", onClick = {
+        ListPage(t.abbr, back = { goBack() }, bottom = if (id != s.translation) trashBar("Remove ${t.abbr}") {
             val detail = if (service != null) "You can add it again any time. Your highlights and notes stay." else "Your highlights and notes stay."
             open { AskScreen(it, "Remove ${t.abbr}?", detail, "Remove") { Hub.remove(id); goBack() } }
-        })) else null) {
+        } else null) {
             Fact("Name", t.name)
             if (service != null) {
                 Fact("Read", "Online, from ${service.publisher} (${service.site}).")
@@ -237,7 +256,7 @@ class TranslationInfoScreen(sealed: SealedLightActivity, private val id: String)
                 else KeepOffline(t.abbr, kept, online)
             } else {
                 Fact("Contains", t.contents)
-                Fact("Licence", t.license)
+                Fact("License", t.license)
                 if (copyright.isNotEmpty()) Fact("From the publisher", copyright.take(1200))
             }
         }
@@ -310,6 +329,8 @@ class HelpScreen(sealed: SealedLightActivity) : Page(sealed) {
                 "While listening" to "The page scrolls along as it reads. If you scroll away, it stays put until you tap Follow at the " +
                     "bottom. Swiping to another chapter moves the audio with you. Tap the dots at the top for speed, sleep timer, and " +
                     "verse-by-verse controls, or tap along the line there to jump to a verse.",
+                "Reading plans" to "Open the day's reading from Home or Menu > Plans and read. At the end of the day's last chapter, " +
+                    "tap the check to finish the day, then go on to the next.",
                 "Words of Jesus" to "Shown in bold by default. Turn this off in Menu > Text.",
                 "Search tips" to "Search finds verses with all of your words. Put a phrase \"in quotes\" to match it exactly.",
                 "More translations" to "Menu > Translation: add the ESV, NIV and more if you want.",
@@ -328,7 +349,7 @@ class AboutScreen(sealed: SealedLightActivity) : Page(sealed) {
                 "and others to add if you want; the Berean Standard Bible read aloud, Spurgeon's Morning and Evening, reading plans, and " +
                 "your own highlights, bookmarks and notes.", LightTextVariant.Paragraph, gap)
             LightText("No ads or tracking, and no account needed. What you keep stays on this phone.", LightTextVariant.Paragraph, gap)
-            Item("Sources and licences") { open(::SourcesScreen) }
+            Item("Sources and licenses") { open(::SourcesScreen) }
             LightText("Version ${Hub.VERSION}", LightTextVariant.Paragraph, Modifier.padding(top = 1f.gridUnitsAsDp()), lighten = true)
             LightText("Made by Slow Pixels", LightTextVariant.Paragraph, lighten = true)
         }
@@ -340,7 +361,7 @@ class SourcesScreen(sealed: SealedLightActivity) : Page(sealed) {
     override fun ColumnScope.Body() {
         ListPage("Sources", back = { goBack() }) {
             Fact("Bible texts", "Public domain and Creative Commons translations from eBible.org, and the NET Bible by permission of " +
-                "Biblical Studies Press (netbible.com). Hold a translation for its licence.")
+                "Biblical Studies Press (netbible.com). Hold a translation for its license.")
             Fact("Read online, if you add them", "The English Standard Version " +
                 "from Crossway (api.esv.org), with your own free code. The NIV, CSB, NKJV and others through API.Bible from the American " +
                 "Bible Society (api.bible), with your own free code. Each is free for a free tool like this one, and only as much as its " +
@@ -354,8 +375,8 @@ class SourcesScreen(sealed: SealedLightActivity) : Page(sealed) {
                 "people's votes. It's on the phone; nothing is sent. Read each one in its chapter.")
             Fact("Privacy", "Highlights, bookmarks, notes and plans stay on this phone. The tool reaches the internet only to download a translation " +
                 "you ask for (eBible.org), to read a translation you added online (Crossway or API.Bible, which see the chapters " +
-                "asked for), and to stream the reading aloud (openbible.com, or Crossway for the ESV's). Your codes stay on this phone.")
-            Fact("Code", "Free and open source, MIT licence. Built on Light's own kit.")
+                "asked for), and to stream the reading aloud (openbible.com, or Crossway for the ESV's). Your codes stay on this phone, sealed.")
+            Fact("Code", "Free and open source, MIT license. Built on Light's own kit.")
         }
     }
 }

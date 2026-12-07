@@ -137,7 +137,7 @@ class SearchScreen(sealed: SealedLightActivity) : Page(sealed) {
             val options = rememberKeyboardOptions()
             val text = rememberTextFieldState(query)
             LightTextInputEditor(
-                title = "Search", state = text, keyboardOptionsFlow = options, submitLabel = "SEARCH", singleLine = true,
+                title = "Search", state = text, keyboardOptionsFlow = options, submitLabel = "SEARCH", singleLine = true, autoCapitalize = false,
                 onSubmit = { q ->
                     val t = q.toString().trim()
                     if (t.isNotEmpty()) find(t)
@@ -155,7 +155,10 @@ class SearchScreen(sealed: SealedLightActivity) : Page(sealed) {
             problem = null
             // First what the search is about, if it names a topic; the words come from the translation being read, or,
             // for one read online that hasn't kept the chapter, from the BSB (it isn't fetched a passage at a time).
-            topics = withContext(Dispatchers.IO) {
+            // A reference typed ("psalm 23", "John 3:16") is a place to go, not a topic: OpenBible names some topics after
+            // passages, and their lists only crowd the Go to row. A book's name alone ("job") may still be a topic.
+            val reference = query.any { it.isDigit() } && Canon.parse(query) != null
+            topics = if (reference) null else withContext(Dispatchers.IO) {
                 runCatching {
                     Topics.find(query)?.let { found ->
                         val bsb = if (bible.online) Hub.bibles.bible(Hub.BSB) else null

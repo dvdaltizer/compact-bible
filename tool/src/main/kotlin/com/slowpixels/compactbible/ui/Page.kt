@@ -1,19 +1,20 @@
 package com.slowpixels.compactbible.ui
 
 import androidx.compose.foundation.ExperimentalFoundationApi
+import androidx.compose.foundation.ScrollState
 import androidx.compose.foundation.background
 import androidx.compose.foundation.combinedClickable
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ColumnScope
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.ScrollState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
@@ -22,7 +23,9 @@ import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.heading
+import androidx.compose.ui.semantics.role
 import androidx.compose.ui.semantics.selected
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.style.TextAlign
@@ -44,6 +47,7 @@ import com.thelightphone.sdk.ui.LightThemeController
 import com.thelightphone.sdk.ui.LightThemeTokens
 import com.thelightphone.sdk.ui.LightTopBar
 import com.thelightphone.sdk.ui.LightTopBarCenter
+import com.thelightphone.sdk.ui.designVerticalPxToDp
 import com.thelightphone.sdk.ui.gridUnitsAsDp
 import com.thelightphone.sdk.ui.lightClickable
 
@@ -84,8 +88,8 @@ abstract class Page(sealed: SealedLightActivity) : SimpleLightScreen<Unit>(seale
     abstract fun ColumnScope.Body()
 
     /** Opens [ref] in the reader: the one under this screen if there is one, else a new one over it. Null: where reading left off. */
-    fun read(ref: Ref?, choose: Boolean = false) {
-        Hub.goto = ref?.let { Hub.Goto(it, choose) }
+    fun read(ref: Ref?, choose: Boolean = false, plan: Hub.PlanVisit? = null) {
+        Hub.goto = ref?.let { Hub.Goto(it, choose, plan) }
         if (Hub.readers > 0) { Hub.closeToReader = true; goBack() }
         else navigateTo(::ReaderScreen)
     }
@@ -105,7 +109,7 @@ fun BackBar(title: String, back: () -> Unit, right: LightBarButton? = null, onTi
 /** A sub-screen: a back arrow and title over a scrolling list, and maybe a bar of actions at the foot. */
 @Composable
 fun ColumnScope.ListPage(
-    title: String, back: () -> Unit, right: LightBarButton? = null, bottom: List<LightBarButton>? = null,
+    title: String, back: () -> Unit, right: LightBarButton? = null, bottom: List<LightBarButton?>? = null,
     scroll: ScrollState = rememberScrollState(), rows: @Composable ColumnScope.() -> Unit,
 ) {
     BackBar(title, back, right)
@@ -144,17 +148,49 @@ fun Item(label: String, value: String? = null, detail: String? = null, caps: Boo
         Row(verticalAlignment = Alignment.CenterVertically) {
             if (lead != null) Box(Modifier.padding(end = 0.5f.gridUnitsAsDp())) { lead() }
             val text = if (caps) label.uppercase() else label
-            if (value == null) LightText(text, LightTextVariant.Copy, Modifier.weight(1f), lighten = lighten, maxLines = 2, overflow = TextOverflow.Ellipsis)
-            else {
-                LightText(text, LightTextVariant.Copy, Modifier.padding(end = if (audio) 0f.gridUnitsAsDp() else 1f.gridUnitsAsDp()), lighten = lighten,
-                    maxLines = 1, overflow = TextOverflow.Ellipsis)
-                if (audio) Speaker(Modifier.padding(end = 1f.gridUnitsAsDp()))
-                LightText(value, LightTextVariant.Copy, Modifier.weight(1f), align = TextAlign.End, lighten = true, maxLines = 1, overflow = TextOverflow.Ellipsis)
+            if (value == null) {
+                LightText(text, LightTextVariant.Copy, Modifier.weight(1f, fill = false), lighten = lighten, maxLines = 2, overflow = TextOverflow.Ellipsis)
+                if (audio) Speaker()
+            } else {
+                // The name gives way to the value, a word or two that must be read whole ("GET", "ADDED", "BSB"): a long
+                // name takes a second line rather than cut the value short.
+                Row(Modifier.weight(1f).padding(end = 1f.gridUnitsAsDp()), verticalAlignment = Alignment.CenterVertically) {
+                    LightText(text, LightTextVariant.Copy, Modifier.weight(1f, fill = false), lighten = lighten, maxLines = 2, overflow = TextOverflow.Ellipsis)
+                    if (audio) Speaker()
+                }
+                LightText(value, LightTextVariant.Copy, align = TextAlign.End, lighten = true, maxLines = 1)
             }
         }
         if (!detail.isNullOrEmpty()) LightText(detail, LightTextVariant.Fine, lighten = true, maxLines = detailLines, overflow = TextOverflow.Ellipsis)
     }
 }
+
+/**
+ * Something of the owner's that can be changed, shown as a field (Joe's note on Memo, 2026-11-09): its value in Heading
+ * type over a line, a small label under it; a tap changes it.
+ */
+@Composable
+fun Field(value: String, label: String, onClick: () -> Unit) {
+    val colors = LightThemeTokens.colors
+    Column(Modifier.fillMaxWidth().padding(top = 0.75f.gridUnitsAsDp(), bottom = 1f.gridUnitsAsDp()).lightClickable(onClick = onClick)
+        .semantics(mergeDescendants = true) { role = Role.Button }) {
+        LightText(value, LightTextVariant.Heading, maxLines = 1, overflow = TextOverflow.Ellipsis)
+        Spacer(Modifier.height(0.5f.gridUnitsAsDp()))
+        Box(Modifier.fillMaxWidth().height(3f.designVerticalPxToDp()).background(colors.content))
+        LightText(label, LightTextVariant.Detail, Modifier.padding(top = 0.4f.gridUnitsAsDp()), lighten = true)
+    }
+}
+
+/** A code shown in a field without giving it away: dots, then its last four. */
+fun hidden(code: String) = "•••• " + code.takeLast(4)
+
+/** Light's way to take something away (Joe): the trash can at the left of the foot, leading to a question. */
+fun trashBar(what: String, onClick: () -> Unit): List<LightBarButton?> =
+    listOf(LightBarButton.LightIcon(LightIcons.TRASH, onClick = onClick, contentDescription = what), null)
+
+/** The space between two groups of rows, where a heading would say less than the gap. */
+@Composable
+fun Gap() = Spacer(Modifier.height(1.25f.gridUnitsAsDp()))
 
 /** A small speaker after a translation's name: it can be read aloud in its own words. */
 @Composable

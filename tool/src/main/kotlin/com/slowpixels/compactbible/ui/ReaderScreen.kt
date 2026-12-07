@@ -14,12 +14,14 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ColumnScope
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.RowScope
 import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyListState
@@ -75,6 +77,7 @@ import com.slowpixels.compactbible.data.Chapter
 import com.slowpixels.compactbible.data.Kind
 import com.slowpixels.compactbible.data.Online
 import com.slowpixels.compactbible.data.PageKeys
+import com.slowpixels.compactbible.data.Plan
 import com.slowpixels.compactbible.data.Saved
 import com.slowpixels.compactbible.data.referenceLabel
 import com.slowpixels.compactbible.read.ChapterLayout
@@ -83,6 +86,7 @@ import com.thelightphone.sdk.SealedLightActivity
 import com.thelightphone.sdk.ui.LightBarButton
 import com.thelightphone.sdk.ui.LightBottomBar
 import com.thelightphone.sdk.ui.LightIcon
+import com.thelightphone.sdk.ui.LightIconConfiguration
 import com.thelightphone.sdk.ui.LightIcons
 import com.thelightphone.sdk.ui.LightText
 import com.thelightphone.sdk.ui.LightTextVariant
@@ -147,6 +151,7 @@ class ReaderScreen(sealed: SealedLightActivity) : Page(sealed) {
         Hub.closeToReader = false
         Hub.goto?.let { g ->
             Hub.goto = null
+            Hub.planVisit = g.plan
             go(g.ref.book, g.ref.chapter, maxOf(1, g.ref.verse))
             if (Listen.state.value.active) following = false
             if (g.choose && g.ref.verse > 0) chosen.addAll(g.ref.verse..maxOf(g.ref.verse, g.ref.end))
@@ -571,8 +576,16 @@ class ReaderScreen(sealed: SealedLightActivity) : Page(sealed) {
      */
     @Composable
     private fun ChapterEnd(bible: Bible) {
-        val next = bible.step(book, chapterNo, true)
-        val before = bible.step(book, chapterNo, false)
+        // Opened from a reading plan's day, its chapters go in the day's order (Old and New Together goes from Genesis
+        // to Matthew), and the day's last chapter ends with a check to finish the day rather than the next chapter.
+        val visit = Hub.planVisit
+        val plan = remember(visit) { visit?.let { Plan.byId(it.id) } }
+        val days = remember(visit, plan) { if (visit != null && plan != null) plan.chapters(visit.day) else emptyList() }
+        val at = days.indexOf(book to chapterNo)
+        val inPlan = at >= 0 && visit != null && plan != null
+        val active by Hub.plans.active.collectAsState()
+        val before = if (inPlan && at > 0) days[at - 1] else bible.step(book, chapterNo, false)
+        val next = if (inPlan) days.getOrNull(at + 1) else bible.step(book, chapterNo, true)
         val credit = remember(bible.id) { Hub.bibles.translation(bible.id)?.credit }
         if (credit != null) LightText(credit, LightTextVariant.Fine, Modifier.fillMaxWidth().padding(top = 1f.gridUnitsAsDp(), end = 0.5f.gridUnitsAsDp()),
             align = TextAlign.End, lighten = true)
@@ -582,13 +595,42 @@ class ReaderScreen(sealed: SealedLightActivity) : Page(sealed) {
                 LightIcon(LightIcons.BACK, size = 1.5f, contentDescription = null)
                 LightText(chapterName(bible, before).uppercase(), LightTextVariant.Fine, Modifier.padding(start = 0.4f.gridUnitsAsDp()), maxLines = 2)
             } else Box(Modifier.weight(1f))
-            if (next != null) Row(Modifier.weight(1f).lightClickable { go(next.first, next.second) }.semantics(mergeDescendants = true) {},
-                verticalAlignment = Alignment.CenterVertically, horizontalArrangement = androidx.compose.foundation.layout.Arrangement.End) {
-                LightText(chapterName(bible, next).uppercase(), LightTextVariant.Fine, Modifier.padding(end = 0.4f.gridUnitsAsDp()), align = TextAlign.End, maxLines = 2)
-                LightIcon(LightIcons.ARROW_RIGHT, size = 1.5f, contentDescription = null)
+            when {
+                next != null -> EndLink(chapterName(bible, next).uppercase(), LightIcons.ARROW_RIGHT) { go(next.first, next.second) }
+                inPlan -> {
+                    val v = visit!!
+                    val done = active.firstOrNull { it.id == v.id }?.done?.contains(v.day) == true
+                    val following = remember(active) { Hub.plans.progress(v.id)?.next(plan!!) }
+                    when {
+                        !done -> EndLink("FINISH DAY ${v.day}", picture = checkMark(), says = "Finish day ${v.day} of ${plan!!.name}") {
+                            Hub.plans.start(v.id)
+                            Hub.plans.mark(v.id, v.day, true)
+                            status = "Day ${v.day} of ${plan.name} is read."
+                        }
+                        following != null -> EndLink("DAY $following", LightIcons.ARROW_RIGHT, says = "Start day $following") {
+                            val first = plan!!.chapters(following).firstOrNull() ?: return@EndLink
+                            Hub.planVisit = Hub.PlanVisit(v.id, following)
+                            go(first.first, first.second)
+                        }
+                        else -> LightText("PLAN FINISHED", LightTextVariant.Fine, Modifier.weight(1f).padding(end = 0.5f.gridUnitsAsDp()),
+                            align = TextAlign.End, lighten = true)
+                    }
+                }
+                else -> Box(Modifier.weight(1f))
             }
         }
     }
+
+    /** The right-hand way on at a chapter's end: words, then a small picture, the whole of it to tap. */
+    @Composable
+    private fun RowScope.EndLink(words: String, icon: LightIconConfiguration? = null, picture: Painter? = null, says: String? = null,
+                                 onClick: () -> Unit) =
+        Row(Modifier.weight(1f).lightClickable(onClick = onClick).semantics(mergeDescendants = true) { if (says != null) contentDescription = says },
+            verticalAlignment = Alignment.CenterVertically, horizontalArrangement = androidx.compose.foundation.layout.Arrangement.End) {
+            LightText(words, LightTextVariant.Fine, Modifier.padding(end = 0.4f.gridUnitsAsDp()), align = TextAlign.End, maxLines = 2)
+            if (icon != null) LightIcon(icon, size = 1.5f, contentDescription = null)
+            if (picture != null) androidx.compose.foundation.Image(picture, contentDescription = null, modifier = Modifier.size(1.5f.gridUnitsAsDp()))
+        }
 }
 
 private fun chapterName(bible: Bible, at: Pair<String, Int>) = "${Canon.single(bible.name(at.first), at.first)} ${at.second}"
@@ -683,3 +725,18 @@ private fun speakerOff(): Painter {
     return rememberVectorPainter(icon)
 }
 
+/**
+ * A check mark, for finishing a plan's day: LightOS has none (its "accept" is a triangle). Drawn on Light's 30-point
+ * sheet at the weight of its arrows, in the theme's colour.
+ */
+@Composable
+private fun checkMark(): Painter {
+    val color = LightThemeTokens.colors.content
+    val icon = remember(color) {
+        ImageVector.Builder("check", 30.dp, 30.dp, 30f, 30f).addPath(
+            pathData = addPathNodes("M5.5 15.5 L12 22 L24.5 8.5"),
+            stroke = SolidColor(color), strokeLineWidth = 2.9f, strokeLineCap = StrokeCap.Square, strokeLineJoin = StrokeJoin.Miter,
+        ).build()
+    }
+    return rememberVectorPainter(icon)
+}

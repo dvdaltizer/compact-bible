@@ -465,8 +465,14 @@ class LocalBible(id: String, private val dir: File) : Bible(id) {
         return out to count
     }
 
-    override fun copyright(): String = runCatching {
-        File(dir, "copr.htm").readText().replace(Regex("<[^>]+>"), " ").replace("&nbsp;", " ").replace("&copy;", "©")
-            .replace("&amp;", "&").replace(Regex("\\s+"), " ").trim()
-    }.getOrDefault("")
+    override fun copyright(): String = runCatching { plainPage(File(dir, "copr.htm").readText()) }.getOrDefault("")
 }
+
+private val NOT_WORDS = Regex("<head.*?</head>|<ul class=.tnav.*?</ul>|<script.*?</script>|<style.*?</style>", setOf(RegexOption.DOT_MATCHES_ALL, RegexOption.IGNORE_CASE))
+private val TAG = Regex("<[^>]+>")
+
+/**
+ * A translation's licence page (eBible.org's copr.htm) as plain words: without the page's head, its row of links to
+ * other pages ("^ < >") and its markup. The Kompakt's, word for word.
+ */
+internal fun plainPage(html: String): String = Html.decode(html.removePrefix("\uFEFF").replace(NOT_WORDS, " ").replace(TAG, " ")).collapse().trim()

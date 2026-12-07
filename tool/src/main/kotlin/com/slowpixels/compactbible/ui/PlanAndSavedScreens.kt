@@ -28,6 +28,7 @@ import com.slowpixels.compactbible.data.Saved
 import com.thelightphone.sdk.SealedLightActivity
 import com.thelightphone.sdk.rememberKeyboardOptions
 import com.thelightphone.sdk.ui.LightBarButton
+import com.thelightphone.sdk.ui.LightBottomBar
 import com.thelightphone.sdk.ui.LightIcons
 import com.thelightphone.sdk.ui.LightLazyScrollView
 import com.thelightphone.sdk.ui.LightProgressBar
@@ -85,9 +86,7 @@ class PlanScreen(sealed: SealedLightActivity, private val id: String) : Page(sea
         }
         val next = p.next(plan)
         LaunchedEffect(Unit) { list.scrollToItem(maxOf(0, (next ?: 1) - 2)) }
-        BackBar(plan.name, back = { goBack() }, right = LightBarButton.Text("STOP", onClick = {
-            open { AskScreen(it, "Stop ${plan.name}?", "What you've read in it is forgotten.", "Stop") { Hub.plans.stop(id); goBack() } }
-        }))
+        BackBar(plan.name, back = { goBack() })
         if (next == null) LightText("Plan finished: all ${plan.days} days read.", LightTextVariant.Paragraph, Modifier.padding(horizontal = 1f.gridUnitsAsDp()))
         val row = 4f
         LightLazyScrollView(Modifier.fillMaxWidth().weight(1f).padding(start = 1f.gridUnitsAsDp(), end = 0.5f.gridUnitsAsDp()),
@@ -102,6 +101,10 @@ class PlanScreen(sealed: SealedLightActivity, private val id: String) : Page(sea
                 }
             }
         }
+        // Stopping forgets what was read in it: Light's trash can, and a question first (Joe's way to take something away).
+        LightBottomBar(trashBar("Stop ${plan.name}") {
+            open { AskScreen(it, "Stop ${plan.name}?", "What you've read in it is forgotten.", "Stop") { Hub.plans.stop(id); goBack() } }
+        })
     }
 }
 
@@ -112,7 +115,8 @@ class PlanDayScreen(sealed: SealedLightActivity, private val id: String, private
         val plan = Plan.byId(id) ?: return ListPage("Plan", back = { goBack() }) {}
         val active by Hub.plans.active.collectAsState()
         val done = active.firstOrNull { it.id == id }?.done?.contains(day) == true
-        ListPage("Day $day", back = { goBack() }, bottom = listOf(LightBarButton.Text(if (done) "MARK AS UNREAD" else "MARK AS READ", onClick = {
+        ListPage("Day $day", back = { goBack() }, bottom = listOf(LightBarButton.Text(if (done) "UNDO" else "DONE",
+            contentDescription = if (done) "Mark as not read" else "Mark as read", onClick = {
             Hub.plans.start(id)
             Hub.plans.mark(id, day, !done)
             if (!done) {
@@ -123,7 +127,7 @@ class PlanDayScreen(sealed: SealedLightActivity, private val id: String, private
             }
         }))) {
             LightText(plan.name.uppercase(), LightTextVariant.Detail, Modifier.padding(bottom = 0.5f.gridUnitsAsDp()), lighten = true)
-            for (r in plan.day(day)) Item(r.label(bookName(r.book))) { read(Ref(r.book, r.from, 1)) }
+            for (r in plan.day(day)) Item(r.label(bookName(r.book))) { read(Ref(r.book, r.from, 1), plan = Hub.PlanVisit(id, day)) }
             if (done) LightText("Read.", LightTextVariant.Fine, Modifier.padding(top = 1f.gridUnitsAsDp()), lighten = true)
         }
     }
@@ -220,7 +224,7 @@ class NoteScreen(sealed: SealedLightActivity, private val id: Long) : Page(seale
         val options = rememberKeyboardOptions()
         Box(Modifier.weight(1f).fillMaxWidth(), contentAlignment = Alignment.TopStart) {
             LightTextInputEditor(
-                title = saved.label(bookName(saved.book)), state = text, keyboardOptionsFlow = options, submitLabel = "DONE", initialCaps = saved.note.isEmpty(),
+                title = saved.label(bookName(saved.book)), state = text, keyboardOptionsFlow = options, submitLabel = "DONE",
                 onSubmit = { goBack() },
                 onBack = { goBack() },
                 leftBottomBarItem = LightBarButton.LightIcon(LightIcons.TRASH, contentDescription = "Delete note", onClick = {

@@ -216,4 +216,25 @@ class DataTest {
         assertEquals(1189, (1..365).sumOf { d -> both.day(d).sumOf { it.to - it.from + 1 } })
         assertEquals(2, both.day(2).size)
     }
+
+    /** A publisher's page reads as words: no web page's row of links ("^ < >") nor its markup. */
+    @Test
+    fun aPublishersPageReadsAsPlainWords() {
+        val words = com.slowpixels.compactbible.data.plainPage(java.io.File("src/main/assets/bibles/engbsb/copr.html").readText())
+        org.junit.Assert.assertFalse(words, "&lt;" in words || "&gt;" in words || "^" in words || "<" in words)
+        org.junit.Assert.assertTrue(words, "Berean Standard Bible" in words)
+    }
+
+    /** A plan's day is read in its own order, so the reader can end it with a check at its last chapter. */
+    @Test
+    fun aPlansDayIsReadInItsOwnOrder() {
+        val both = com.slowpixels.compactbible.data.Plan.byId("year2")!!
+        // Old and New Together reads Genesis, then Matthew, on the days that have both (Matthew starts a day or two in).
+        org.junit.Assert.assertTrue((1..both.days).any { d -> both.chapters(d).let { it.first().first == "GEN" && it.last().first == "MAT" } })
+        val year = com.slowpixels.compactbible.data.Plan.byId("year")!!
+        // Every chapter of the Bible once, in order, across the year.
+        val all = (1..year.days).flatMap { year.chapters(it) }
+        org.junit.Assert.assertEquals(1189, all.size)
+        org.junit.Assert.assertEquals(all.size, all.distinct().size)
+    }
 }

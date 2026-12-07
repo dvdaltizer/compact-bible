@@ -57,7 +57,12 @@ class EsvScreen(sealed: SealedLightActivity) : Page(sealed) {
     override fun ColumnScope.Body() {
         val s by Hub.settings.values.collectAsState()
         val installed by Hub.bibles.installed.collectAsState()
-        ListPage("ESV", back = { goBack() }) {
+        ListPage("ESV", back = { goBack() }, bottom = if (s.esvCode.isEmpty()) null else trashBar("Remove the ESV") {
+            open { AskScreen(it, "Remove the ESV?", "Your code goes too. Your highlights and notes stay.", "Remove") {
+                Hub.remove(Online.ESV_ID)
+                Hub.settings.update { v -> v.copy(esvCode = "") }
+            } }
+        }) {
             Note("The English Standard Version is free to read here, over the internet, if you'd like it. Crossway asks each reader for a free code of their own.")
             if (s.esvCode.isEmpty()) {
                 Heading("Get your free code")
@@ -71,14 +76,7 @@ class EsvScreen(sealed: SealedLightActivity) : Page(sealed) {
                     Hub.settings.update { it.copy(translation = Online.ESV_ID) }
                     read(null)
                 } else Item("Add the ESV", "ADD", "Your code is saved") { Hub.bibles.addOnline(Online.ESV) }
-                Heading("Your code")
-                Item("Code ending ${s.esvCode.takeLast(4)}", "CHANGE") { open { CodeScreen(it, Service.ESV) } }
-                Item("Remove the ESV") {
-                    open { AskScreen(it, "Remove the ESV?", "Your code goes too. Your highlights and notes stay.", "Remove") {
-                        Hub.remove(Online.ESV_ID)
-                        Hub.settings.update { v -> v.copy(esvCode = "") }
-                    } }
-                }
+                Field(hidden(s.esvCode), "Your ESV code") { open { CodeScreen(it, Service.ESV) } }
             }
             SmallPrint("Your code stays on this phone. As Crossway asks, no more than 500 verses of the ESV are kept on it at a time.")
         }
@@ -130,7 +128,13 @@ class ApiBibleScreen(sealed: SealedLightActivity) : Page(sealed) {
                 .onSuccess { ApiBibles.list.value = it }
                 .onFailure { problem = it.message ?: "Couldn't get your list." }
         }
-        ListPage("NIV, CSB, NKJV…", back = { goBack() }) {
+        ListPage("API.Bible", back = { goBack() }, bottom = if (s.apiCode.isEmpty()) null else trashBar("Remove your API.Bible Bibles") {
+            open { AskScreen(it, "Remove your API.Bible Bibles?", "Your code goes too. Your highlights and notes stay.", "Remove") {
+                for (t in Hub.bibles.online.value.filter { t -> Online.isApi(t.id) }) Hub.remove(t.id)
+                Hub.settings.update { v -> v.copy(apiCode = "") }
+                ApiBibles.list.value = null
+            } }
+        }) {
             Note("The NIV, CSB, NKJV, NLT, NASB, Amplified Bible, The Message and others are free to read here over the internet, if you'd like them. " +
                 "They come through API.Bible, from the American Bible Society, where each reader needs a free account. It comes with three of these Bibles.")
             if (s.apiCode.isEmpty()) {
@@ -171,15 +175,7 @@ class ApiBibleScreen(sealed: SealedLightActivity) : Page(sealed) {
                         }
                     }
                 }
-                Heading("Your code")
-                Item("Code ending ${s.apiCode.takeLast(4)}", "CHANGE") { open { CodeScreen(it, Service.API) } }
-                Item("Remove all of these") {
-                    open { AskScreen(it, "Remove your API.Bible Bibles?", "Your code goes too. Your highlights and notes stay.", "Remove") {
-                        for (t in Hub.bibles.online.value.filter { t -> Online.isApi(t.id) }) Hub.remove(t.id)
-                        Hub.settings.update { v -> v.copy(apiCode = "") }
-                        ApiBibles.list.value = null
-                    } }
-                }
+                Field(hidden(s.apiCode), "Your API.Bible code") { open { CodeScreen(it, Service.API) } }
             }
             SmallPrint("Your code stays on this phone. To change which three Bibles you have, change them on your API.Bible dashboard.")
         }
@@ -230,7 +226,7 @@ class CodeScreen(sealed: SealedLightActivity, private val service: Service) : Pa
             val options = rememberKeyboardOptions()
             val text = rememberTextFieldState(code)
             LightTextInputEditor(
-                title = label, state = text, keyboardOptionsFlow = options, submitLabel = "CHECK", singleLine = true,
+                title = label, state = text, keyboardOptionsFlow = options, submitLabel = "CHECK", singleLine = true, autoCapitalize = false,
                 onSubmit = { q ->
                     // A code pasted with the word Crossway puts before it, or with spaces, still counts.
                     val c = q.toString().filterNot { it.isWhitespace() }.removePrefix("Token").removePrefix("token")

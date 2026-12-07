@@ -1,5 +1,8 @@
 package com.slowpixels.compactbible
 
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
 import com.slowpixels.compactbible.audio.Listen
 import com.slowpixels.compactbible.data.Assets
 import com.slowpixels.compactbible.data.Bible
@@ -46,9 +49,18 @@ object Hub {
     private var owner: Any? = null
     private val assets: Assets = { path -> context!!.readAsset(path) }
 
-    /** Where the reader goes next, set by whoever opens it: a passage, with its verses chosen when [choose]. */
-    class Goto(val ref: Ref, val choose: Boolean)
+    /**
+     * Where the reader goes next, set by whoever opens it: a passage, with its verses chosen when [choose], and the
+     * plan's day it was opened from, if it was.
+     */
+    class Goto(val ref: Ref, val choose: Boolean, val plan: PlanVisit? = null)
     var goto: Goto? = null
+
+    /** A day of a reading plan being read: its chapters go in the day's order, and the last one ends with a check. */
+    data class PlanVisit(val id: String, val day: Int)
+
+    /** The plan's day the reader was last opened from, until it's opened from anywhere else. */
+    var planVisit by mutableStateOf<PlanVisit?>(null)
 
     /** How many readers are in the stack, so a passage opens in the one underneath rather than in another on top. */
     var readers = 0

@@ -21,6 +21,8 @@ import com.slowpixels.compactbible.Hub
 import com.slowpixels.compactbible.data.Online
 import com.slowpixels.compactbible.data.RemoteBible
 import com.slowpixels.compactbible.data.Service
+import com.slowpixels.compactbible.data.SetupCode
+import com.thelightphone.sdk.LightQrCodeScanner
 import com.thelightphone.sdk.SealedLightActivity
 import com.thelightphone.sdk.rememberKeyboardOptions
 import com.thelightphone.sdk.ui.LightBarButton
@@ -65,7 +67,10 @@ class EsvScreen(sealed: SealedLightActivity) : Page(sealed) {
         }) {
             Note("The English Standard Version is free to read here, over the internet, if you'd like it. Crossway asks each reader for a free code of their own.")
             if (s.esvCode.isEmpty()) {
-                Heading("Get your free code")
+                Heading("The easy way")
+                Note("On a computer, go to ${SetupCode.PAGE}. It shows you how to get your free code, then makes a QR code to scan here.")
+                Item("Scan the setup code", "SCAN") { open { CodeScreen(it, Service.ESV, scan = true) } }
+                Heading("Or by hand")
                 Step(1, "On a computer, go to api.esv.org/account/create-application. It opens Sign In: choose Create an account, make a free one, then open that address again.")
                 Step(2, "The form is for your own reading. Name it CompactBible, choose Personal study, and describe it as your own Bible reading on your Light Phone.")
                 Step(3, "Answer Yes to the guidelines question, and No to the AI question: CompactBible has none.")
@@ -141,6 +146,10 @@ class ApiBibleScreen(sealed: SealedLightActivity) : Page(sealed) {
                 Heading("Get your free code")
                 // The steps follow API.Bible's own form, page by page, as it was on 2026-11-21 (its first two pages were
                 // read; the pages after Create Account weren't, so step 5 only says what to leave empty).
+                Heading("The easy way")
+                Note("On a computer, go to ${SetupCode.PAGE}. It shows you how to get your free account and code, then makes a QR code to scan here.")
+                Item("Scan the setup code", "SCAN") { open { CodeScreen(it, Service.API, scan = true) } }
+                Heading("Or by hand")
                 Note("API.Bible's form is written for people who make apps. These answers are for one reader: you.")
                 Step(1, "On a computer, go to api.bible/sign-up. Under Starter Plan, $0, press Get Started Now.")
                 Step(2, "App Name: CompactBible. Ads or revenue: No. End Users: 0-1K.")
@@ -206,10 +215,16 @@ fun andList(items: List<String>): String = when (items.size) {
  * Typing a code (the ESV's or API.Bible's) on LightOS's keyboard, checking it with the service, then saying plainly that
  * it worked and what it brought: the ESV, ready to read; or the Bibles an API.Bible account has, offered to add at once.
  */
-class CodeScreen(sealed: SealedLightActivity, private val service: Service) : Page(sealed) {
-    private enum class Phase { Typing, Checking, Problem, Confirmed, Adding, Added }
+class CodeScreen(sealed: SealedLightActivity, first: Service, scan: Boolean = false) : Page(sealed) {
+    private enum class Phase { Scanning, Typing, Checking, Problem, Confirmed, Adding, Added }
 
-    private var phase by mutableStateOf(Phase.Typing)
+    /** Which code this is: a scanned setup code holding only the other one switches it. */
+    private var service = first
+    private var phase by mutableStateOf(if (scan) Phase.Scanning else Phase.Typing)
+    /** Where TRY AGAIN goes: back to the camera after a scan, else to the keyboard. */
+    private val retry = if (scan) Phase.Scanning else Phase.Typing
+    /** What became of the other code in a scanned setup code, said under this one's result. */
+    private var also by mutableStateOf("")
     private var code by mutableStateOf(Hub.settings.values.value.let { if (service == Service.ESV) it.esvCode else it.apiCode })
     private var problem by mutableStateOf("")
     /** The account's popular Bibles not added yet, and those already added. */
@@ -221,6 +236,15 @@ class CodeScreen(sealed: SealedLightActivity, private val service: Service) : Pa
 
     @Composable
     override fun ColumnScope.Body() {
+        if (phase == Phase.Scanning) {
+            LightQrCodeScanner(
+                onScanned = { t -> Hub.scope.launch(Dispatchers.Main) { scanned(t) } },
+                onBack = { goBack() },
+                title = "Scan setup code",
+                modifier = Modifier.background(LightThemeTokens.colors.background),
+            )
+            return
+        }
         val label = if (service == Service.ESV) "ESV code" else "API.Bible code"
         if (phase == Phase.Typing) {
             val options = rememberKeyboardOptions()
@@ -251,8 +275,8 @@ class CodeScreen(sealed: SealedLightActivity, private val service: Service) : Pa
             Phase.Added -> (if (added.size == 1) "1 Bible added" else "${added.size} Bibles added") to
                 (if (added.isEmpty()) "" else "The ${andList(added.map { it.abbr })} ${if (added.size == 1) "is" else "are"} now in your translations.") +
                 (if (missed.isNotEmpty()) " $missed" else "")
-            Phase.Typing -> "" to ""
-        }
+            Phase.Typing, Phase.Scanning -> "" to ""
+        }.let { (t, d) -> t to (if (also.isEmpty() || phase == Phase.Checking || phase == Phase.Adding) d else "$d $also".trim()) }
         Box(Modifier.weight(1f).fillMaxWidth().padding(horizontal = 2f.gridUnitsAsDp()), contentAlignment = Alignment.Center) {
             androidx.compose.foundation.layout.Column(horizontalAlignment = Alignment.CenterHorizontally) {
                 if (title.isNotEmpty()) LightText(title, LightTextVariant.Copy, align = androidx.compose.ui.text.style.TextAlign.Center)
@@ -261,7 +285,7 @@ class CodeScreen(sealed: SealedLightActivity, private val service: Service) : Pa
             }
         }
         val bar = when (phase) {
-            Phase.Problem -> listOf(LightBarButton.Text("TRY AGAIN", onClick = { phase = Phase.Typing }))
+            Phase.Problem -> listOf(LightBarButton.Text("TRY AGAIN", onClick = { phase = retry }))
             Phase.Confirmed -> when {
                 service == Service.ESV -> listOf(
                     LightBarButton.Text("DONE", onClick = { goBack() }),
@@ -280,6 +304,43 @@ class CodeScreen(sealed: SealedLightActivity, private val service: Service) : Pa
             else -> null
         }
         if (bar != null) LightBottomBar(bar)
+    }
+
+    /** A code read by the camera: this page's code is checked as if typed; the other one, if there, is checked and kept too. */
+    private fun scanned(text: String) {
+        if (phase != Phase.Scanning) return
+        val setup = SetupCode.read(text)
+        if (setup == null) {
+            problem = "That isn't a code from ${SetupCode.PAGE}. Make one there, then scan it again."
+            phase = Phase.Problem
+            return
+        }
+        if (!setup.has(service)) service = if (service == Service.ESV) Service.API else Service.ESV
+        code = setup.code(service)
+        val other = if (service == Service.ESV) Service.API else Service.ESV
+        if (setup.has(other)) keepOther(other, setup.code(other))
+        phase = Phase.Checking
+        check()
+    }
+
+    /** Checks and keeps the second code from a setup code, quietly, then says how it went. */
+    private fun keepOther(other: Service, c: String) {
+        Hub.scope.launch(Dispatchers.IO) {
+            val result = runCatching { if (other == Service.ESV) { Online.checkEsv(c); null } else Online.apiBibles(c) }
+            withContext(Dispatchers.Main) {
+                result.onSuccess { list ->
+                    if (other == Service.ESV) {
+                        Hub.settings.update { it.copy(esvCode = c) }
+                        Hub.bibles.addOnline(Online.ESV)
+                        also = "The ESV is added too."
+                    } else {
+                        Hub.settings.update { it.copy(apiCode = c) }
+                        ApiBibles.list.value = list
+                        also = "Your API.Bible code is saved too: choose its Bibles under Menu › Translation › API.Bible."
+                    }
+                }.onFailure { also = "The ${if (other == Service.ESV) "ESV" else "API.Bible"} code in it didn't work." }
+            }
+        }
     }
 
     /** Reads in [id] from here: it becomes the translation, and the reader opens. */

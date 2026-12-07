@@ -16,7 +16,8 @@ across unchanged, and every screen was made again from Light's own kit.
 - **The popular ones, if you want them**, read over the internet because their publishers don't let them be shared
   whole: the English Standard Version (a free code of your own from
   Crossway) and the NIV, CSB, NKJV, NASB, Amplified Bible, The Message and others through the American Bible Society's
-  API.Bible (a free account of your own, which comes with three of them). Nothing is added unless you choose it, under
+  API.Bible (a free account of your own, which comes with three of them). The easiest way to get the codes is on a computer at slowpixels.com/biblesetup, which
+  walks through both sign-ups and makes one QR code to scan with the tool. Nothing is added unless you choose it, under
   Menu › Translation. One from API.Bible can be kept on the phone, the New Testament or all of it, to read with no
   connection.
 - **A chapter at a time**, scrolling, with the chapter's number set large and thin. Swipe sideways for the chapter
@@ -54,7 +55,7 @@ across unchanged, and every screen was made again from Light's own kit.
 ## Privacy
 
 No ads or tracking, and no account needed. Highlights, bookmarks, notes, plans, settings and your codes stay in the
-tool's own storage, the codes sealed with a key that never leaves the phone's keystore (`data/Sealed.kt`). It asks for the internet (`INTERNET` in `lighttool.toml`) for three things only: a translation you
+tool's own storage, the codes sealed with a key that never leaves the phone's keystore (`data/Sealed.kt`). It asks for the camera (`CAMERA`) only to scan the setup code from slowpixels.com/biblesetup, a page that turns your ESV and API.Bible codes into a QR code inside your own browser; nothing is photographed or kept. It asks for the internet (`INTERNET` in `lighttool.toml`) for three things only: a translation you
 choose to download, from eBible.org; the chapters of a translation you added to read online, from
 Crossway (api.esv.org) or API.Bible (rest.api.bible), which see which chapters are asked for; and the
 reading aloud, from openbible.com (or Crossway, for the ESV's recording). Nothing about you is sent to any of them, and
